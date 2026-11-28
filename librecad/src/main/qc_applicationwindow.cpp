@@ -1621,12 +1621,20 @@ void QC_ApplicationWindow::slotFileSaveAs() {
 }
 
 
-
 /**
  * Autosave.
  */
 void QC_ApplicationWindow::slotFileAutoSave() {
     RS_DEBUG->print("QC_ApplicationWindow::slotFileAutoSave()");
+
+// Не создавать #Unnamed.dxf для нового чертежа
+//    if (doc->getFilename().isEmpty()) {
+//        return;
+//    }
+    RS_Document* document = getDocument();
+    if (document->getFilename().isEmpty() && document->count() == 0) {
+        return;
+    }
 
     statusBar()->showMessage(tr("Auto-saving drawing..."), 2000);
 
