@@ -599,7 +599,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
     // Команда "Sort contour" для сортировки сплайнов - sortc и sort.
     action = new QAction(tr("&Sort contour"), agm->modify);
-    action->setIcon(QIcon(":/icons/revert_direction.svg"));
+    action->setIcon(QIcon(":/icons/sort_contour.svg"));
     connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifySortContour()));
     action->setObjectName("ModifySortContour");
     action->setData("sortc, sort");
