@@ -607,6 +607,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
     // Команда "Heal Gaps" для сшивки примитивов.
     action = new QAction(tr("Heal Gaps"), agm->modify);
+    action->setIcon(QIcon(":/icons/heal_gaps.svg"));
     connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifyHealGaps()));
     action->setObjectName("ModifyHealGaps");
     a_map["ModifyHealGaps"] = action;
