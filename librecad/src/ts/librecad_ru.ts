@@ -1275,7 +1275,7 @@ Date: %1</source>
     </message>
     <message>
         <source>Saved drawing: %1</source>
-        <translation>Чертёж сохранен: %1</translation>
+        <translation>Чертёж сохранён: %1</translation>
     </message>
     <message>
         <source>Saving drawing under new filename...</source>
@@ -1376,7 +1376,7 @@ not intended for production use. Please buy
 a full version of the application from
 %2.
 You can save your work now.</source>
-        <translation type="obsolete">Это версия %1, которая автоматически прекращает 
+        <translation type="obsolete">Это версия %1, которая автоматически прекращает
 работу после 10 мин. Эта программа
 не предназначена для полного использования. Пожалуйста,
 приобретите полную версию этой программы от
@@ -2951,47 +2951,47 @@ Please check its existence and permissions.</source>
     </message>
     <message>
         <source>Creates a new drawing</source>
-        <translation type="obsolete">Создает новый чертеж</translation>
+        <translation type="obsolete">Создает новый чертёж</translation>
     </message>
     <message>
         <source>Opens an existing drawing</source>
-        <translation type="obsolete">Открывает существующий чертеж</translation>
+        <translation type="obsolete">Открывает существующий чертёж</translation>
     </message>
     <message>
         <source>Saves the current drawing</source>
-        <translation type="obsolete">Сохраняет текущий чертеж</translation>
+        <translation type="obsolete">Сохраняет текущий чертёж</translation>
     </message>
     <message>
         <source>Saves the current drawing under a new filename</source>
-        <translation type="obsolete">Сохраняет текущий чертеж под новым именем</translation>
+        <translation type="obsolete">Сохраняет текущий чертёж под новым именем</translation>
     </message>
     <message>
         <source>Closes the current drawing</source>
-        <translation type="obsolete">Закрывает текущий чертеж</translation>
+        <translation type="obsolete">Закрывает текущий чертёж</translation>
     </message>
     <message>
         <source>Prints out the current drawing</source>
-        <translation type="obsolete">Печатает текущий чертеж</translation>
+        <translation type="obsolete">Печатает текущий чертёж</translation>
     </message>
     <message>
         <source>New Drawing</source>
-        <translation type="obsolete">Новый чертеж</translation>
+        <translation type="obsolete">Новый чертёж</translation>
     </message>
     <message>
         <source>Open Drawing</source>
-        <translation type="obsolete">Открыть чертеж</translation>
+        <translation type="obsolete">Открыть чертёж</translation>
     </message>
     <message>
         <source>Save Drawing</source>
-        <translation type="obsolete">Сохранить чертеж</translation>
+        <translation type="obsolete">Сохранить чертёж</translation>
     </message>
     <message>
         <source>Save Drawing As</source>
-        <translation type="obsolete">Сохранить чертеж как</translation>
+        <translation type="obsolete">Сохранить чертёж как</translation>
     </message>
     <message>
         <source>Close Drawing</source>
-        <translation type="obsolete">Закрыть чертеж</translation>
+        <translation type="obsolete">Закрыть чертёж</translation>
     </message>
     <message>
         <source>Print Drawing</source>
@@ -3115,7 +3115,7 @@ Please check its existence and permissions.</source>
     </message>
     <message>
         <source>Exports the current drawing as bitmap</source>
-        <translation type="obsolete">Экспортировать текущий чертеж в растровое изображение</translation>
+        <translation type="obsolete">Экспортировать текущий чертёж в растровое изображение</translation>
     </message>
     <message>
         <source>Properties</source>
@@ -5001,11 +5001,11 @@ You can changes these settings later in the Options Dialog of QCad.</source>
 &lt;/font&gt;
 &lt;br&gt;
 Пожалуйста, выберите единицы измерения для новых чертежей и предпочитаемый язык&lt;br&gt;
-Эти установки вы посже сможете изменить в меня Настройки программы QCad.</translation>
+Эти установки Вы можете изменить в меню Настройки программы QCad.</translation>
     </message>
     <message>
         <source>Default Unit:</source>
-        <translation>Единица измерения по умолчанию:</translation>
+        <translation>Единица измерения:</translation>
     </message>
     <message>
         <source>GUI Language:</source>
@@ -8062,11 +8062,11 @@ Please choose the unit you want to use for new drawings and your preferred langu
     </message>
     <message>
         <source>Open Drawing</source>
-        <translation type="obsolete">Открыть чертеж</translation>
+        <translation type="obsolete">Открыть чертёж</translation>
     </message>
     <message>
         <source>Save Drawing As</source>
-        <translation type="obsolete">Сохранить чертеж как</translation>
+        <translation type="obsolete">Сохранить чертёж как</translation>
     </message>
     <message>
         <source>Drawing Exchange DXF 2007 %1</source>
@@ -9476,7 +9476,7 @@ This action can NOT be undone.</source>
     <name>QObject</name>
     <message>
         <source>Save Drawing As</source>
-        <translation>Сохранить чертеж как</translation>
+        <translation>Сохранить чертёж как</translation>
     </message>
     <message>
         <source>%1 already exists.
@@ -9498,7 +9498,7 @@ Do you want to replace it?</source>
     </message>
     <message>
         <source>Open Drawing</source>
-        <translation>Открыть чертеж</translation>
+        <translation>Открыть чертёж</translation>
     </message>
     <message>
         <source>Open Image</source>
@@ -13275,7 +13275,7 @@ Continue?</source>
     <name>RS_ActionFileNew</name>
     <message>
         <source>New Drawing</source>
-        <translation type="obsolete">Новый чертеж</translation>
+        <translation type="obsolete">Новый чертёж</translation>
     </message>
     <message>
         <source>&amp;New</source>
@@ -13283,7 +13283,7 @@ Continue?</source>
     </message>
     <message>
         <source>Creates a new drawing</source>
-        <translation type="obsolete">Создает новый чертеж</translation>
+        <translation type="obsolete">Создаёт новый чертёж</translation>
     </message>
 </context>
 <context>
@@ -13297,7 +13297,7 @@ Continue?</source>
     <name>RS_ActionFileOpen</name>
     <message>
         <source>Open Drawing</source>
-        <translation type="obsolete">Открыть чертеж</translation>
+        <translation type="obsolete">Открыть чертёж</translation>
     </message>
     <message>
         <source>&amp;Open...</source>
@@ -13305,14 +13305,14 @@ Continue?</source>
     </message>
     <message>
         <source>Opens an existing drawing</source>
-        <translation type="obsolete">Открывает существующий чертеж</translation>
+        <translation type="obsolete">Открывает существующий чертёж</translation>
     </message>
 </context>
 <context>
     <name>RS_ActionFileSave</name>
     <message>
         <source>Save Drawing</source>
-        <translation type="obsolete">Сохранить чертеж</translation>
+        <translation type="obsolete">Сохранить чертёж</translation>
     </message>
     <message>
         <source>&amp;Save</source>
@@ -13320,14 +13320,14 @@ Continue?</source>
     </message>
     <message>
         <source>Saves the current drawing</source>
-        <translation type="obsolete">Сохраняет текущий чертеж</translation>
+        <translation type="obsolete">Сохраняет текущий чертёж</translation>
     </message>
 </context>
 <context>
     <name>RS_ActionFileSaveAs</name>
     <message>
         <source>Save Drawing As</source>
-        <translation type="obsolete">Сохранить чертеж как</translation>
+        <translation type="obsolete">Сохранить чертёж как</translation>
     </message>
     <message>
         <source>Save &amp;as...</source>
@@ -13335,7 +13335,7 @@ Continue?</source>
     </message>
     <message>
         <source>Saves the current drawing under a new filename</source>
-        <translation type="obsolete">Сохраняет текущий чертеж под новым именем</translation>
+        <translation type="obsolete">Сохраняет текущий чертёж под новым именем</translation>
     </message>
 </context>
 <context>

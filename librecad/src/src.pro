@@ -950,43 +950,43 @@ RESOURCES += ../res/main/main.qrc
 
 # ################################################################################
 # Translations
-TRANSLATIONS = ../ts/librecad_ar.ts \
-    ../ts/librecad_ca.ts \
-    ../ts/librecad_cs.ts \
-    ../ts/librecad_en.ts \
-    ../ts/librecad_en_au.ts \
-    ../ts/librecad_da.ts \
-    ../ts/librecad_de.ts \
-    ../ts/librecad_el.ts \
-    ../ts/librecad_es.ts \
-    ../ts/librecad_es_ar.ts \
-    ../ts/librecad_es_mx.ts \
-    ../ts/librecad_et.ts \
-    ../ts/librecad_eu.ts \
-    ../ts/librecad_fi.ts \
-    ../ts/librecad_fr.ts \
-    ../ts/librecad_gl.ts \
-    ../ts/librecad_hi.ts \
-    ../ts/librecad_hu.ts \
-    ../ts/librecad_id_ID.ts \
-    ../ts/librecad_it.ts \
-    ../ts/librecad_ja.ts \
-    ../ts/librecad_ko.ts \
-    ../ts/librecad_lv.ts \
-    ../ts/librecad_nl.ts \
-    ../ts/librecad_no.ts \
-    ../ts/librecad_pa.ts \
-    ../ts/librecad_pl.ts \
-    ../ts/librecad_pt_br.ts \
-    ../ts/librecad_pt_pt.ts \
-    ../ts/librecad_ro_ro.ts \
-    ../ts/librecad_ru.ts \
-    ../ts/librecad_sk.ts \
-    ../ts/librecad_sl.ts \
-    ../ts/librecad_sq_al.ts \
-    ../ts/librecad_sv.ts \
-    ../ts/librecad_ta.ts \
-    ../ts/librecad_tr.ts \
-    ../ts/librecad_uk.ts \
-    ../ts/librecad_zh_cn.ts \
-    ../ts/librecad_zh_tw.ts
+TRANSLATIONS = ts/librecad_ar.ts \
+    ts/librecad_ca.ts \
+    ts/librecad_cs.ts \
+    ts/librecad_en.ts \
+    ts/librecad_en_au.ts \
+    ts/librecad_da.ts \
+    ts/librecad_de.ts \
+    ts/librecad_el.ts \
+    ts/librecad_es.ts \
+    ts/librecad_es_ar.ts \
+    ts/librecad_es_mx.ts \
+    ts/librecad_et.ts \
+    ts/librecad_eu.ts \
+    ts/librecad_fi.ts \
+    ts/librecad_fr.ts \
+    ts/librecad_gl.ts \
+    ts/librecad_hi.ts \
+    ts/librecad_hu.ts \
+    ts/librecad_id_ID.ts \
+    ts/librecad_it.ts \
+    ts/librecad_ja.ts \
+    ts/librecad_ko.ts \
+    ts/librecad_lv.ts \
+    ts/librecad_nl.ts \
+    ts/librecad_no.ts \
+    ts/librecad_pa.ts \
+    ts/librecad_pl.ts \
+    ts/librecad_pt_br.ts \
+    ts/librecad_pt_pt.ts \
+    ts/librecad_ro_ro.ts \
+    ts/librecad_ru.ts \
+    ts/librecad_sk.ts \
+    ts/librecad_sl.ts \
+    ts/librecad_sq_al.ts \
+    ts/librecad_sv.ts \
+    ts/librecad_ta.ts \
+    ts/librecad_tr.ts \
+    ts/librecad_uk.ts \
+    ts/librecad_zh_cn.ts \
+    ts/librecad_zh_tw.ts
