@@ -122,6 +122,7 @@ public slots:
     void slotSnapsChanged(RS_SnapMode s);
     void slotEnableActions(bool enable);
     void slotHelpManual();
+    void slotShowStartPage();
 
     /** generates a new document for a graphic. */
 	QC_MDIWindow* slotFileNew(RS_Document* doc=nullptr);

@@ -23,13 +23,21 @@
 ** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
+
 #include <clocale>
 #include "main.h"
 
-#include <QDebug>
+#include <algorithm>
 #include <QApplication>
-#include <QSplashScreen>
+#include <QDebug>
+#include <QElapsedTimer>
+#include <QLinearGradient>
+#include <QLocale>
+#include <QPainter>
+#include <QPointer>
 #include <QSettings>
+#include <QSplashScreen>
+#include <QThread>
 
 #include "rs_fontlist.h"
 #include "rs_patternlist.h"
@@ -72,6 +80,7 @@ int main(int argc, char** argv)
         if (allowOptions && (help0.compare(argstr, Qt::CaseInsensitive)==0 ||
                              help1.compare(argstr, Qt::CaseInsensitive)==0 ))
         {
+// Проверить и добавить tr()
             qDebug()<<"librecad::usage: <options> <dxf file>";
             qDebug()<<"-h, --help\tdisplay this message";
             qDebug()<<"";
@@ -172,6 +181,7 @@ int main(int argc, char** argv)
             }
         }
     }
+
     RS_DEBUG->print("param 0: %s", argv[0]);
 
     QFileInfo prgInfo( QFile::decodeName(argv[0]) );
@@ -184,6 +194,48 @@ int main(int argc, char** argv)
 
     QString unit = settings.value("Defaults/Unit", "Invalid").toString();
 
+
+
+    RS_DEBUG->print("main: loading translation..");
+
+    settings.beginGroup("Appearance");
+    // Берём описание языка из системы
+    QString lang = settings.value("Language").toString();
+    QString langCmd = settings.value("LanguageCmd").toString();
+
+    if (lang.isEmpty()) {
+        // Определяем системную локаль (например, "ru_RU" или "ru")
+        QString sysLocale = QLocale::system().name(); // например, "ru_RU"
+        QString shortLocale = sysLocale.section('_', 0, 0); // например, "ru"
+
+        // Проверяем, есть ли перевод для полной локали (ru_RU) или базового языка (ru)
+        if (RS_SYSTEM->getLanguageList().contains(sysLocale)) {
+            lang = sysLocale;
+        } else if (RS_SYSTEM->getLanguageList().contains(shortLocale)) {
+            lang = shortLocale;
+        } else {
+            lang = "en";
+        }
+// Сохраняем настройки языка интерфейса
+        settings.setValue("Language", lang);
+    }
+
+    if (langCmd.isEmpty()) {
+        // Для команд оставляем тот же язык (если поддерживается) или "en"
+        langCmd = RS_SYSTEM->getLanguageList().contains(lang) ? lang : "en";
+// Сохраняем настройки языка командной строки
+        settings.setValue("LanguageCmd", langCmd);
+    }
+    settings.endGroup();
+
+    RS_SYSTEM->loadTranslation(lang, langCmd);
+    RS_DEBUG->print("main: loading translation: OK");
+
+
+
+
+
+    // При первом запуске показываем окно и делаем настройки:
     // show initial config dialog:
     if (first_load)
     {
@@ -200,41 +252,114 @@ int main(int argc, char** argv)
         RS_DEBUG->print("main: show initial config dialog: OK");
     }
 
-    auto splash = new QSplashScreen;
+// Проверить
+//    auto splash = new QSplashScreen;
+//    bool show_splash = settings.value("Startup/ShowSplash", 1).toBool();
 
-    bool show_splash = settings.value("Startup/ShowSplash", 1).toBool();
+//    QSplashScreen *splash = new QSplashScreen;
+    QPointer<QSplashScreen> splash = new QSplashScreen;
+    bool show_splash = (settings.value("Startup/ShowSplash", 1).toInt() != 0);
 
-    if (show_splash)
-    {
+    QElapsedTimer splashTimer;
+    splashTimer.start();
+
+// Время задержки stepDelayMs
+    auto updateSplash = [&](const QString& statusMsg, int percent, int stepDelayMs = 350) {
+        if (!show_splash || !splash) return;
+        percent = std::max(0, std::min(100, percent));
+
+        QPixmap basePix(":/main/splash_librecad.png");
+        if (!basePix.isNull()) {
+            QPainter p(&basePix);
+            p.setRenderHint(QPainter::Antialiasing, true);
+
+            const int w = basePix.width();
+            const int h = basePix.height();
+            const int barH = 38;
+            const int progH = 4;
+
+            // Полупрозрачная тёмная плашка внизу заставки
+            QRect panelRect(0, h - barH, w, barH);
+            p.fillRect(panelRect, QColor(20, 24, 30, 220));
+
+            // Тёмный фон под полосой прогресса
+            QRect progBgRect(0, h - barH, w, progH);
+            p.fillRect(progBgRect, QColor(45, 52, 64, 255));
+
+            // Заполненная часть прогресс-бара (градиент от голубого к бирюзовому)
+            int fillW = static_cast<int>(w * (percent / 100.0));
+            if (fillW > 0) {
+                QLinearGradient grad(0, 0, w, 0);
+                grad.setColorAt(0.0, QColor(0, 140, 255));
+                grad.setColorAt(1.0, QColor(0, 220, 180));
+                p.fillRect(QRect(0, h - barH, fillW, progH), grad);
+            }
+
+            // Текст текущего этапа загрузки слева (с процентами)
+            QRect textRect(12, h - barH + progH, w - 24, barH - progH);
+            QFont f = p.font();
+            f.setPointSize(9);
+            f.setBold(true);
+            p.setFont(f);
+            p.setPen(Qt::white);
+            p.drawText(textRect,
+                       Qt::AlignVCenter | Qt::AlignLeft,
+                       QString("%1 (%2%)").arg(statusMsg).arg(percent));
+
+            // Версия сборки справа
+            f.setBold(false);
+            p.setFont(f);
+            p.setPen(QColor(180, 200, 220));
+            p.drawText(textRect,
+                       Qt::AlignVCenter | Qt::AlignRight,
+                       QString("LibreCAD 2.1 Custom"));
+
+            splash->setPixmap(basePix);
+        } else {
+            splash->showMessage(QString("%1 (%2%)").arg(statusMsg).arg(percent),
+                                Qt::AlignBottom | Qt::AlignLeft, Qt::white);
+        }
+
+        splash->repaint();
+        for (int i = 0; i < 3; ++i) {
+            app.processEvents();
+        }
+        if (stepDelayMs > 0) {
+            QThread::msleep(stepDelayMs);
+        }
+    };
+
+    if (show_splash && splash) {
         QPixmap pixmap(":/main/splash_librecad.png");
         splash->setPixmap(pixmap);
+        splash->setWindowFlags(Qt::SplashScreen | Qt::WindowStaysOnTopHint);
         splash->setAttribute(Qt::WA_DeleteOnClose);
         splash->show();
-        splash->showMessage(QObject::tr("Loading.."),
-                            Qt::AlignRight|Qt::AlignBottom, Qt::black);
-        app.processEvents();
+        splash->raise();
+        splash->repaint();
+        for (int i = 0; i < 5; ++i) {
+            app.processEvents();
+            QThread::msleep(15);
+        }
+
+        updateSplash(QObject::tr("Инициализация системных путей и настроек..."), 10);
         RS_DEBUG->print("main: splashscreen: OK");
     }
 
     RS_DEBUG->print("main: init fontlist..");
+    updateSplash(QObject::tr("Загрузка шрифтов (LFF)..."), 25);
     RS_FONTLIST->init();
     RS_DEBUG->print("main: init fontlist: OK");
 
     RS_DEBUG->print("main: init patternlist..");
+    updateSplash(QObject::tr("Загрузка штриховок..."), 45);
     RS_PATTERNLIST->init();
     RS_DEBUG->print("main: init patternlist: OK");
 
-    RS_DEBUG->print("main: loading translation..");
 
-    settings.beginGroup("Appearance");
-    QString lang = settings.value("Language", "en").toString();
-    QString langCmd = settings.value("LanguageCmd", "en").toString();
-    settings.endGroup();
-
-    RS_SYSTEM->loadTranslation(lang, langCmd);
-    RS_DEBUG->print("main: loading translation: OK");
 
     RS_DEBUG->print("main: creating main window..");
+    updateSplash(QObject::tr("Создание рабочего пространства и панелей..."), 65);
     QC_ApplicationWindow appWin;
     RS_DEBUG->print("main: setting caption");
     appWin.setWindowTitle(app.applicationName());
@@ -279,6 +404,7 @@ int main(int argc, char** argv)
     setlocale(LC_NUMERIC, "C");
 
     RS_DEBUG->print("main: loading files..");
+    updateSplash(QObject::tr("Загрузка документов и плагинов..."), 85);
     bool files_loaded = false;
     for (QStringList::Iterator it = fileList.begin(); it != fileList.end(); ++it )
     {
@@ -294,15 +420,34 @@ int main(int argc, char** argv)
     }
     RS_DEBUG->print("main: loading files: OK");
 
-    if (!files_loaded)
-    {
-        appWin.slotFileNewNew();
+    if (!files_loaded) {
+        RS_SETTINGS->beginGroup("/Defaults");
+        bool autoCreateNew = (RS_SETTINGS->readNumEntry("/AutoCreateNewDrawing", 0) != 0);
+        bool showStartPage = (RS_SETTINGS->readNumEntry("/ShowStartPage", 1) != 0);
+        RS_SETTINGS->endGroup();
+
+        if (autoCreateNew) {
+            appWin.slotFileNewNew();
+        } else if (showStartPage) {
+            appWin.slotShowStartPage();
+        }
     }
 
-    if (show_splash)
-        splash->finish(&appWin);
-    else
+    appWin.show();
+
+   if (show_splash && splash) {
+        updateSplash(QObject::tr("Готово"), 100, 150);
+        const qint64 minDisplayMs = 1600; // 1.6 секунды минимум (как в FreeCAD)
+        while (splashTimer.elapsed() < minDisplayMs) {
+            app.processEvents();
+            QThread::msleep(20);
+        }
+        if (splash) {
+            splash->finish(&appWin);
+        }
+    } else if (splash) {
         delete splash;
+    }
 
     if (first_load)
         settings.setValue("Startup/FirstLoad", 0);
@@ -315,6 +460,7 @@ int main(int argc, char** argv)
 
     return return_code;
 }
+
 
 
 /**
@@ -350,4 +496,3 @@ QStringList handleArgs(int argc, char** argv, const QList<int>& argClean)
     RS_DEBUG->print("main: handling args: OK");
     return ret;
 }
-

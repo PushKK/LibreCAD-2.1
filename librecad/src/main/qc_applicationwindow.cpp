@@ -47,14 +47,14 @@
 #include <QTimer>
 #include <QtSvg>
 #include <QUrl>
+#include <QMdiSubWindow>
 
+#include "lc_startwidget.h"
 #include "main.h"
-
 #include "rs_actionprintpreview.h"
 #include "lc_actionfactory.h"
 #include "qg_actionhandler.h"
 #include "rs_actionlibraryinsert.h"
-
 #include "rs_settings.h"
 #include "rs_staticgraphicview.h"
 #include "rs_system.h"
@@ -2858,6 +2858,28 @@ void QC_ApplicationWindow::slotHelpManual() {
         QMessageBox::warning(this, tr("Manual"),
                              tr("Failed to open PDF viewer for:\n%1").arg(foundPath));
     }
+}
+
+
+void QC_ApplicationWindow::slotShowStartPage() {
+    if (!mdiAreaCAD) return;
+
+    // Если вкладка «Начало» уже открыта — просто переключаемся на неё
+    for (QMdiSubWindow* sub : mdiAreaCAD->subWindowList()) {
+        if (qobject_cast<LC_StartWidget*>(sub->widget())) {
+            mdiAreaCAD->setActiveSubWindow(sub);
+            return;
+        }
+    }
+
+    auto* startWidget = new LC_StartWidget(this, mdiAreaCAD);
+    QMdiSubWindow* subWin = mdiAreaCAD->addSubWindow(startWidget);
+    subWin->setAttribute(Qt::WA_DeleteOnClose);
+    subWin->setWindowTitle(tr("Начало"));
+    subWin->setWindowIcon(QIcon(":/main/librecad.png"));
+
+    // Разворачиваем на всю рабочую область (как вкладку во FreeCAD)
+    subWin->showMaximized();
 }
 
 

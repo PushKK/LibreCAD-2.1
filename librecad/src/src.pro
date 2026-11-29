@@ -602,6 +602,7 @@ RESOURCES += ../res/icons/icons.qrc
 HEADERS += ui/forms/lc_dlgasciifile.h \
     ui/forms/lc_dlgsplinepoints.h \
     ui/forms/lc_dlgttf2lff.h \
+    ui/forms/lc_startwidget.h \
     ui/forms/lc_widgetoptionsdialog.h \
     ui/forms/qg_activelayername.h \
     ui/forms/qg_arcoptions.h \
@@ -706,6 +707,7 @@ HEADERS += ui/forms/lc_dlgasciifile.h \
 SOURCES += ui/forms/lc_dlgasciifile.cpp \
     ui/forms/lc_dlgsplinepoints.cpp \
     ui/forms/lc_dlgttf2lff.cpp \
+    ui/forms/lc_startwidget.cpp \
     ui/forms/lc_widgetoptionsdialog.cpp \
     ui/forms/qg_activelayername.cpp \
     ui/forms/qg_arcoptions.cpp \

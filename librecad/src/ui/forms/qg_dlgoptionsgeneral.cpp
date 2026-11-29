@@ -97,12 +97,23 @@ void QG_DlgOptionsGeneral::init()
 
     RS_SETTINGS->beginGroup("/Appearance");
 
-    // set current language:
+    // set current language: "en"
+//    QString def_lang = "en";
+    // Определяем системный язык по умолчанию (например, "ru_RU" или "ru")
+    QString sysLoc = QLocale::system().name();
+    QString shortLoc = sysLoc.section('_', 0, 0);
     QString def_lang = "en";
+    if (languageList.contains(sysLoc)) {
+        def_lang = sysLoc;
+    } else if (languageList.contains(shortLoc)) {
+        def_lang = shortLoc;
+    }
 
+// Язык интерфейса программы
     QString lang = RS_SETTINGS->readEntry("/Language", def_lang);
     cbLanguage->setCurrentIndex( cbLanguage->findText(RS_SYSTEM->symbolToLanguage(lang)) );
 
+// Язык командной строки
     QString langCmd = RS_SETTINGS->readEntry("/LanguageCmd", def_lang);
     cbLanguageCmd->setCurrentIndex( cbLanguageCmd->findText(RS_SYSTEM->symbolToLanguage(langCmd)) );
 
