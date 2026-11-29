@@ -567,6 +567,19 @@ QStringList RS_System::getDirectoryList(const QString& _subDirectory) {
 
     QString subDirectory=QDir::fromNativeSeparators(_subDirectory);
 
+#ifdef Q_OS_MAC
+    // Apple uses the resource directory
+    if (!appDir.isEmpty() && appDir!="/") {
+        dirList.append(appDir + "/../Resources/" + subDirectory);
+    }
+#endif
+
+#ifndef Q_OS_MAC
+        // Add support directory if librecad is run-in-place,
+        // not for Apple because it uses resources this is more for unix systems
+        dirList.append(appDir + "/resources/" + subDirectory);
+#endif
+
 #if QT_VERSION < 0x040400 && defined(_MSC_VER)
         dirList.append(emu_qt44_storageLocationDocuments() + "/" +
                        appDirName + "/" +
@@ -608,20 +621,6 @@ QStringList RS_System::getDirectoryList(const QString& _subDirectory) {
 
         // Others, RVT April 25, 2011 removed, doesn anybody use that still?
         // dirList.append("/usr/X11R6/share/" + appDirName + "/" + subDirectory);
-
-
-#ifdef Q_OS_MAC
-    // Apple uses the resource directory
-    if (!appDir.isEmpty() && appDir!="/") {
-        dirList.append(appDir + "/../Resources/" + subDirectory);
-    }
-#endif
-
-#ifndef Q_OS_MAC
-        // Add support directory if librecad is run-in-place,
-        // not for Apple because it uses resources this is more for unix systems
-        dirList.append(appDir + "/resources/" + subDirectory);
-#endif
 
     // Individual directories:
     RS_SETTINGS->beginGroup("/Paths");
