@@ -15,6 +15,7 @@ class LC_ActionGroupManager : public QObject
 public:
     explicit LC_ActionGroupManager(QObject* parent);
 
+    QActionGroup* arc;
     QActionGroup* block;
     QActionGroup* circle;
     QActionGroup* curve;
@@ -28,6 +29,7 @@ public:
     QActionGroup* modify;
     QActionGroup* options;
     QActionGroup* other;
+    QActionGroup* point;
     QActionGroup* polyline;
     QActionGroup* restriction;
     QActionGroup* select;

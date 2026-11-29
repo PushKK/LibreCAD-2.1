@@ -60,6 +60,15 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["FileSave"]
             << a_map["FileSaveAs"];
 
+    point_actions
+            << a_map["DrawPoint"];
+
+    arc_actions
+            << a_map["DrawArc"]
+            << a_map["DrawArc3P"]
+            << a_map["DrawArcParallel"]
+            << a_map["DrawArcTangential"];
+
     line_actions
             << a_map["DrawLine"]
             << a_map["DrawLineAngle"]
@@ -89,9 +98,6 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["DrawCircleTan3"];
 
     curve_actions
-            << a_map["DrawArc"]
-            << a_map["DrawArc3P"]
-            << a_map["DrawArcTangential"]
             << a_map["DrawSpline"]
             << a_map["DrawSplinePoints"]
             << a_map["DrawEllipseArcAxis"]
@@ -115,8 +121,8 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["PolylineSegment"];
 
     select_actions
-            << a_map["DeselectAll"]
             << a_map["SelectAll"]
+            << a_map["DeselectAll"]
             << a_map["SelectSingle"]
             << a_map["SelectContour"]
             << a_map["SelectWindow"]
@@ -161,6 +167,9 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["ModifyDeleteQuick"];
 
     info_actions
+// Проверить
+            << a_map["InfoInside"]
+
             << a_map["InfoDist"]
             << a_map["InfoDist2"]
             << a_map["InfoAngle"]
@@ -168,10 +177,10 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["InfoArea"];
 
     layer_actions
-            << a_map["LayersDefreezeAll"]
-            << a_map["LayersFreezeAll"]
             << a_map["LayersAdd"]
             << a_map["LayersRemove"]
+            << a_map["LayersFreezeAll"]
+            << a_map["LayersDefreezeAll"]
             << a_map["LayersEdit"]
             << a_map["LayersToggleLock"]
             << a_map["LayersToggleView"]
@@ -192,14 +201,28 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["BlocksExplode"];
 }
 
-
+// Левая боковая панель
 void LC_WidgetFactory::createLeftSidebar(int columns, int icon_size)
 {
+// Панель "Точки"
+    LC_DockWidget* dock_point = new LC_DockWidget(main_window);
+    dock_point->setObjectName("dock_point");
+    dock_point->setWindowTitle(QC_ApplicationWindow::tr("Point"));
+    dock_point->add_actions(point_actions, columns, icon_size);
+
+// Панель "Линии"
     LC_DockWidget* dock_line = new LC_DockWidget(main_window);
     dock_line->setObjectName("dock_line");
     dock_line->setWindowTitle(QC_ApplicationWindow::tr("Line"));
     dock_line->add_actions(line_actions, columns, icon_size);
 
+// Панель "Дуги"
+    LC_DockWidget* dock_arc = new LC_DockWidget(main_window);
+    dock_arc->setObjectName("dock_arc");
+    dock_arc->setWindowTitle(QC_ApplicationWindow::tr("Arc"));
+    dock_arc->add_actions(arc_actions, columns, icon_size);
+
+// Панель "Окружности"
     LC_DockWidget* dock_circle = new LC_DockWidget(main_window);
     dock_circle->setObjectName("dock_circle");
     dock_circle->setWindowTitle(QC_ApplicationWindow::tr("Circle"));
@@ -240,6 +263,8 @@ void LC_WidgetFactory::createLeftSidebar(int columns, int icon_size)
     dock_info->setWindowTitle(QC_ApplicationWindow::tr("Info"));
     dock_info->add_actions(info_actions, columns, icon_size);
 
+// Опубликование панелей
+    main_window->addDockWidget(Qt::LeftDockWidgetArea, dock_point);
     main_window->addDockWidget(Qt::LeftDockWidgetArea, dock_line);
     main_window->tabifyDockWidget(dock_line, dock_polyline);
     dock_line->raise();
@@ -247,15 +272,17 @@ void LC_WidgetFactory::createLeftSidebar(int columns, int icon_size)
     main_window->tabifyDockWidget(dock_circle, dock_curve);
     main_window->tabifyDockWidget(dock_curve, dock_ellipse);
     dock_circle->raise();
-    main_window->addDockWidget(Qt::LeftDockWidgetArea, dock_dimension);
-    main_window->tabifyDockWidget(dock_dimension, dock_info);
     main_window->tabifyDockWidget(dock_info, dock_select);
+    main_window->addDockWidget(Qt::LeftDockWidgetArea, dock_dimension);
     dock_dimension->raise();
     main_window->addDockWidget(Qt::LeftDockWidgetArea, dock_modify);
+    main_window->tabifyDockWidget(dock_dimension, dock_info);
 
+    dock_point->hide();
     dock_line->hide();
-    dock_polyline->hide();
+    dock_arc->hide();
     dock_circle->hide();
+    dock_polyline->hide();
     dock_curve->hide();
     dock_ellipse->hide();
     dock_dimension->hide();
@@ -264,8 +291,10 @@ void LC_WidgetFactory::createLeftSidebar(int columns, int icon_size)
     dock_select->hide();
 }
 
+// Правая панель
 void LC_WidgetFactory::createRightSidebar(QG_ActionHandler* action_handler)
 {
+// Слои
     QDockWidget* dock_layer = new QDockWidget(main_window);
     dock_layer->setWindowTitle(QC_ApplicationWindow::tr("Layer List"));
     dock_layer->setSizePolicy(QSizePolicy::Maximum, QSizePolicy::Maximum);
@@ -276,6 +305,7 @@ void LC_WidgetFactory::createRightSidebar(QG_ActionHandler* action_handler)
     connect(main_window, SIGNAL(windowsChanged(bool)), layer_widget, SLOT(setEnabled(bool)));
     dock_layer->setWidget(layer_widget);
 
+// Блоки
     QDockWidget* dock_block = new QDockWidget(main_window);
     dock_block->setWindowTitle(QC_ApplicationWindow::tr("Block List"));
     dock_block->setSizePolicy(QSizePolicy::Maximum, QSizePolicy::Maximum);
@@ -286,6 +316,7 @@ void LC_WidgetFactory::createRightSidebar(QG_ActionHandler* action_handler)
     connect(main_window, SIGNAL(windowsChanged(bool)), block_widget, SLOT(setEnabled(bool)));
     dock_block->setWidget(block_widget);
 
+// Библиотека
     QDockWidget* dock_library = new QDockWidget(main_window);
     dock_library->setWindowTitle(QC_ApplicationWindow::tr("Library Browser"));
     dock_library->setSizePolicy(QSizePolicy::Maximum, QSizePolicy::Maximum);
@@ -299,6 +330,7 @@ void LC_WidgetFactory::createRightSidebar(QG_ActionHandler* action_handler)
     dock_library->setWidget(library_widget);
     dock_library->resize(240, 400);
 
+// Командная строка
     QDockWidget* dock_command = new QDockWidget(QC_ApplicationWindow::tr("Command line"), main_window);
     dock_command->setSizePolicy(QSizePolicy::Maximum, QSizePolicy::Maximum);
     dock_command->setObjectName("command_dockwidget");
@@ -317,10 +349,12 @@ void LC_WidgetFactory::createRightSidebar(QG_ActionHandler* action_handler)
     main_window->addDockWidget(Qt::RightDockWidgetArea, dock_command);
 }
 
+// Панель инструментов
 void LC_WidgetFactory::createStandardToolbars(QG_ActionHandler* action_handler)
 {
     QSizePolicy toolBarPolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
 
+// Меню "Файл"
     QToolBar* file_toolbar = new QToolBar(QC_ApplicationWindow::tr("File"), main_window);
     file_toolbar->setSizePolicy(toolBarPolicy);
     file_toolbar->setObjectName("file_toolbar");
@@ -418,12 +452,28 @@ void LC_WidgetFactory::createCADToolbars()
 {
     QSizePolicy toolBarPolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
 
+// Панель инструментов "Точки"
+    QToolBar* point_toolbar = new QToolBar(QC_ApplicationWindow::tr("Point"), main_window);
+    point_toolbar->setSizePolicy(toolBarPolicy);
+    point_toolbar->setObjectName("point_toolbar");
+    point_toolbar->addActions(point_actions);
+    point_toolbar->hide();
+
+// Панель инструментов "Линии"
     QToolBar* line_toolbar = new QToolBar(QC_ApplicationWindow::tr("Line"), main_window);
     line_toolbar->setSizePolicy(toolBarPolicy);
     line_toolbar->setObjectName("line_toolbar");
     line_toolbar->addActions(line_actions);
     line_toolbar->hide();
 
+// Панель инструментов "Дуги"
+    QToolBar* arc_toolbar = new QToolBar(QC_ApplicationWindow::tr("Arc"), main_window);
+    arc_toolbar->setSizePolicy(toolBarPolicy);
+    arc_toolbar->setObjectName("arc_toolbar");
+    arc_toolbar->addActions(arc_actions);
+    arc_toolbar->hide();
+
+// Панель инструментов "Окружности"
     QToolBar* circle_toolbar = new QToolBar(QC_ApplicationWindow::tr("Circle"), main_window);
     circle_toolbar->setSizePolicy(toolBarPolicy);
     circle_toolbar->setObjectName ("circle_toolbar");
@@ -492,12 +542,27 @@ QToolBar* LC_WidgetFactory::createCategoriesToolbar()
     categories_toolbar->setObjectName("categories_toolbar");
 
     QToolButton* tool_button;
+// Кнопки меню на левой панели
+// Кнопка меню на левой панели "Точки"
+    tool_button = new QToolButton;
+    tool_button->setPopupMode(QToolButton::InstantPopup);
+    tool_button->setIcon(QIcon(":/icons/points.svg"));
+    categories_toolbar->addWidget(tool_button);
+    tool_button->addActions(point_actions);
 
+// Кнопка меню на левой панели "Линии"
     tool_button = new QToolButton;
     tool_button->setPopupMode(QToolButton::InstantPopup);
     tool_button->setIcon(QIcon(":/icons/line.svg"));
     categories_toolbar->addWidget(tool_button);
     tool_button->addActions(line_actions);
+
+// Кнопка меню на левой панели "Дуги"
+    tool_button = new QToolButton;
+    tool_button->setPopupMode(QToolButton::InstantPopup);
+    tool_button->setIcon(QIcon(":/icons/arc_center_point_angle.svg"));
+    categories_toolbar->addWidget(tool_button);
+    tool_button->addActions(arc_actions);
 
     tool_button = new QToolButton;
     tool_button->setPopupMode(QToolButton::InstantPopup);
@@ -555,6 +620,7 @@ QToolBar* LC_WidgetFactory::createCategoriesToolbar()
 void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
 {
     QMenu* sub_menu;
+
     // <[~ File ~]>
 
     file_menu = new QMenu(QC_ApplicationWindow::tr("&File"), menu_bar);
@@ -606,6 +672,9 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     edit_menu->addAction(a_map["EditCopy"]);
     edit_menu->addAction(a_map["EditPaste"]);
     edit_menu->addAction(a_map["ModifyDeleteQuick"]);
+// Проверить
+    edit_menu->addAction(a_map["ModifyDelete"]);
+    edit_menu->addAction(a_map["ModifyDeleteFree"]);
 
     // <[~ Plugins ~]>
 
@@ -637,12 +706,26 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     tools_menu->setObjectName("tools_menu");
     tools_menu->setTearOffEnabled(true);
 
+    // <[~ Points ~]>
+
+    sub_menu = tools_menu->addMenu(QC_ApplicationWindow::tr("&Point"));
+    sub_menu->setIcon(QIcon(":/icons/points.svg"));
+    sub_menu->setObjectName("Point");
+    sub_menu->addActions(point_actions);
+
     // <[~ Lines ~]>
 
     sub_menu = tools_menu->addMenu(QC_ApplicationWindow::tr("&Line"));
     sub_menu->setIcon(QIcon(":/icons/line.svg"));
     sub_menu->setObjectName("Line");
     sub_menu->addActions(line_actions);
+
+    // <[~ Arcs ~]>
+
+    sub_menu = tools_menu->addMenu(QC_ApplicationWindow::tr("&Arc"));
+    sub_menu->setIcon(QIcon(":/icons/arc.svg"));
+    sub_menu->setObjectName("Arc");
+    sub_menu->addActions(arc_actions);
 
     // <[~ Circles ~]>
 
@@ -690,6 +773,7 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
 
     // <[~ Order ~]>
 
+// Подменю "Порядок"
     QMenu* order_menu = new QMenu(QC_ApplicationWindow::tr("&Order"), menu_bar);
     order_menu->setObjectName("order_menu");
     order_menu->setTearOffEnabled(true);
@@ -715,10 +799,11 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     info_menu->setTearOffEnabled(true);
     info_menu->addActions(info_actions);
 
+// Отдельные функции
     tools_menu->addAction(a_map["DrawMText"]);
     tools_menu->addAction(a_map["DrawText"]);
     tools_menu->addAction(a_map["DrawHatch"]);
-    tools_menu->addAction(a_map["DrawPoint"]);
+//    tools_menu->addAction(a_map["DrawPoint"]);
 
     // <[~ Layer ~]>
 
@@ -856,4 +941,3 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     menu_bar->addMenu(windows_menu);
     menu_bar->addMenu(help_menu);
 }
-

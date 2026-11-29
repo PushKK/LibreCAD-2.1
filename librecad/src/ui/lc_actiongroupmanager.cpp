@@ -38,6 +38,7 @@ namespace Sorting
 
 LC_ActionGroupManager::LC_ActionGroupManager(QObject* parent)
     : QObject(parent)
+    , arc(new QActionGroup(this))
     , block(new QActionGroup(this))
     , circle(new QActionGroup(this))
     , curve(new QActionGroup(this))
@@ -51,6 +52,7 @@ LC_ActionGroupManager::LC_ActionGroupManager(QObject* parent)
     , modify(new QActionGroup(this))
     , options(new QActionGroup(this))
     , other(new QActionGroup(this))
+    , point(new QActionGroup(this))
     , polyline(new QActionGroup(this))
     , restriction(new QActionGroup(this))
     , select(new QActionGroup(this))
@@ -59,6 +61,7 @@ LC_ActionGroupManager::LC_ActionGroupManager(QObject* parent)
     , view(new QActionGroup(this))
     , widgets(new QActionGroup(this))
 {
+    arc->setObjectName(QObject::tr("Arc"));
     block->setObjectName(QObject::tr("Block"));
     circle->setObjectName(QObject::tr("Circle"));
     curve->setObjectName(QObject::tr("Curve"));
@@ -72,6 +75,7 @@ LC_ActionGroupManager::LC_ActionGroupManager(QObject* parent)
     modify->setObjectName(QObject::tr("Modify"));
     options->setObjectName(QObject::tr("Options"));
     other->setObjectName(QObject::tr("Other"));
+    point->setObjectName(QObject::tr("Point"));
     polyline->setObjectName(QObject::tr("Polyline"));
     restriction->setObjectName(QObject::tr("Restriction"));
     select->setObjectName(QObject::tr("Select"));
@@ -105,7 +109,8 @@ void LC_ActionGroupManager::sortGroupsByName(QList<QActionGroup*>& list)
 QList<QActionGroup*> LC_ActionGroupManager::toolGroups()
 {
     QList<QActionGroup*> ag_list;
-    ag_list << block
+    ag_list << arc
+            << block
             << circle
             << curve
             << ellipse
@@ -114,6 +119,7 @@ QList<QActionGroup*> LC_ActionGroupManager::toolGroups()
             << line
             << modify
             << other
+            << point
             << polyline
             << select;
 

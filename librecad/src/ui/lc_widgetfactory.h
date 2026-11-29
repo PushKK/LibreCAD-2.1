@@ -57,14 +57,15 @@ public:
     QMenu* file_menu;
     QMenu* windows_menu;
 
-
 private:
     QC_ApplicationWindow* main_window;
     QMap<QString, QAction*>& a_map;
     LC_ActionGroupManager* ag_manager;
 
     QList<QAction*> file_actions;
+    QList<QAction*> point_actions;
     QList<QAction*> line_actions;
+    QList<QAction*> arc_actions;
     QList<QAction*> circle_actions;
     QList<QAction*> curve_actions;
     QList<QAction*> ellipse_actions;

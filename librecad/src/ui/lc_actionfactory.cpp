@@ -57,62 +57,12 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("ZoomPan");
     a_map["ZoomPan"] = action;
 
-    // <[~ Select ~]>
+    // <[~ Point ~]>
 
-    action = new QAction(tr("Select Entity"), agm->select);
-    action->setIcon(QIcon(":/icons/select_entity.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectSingle()));
-    action->setObjectName("SelectSingle");
-    a_map["SelectSingle"] = action;
-
-    action = new QAction(tr("Select Window"), agm->select);
-    action->setIcon(QIcon(":/icons/select_window.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectWindow()));
-    action->setObjectName("SelectWindow");
-    a_map["SelectWindow"] = action;
-
-    action = new QAction(tr("Deselect Window"), agm->select);
-    action->setIcon(QIcon(":/icons/deselect_window.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDeselectWindow()));
-    action->setObjectName("DeselectWindow");
-    a_map["DeselectWindow"] = action;
-
-    action = new QAction(tr("(De-)Select &Contour"), agm->select);
-    action->setIcon(QIcon(":/icons/deselect_contour.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectContour()));
-    action->setObjectName("SelectContour");
-    a_map["SelectContour"] = action;
-
-    action = new QAction(tr("Select Intersected Entities"), agm->select);
-    action->setIcon(QIcon(":/icons/select_intersected_entities.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectIntersected()));
-    action->setObjectName("SelectIntersected");
-    a_map["SelectIntersected"] = action;
-
-    action = new QAction(tr("Deselect Intersected Entities"), agm->select);
-    action->setIcon(QIcon(":/icons/deselect_intersected_entities.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDeselectIntersected()));
-    action->setObjectName("DeselectIntersected");
-    a_map["DeselectIntersected"] = action;
-
-    action = new QAction(tr("(De-)Select Layer"), agm->select);
-    action->setIcon(QIcon(":/icons/deselect_layer.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectLayer()));
-    action->setObjectName("SelectLayer");
-    a_map["SelectLayer"] = action;
-
-    // <[~ Draw ~]>
-
-    action = new QAction(tr("&Points"), agm->other);
+// Точки
+// Точка
+    action = new QAction(tr("&Points1"), agm->other);
     action->setIcon(QIcon(":/icons/points.svg"));
-
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawPoint()));
     action->setObjectName("DrawPoint");
@@ -120,6 +70,8 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
     // <[~ Line ~]>
 
+// Линии
+// Линия по двум точкам
     action = new QAction(tr("&2 Points"), agm->line);
     action->setIcon(QIcon(":/icons/line_2p.svg"));
     connect(action, SIGNAL(triggered()),
@@ -189,14 +141,14 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineBisector");
     a_map["DrawLineBisector"] = action;
 
-    action = new QAction(tr("Tangent (P,C)"), agm->line);
+    action = new QAction(tr("Tangent (Point-Circle)"), agm->line);
     action->setIcon(QIcon(":/icons/line_tangent_pc.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineTangent1()));
     action->setObjectName("DrawLineTangent1");
     a_map["DrawLineTangent1"] = action;
 
-    action = new QAction(tr("Tangent (C,C)"), agm->line);
+    action = new QAction(tr("Tangent (Circle-Circle)"), agm->line);
     action->setIcon(QIcon(":/icons/line_tangent_cc.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineTangent2()));
@@ -224,57 +176,93 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineRelAngle");
     a_map["DrawLineRelAngle"] = action;
 
-    action = new QAction(tr("Pol&ygon (Cen,Cor)"), agm->line);
+    action = new QAction(tr("Pol&ygon (Center-Corn)"), agm->line);
     action->setIcon(QIcon(":/icons/line_polygon_cen_cor.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLinePolygon()));
     action->setObjectName("DrawLinePolygonCenCor");
     a_map["DrawLinePolygonCenCor"] = action;
 
-    action = new QAction(tr("Polygo&n (Cor,Cor)"), agm->line);
+    action = new QAction(tr("Polygo&n (Corn-Corn)"), agm->line);
     action->setIcon(QIcon(":/icons/line_polygon_cor_cor.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLinePolygon2()));
     action->setObjectName("DrawLinePolygonCorCor");
     a_map["DrawLinePolygonCorCor"] = action;
 
+
+    // <[~ Arc ~]>
+
+    action = new QAction(tr("Arc (&Center, Point, Angles)"), agm->curve);
+    action->setIcon(QIcon(":/icons/arc_center_point_angle.svg"));
+    action->setCheckable(true);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawArc()));
+    action->setObjectName("DrawArc");
+    a_map["DrawArc"] = action;
+
+    action = new QAction(tr("Arc (&3 Points)"), agm->curve);
+    action->setIcon(QIcon(":/icons/arc_3_points.svg"));
+    action->setCheckable(true);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawArc3P()));
+    action->setObjectName("DrawArc3P");
+    a_map["DrawArc3P"] = action;
+
+    action = new QAction(tr("Arc &Concentric"), agm->curve);
+    action->setIcon(QIcon(":/icons/arc_concentric.svg"));
+    action->setCheckable(true);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawArcParallel()));
+    action->setObjectName("DrawArcParallel");
+    a_map["DrawArcParallel"] = action;
+
+    action = new QAction(tr("Arc &Tangential"), agm->curve);
+    action->setIcon(QIcon(":/icons/arc_continuation.svg"));
+    action->setCheckable(true);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawArcTangential()));
+    action->setObjectName("DrawArcTangential");
+    a_map["DrawArcTangential"] = action;
+
+
     // <[~ Circle ~]>
 
-    action = new QAction(tr("Center, &Point"), agm->circle);
+    action = new QAction(tr("Circle (Center, &Point)"), agm->circle);
     action->setIcon(QIcon(":/icons/circle_center_point.svg"));
     connect(action, SIGNAL(triggered()), action_handler, SLOT(slotDrawCircle()));
     action->setObjectName("DrawCircle");
     a_map["DrawCircle"] = action;
 
-    action = new QAction(tr("Center, &Radius"), agm->circle);
+    action = new QAction(tr("Circle (Center, &Radius)"), agm->circle);
     action->setIcon(QIcon(":/icons/circle_center_radius.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawCircleCR()));
     action->setObjectName("DrawCircleCR");
     a_map["DrawCircleCR"] = action;
 
-    action = new QAction(tr("2 Points"), agm->circle);
+    action = new QAction(tr("Circle (2 Points)"), agm->circle);
     action->setIcon(QIcon(":/icons/circle_2_points.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawCircle2P()));
     action->setObjectName("DrawCircle2P");
     a_map["DrawCircle2P"] = action;
 
-    action = new QAction(tr("2 Points, Radius"), agm->circle);
+    action = new QAction(tr("Circle (2 Points, Radius)"), agm->circle);
     action->setIcon(QIcon(":/icons/circle_2_points_radius.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawCircle2PR()));
     action->setObjectName("DrawCircle2PR");
     a_map["DrawCircle2PR"] = action;
 
-    action = new QAction(tr("3 Points"), agm->circle);
+    action = new QAction(tr("Circle (3 Points)"), agm->circle);
     action->setIcon(QIcon(":/icons/circle_3_points.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawCircle3P()));
     action->setObjectName("DrawCircle3P");
     a_map["DrawCircle3P"] = action;
 
-    action = new QAction(tr("&Concentric"), agm->circle);
+    action = new QAction(tr("Circle &Concentric"), agm->circle);
     action->setIcon(QIcon(":/icons/circle_concentric.svg"));
     action->setCheckable(true);
     connect(action, SIGNAL(triggered()),
@@ -316,40 +304,6 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action_handler, SLOT(slotDrawCircleTan1_2P()));
     action->setObjectName("DrawCircleTan1_2P");
     a_map["DrawCircleTan1_2P"] = action;
-
-    // <[~ Arc ~]>
-
-    action = new QAction(tr("&Center, Point, Angles"), agm->curve);
-    action->setIcon(QIcon(":/icons/arc_center_point_angle.svg"));
-    action->setCheckable(true);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawArc()));
-    action->setObjectName("DrawArc");
-    a_map["DrawArc"] = action;
-
-    action = new QAction(tr("&3 Points"), agm->curve);
-    action->setIcon(QIcon(":/icons/arc_3_points.svg"));
-    action->setCheckable(true);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawArc3P()));
-    action->setObjectName("DrawArc3P");
-    a_map["DrawArc3P"] = action;
-
-    action = new QAction(tr("&Concentric"), agm->curve);
-    action->setIcon(QIcon(":/icons/arc_concentric.svg"));
-    action->setCheckable(true);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawArcParallel()));
-    action->setObjectName("DrawArcParallel");
-    a_map["DrawArcParallel"] = action;
-
-    action = new QAction(tr("Arc &Tangential"), agm->curve);
-    action->setIcon(QIcon(":/icons/arc_continuation.svg"));
-    action->setCheckable(true);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawArcTangential()));
-    action->setObjectName("DrawArcTangential");
-    a_map["DrawArcTangential"] = action;
 
     // <[~ Ellipse ~]>
 
@@ -474,34 +428,82 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("PolylineSegment");
     a_map["PolylineSegment"] = action;
 
-    // <[~ Misc ~]>
+    // <[~ Select ~]>
 
-    action = new QAction(QIcon(":/icons/text.svg"), tr("&MText"), agm->other);
+// Выбрать всё
+    action = new QAction(tr("Select &All Entities"), agm->select);
+    action->setShortcut(QKeySequence::SelectAll);
+    action->setIcon(QIcon(":/icons/select_all.svg"));
     connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawMText()));
-    action->setObjectName("DrawMText");
-    a_map["DrawMText"] = action;
+    action_handler, SLOT(slotSelectAll()));
+    action->setObjectName("SelectAll");
+    a_map["SelectAll"] = action;
 
-    action = new QAction(tr("&Text"), agm->other);
-    action->setIcon(QIcon(":/icons/text.svg"));
+    action = new QAction(tr("Deselect &All Entities"), agm->select);
+    // RVT April 29, 2011 - Added esc key to de-select all entities
+    action->setShortcuts(QList<QKeySequence>() << QKeySequence(tr("Ctrl+K")));
+    action->setIcon(QIcon(":/icons/deselect_all.svg"));
     connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawText()));
-    action->setObjectName("DrawText");
-    a_map["DrawText"] = action;
+    action_handler, SLOT(slotDeselectAll()));
+    action->setObjectName("DeselectAll");
+    a_map["DeselectAll"] = action;
 
-    action = new QAction(tr("&Hatch"), agm->other);
-    action->setIcon(QIcon(":/icons/hatch.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawHatch()));
-    action->setObjectName("DrawHatch");
-    a_map["DrawHatch"] = action;
 
-    action = new QAction(tr("Insert &Image"), agm->other);
-    action->setIcon(QIcon(":/icons/camera.svg"));
+    action = new QAction(tr("Select Single Entity"), agm->select);
+    action->setIcon(QIcon(":/icons/select_entity.svg"));
     connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawImage()));
-    action->setObjectName("DrawImage");
-    a_map["DrawImage"] = action;
+    action_handler, SLOT(slotSelectSingle()));
+    action->setObjectName("SelectSingle");
+    a_map["SelectSingle"] = action;
+
+    action = new QAction(tr("(De-)Select &Contour"), agm->select);
+    action->setIcon(QIcon(":/icons/deselect_contour.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotSelectContour()));
+    action->setObjectName("SelectContour");
+    a_map["SelectContour"] = action;
+
+    action = new QAction(tr("Select Window"), agm->select);
+    action->setIcon(QIcon(":/icons/select_window.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotSelectWindow()));
+    action->setObjectName("SelectWindow");
+    a_map["SelectWindow"] = action;
+
+    action = new QAction(tr("Deselect Window"), agm->select);
+    action->setIcon(QIcon(":/icons/deselect_window.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDeselectWindow()));
+    action->setObjectName("DeselectWindow");
+    a_map["DeselectWindow"] = action;
+
+    action = new QAction(tr("Select Intersected Entities"), agm->select);
+    action->setIcon(QIcon(":/icons/select_intersected_entities.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotSelectIntersected()));
+    action->setObjectName("SelectIntersected");
+    a_map["SelectIntersected"] = action;
+
+    action = new QAction(tr("Deselect Intersected Entities"), agm->select);
+    action->setIcon(QIcon(":/icons/deselect_intersected_entities.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDeselectIntersected()));
+    action->setObjectName("DeselectIntersected");
+    a_map["DeselectIntersected"] = action;
+
+    action = new QAction(tr("(De-)Select Layer"), agm->select);
+    action->setIcon(QIcon(":/icons/deselect_layer.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotSelectLayer()));
+    action->setObjectName("SelectLayer");
+    a_map["SelectLayer"] = action;
+
+    action = new QAction(tr("Invert Selection"), agm->select);
+    action->setIcon(QIcon(":/icons/select_inverted.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotSelectInvert()));
+    action->setObjectName("SelectInvert");
+    a_map["SelectInvert"] = action;
 
     // <[~ Dimension ~]>
 
@@ -547,13 +549,15 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DimDiametric");
     a_map["DimDiametric"] = action;
 
-    action = new QAction(QIcon(":/icons/dim_angular.svg"), tr("&Angular"), agm->dimension);
+    action = new QAction(tr("&Angular"), agm->dimension);
+    action->setIcon(QIcon(":/icons/dim_angular.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDimAngular()));
     action->setObjectName("DimAngular");
     a_map["DimAngular"] = action;
 
-    action = new QAction(QIcon(":/icons/dim_leader.svg"), tr("&Leader"), agm->dimension);
+    action = new QAction(tr("&Leader"), agm->dimension);
+    action->setIcon(QIcon(":/icons/dim_leader.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDimLeader()));
     action->setObjectName("DimLeader");
@@ -561,56 +565,12 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
     // <[~ Modify ~]>
 
-    action = new QAction(tr("&Attributes"), agm->modify);
-    action->setIcon(QIcon(":/icons/attributes.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyAttributes()));
-    action->setObjectName("ModifyAttributes");
-    action->setData("modifyattr, attr, ma");
-    a_map["ModifyAttributes"] = action;
-
-    action = new QAction(QIcon(":/icons/delete.svg"), tr("&Delete"), agm->modify);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyDelete()));
-    action->setObjectName("ModifyDelete");
-    a_map["ModifyDelete"] = action;
-
-    action = new QAction(tr("Delete Freehand"), agm->modify);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyDeleteFree()));
-    action->setObjectName("ModifyDeleteFree");
-    a_map["ModifyDeleteFree"] = action;
-
     action = new QAction(QIcon(":/icons/move_copy.svg"), tr("&Move / Copy"), agm->modify);
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotModifyMove()));
     action->setObjectName("ModifyMove");
     action->setData("move, mv");
     a_map["ModifyMove"] = action;
-
-    // Команда "Revert direction" для изменения направления вектора - revert и rev.
-    action = new QAction(tr("Re&vert direction"), agm->modify);
-    action->setIcon(QIcon(":/icons/revert_direction.svg"));
-    action->setShortcut(QKeySequence(tr("Ctrl+R")));
-    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifyRevertDirection()));
-    action->setObjectName("ModifyRevertDirection");
-    action->setData("revert, rev");
-    a_map["ModifyRevertDirection"] = action;
-
-    // Команда "Sort contour" для сортировки сплайнов - sortc и sort.
-    action = new QAction(tr("&Sort contour"), agm->modify);
-    action->setIcon(QIcon(":/icons/sort_contour.svg"));
-    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifySortContour()));
-    action->setObjectName("ModifySortContour");
-    action->setData("sortc, sort");
-    a_map["ModifySortContour"] = action;
-
-    // Команда "Heal Gaps" для сшивки примитивов.
-    action = new QAction(tr("Heal Gaps"), agm->modify);
-    action->setIcon(QIcon(":/icons/heal_gaps.svg"));
-    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifyHealGaps()));
-    action->setObjectName("ModifyHealGaps");
-    a_map["ModifyHealGaps"] = action;
 
     action = new QAction(QIcon(":/icons/rotate.svg"), tr("&Rotate"), agm->modify);
     connect(action, SIGNAL(triggered()),
@@ -645,13 +605,29 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("ModifyRotate2");
     a_map["ModifyRotate2"] = action;
 
-    action = new QAction(tr("&Properties"), agm->modify);
-    action->setIcon(QIcon(":/icons/properties.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyEntity()));
-    action->setObjectName("ModifyEntity");
-    action->setData("properties, prop");
-    a_map["ModifyEntity"] = action;
+    // Команда "Revert direction" для изменения направления вектора - revert и rev.
+    action = new QAction(tr("Re&vert direction"), agm->modify);
+    action->setIcon(QIcon(":/icons/revert_direction.svg"));
+    action->setShortcut(QKeySequence(tr("Ctrl+R")));
+    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifyRevertDirection()));
+    action->setObjectName("ModifyRevertDirection");
+    action->setData("revert, rev");
+    a_map["ModifyRevertDirection"] = action;
+
+    // Команда "Sort contour" для сортировки сплайнов - sortc и sort.
+    action = new QAction(tr("&Sort contour"), agm->modify);
+    action->setIcon(QIcon(":/icons/sort_contour.svg"));
+    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifySortContour()));
+    action->setObjectName("ModifySortContour");
+    action->setData("sortc, sort");
+    a_map["ModifySortContour"] = action;
+
+    // Команда "Heal Gaps" для сшивки примитивов.
+    action = new QAction(tr("Heal Gaps"), agm->modify);
+    action->setIcon(QIcon(":/icons/heal_gaps.svg"));
+    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotModifyHealGaps()));
+    action->setObjectName("ModifyHealGaps");
+    a_map["ModifyHealGaps"] = action;
 
     action = new QAction(tr("&Trim"), agm->modify);
     action->setIcon(QIcon(":/icons/trim.svg"));
@@ -684,21 +660,6 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setData("offset, o");
     a_map["ModifyOffset"] = action;
 
-    action = new QAction(tr("&Divide"), agm->modify);
-    action->setIcon(QIcon(":/icons/divide.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyCut()));
-    action->setObjectName("ModifyCut");
-    action->setData("divide, cut, div");
-    a_map["ModifyCut"] = action;
-
-    action = new QAction(QIcon(":/icons/stretch.svg"), tr("&Stretch"), agm->modify);
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyStretch()));
-    action->setObjectName("ModifyStretch");
-    action->setData("stretch, ss");
-    a_map["ModifyStretch"] = action;
-
     action = new QAction(tr("&Bevel"), agm->modify);
     action->setIcon(QIcon(":/icons/bevel.svg"));
     connect(action, SIGNAL(triggered()),
@@ -714,6 +675,37 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setData("fillet, fi");
     a_map["ModifyRound"] = action;
 
+    action = new QAction(tr("&Divide"), agm->modify);
+    action->setIcon(QIcon(":/icons/divide.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyCut()));
+    action->setObjectName("ModifyCut");
+    action->setData("divide, cut, div");
+    a_map["ModifyCut"] = action;
+
+    action = new QAction(QIcon(":/icons/stretch.svg"), tr("&Stretch"), agm->modify);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyStretch()));
+    action->setObjectName("ModifyStretch");
+    action->setData("stretch, ss");
+    a_map["ModifyStretch"] = action;
+
+    action = new QAction(tr("&Properties of Entity"), agm->modify);
+    action->setIcon(QIcon(":/icons/properties.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyEntity()));
+    action->setObjectName("ModifyEntity");
+    action->setData("properties, prop");
+    a_map["ModifyEntity"] = action;
+
+    action = new QAction(tr("&Attributes of Layer"), agm->modify);
+    action->setIcon(QIcon(":/icons/attributes.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyAttributes()));
+    action->setObjectName("ModifyAttributes");
+    action->setData("modifyattr, attr, ma");
+    a_map["ModifyAttributes"] = action;
+
     action = new QAction(tr("&Explode Text into Letters"), agm->modify);
     action->setIcon(QIcon(":/icons/explode_text_to_letters.svg"));
     connect(action, SIGNAL(triggered()),
@@ -721,12 +713,32 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("ModifyExplodeText");
     a_map["ModifyExplodeText"] = action;
 
-    action = new QAction(tr("Ex&plode"), agm->modify);
+    action = new QAction(tr("Block Ex&plode"), agm->modify);
     action->setIcon(QIcon(":/icons/explode.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotBlocksExplode()));
     action->setObjectName("BlocksExplode");
     a_map["BlocksExplode"] = action;
+
+    action = new QAction(tr("&Delete selected"), agm->edit);
+    action->setIcon(QIcon(":/icons/delete.svg"));
+    action->setShortcuts(QList<QKeySequence>() << QKeySequence::Delete << QKeySequence(Qt::Key_Backspace));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyDeleteQuick()));
+    action->setObjectName("ModifyDeleteQuick");
+    a_map["ModifyDeleteQuick"] = action;
+
+    action = new QAction(QIcon(":/icons/delete.svg"), tr("&Delete"), agm->modify);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyDelete()));
+    action->setObjectName("ModifyDelete");
+    a_map["ModifyDelete"] = action;
+
+    action = new QAction(tr("Delete Freehand"), agm->modify);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyDeleteFree()));
+    action->setObjectName("ModifyDeleteFree");
+    a_map["ModifyDeleteFree"] = action;
 
     // <[~ Info ~]>
 
@@ -770,6 +782,35 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action_handler, SLOT(slotInfoArea()));
     action->setObjectName("InfoArea");
     a_map["InfoArea"] = action;
+
+    // <[~ Misc ~]>
+// Отдельные кнопки на панели
+
+// Проверить чтение в Компас
+// Многострочный текст
+    action = new QAction(tr("&MText"), agm->other);
+    action->setIcon(QIcon(":/icons/text.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawMText()));
+    action->setObjectName("DrawMText");
+    a_map["DrawMText"] = action;
+
+// Текст
+    action = new QAction(tr("&Text"), agm->other);
+    action->setIcon(QIcon(":/icons/text.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawText()));
+    action->setObjectName("DrawText");
+    a_map["DrawText"] = action;
+
+// Штриховка
+    action = new QAction(tr("&Hatch"), agm->other);
+    action->setIcon(QIcon(":/icons/hatch.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawHatch()));
+    action->setObjectName("DrawHatch");
+    a_map["DrawHatch"] = action;
+
 
     foreach (QAction* value, a_map)
     {
@@ -983,42 +1024,6 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     connect(action, SIGNAL(triggered()),
             main_window, SLOT(showDeviceOptions()));
 
-    // <[~ Modify ~]>
-
-    action = new QAction(tr("&Delete selected"), agm->edit);
-    action->setIcon(QIcon(":/icons/delete.svg"));
-    action->setShortcuts(QList<QKeySequence>() << QKeySequence::Delete << QKeySequence(Qt::Key_Backspace));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotModifyDeleteQuick()));
-    action->setObjectName("ModifyDeleteQuick");
-    a_map["ModifyDeleteQuick"] = action;
-
-    action = new QAction(tr("Select &All"), agm->select);
-    action->setShortcut(QKeySequence::SelectAll);
-    action->setIcon(QIcon(":/icons/select_all.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectAll()));
-    action->setObjectName("SelectAll");
-    a_map["SelectAll"] = action;
-
-    // <[~ Select ~]>
-
-    action = new QAction(tr("Deselect &all"), agm->select);
-    // RVT April 29, 2011 - Added esc key to de-select all entities
-    action->setShortcuts(QList<QKeySequence>() << QKeySequence(tr("Ctrl+K")));
-    action->setIcon(QIcon(":/icons/deselect_all.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDeselectAll()));
-    action->setObjectName("DeselectAll");
-    a_map["DeselectAll"] = action;
-
-    action = new QAction(tr("Invert Selection"), agm->select);
-    action->setIcon(QIcon(":/icons/select_inverted.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotSelectInvert()));
-    action->setObjectName("SelectInvert");
-    a_map["SelectInvert"] = action;
-
     // <[~ Misc ~]>
 
 //    action = new QAction(tr("Regenerate Dimension Entities"), disable_group);
@@ -1040,21 +1045,30 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
 
 //Import
+// Import Image
+    action = new QAction(tr("Import &Image"), agm->other);
+    action->setIcon(QIcon(":/icons/import_image.svg"));
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotDrawImage()));
+    action->setObjectName("DrawImage");
+    a_map["DrawImage"] = action;
+
 // Import Block
-    action = new QAction(tr("&Block"), agm->file);
-    action->setIcon(QIcon(":/icons/insert_active_block.svg"));
+    action = new QAction(tr("Import &Block"), agm->file);
+    action->setIcon(QIcon(":/icons/import_block.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportBlock()));
     action->setObjectName("BlocksImport");
     a_map["BlocksImport"] = action;
 
 // Import Font
     action = new QAction(tr("Import Font (TTF)..."), agm->file);
+    action->setIcon(QIcon(":/icons/import_font.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportFont()));
     action->setObjectName("FontImport");
     a_map["FontImport"] = action;
 
-// Import Points ASCII
-    action = new QAction(tr("Read ascii points"), agm->file);
+// Import Points
+    action = new QAction(tr("Import Points"), agm->file);
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportAscii()));
     action->setObjectName("FileImportAscii");
     a_map["FileImportAscii"] = action;
@@ -1080,8 +1094,8 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("FileExport");
     a_map["FileExport"] = action;
 
-// Export Points ASCII
-    action = new QAction(tr("Export ascii points"), agm->file);
+// Export Points
+    action = new QAction(tr("Export Points"), agm->file);
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotExportAscii()));
     action->setObjectName("FileExportAscii");
     a_map["FileExportAscii"] = action;
