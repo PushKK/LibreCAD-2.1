@@ -4,7 +4,7 @@
    inkscape:export-xdpi="8.4375"
    inkscape:export-filename="D:\LC_Recources\icons\redraw24.png"
    sodipodi:docname="redraw.svg"
-   inkscape:version="0.91 r13725"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    version="1.1"
    id="svg4295"
    viewBox="0 0 72.248892 72.248892"
@@ -36,16 +36,16 @@
      inkscape:object-nodes="true"
      inkscape:current-layer="svg4295"
      inkscape:window-maximized="1"
-     inkscape:window-y="-4"
-     inkscape:window-x="-4"
-     inkscape:cy="128"
-     inkscape:cx="128"
-     inkscape:zoom="3.7226562"
+     inkscape:window-y="0"
+     inkscape:window-x="0"
+     inkscape:cy="137.90141"
+     inkscape:cx="54.894637"
+     inkscape:zoom="2.6323154"
      inkscape:snap-grids="true"
      units="px"
      showgrid="true"
      id="namedview4321"
-     inkscape:window-height="1176"
+     inkscape:window-height="1023"
      inkscape:window-width="1920"
      inkscape:pageshadow="2"
      inkscape:pageopacity="0"
@@ -65,45 +65,12 @@
        id="grid4867" />
   </sodipodi:namedview>
   <g
-     id="g4269">
+     id="g6539">
     <g
-       transform="matrix(0.70710678,-0.70710678,0.70710678,0.70710678,-36.186633,15.531957)"
-       id="g4245">
+       id="g4265"
+       transform="matrix(1.214663,0,0,1.1398504,-22.245532,-25.379284)">
       <path
-         sodipodi:nodetypes="cccccc"
-         inkscape:connector-curvature="0"
-         id="path4247"
-         d="m 60.960004,50.800003 -38.382225,0 -13.5466672,4.515556 13.5466672,4.515556 39.511114,0 0,-9.031112"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.25777793;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         sodipodi:nodetypes="cc"
-         inkscape:connector-curvature="0"
-         id="path4249"
-         d="m 18.062224,55.315559 -5.644445,0"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4.51555586;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         sodipodi:nodetypes="cc"
-         inkscape:connector-curvature="0"
-         id="path4251"
-         d="m 22.577779,57.573337 38.426054,0"
-         style="fill:#00ff7f;fill-rule:evenodd;stroke:#00ff7f;stroke-width:2.25777793;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         style="fill:#00ff7f;fill-rule:evenodd;stroke:#00ff7f;stroke-width:2.25777793;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         d="m 22.577779,55.315559 38.426054,0"
-         id="path4253"
-         inkscape:connector-curvature="0"
-         sodipodi:nodetypes="cc" />
-      <path
-         sodipodi:nodetypes="cc"
-         inkscape:connector-curvature="0"
-         id="path4255"
-         d="m 22.577779,53.057781 38.426054,0"
-         style="fill:#ffffff;fill-rule:evenodd;stroke:#ffffff;stroke-width:2.25777793;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    </g>
-    <g
-       id="g4265">
-      <path
-         style="opacity:1;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:2.25777793;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:2.25778;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="path4261"
          sodipodi:type="arc"
          sodipodi:cx="46.284676"
@@ -113,13 +80,48 @@
          sodipodi:start="4.712389"
          sodipodi:end="3.1415927"
          sodipodi:open="true"
-         d="M 46.284676,32.73775 A 15.804678,15.804742 0 0 1 60.886294,42.494279 15.804678,15.804742 0 0 1 57.46027,59.718132 15.804678,15.804742 0 0 1 40.236487,63.144169 15.804678,15.804742 0 0 1 30.479998,48.542491" />
+         d="M 46.284676,32.73775 A 15.804678,15.804742 0 0 1 60.886294,42.494279 15.804678,15.804742 0 0 1 57.46027,59.718132 15.804678,15.804742 0 0 1 40.236487,63.144169 15.804678,15.804742 0 0 1 30.479998,48.542492"
+         sodipodi:arc-type="arc" />
       <path
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.282222px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 45.155559,27.093335 -6.773334,5.644445 6.773334,5.644445 z"
          id="path4263"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="cccc" />
+    </g>
+    <g
+       transform="matrix(0.51820932,0.64210132,-0.67436279,0.49341822,66.953316,-4.610389)"
+       id="g4245">
+      <path
+         sodipodi:nodetypes="cccccc"
+         inkscape:connector-curvature="0"
+         id="path4247"
+         d="M 60.960004,50.800003 H 22.577779 L 9.0311118,55.315559 22.577779,59.831115 h 39.511114 v -9.031112"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.25778;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4249"
+         d="M 18.062224,55.315559 H 12.417779"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4.51556;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4251"
+         d="M 22.577779,57.573337 H 61.003833"
+         style="fill:#00ff7f;fill-rule:evenodd;stroke:#00ff7f;stroke-width:2.25778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         style="fill:#00ff7f;fill-rule:evenodd;stroke:#00ff7f;stroke-width:2.25778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 22.577779,55.315559 H 61.003833"
+         id="path4253"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4255"
+         d="M 22.577779,53.057781 H 61.003833"
+         style="fill:#ffffff;fill-rule:evenodd;stroke:#ffffff;stroke-width:2.25778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
   </g>
 </svg>
