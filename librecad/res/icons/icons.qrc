@@ -10,7 +10,6 @@
         <file>attributes.svg</file>
         <file>bevel.svg</file>
         <file>black_n_white_mode.svg</file>
-        <file>camera.svg</file>
         <file>center_to_page.svg</file>
         <file>circle.svg</file>
         <file>circle_2_points.svg</file>
@@ -82,6 +81,9 @@
         <file>hatch.svg</file>
         <file>heal_gaps.svg</file>
         <file>import.svg</file>
+        <file>import_block.svg</file>
+        <file>import_font.svg</file>
+        <file>import_image.svg</file>
         <file>insert_active_block.svg</file>
         <file>insert_node.svg</file>
         <file>invisible.svg</file>
