@@ -1,6 +1,86 @@
-#!/bin/sh
+#!/bin/bash
 
-# Little script to build
+# Сценарий для сборки LibreCAD
+# Для сборки с запуском
+# $ ./build.sh run
+
+set -e
+
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+JOBS=$(nproc)
+BIN_PATH="$PROJECT_DIR/unix/librecad"
+
+# Очистить после сборки
+DO_CLEAN=0
+# Запустить после сборки
+DO_RUN=0
+
+for arg in "$@"; do
+    case "$arg" in
+        clean) DO_CLEAN=1 ;;
+        run)   DO_RUN=1 ;;
+    esac
+done
+
+notify() {
+    local title="$1"
+    local text="$2"
+    echo -e "\n=== $title: $text ==="
+    if command -v notify-send >/dev/null 2>&1; then
+        notify-send "$title" "$text"
+    fi
+}
+
+trap 'notify "LibreCAD" "Ошибка при сборке!"' ERR
+
+cd "$PROJECT_DIR"
+
+if [ "$DO_CLEAN" -eq 1 ]; then
+    echo "--- Полная очистка предыдущей сборки ---"
+    [ -f Makefile ] && make distclean || true
+    if [ -d "$PROJECT_DIR/plugins/list" ]; then
+        cd "$PROJECT_DIR/plugins/list"
+        [ -f Makefile ] && make distclean || true
+        cd "$PROJECT_DIR"
+    fi
+    rm -rf "$PROJECT_DIR/generated" "$PROJECT_DIR/unix/librecad" "$PROJECT_DIR/unix/resources/plugins"
+fi
+
+echo "--- Обновление librecad/res/icons/icons.qrc ---"
+ICONS_DIR="$PROJECT_DIR/librecad/res/icons"
+QRC_FILE="$ICONS_DIR/icons.qrc"
+
+{
+    echo '<!DOCTYPE RCC><RCC version="1.0">'
+    echo '    <qresource prefix="/icons">'
+    find "$ICONS_DIR" -maxdepth 1 -type f \( -name "*.svg" -o -name "*.png" -o -name "*.gif" -o -name "*.webp" \) -printf '        <file>%f</file>\n' | LC_ALL=C sort
+    echo '    </qresource>'
+    echo '</RCC>'
+} > "$QRC_FILE"
+
+echo "--- Генерация Makefile (qmake) ---"
 qmake -r
+
+echo "--- Сборка основного проекта (в $JOBS потоков) ---"
 #make -j$(nproc)
-make -j$(nproc) CXX="g++ -Wfatal-errors" && echo "Сборка закончена."
+#make -j$(nproc) CXX="g++ -Wfatal-errors" && echo "Сборка закончена."
+make -j"$JOBS"
+
+if [ -d "$PROJECT_DIR/plugins/list" ]; then
+    echo "--- Сборка плагина list ---"
+    cd "$PROJECT_DIR/plugins/list"
+    qmake
+    make -j"$JOBS"
+    cd "$PROJECT_DIR"
+fi
+
+notify "LibreCAD" "Сборка закончена."
+
+if [ "$DO_RUN" -eq 1 ]; then
+    if [ -x "$BIN_PATH" ]; then
+        echo "--- Запуск LibreCAD ---"
+        nohup "$BIN_PATH" >/dev/null 2>&1 &
+    else
+        echo "Исполняемый файл не найден: $BIN_PATH"
+    fi
+fi
