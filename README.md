@@ -1,63 +1,29 @@
-# LibreCAD [![Build Status](https://travis-ci.org/LibreCAD/LibreCAD.svg?branch=master)](https://travis-ci.org/LibreCAD/LibreCAD) 
+**Language / Язык / Sprache:** [English](#librecad) | [Русский](#librecad-ru) | [Deutsch](#librecad-de)
 
-[LibreCAD](http://www.librecad.org) is a 2D CAD drawing tool
-based on the community edition of [QCAD](http://www.qcad.org).  
-LibreCAD uses the cross-platform framework [Qt](http://www.qt.io/download-open-source/),
-which means it works with most operating systems.  
-The user interface is translated in over 30 languages.  http://translate.librecad.org/
+---
 
-Most of the project is released under the GPLv2 license,  
-but please read the [LICENSE](LICENSE) file for additional information.
+# LibreCAD [![Build Status](https://travis-ci.org)](https://travis-ci.org)
 
-The master branch represents the latest pre-release code. 
+LibreCAD is a 2D CAD drawing tool based on QCAD, using the Qt framework and translated into 40 languages. Released under GPLv2.
+* **Source & Downloads:** [GitHub](https://github.com), [SourceForge](https://sourceforge.net) [2], [libdxfrw](https://sourceforge.net) [1]
+* **Support & Docs:** [Wiki](https://librecad.org), [Forum](http://librecad.org), [Gitter](https://gitter.im), [Contribute](https://github.com/wiki/Becoming-a-developer), [Resources](https://github.com) [5]
 
-The 2.0 branch will be the last to support the QCAD toolbar. [![Build Status](https://travis-ci.org/LibreCAD/LibreCAD.svg?branch=2.0)](https://travis-ci.org/LibreCAD/LibreCAD) 
+---
 
-https://github.com/LibreCAD/LibreCAD/releases
+<a name="librecad-ru"></a>
+# LibreCAD (Русский)
 
-https://github.com/LibreCAD/LibreCAD/milestones
+**LibreCAD** — инструмент двумерного (2D) проектирования на базе QCAD, использующий Qt и переведённый на 40 языков. Выпускается под лицензией GPLv2. Данная версия базируется на ветке LibreCAD 2.1 с небольшими улучшениями. Чтение DWG поддерживается через [libdxfrw][1].
+* **Исходный код и загрузка:** [GitHub](https://github.com/PushKK/LibreCAD-2.1), [SourceForge][2]
+* **Документация и помощь:** [Wiki Главная](https://librecad.org), [Руководство пользователя](https://librecad.orgindex.php/LibreCAD_users_Manual), [Форум](http://librecad.org), [Gitter](https://gitter.im)
+* **Разработка:** [Как стать разработчиком](https://github.com/wiki/Becoming-a-developer), [Репозиторий ресурсов][5]
 
-[libdxfrw][1] is an associated project that allows LibreCAD to read DWG files.
-[1]:https://sourceforge.net/projects/libdxfrw/
+---
 
-**Requests and Bug reports**
+<a name="librecad-de"></a>
+# LibreCAD (Deutsch)
 
-- [GitHub issues (preferred)](https://github.com/LibreCAD/LibreCAD/issues)
-- [SourceForge tickets](https://sourceforge.net/p/librecad/_list/tickets?source=navbar)
-
-**Questions or Comments**
-
-- [![Join the chat at https://gitter.im/LibreCAD/LibreCAD](https://badges.gitter.im/LibreCAD/LibreCAD.svg)](https://gitter.im/LibreCAD/LibreCAD?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-- http://forum.librecad.org/
-- irc://chat.freenode.net/librecad
-
-**Git the source**
-
-- [Git and GitHub](https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub)
-- [Build from source](https://github.com/LibreCAD/LibreCAD/wiki/Build-from-source)
-
-**Download**
-
-[SourceForge][2] is the primary download location for Windows and OS X users.  
-We will also try to offer downloads on the release page of this repository.  
-[2]:https://sourceforge.net/projects/librecad/
-
-Linux packages:
-
-- [Fedora](https://apps.fedoraproject.org/packages/librecad/builds/)
-- [Gentoo](https://packages.gentoo.org/packages/media-gfx/librecad)
-- [openSUSE](https://software.opensuse.org/package/librecad)
-- [Ubuntu](https://launchpad.net/~librecad-dev)
-
-**Wiki**
-
-- [Main Page](http://wiki.librecad.org/index.php/Main_Page)
-- [Users Manual](http://wiki.librecad.org/index.php/LibreCAD_users_Manual)
-
-**Contribute**
-
-https://github.com/LibreCAD/LibreCAD/wiki/Becoming-a-developer
-
-We recently started a [resources repository][5] for people that want to indirectly  
-contribute to the project by supplying icons, stylesheets, documentation, templates...
-[5]:https://github.com/LibreCAD/Resources
+**LibreCAD** ist ein freies 2D-CAD-Zeichenprogramm auf QCAD-Basis (Qt-Framework, GPLv2, 40 Sprachen). Diese Version basiert auf LibreCAD 2.1 mit erweiterten Funktionen. DWG-Dateien werden via [libdxfrw][1] unterstützt.
+* **Quellcode & Downloads:** [GitHub](https://github.com/PushKK/LibreCAD-2.1), [SourceForge][2]
+* **Dokumentation & Hilfe:** [Wiki Hauptseite](https://librecad.org), [Benutzerhandbuch](https://librecad.orgindex.php/LibreCAD_users_Manual), [Forum](http://librecad.org), [Gitter](https://gitter.im)
+* **Mitwirken:** [Entwickler werden](https://github.com/wiki/Becoming-a-developer), [Ressourcen-Repository][5]
