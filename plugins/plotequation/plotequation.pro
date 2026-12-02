@@ -7,7 +7,7 @@ PLUGIN_NAME=plotequation
 GENERATED_DIR = ../../generated/plugin/plotequation
 # Use common project definitions.
 include(../../common.pri)
-include(../../librecad/src/muparser.pri)
+#include(../../librecad/src/muparser.pri)
 
 # For plugins
 INCLUDEPATH    += ../../librecad/src/plugins
@@ -18,8 +18,8 @@ SOURCES += \
     plotdialog.cpp
 
 HEADERS += \
-    plotdialog.h \
-    plot.h
+    plot.h \
+    plotdialog.h
 
 
 # DLLDESTDIR = ../../unix/resources/plugins/

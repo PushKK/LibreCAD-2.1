@@ -76,7 +76,7 @@ RS_Snapper::~RS_Snapper()
 /**
  * Initialize (called by all constructors)
  */
-void RS_Snapper::init() 
+void RS_Snapper::init()
 {
     snapMode = graphicView->getDefaultSnapMode();
 	keyEntity = nullptr;

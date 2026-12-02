@@ -189,12 +189,18 @@ QWidget* LC_StartWidget::createActionCard(const QIcon& icon,
     lblIcon->setPixmap(icon.pixmap(36, 36));
     lblIcon->setFixedSize(40, 40);
     lblIcon->setAlignment(Qt::AlignCenter);
+    lblIcon->setAttribute(Qt::WA_TransparentForMouseEvents);
 
     auto* textLay = new QVBoxLayout();
     textLay->setSpacing(2);
+
     auto* lblTitle = new QLabel(QString("<b>%1</b>").arg(title), btn);
+    lblTitle->setAttribute(Qt::WA_TransparentForMouseEvents);
+
     auto* lblSub = new QLabel(subtitle, btn);
     lblSub->setWordWrap(true);
+    lblSub->setAttribute(Qt::WA_TransparentForMouseEvents);
+
     textLay->addWidget(lblTitle);
     textLay->addWidget(lblSub);
 
@@ -231,12 +237,15 @@ QWidget* LC_StartWidget::createRecentCard(const QString& filePath) {
     auto* lblIcon = new QLabel(btn);
     lblIcon->setPixmap(QIcon(":/main/document.png").pixmap(48, 48));
     lblIcon->setAlignment(Qt::AlignCenter);
+    lblIcon->setAttribute(Qt::WA_TransparentForMouseEvents);
 
     auto* lblName = new QLabel(QString("<b>%1</b>").arg(fi.fileName()), btn);
     lblName->setAlignment(Qt::AlignCenter);
+    lblName->setAttribute(Qt::WA_TransparentForMouseEvents);
 
     auto* lblInfo = new QLabel(sizeStr, btn);
     lblInfo->setAlignment(Qt::AlignCenter);
+    lblInfo->setAttribute(Qt::WA_TransparentForMouseEvents);
 
     lay->addWidget(lblIcon, 1);
     lay->addWidget(lblName);

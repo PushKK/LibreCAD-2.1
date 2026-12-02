@@ -57,8 +57,7 @@ void QG_DlgInitial::languageChange()
 
 void QG_DlgInitial::init() {
 
-    // Заполняем список языков для GUI Language и Command Language
-    // Fill combobox with languages:
+    // Заполняем список языков для GUI Language и Command Language в combobox
     QStringList languageList = RS_SYSTEM->getLanguageList();
 //    QString defaultLanguage=RS_SYSTEM->symbolToLanguage(QString("en"));
 //    for (QStringList::Iterator it = languageList.begin();
@@ -109,22 +108,34 @@ void QG_DlgInitial::init() {
     cbUnit->setCurrentIndex(cbUnit->findText(RS_Units::unitToString(RS2::Millimeter)));
 
     // Уменьшаем высоту левого баннера, чтобы он не растягивал окно по вертикали
-    for (QLabel* lbl : findChildren<QLabel*>()) {
-        if (lbl->pixmap() && !lbl->pixmap()->isNull()) {
-            QPixmap scaled = lbl->pixmap()->scaledToHeight(240, Qt::SmoothTransformation);
-            lbl->setPixmap(scaled);
-            lbl->setMinimumSize(scaled.size());
-            lbl->setMaximumSize(scaled.size());
-        }
-    }
+//    for (QLabel* lbl : findChildren<QLabel*>()) {
+//        if (lbl->pixmap() && !lbl->pixmap()->isNull()) {
+//            QPixmap scaled = lbl->pixmap()->scaledToHeight(240, Qt::SmoothTransformation);
+//            lbl->setPixmap(scaled);
+//            lbl->setMinimumSize(scaled.size());
+//            lbl->setMaximumSize(scaled.size());
+//        }
+//    }
 
     // Делаем окно компактным
-    setMinimumSize(0, 0);
-    if (layout()) {
-        layout()->setSizeConstraint(QLayout::SetDefaultConstraint);
-    }
-    resize(560, 270);
+//    for (QLabel* lbl : findChildren<QLabel*>()) {
+//        if (lbl->pixmap() && !lbl->pixmap()->isNull()) {
+//            QPixmap scaled = lbl->pixmap()->scaledToHeight(210, Qt::SmoothTransformation);
+//            lbl->setPixmap(scaled);
+//            lbl->setMinimumSize(scaled.size());
+//            lbl->setMaximumSize(scaled.size());
+//        } else {
+//            lbl->setWordWrap(true);
+//            lbl->setMinimumWidth(100);
+//        }
+//    }
 
+//    setMinimumSize(0, 0);
+//    if (layout()) {
+//        layout()->setSizeConstraint(QLayout::SetDefaultConstraint);
+//    }
+//    resize(480, 240);
+//    resize(560, 270);
 }
 
 void QG_DlgInitial::setText(const QString& t) {

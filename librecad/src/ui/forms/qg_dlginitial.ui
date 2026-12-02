@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>413</width>
-    <height>340</height>
+    <width>490</width>
+    <height>390</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -20,13 +20,19 @@
    <item>
     <layout class="QHBoxLayout">
      <property name="spacing">
-      <number>19</number>
+      <number>55</number>
+     </property>
+     <property name="sizeConstraint">
+      <enum>QLayout::SetMinimumSize</enum>
+     </property>
+     <property name="leftMargin">
+      <number>0</number>
      </property>
      <item>
       <widget class="QLabel" name="lImage">
        <property name="sizePolicy">
-        <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
-         <horstretch>1</horstretch>
+        <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+         <horstretch>0</horstretch>
          <verstretch>0</verstretch>
         </sizepolicy>
        </property>
@@ -37,35 +43,49 @@
         <enum>QFrame::Sunken</enum>
        </property>
        <property name="lineWidth">
-        <number>1</number>
+        <number>0</number>
+       </property>
+       <property name="midLineWidth">
+        <number>0</number>
        </property>
        <property name="pixmap">
-        <pixmap>image0</pixmap>
+        <pixmap>../../../res/main/intro_librecad.png</pixmap>
        </property>
        <property name="scaledContents">
-        <bool>true</bool>
+        <bool>false</bool>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
        </property>
        <property name="wordWrap">
         <bool>false</bool>
        </property>
+       <property name="indent">
+        <number>-1</number>
+       </property>
       </widget>
      </item>
      <item>
-      <layout class="QVBoxLayout">
+      <layout class="QVBoxLayout" stretch="0,0">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="sizeConstraint">
+        <enum>QLayout::SetMinimumSize</enum>
+       </property>
+       <property name="leftMargin">
+        <number>44</number>
+       </property>
        <item>
         <widget class="QLabel" name="lWelcome">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+          <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
          </property>
          <property name="text">
-          <string>&lt;font size=&quot;+1&quot;&gt;&lt;b&gt;Welcome to LibreCAD&lt;/b&gt;
-&lt;/font&gt;
-&lt;br&gt;
-Please choose the unit you want to use for new drawings and your preferred language.&lt;br&gt;
-(You can changes these settings later.)</string>
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:large; font-weight:600;&quot;&gt;Welcome to LibreCAD&lt;/span&gt;&lt;span style=&quot; font-size:large;&quot;/&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language.&lt;br/&gt;(You can changes these settings later.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
          </property>
          <property name="alignment">
           <set>Qt::AlignVCenter</set>
@@ -76,9 +96,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         </widget>
        </item>
        <item>
-        <layout class="QGridLayout">
+        <layout class="QGridLayout" name="_2" rowstretch="0,0,0" columnstretch="0,0" columnminimumwidth="0,0">
+         <property name="sizeConstraint">
+          <enum>QLayout::SetMinimumSize</enum>
+         </property>
          <property name="leftMargin">
-          <number>14</number>
+          <number>0</number>
          </property>
          <property name="topMargin">
           <number>14</number>
@@ -89,14 +112,38 @@ Please choose the unit you want to use for new drawings and your preferred langu
          <property name="bottomMargin">
           <number>14</number>
          </property>
+         <property name="horizontalSpacing">
+          <number>4</number>
+         </property>
          <item row="2" column="1">
-          <widget class="QComboBox" name="cbLanguageCmd"/>
+          <widget class="QComboBox" name="cbLanguageCmd">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+          </widget>
          </item>
          <item row="1" column="1">
-          <widget class="QComboBox" name="cbLanguage"/>
+          <widget class="QComboBox" name="cbLanguage">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+          </widget>
          </item>
          <item row="0" column="1">
-          <widget class="QComboBox" name="cbUnit"/>
+          <widget class="QComboBox" name="cbUnit">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+          </widget>
          </item>
          <item row="0" column="0">
           <widget class="QLabel" name="lUnit">
@@ -104,7 +151,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
             <string>Default Unit:</string>
            </property>
            <property name="wordWrap">
-            <bool>false</bool>
+            <bool>true</bool>
            </property>
           </widget>
          </item>
@@ -114,7 +161,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
             <string>GUI Language:</string>
            </property>
            <property name="wordWrap">
-            <bool>false</bool>
+            <bool>true</bool>
            </property>
           </widget>
          </item>
@@ -124,7 +171,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
             <string>Command Language:</string>
            </property>
            <property name="wordWrap">
-            <bool>false</bool>
+            <bool>true</bool>
            </property>
           </widget>
          </item>
@@ -136,6 +183,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
    </item>
    <item>
     <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
      <property name="standardButtons">
       <set>QDialogButtonBox::Ok</set>
      </property>
