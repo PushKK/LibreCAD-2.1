@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.0" language="cs">
+<TS version="2.1" language="cs">
 <context>
     <name>AsciiFile</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="37"/>
-        <location filename="../asciifile/asciifile.cpp" line="43"/>
         <source>Read ascii points</source>
-        <translation>Načíst body ASCII</translation>
+        <translation type="vanished">Načíst body ASCII</translation>
     </message>
 </context>
 <context>
@@ -96,168 +94,168 @@
         <translation>Tloušťka čáry</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="78"/>
+        <location filename="../list/list.cpp" line="81"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="84"/>
+        <location filename="../list/list.cpp" line="91"/>
         <source>POINT</source>
         <translation>BOD</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="85"/>
-        <location filename="../list/list.cpp" line="195"/>
+        <location filename="../list/list.cpp" line="92"/>
+        <location filename="../list/list.cpp" line="202"/>
         <source>in point</source>
         <translation>v bodě</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="90"/>
+        <location filename="../list/list.cpp" line="97"/>
         <source>LINE</source>
         <translation>ÚSEČKA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="95"/>
+        <location filename="../list/list.cpp" line="102"/>
         <source>from point</source>
         <translation>z bodu</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="98"/>
+        <location filename="../list/list.cpp" line="105"/>
         <source>to point</source>
         <translation>do bodu</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="103"/>
-        <location filename="../list/list.cpp" line="127"/>
+        <location filename="../list/list.cpp" line="110"/>
+        <location filename="../list/list.cpp" line="134"/>
         <source>length</source>
         <translation>délka</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="108"/>
+        <location filename="../list/list.cpp" line="115"/>
         <source>Angle in XY plane</source>
         <translation>Úhel v rovině XY</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="109"/>
+        <location filename="../list/list.cpp" line="116"/>
         <source>Inc.</source>
         <translation>Rozdíl</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="114"/>
+        <location filename="../list/list.cpp" line="121"/>
         <source>ARC</source>
         <translation>OBLOUK</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="115"/>
-        <location filename="../list/list.cpp" line="131"/>
-        <location filename="../list/list.cpp" line="141"/>
+        <location filename="../list/list.cpp" line="122"/>
+        <location filename="../list/list.cpp" line="138"/>
+        <location filename="../list/list.cpp" line="148"/>
         <source>center point</source>
         <translation>střed</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="121"/>
-        <location filename="../list/list.cpp" line="135"/>
-        <location filename="../list/list.cpp" line="199"/>
+        <location filename="../list/list.cpp" line="128"/>
+        <location filename="../list/list.cpp" line="142"/>
+        <location filename="../list/list.cpp" line="206"/>
         <source>radius</source>
         <translation>poloměr</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="122"/>
+        <location filename="../list/list.cpp" line="129"/>
         <source>initial angle</source>
         <translation>počáteční úhel</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="123"/>
+        <location filename="../list/list.cpp" line="130"/>
         <source>final angle</source>
         <translation>koncový úhel</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="130"/>
+        <location filename="../list/list.cpp" line="137"/>
         <source>CIRCLE</source>
         <translation>KRUŽNICE</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="136"/>
+        <location filename="../list/list.cpp" line="143"/>
         <source>circumference</source>
         <translation>obvod</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="137"/>
+        <location filename="../list/list.cpp" line="144"/>
         <source>area</source>
         <translation>obsah</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="140"/>
+        <location filename="../list/list.cpp" line="147"/>
         <source>ELLIPSE</source>
         <translation>ELIPSA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="144"/>
+        <location filename="../list/list.cpp" line="151"/>
         <source>major axis</source>
         <translation>hlavní osa</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="162"/>
+        <location filename="../list/list.cpp" line="169"/>
         <source>CONSTRUCTIONLINE</source>
         <translation>POMOCNÁ ÚSEČKA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="165"/>
+        <location filename="../list/list.cpp" line="172"/>
         <source>OVERLAYBOX</source>
         <translation>OVERLAYBOX</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="168"/>
+        <location filename="../list/list.cpp" line="175"/>
         <source>SOLID</source>
         <translation>TĚLESO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="172"/>
+        <location filename="../list/list.cpp" line="179"/>
         <source>MTEXT</source>
         <translation>VTEXT</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="175"/>
+        <location filename="../list/list.cpp" line="182"/>
         <source>TEXT</source>
         <translation>TEXT</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="178"/>
+        <location filename="../list/list.cpp" line="185"/>
         <source>INSERT</source>
         <translation>VLOŽENÉ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="181"/>
+        <location filename="../list/list.cpp" line="188"/>
         <source>Name</source>
         <translation>Název</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="182"/>
+        <location filename="../list/list.cpp" line="189"/>
         <source>Insertion point</source>
         <translation>Bod vložení</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="187"/>
+        <location filename="../list/list.cpp" line="194"/>
         <source>POLYLINE</source>
         <translation>KŘIVKA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="188"/>
+        <location filename="../list/list.cpp" line="195"/>
         <source>Closed</source>
         <translation>Uzavřená</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="189"/>
+        <location filename="../list/list.cpp" line="196"/>
         <source>No</source>
         <translation>Ne</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="189"/>
+        <location filename="../list/list.cpp" line="196"/>
         <source>Yes</source>
         <translation>Ano</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="190"/>
+        <location filename="../list/list.cpp" line="197"/>
         <source>Vertices</source>
         <translation>Uzly</translation>
     </message>
@@ -266,57 +264,57 @@
         <translation type="obsolete">křivost</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="204"/>
+        <location filename="../list/list.cpp" line="211"/>
         <source>IMAGE</source>
         <translation>OBRÁZEK</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="207"/>
+        <location filename="../list/list.cpp" line="214"/>
         <source>SPLINE</source>
         <translation>SPLAJNA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="210"/>
+        <location filename="../list/list.cpp" line="217"/>
         <source>SPLINEPOINTS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="213"/>
+        <location filename="../list/list.cpp" line="220"/>
         <source>HATCH</source>
         <translation>ŠRAFY</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="216"/>
+        <location filename="../list/list.cpp" line="223"/>
         <source>DIMLEADER</source>
         <translation>ODKAZ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="219"/>
+        <location filename="../list/list.cpp" line="226"/>
         <source>DIMALIGNED</source>
         <translation>ZAROVNANÁ KÓTA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="222"/>
+        <location filename="../list/list.cpp" line="229"/>
         <source>DIMLINEAR</source>
         <translation>PŘÍMÁ KÓTA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="225"/>
+        <location filename="../list/list.cpp" line="232"/>
         <source>DIMRADIAL</source>
         <translation>KÓTA POLOMĚRU</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="228"/>
+        <location filename="../list/list.cpp" line="235"/>
         <source>DIMDIAMETRIC</source>
         <translation>KÓTA PRŮMĚRU</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="231"/>
+        <location filename="../list/list.cpp" line="238"/>
         <source>DIMANGULAR</source>
         <translation>KÓTA ÚHLU</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="234"/>
+        <location filename="../list/list.cpp" line="241"/>
         <source>UNKNOWN</source>
         <translation>NEZNÁMÉ</translation>
     </message>
@@ -365,179 +363,144 @@
 <context>
     <name>dibPunto</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="235"/>
         <source>Read ascii points</source>
-        <translation>Načíst body ASCII</translation>
+        <translation type="vanished">Načíst body ASCII</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="241"/>
         <source>File...</source>
-        <translation>Soubor...</translation>
+        <translation type="vanished">Soubor...</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="248"/>
         <source>Format:</source>
-        <translation>Formát:</translation>
+        <translation type="vanished">Formát:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Space Separator</source>
-        <translation>Oddělovač mezera</translation>
+        <translation type="vanished">Oddělovač mezera</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Tab Separator</source>
-        <translation>Oddělovač tabulátor</translation>
+        <translation type="vanished">Oddělovač tabulátor</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Comma Separator</source>
-        <translation>Oddělovač čárka</translation>
+        <translation type="vanished">Oddělovač čárka</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Space in Columns</source>
-        <translation>Mezery ve sloupcích</translation>
+        <translation type="vanished">Mezery ve sloupcích</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>*.odb for Psion 2</source>
-        <translation>*.odb pro Psion 2</translation>
+        <translation type="vanished">*.odb pro Psion 2</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="252"/>
         <source>Connect points</source>
-        <translation>Spojit body</translation>
+        <translation type="vanished">Spojit body</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="260"/>
         <source>2D Point</source>
-        <translation>2D bod</translation>
+        <translation type="vanished">2D bod</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="260"/>
         <source>Draw 2D Point</source>
-        <translation>Vykreslit 2D body</translation>
+        <translation type="vanished">Vykreslit 2D body</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="261"/>
         <source>3D Point</source>
-        <translation>3D bod</translation>
+        <translation type="vanished">3D bod</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="261"/>
         <source>Draw 3D Point</source>
-        <translation>Vykreslit 3D body</translation>
+        <translation type="vanished">Vykreslit 3D body</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="262"/>
         <source>Point Number</source>
-        <translation>Číslo bodu</translation>
+        <translation type="vanished">Číslo bodu</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="262"/>
         <source>Draw point number</source>
-        <translation>Vykreslit čísla bodů</translation>
+        <translation type="vanished">Vykreslit čísla bodů</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="263"/>
         <source>Point Elevation</source>
-        <translation>Nadmořská výška bodu</translation>
+        <translation type="vanished">Nadmořská výška bodu</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="263"/>
         <source>Draw point elevation</source>
-        <translation>Vykreslit nadmořské výšky bodů</translation>
+        <translation type="vanished">Vykreslit nadmořské výšky bodů</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="264"/>
         <source>Point Code</source>
-        <translation>Kód bodu</translation>
+        <translation type="vanished">Kód bodu</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="264"/>
         <source>Draw point code</source>
-        <translation>Vykreslit kódy bodů</translation>
+        <translation type="vanished">Vykreslit kódy bodů</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="278"/>
         <source>Accept</source>
-        <translation>Přijmout</translation>
+        <translation type="vanished">Přijmout</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="283"/>
         <source>Cancel</source>
-        <translation>Zrušit</translation>
+        <translation type="vanished">Zrušit</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="313"/>
         <source>Select file</source>
-        <translation>Vyberte soubor</translation>
+        <translation type="vanished">Vyberte soubor</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="320"/>
         <source>Point 2D layer is empty</source>
-        <translation>Hladina pro 2D body není zadána</translation>
+        <translation type="vanished">Hladina pro 2D body není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="323"/>
         <source>Point 3D layer is empty</source>
-        <translation>Hladina pro 3D body není zadána</translation>
+        <translation type="vanished">Hladina pro 3D body není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="326"/>
         <source>Point elevation layer is empty</source>
-        <translation>Hladina pro nadmořské výšky bodů není zadána</translation>
+        <translation type="vanished">Hladina pro nadmořské výšky bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="327"/>
         <source>Point elevation height is empty</source>
-        <translation>Šířka pro nadmořské výšky bodů není zadána</translation>
+        <translation type="vanished">Šířka pro nadmořské výšky bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="328"/>
         <source>Point elevation separation is empty</source>
-        <translation>Mezera pro nadmořské výšky bodů není zadána</translation>
+        <translation type="vanished">Mezera pro nadmořské výšky bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="331"/>
         <source>Point number layer is empty</source>
-        <translation>Hladina pro čísla bodů není zadána</translation>
+        <translation type="vanished">Hladina pro čísla bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="332"/>
         <source>Point number height is empty</source>
-        <translation>Šířka pro čísla bodů není zadána</translation>
+        <translation type="vanished">Šířka pro čísla bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="333"/>
         <source>Point number separation is empty</source>
-        <translation>Mezera pro čísla bodů není zadána</translation>
+        <translation type="vanished">Mezera pro čísla bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="336"/>
         <source>Point code layer is empty</source>
-        <translation>Hladina pro kódy bodů není zadána</translation>
+        <translation type="vanished">Hladina pro kódy bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="337"/>
         <source>Point code height is empty</source>
-        <translation>Šířka pro kódy bodů není zadána</translation>
+        <translation type="vanished">Šířka pro kódy bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="338"/>
         <source>Point code separation is empty</source>
-        <translation>Mezera pro kódy bodů není zadána</translation>
+        <translation type="vanished">Mezera pro kódy bodů není zadána</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="366"/>
         <source>The file %1 not exist</source>
-        <translation>Soubor %1 neexistuje</translation>
+        <translation type="vanished">Soubor %1 neexistuje</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="371"/>
         <source>Can&apos;t open the file %1</source>
-        <translation>Nelze otevřít soubor %1</translation>
+        <translation type="vanished">Nelze otevřít soubor %1</translation>
     </message>
 </context>
 <context>
@@ -704,7 +667,7 @@
 <context>
     <name>lc_Listdlg</name>
     <message>
-        <location filename="../list/list.cpp" line="251"/>
+        <location filename="../list/list.cpp" line="258"/>
         <source>List entities</source>
         <translation>Seznam prvků</translation>
     </message>
@@ -926,27 +889,23 @@ Jako proměnnou (parametr) rovnice použijte t nebo x.
 <context>
     <name>pointBox</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="177"/>
         <source>Layer:</source>
-        <translation>Hladina:</translation>
+        <translation type="vanished">Hladina:</translation>
     </message>
 </context>
 <context>
     <name>textBox</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="210"/>
         <source>Style:</source>
-        <translation>Styl:</translation>
+        <translation type="vanished">Styl:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="211"/>
         <source>Height:</source>
-        <translation>Šířka:</translation>
+        <translation type="vanished">Šířka:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="212"/>
         <source>Separation</source>
-        <translation>Mezera:</translation>
+        <translation type="vanished">Mezera:</translation>
     </message>
 </context>
 </TS>

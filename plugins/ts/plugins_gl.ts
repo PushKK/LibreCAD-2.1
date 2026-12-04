@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.0" language="gl">
+<TS version="2.1" language="gl">
 <context>
     <name>AsciiFile</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="37"/>
-        <location filename="../asciifile/asciifile.cpp" line="43"/>
         <source>Read ascii points</source>
-        <translation>Ler puntos ASCII</translation>
+        <translation type="vanished">Ler puntos ASCII</translation>
     </message>
 </context>
 <context>
@@ -96,223 +94,223 @@
         <translation>Grosor de liña</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="78"/>
+        <location filename="../list/list.cpp" line="81"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="84"/>
+        <location filename="../list/list.cpp" line="91"/>
         <source>POINT</source>
         <translation>PUNTO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="85"/>
-        <location filename="../list/list.cpp" line="195"/>
+        <location filename="../list/list.cpp" line="92"/>
+        <location filename="../list/list.cpp" line="202"/>
         <source>in point</source>
         <translation>no punto</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="90"/>
+        <location filename="../list/list.cpp" line="97"/>
         <source>LINE</source>
         <translation>LIÑA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="95"/>
+        <location filename="../list/list.cpp" line="102"/>
         <source>from point</source>
         <translation>dende o punto</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="98"/>
+        <location filename="../list/list.cpp" line="105"/>
         <source>to point</source>
         <translation>ata o punto</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="103"/>
-        <location filename="../list/list.cpp" line="127"/>
+        <location filename="../list/list.cpp" line="110"/>
+        <location filename="../list/list.cpp" line="134"/>
         <source>length</source>
         <translation>lonxitude</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="108"/>
+        <location filename="../list/list.cpp" line="115"/>
         <source>Angle in XY plane</source>
         <translation>Ángulo no plano XY</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="109"/>
+        <location filename="../list/list.cpp" line="116"/>
         <source>Inc.</source>
         <translation>Incremento</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="114"/>
+        <location filename="../list/list.cpp" line="121"/>
         <source>ARC</source>
         <translation>ARCO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="115"/>
-        <location filename="../list/list.cpp" line="131"/>
-        <location filename="../list/list.cpp" line="141"/>
+        <location filename="../list/list.cpp" line="122"/>
+        <location filename="../list/list.cpp" line="138"/>
+        <location filename="../list/list.cpp" line="148"/>
         <source>center point</source>
         <translation>centro</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="121"/>
-        <location filename="../list/list.cpp" line="135"/>
-        <location filename="../list/list.cpp" line="199"/>
+        <location filename="../list/list.cpp" line="128"/>
+        <location filename="../list/list.cpp" line="142"/>
+        <location filename="../list/list.cpp" line="206"/>
         <source>radius</source>
         <translation>raio</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="122"/>
+        <location filename="../list/list.cpp" line="129"/>
         <source>initial angle</source>
         <translation>ángulo inicial</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="123"/>
+        <location filename="../list/list.cpp" line="130"/>
         <source>final angle</source>
         <translation>ángulo final</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="130"/>
+        <location filename="../list/list.cpp" line="137"/>
         <source>CIRCLE</source>
         <translation>CÍRCULO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="136"/>
+        <location filename="../list/list.cpp" line="143"/>
         <source>circumference</source>
         <translation>circunferencia</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="137"/>
+        <location filename="../list/list.cpp" line="144"/>
         <source>area</source>
         <translation>área</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="140"/>
+        <location filename="../list/list.cpp" line="147"/>
         <source>ELLIPSE</source>
         <translation>ELIPSE</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="144"/>
+        <location filename="../list/list.cpp" line="151"/>
         <source>major axis</source>
         <translation>eixe maior</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="162"/>
+        <location filename="../list/list.cpp" line="169"/>
         <source>CONSTRUCTIONLINE</source>
         <translation>LIÑA DE CONSTRUCIÓN</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="165"/>
+        <location filename="../list/list.cpp" line="172"/>
         <source>OVERLAYBOX</source>
         <translation>CAIXA DE CUBRICIÓN</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="168"/>
+        <location filename="../list/list.cpp" line="175"/>
         <source>SOLID</source>
         <translation>SÓLIDO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="172"/>
+        <location filename="../list/list.cpp" line="179"/>
         <source>MTEXT</source>
         <translation>TEXTO MULTILIÑA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="175"/>
+        <location filename="../list/list.cpp" line="182"/>
         <source>TEXT</source>
         <translation>TEXTO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="178"/>
+        <location filename="../list/list.cpp" line="185"/>
         <source>INSERT</source>
         <translation>OBXECTO INSERIDO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="181"/>
+        <location filename="../list/list.cpp" line="188"/>
         <source>Name</source>
         <translation>Nome</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="182"/>
+        <location filename="../list/list.cpp" line="189"/>
         <source>Insertion point</source>
         <translation>Punto de inserción</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="187"/>
+        <location filename="../list/list.cpp" line="194"/>
         <source>POLYLINE</source>
         <translation>POLILIÑA</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="188"/>
+        <location filename="../list/list.cpp" line="195"/>
         <source>Closed</source>
         <translation>Pechado</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="189"/>
+        <location filename="../list/list.cpp" line="196"/>
         <source>No</source>
         <translation>Non</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="189"/>
+        <location filename="../list/list.cpp" line="196"/>
         <source>Yes</source>
         <translation>Si</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="190"/>
+        <location filename="../list/list.cpp" line="197"/>
         <source>Vertices</source>
         <translation>Vértices</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="204"/>
+        <location filename="../list/list.cpp" line="211"/>
         <source>IMAGE</source>
         <translation>IMAXE</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="207"/>
+        <location filename="../list/list.cpp" line="214"/>
         <source>SPLINE</source>
         <translation>SPLINE</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="210"/>
+        <location filename="../list/list.cpp" line="217"/>
         <source>SPLINEPOINTS</source>
         <translation>SPLINENODOS</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="213"/>
+        <location filename="../list/list.cpp" line="220"/>
         <source>HATCH</source>
         <translation>RAIADO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="216"/>
+        <location filename="../list/list.cpp" line="223"/>
         <source>DIMLEADER</source>
         <translation>DIRECTRIZ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="219"/>
+        <location filename="../list/list.cpp" line="226"/>
         <source>DIMALIGNED</source>
         <translation>ACOUTAMENTO ALIÑADO</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="222"/>
+        <location filename="../list/list.cpp" line="229"/>
         <source>DIMLINEAR</source>
         <translation>ACOUTAMENTO LINEAR</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="225"/>
+        <location filename="../list/list.cpp" line="232"/>
         <source>DIMRADIAL</source>
         <translation>ACOUTAMENTO RADIAL</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="228"/>
+        <location filename="../list/list.cpp" line="235"/>
         <source>DIMDIAMETRIC</source>
         <translation>ACOUTAMENTO DIAMETRAL</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="231"/>
+        <location filename="../list/list.cpp" line="238"/>
         <source>DIMANGULAR</source>
         <translation>ACOUTAMENTO ANGULAR</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="234"/>
+        <location filename="../list/list.cpp" line="241"/>
         <source>UNKNOWN</source>
         <translation>DESCOÑECIDO</translation>
     </message>
@@ -361,179 +359,144 @@
 <context>
     <name>dibPunto</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="235"/>
         <source>Read ascii points</source>
-        <translation>Ler puntos ASCII</translation>
+        <translation type="vanished">Ler puntos ASCII</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="241"/>
         <source>File...</source>
-        <translation>Ficheiro...</translation>
+        <translation type="vanished">Ficheiro...</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="248"/>
         <source>Format:</source>
-        <translation>Formato:</translation>
+        <translation type="vanished">Formato:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Space Separator</source>
-        <translation>Separador espazo</translation>
+        <translation type="vanished">Separador espazo</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Tab Separator</source>
-        <translation>Separador tabulador</translation>
+        <translation type="vanished">Separador tabulador</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Comma Separator</source>
-        <translation>Separador coma</translation>
+        <translation type="vanished">Separador coma</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Space in Columns</source>
-        <translation>Espazo en columnas</translation>
+        <translation type="vanished">Espazo en columnas</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>*.odb for Psion 2</source>
-        <translation>*.odb para Psion 2</translation>
+        <translation type="vanished">*.odb para Psion 2</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="252"/>
         <source>Connect points</source>
-        <translation>Conectar puntos</translation>
+        <translation type="vanished">Conectar puntos</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="260"/>
         <source>2D Point</source>
-        <translation>Punto 2D</translation>
+        <translation type="vanished">Punto 2D</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="260"/>
         <source>Draw 2D Point</source>
-        <translation>Debuxar punto 2D</translation>
+        <translation type="vanished">Debuxar punto 2D</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="261"/>
         <source>3D Point</source>
-        <translation>Punto 3D</translation>
+        <translation type="vanished">Punto 3D</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="261"/>
         <source>Draw 3D Point</source>
-        <translation>Debuxar punto 3D</translation>
+        <translation type="vanished">Debuxar punto 3D</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="262"/>
         <source>Point Number</source>
-        <translation>Número de punto</translation>
+        <translation type="vanished">Número de punto</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="262"/>
         <source>Draw point number</source>
-        <translation>Debuxar número de punto</translation>
+        <translation type="vanished">Debuxar número de punto</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="263"/>
         <source>Point Elevation</source>
-        <translation>Elevación de punto</translation>
+        <translation type="vanished">Elevación de punto</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="263"/>
         <source>Draw point elevation</source>
-        <translation>Debuxar elevación de punto</translation>
+        <translation type="vanished">Debuxar elevación de punto</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="264"/>
         <source>Point Code</source>
-        <translation>Referencia de punto</translation>
+        <translation type="vanished">Referencia de punto</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="264"/>
         <source>Draw point code</source>
-        <translation>Debuxar referencia de punto</translation>
+        <translation type="vanished">Debuxar referencia de punto</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="278"/>
         <source>Accept</source>
-        <translation>Aceptar</translation>
+        <translation type="vanished">Aceptar</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="283"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="vanished">Cancelar</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="313"/>
         <source>Select file</source>
-        <translation>Seleccionar ficheiro</translation>
+        <translation type="vanished">Seleccionar ficheiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="320"/>
         <source>Point 2D layer is empty</source>
-        <translation>Capa en punto 2D está baleiro</translation>
+        <translation type="vanished">Capa en punto 2D está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="323"/>
         <source>Point 3D layer is empty</source>
-        <translation>Capa en punto 3D está baleiro</translation>
+        <translation type="vanished">Capa en punto 3D está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="326"/>
         <source>Point elevation layer is empty</source>
-        <translation>Capa en elevación de punto está baleiro</translation>
+        <translation type="vanished">Capa en elevación de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="327"/>
         <source>Point elevation height is empty</source>
-        <translation>Altitude en elevación de punto está baleiro</translation>
+        <translation type="vanished">Altitude en elevación de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="328"/>
         <source>Point elevation separation is empty</source>
-        <translation>Separación en elevación de punto está baleiro</translation>
+        <translation type="vanished">Separación en elevación de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="331"/>
         <source>Point number layer is empty</source>
-        <translation>Capa en número de punto está baleiro</translation>
+        <translation type="vanished">Capa en número de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="332"/>
         <source>Point number height is empty</source>
-        <translation>Altitude en nùmero de punto está baleiro</translation>
+        <translation type="vanished">Altitude en nùmero de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="333"/>
         <source>Point number separation is empty</source>
-        <translation>Separación en número de punto está baleiro</translation>
+        <translation type="vanished">Separación en número de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="336"/>
         <source>Point code layer is empty</source>
-        <translation>Capa en referencia de punto está baleiro</translation>
+        <translation type="vanished">Capa en referencia de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="337"/>
         <source>Point code height is empty</source>
-        <translation>Altitude en referencia de punto está baleiro</translation>
+        <translation type="vanished">Altitude en referencia de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="338"/>
         <source>Point code separation is empty</source>
-        <translation>Separación en referencia de punto está baleiro</translation>
+        <translation type="vanished">Separación en referencia de punto está baleiro</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="366"/>
         <source>The file %1 not exist</source>
-        <translation>O ficheiro %1 non existe</translation>
+        <translation type="vanished">O ficheiro %1 non existe</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="371"/>
         <source>Can&apos;t open the file %1</source>
-        <translation>Non se pode abrir o ficheiro %1</translation>
+        <translation type="vanished">Non se pode abrir o ficheiro %1</translation>
     </message>
 </context>
 <context>
@@ -700,7 +663,7 @@
 <context>
     <name>lc_Listdlg</name>
     <message>
-        <location filename="../list/list.cpp" line="251"/>
+        <location filename="../list/list.cpp" line="258"/>
         <source>List entities</source>
         <translation>Listado de entidades</translation>
     </message>
@@ -922,27 +885,23 @@ Use t ou x na súa ecuación como unha variable/parámetro.
 <context>
     <name>pointBox</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="177"/>
         <source>Layer:</source>
-        <translation>Capa:</translation>
+        <translation type="vanished">Capa:</translation>
     </message>
 </context>
 <context>
     <name>textBox</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="210"/>
         <source>Style:</source>
-        <translation>Estilo:</translation>
+        <translation type="vanished">Estilo:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="211"/>
         <source>Height:</source>
-        <translation>Altitude:</translation>
+        <translation type="vanished">Altitude:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="212"/>
         <source>Separation</source>
-        <translation>Separación</translation>
+        <translation type="vanished">Separación</translation>
     </message>
 </context>
 </TS>

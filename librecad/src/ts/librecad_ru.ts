@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.0" language="ru">
+<TS version="2.1" language="ru">
 <context>
     <name></name>
     <message>
@@ -34,45 +34,117 @@
 <context>
     <name>ComboBoxOption</name>
     <message>
+        <location filename="../ui/generic/comboboxoption.ui" line="14"/>
         <source>Frame</source>
         <translation>Рамка</translation>
     </message>
     <message>
+        <location filename="../ui/generic/comboboxoption.ui" line="26"/>
         <source>GroupBox</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/comboboxoption.ui" line="41"/>
         <source>Set</source>
         <translation>Установить</translation>
     </message>
 </context>
 <context>
+    <name>CustomToolbarCreator</name>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="14"/>
+        <source>Frame</source>
+        <translation type="unfinished">Рамка</translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="86"/>
+        <source>&gt;</source>
+        <translation type="unfinished">⇒</translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="105"/>
+        <source>&lt;</source>
+        <translation type="unfinished">⇐</translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="139"/>
+        <source>+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="149"/>
+        <source>-</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="156"/>
+        <source>input a name and then press +</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="193"/>
+        <source>Save</source>
+        <translation type="unfinished">Сохранить</translation>
+    </message>
+</context>
+<context>
+    <name>CustomWidgetCreator</name>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="14"/>
+        <source>Frame</source>
+        <translation type="unfinished">Рамка</translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="65"/>
+        <source>-&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="72"/>
+        <source>&lt;-</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="115"/>
+        <source>Save</source>
+        <translation type="unfinished">Сохранить</translation>
+    </message>
+</context>
+<context>
     <name>DlgSplinePoints</name>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="26"/>
         <source>SplinePoints</source>
         <translation>Точки сплайна</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="62"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="95"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="101"/>
         <source>Closed</source>
         <translation>Замкнутый</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="110"/>
         <source>Spline Points</source>
         <translation>Точки сплайна</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="120"/>
         <source>Control Points</source>
         <translation>Контрольные точки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="135"/>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="138"/>
         <source>Points on Spline</source>
         <translation>Точки сплайна</translation>
     </message>
@@ -84,32 +156,40 @@
         <translation type="obsolete">По 2 точкам и радиусу</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="189"/>
         <source>radius=%1 is too small for points selected
 distance between points=%2 is larger than diameter=%3</source>
         <translation>радиус %1 слишком мал для выбранных точек
 расстояние между точками %2 больше диаметра %3</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="199"/>
         <source>Select from two possible circle centers</source>
         <translation>Выберите из двух возможных центров</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="232"/>
         <source>Specify first point</source>
         <translation>Укажите первую точку</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="233"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="236"/>
         <source>Specify second point</source>
         <translation>Укажите вторую точку</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="237"/>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="241"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="240"/>
         <source>Select circle center</source>
         <translation>Укажите центр окружности</translation>
     </message>
@@ -121,30 +201,39 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Кривая через &amp;точки</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="251"/>
         <source>Specify first control point</source>
         <translation>Укажите первую контрольную точку</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="252"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="275"/>
         <source>Specify next control point or [%1]</source>
         <translation>Укажите следующую контрольную точку или [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="276"/>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="282"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="281"/>
         <source>Specify next control point</source>
         <translation>Укажите следующую контрольную точку</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="334"/>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="359"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>Отмена невозможна: определено недостаточно элементов.</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="380"/>
         <source>Cannot undo: Nothing could be redone.</source>
         <translation>Отмена невозможна: восстанавливать нечего.</translation>
     </message>
@@ -152,199 +241,234 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>LC_ActionFactory</name>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1392"/>
         <source>&amp;Window Zoom</source>
         <translation>Уве&amp;личить рамкой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="53"/>
         <source>Zoom &amp;Panning</source>
         <translation>Масштабное пано&amp;рамирование</translation>
     </message>
     <message>
         <source>Select Entity</source>
-        <translation>Выбрать объект</translation>
+        <translation type="vanished">Выбрать объект</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="466"/>
         <source>Select Window</source>
         <translation>Выбрать рамкой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="473"/>
         <source>Deselect Window</source>
         <translation>Отменить выбор рамкой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="459"/>
         <source>(De-)Select &amp;Contour</source>
         <translation>Выбрать &amp;контуром</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="480"/>
         <source>Select Intersected Entities</source>
         <translation>Выбрать секущей</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="487"/>
         <source>Deselect Intersected Entities</source>
         <translation>Отменить выбор секущей</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="494"/>
         <source>(De-)Select Layer</source>
         <translation>Выбрать слой</translation>
     </message>
     <message>
         <source>&amp;Points</source>
-        <translation>&amp;Точки</translation>
+        <translation type="vanished">&amp;Точки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="75"/>
         <source>&amp;2 Points</source>
         <translation>По &amp;2 точкам</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="82"/>
         <source>&amp;Angle</source>
         <translation>Под &amp;углом</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="89"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="524"/>
         <source>&amp;Horizontal</source>
         <translation>&amp;Горизонтально</translation>
     </message>
     <message>
         <source>Vertical</source>
-        <translation>&amp;Вертикально</translation>
+        <translation type="vanished">&amp;Вертикально</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="109"/>
         <source>&amp;Freehand Line</source>
         <translation>&amp;Произвольная кривая</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="116"/>
         <source>&amp;Parallel</source>
         <translation>Пара&amp;ллельно</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="123"/>
         <source>Parallel through point</source>
-        <translation>Параллельно &amp;через точку</translation>
+        <translation>Параллельно через точку</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="130"/>
         <source>Rectangle</source>
-        <translation>&amp;Прямоугольник</translation>
+        <translation>Прямоугольник</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="137"/>
         <source>Bisector</source>
-        <translation>Би&amp;ссектриса </translation>
+        <translation>Биссектриса</translation>
     </message>
     <message>
         <source>Tangent (P,C)</source>
-        <translation>Касательная (Т,О)</translation>
+        <translation type="vanished">Касательная (Т,О)</translation>
     </message>
     <message>
         <source>Tangent (C,C)</source>
-        <translation>Касательная (О,О)</translation>
+        <translation type="vanished">Касательная (О,О)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="158"/>
         <source>Tangent &amp;Orthogonal</source>
         <translation>&amp;Перпендикулярно касательной</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="165"/>
         <source>Orthogonal</source>
         <translation>Перпендикулярно</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="172"/>
         <source>Relative angle</source>
         <translation>Относительный угол</translation>
     </message>
     <message>
         <source>Pol&amp;ygon (Cen,Cor)</source>
-        <translation>Многоу&amp;гольник (Ц, У)</translation>
+        <translation type="vanished">Многоу&amp;гольник (Ц, У)</translation>
     </message>
     <message>
         <source>Polygo&amp;n (Cor,Cor)</source>
-        <translation>Многоу&amp;гольник (У, У)</translation>
+        <translation type="vanished">Многоу&amp;гольник (У, У)</translation>
     </message>
     <message>
         <source>Center, &amp;Point</source>
-        <translation>Центр, &amp;точка</translation>
+        <translation type="vanished">Центр, &amp;точка</translation>
     </message>
     <message>
         <source>Center, &amp;Radius</source>
-        <translation>Центр, &amp;радиус</translation>
+        <translation type="vanished">Центр, &amp;радиус</translation>
     </message>
     <message>
         <source>2 Points</source>
-        <translation>По 2 точкам</translation>
+        <translation type="vanished">По 2 точкам</translation>
     </message>
     <message>
         <source>2 Points, Radius</source>
-        <translation>По 2 точкам и радиусу</translation>
+        <translation type="vanished">По 2 точкам и радиусу</translation>
     </message>
     <message>
         <source>3 Points</source>
-        <translation>По 3 точкам</translation>
+        <translation type="vanished">По 3 точкам</translation>
     </message>
     <message>
         <source>&amp;Concentric</source>
-        <translation>Ко&amp;нцентрично</translation>
+        <translation type="vanished">Ко&amp;нцентрично</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="273"/>
         <source>Circle &amp;Inscribed</source>
         <translation>&amp;Вписанная</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="280"/>
         <source>Tangential 2 Circles, Radius</source>
         <comment>circle tangential with two circles, and given radius</comment>
-        <translation>Касательно к 2 окружностям, ра&amp;диус</translation>
+        <translation>Касательно к 2 окружностям, радиус</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="287"/>
         <source>Tangential 2 Circles, 1 Point</source>
         <translation>Касательно к 2 окружностям, 1 точка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="294"/>
         <source>Tangential &amp;3 Circles</source>
         <translation>Касательно к &amp;3 окружностям</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="301"/>
         <source>Tangential, 2 P&amp;oints</source>
         <translation>Ка&amp;сательно, 2 точки</translation>
     </message>
     <message>
         <source>&amp;Center, Point, Angles</source>
-        <translation>&amp;Центр, точка, углы</translation>
+        <translation type="vanished">&amp;Центр, точка, углы</translation>
     </message>
     <message>
         <source>&amp;3 Points</source>
-        <translation>По &amp;3 точкам</translation>
+        <translation type="vanished">По &amp;3 точкам</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="220"/>
         <source>Arc &amp;Tangential</source>
         <translation>Ка&amp;сательно</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="310"/>
         <source>&amp;Ellipse (Axis)</source>
         <translation>&amp;Эллипс (по осям)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="317"/>
         <source>Ellipse &amp;Arc (Axis)</source>
         <translation>Эллиптическая &amp;дуга (по осям)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="324"/>
         <source>Ellipse &amp;Foci Point</source>
         <translation>Эллипс по точкам &amp;фокусов</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="331"/>
         <source>Ellipse &amp;4 Point</source>
         <translation>Эллипс по &amp;4 точкам</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="338"/>
         <source>Ellipse Center and &amp;3 Points</source>
         <translation>Эллипс по центру и &amp;3 точкам</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="345"/>
         <source>Ellipse &amp;Inscribed</source>
         <translation>&amp;Вписанный эллипс</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="354"/>
         <source>&amp;Spline</source>
         <translation>&amp;Сплайн</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="361"/>
         <source>&amp;Spline through points</source>
         <translation>Сплайн по &amp;точкам</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="370"/>
         <source>&amp;Polyline</source>
         <translation>&amp;Ломаная</translation>
     </message>
@@ -353,6 +477,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Создать ломаную</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="377"/>
         <source>&amp;Add node</source>
         <translation>&amp;Добавить вершину</translation>
     </message>
@@ -361,6 +486,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Добавить вершину ломаной</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="385"/>
         <source>A&amp;ppend node</source>
         <translation>&amp;Присоединить вершину</translation>
     </message>
@@ -369,6 +495,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Присоединить вершину к ломаной</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="393"/>
         <source>&amp;Delete node</source>
         <translation>&amp;Удалить вершину</translation>
     </message>
@@ -377,6 +504,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Удалить вершину ломаной</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="401"/>
         <source>Delete &amp;between two nodes</source>
         <translation>Удалить отрезок &amp;между вершинами</translation>
     </message>
@@ -385,6 +513,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Удалить отрезок между вершинами</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="409"/>
         <source>&amp;Trim segments</source>
         <translation>&amp;Подогнать отрезки</translation>
     </message>
@@ -393,6 +522,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Подогнать отрезки ломаной</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="417"/>
         <source>Create &amp;Equidistant Polylines</source>
         <translation>Создать &amp;равноудаленные ломаные</translation>
     </message>
@@ -401,6 +531,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Создание равноудаленных ломаных</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="424"/>
         <source>Create Polyline from Existing &amp;Segments</source>
         <translation>Создать ломаную из существующих &amp;отрезков</translation>
     </message>
@@ -409,82 +540,101 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Создание ломаной из существующих отрезков</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="791"/>
         <source>&amp;MText</source>
         <translation>&amp;Многострочный текст</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="799"/>
         <source>&amp;Text</source>
         <translation>&amp;Текст</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="807"/>
         <source>&amp;Hatch</source>
         <translation>&amp;Штриховка</translation>
     </message>
     <message>
         <source>Insert &amp;Image</source>
-        <translation>Вставить &amp;изображение</translation>
+        <translation type="vanished">Вставить &amp;изображение</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="510"/>
         <source>&amp;Aligned</source>
         <translation>Вы&amp;равненный</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="517"/>
         <source>&amp;Linear</source>
         <translation>&amp;Линейный</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="96"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="531"/>
         <source>&amp;Vertical</source>
         <translation>&amp;Вертикальный</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="538"/>
         <source>&amp;Radial</source>
         <translation>&amp;Радиальный</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="545"/>
         <source>&amp;Diametric</source>
         <translation>&amp;Диаметральный</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="552"/>
         <source>&amp;Angular</source>
         <translation>&amp;Угловой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="559"/>
         <source>&amp;Leader</source>
         <translation>П&amp;олка-выноска</translation>
     </message>
     <message>
         <source>&amp;Attributes</source>
-        <translation>А&amp;трибуты</translation>
+        <translation type="vanished">А&amp;трибуты</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="731"/>
         <source>&amp;Delete</source>
         <translation>У&amp;далить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="737"/>
         <source>Delete Freehand</source>
         <translation>Удалить произвольную кривую</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="568"/>
         <source>&amp;Move / Copy</source>
         <translation>&amp;Сдвиг и копирование</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="609"/>
         <source>Re&amp;vert direction</source>
         <translation>О&amp;братить направление</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="611"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="575"/>
         <source>&amp;Rotate</source>
         <translation>&amp;Поворот</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="582"/>
         <source>&amp;Scale</source>
         <translation>&amp;Масштабировать</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="589"/>
         <source>&amp;Mirror</source>
         <translation>Отр&amp;азить</translation>
     </message>
@@ -493,14 +643,16 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Сдвиг и п&amp;оворот</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="602"/>
         <source>Rotate T&amp;wo</source>
         <translation>Вращать вокруг &amp;двух</translation>
     </message>
     <message>
         <source>&amp;Properties</source>
-        <translation>Сво&amp;йства</translation>
+        <translation type="vanished">Сво&amp;йства</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="632"/>
         <source>&amp;Trim</source>
         <translation>Подо&amp;гнать</translation>
     </message>
@@ -509,82 +661,240 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Подог&amp;нать два</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="648"/>
         <source>&amp;Lengthen</source>
-        <translation>&amp;Удлинить </translation>
+        <translation>&amp;Удлинить</translation>
     </message>
     <message>
         <source>&amp;Offset</source>
         <translation type="obsolete">См&amp;ещение</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="678"/>
         <source>&amp;Divide</source>
         <translation>Разде&amp;лить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="686"/>
         <source>&amp;Stretch</source>
         <translation>&amp;Вытянуть</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="663"/>
         <source>&amp;Bevel</source>
         <translation>&amp;Фаска</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="64"/>
+        <source>&amp;Points1</source>
+        <translation>&amp;Точки1</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="144"/>
+        <source>Tangent (Point-Circle)</source>
+        <translation>Касательная (Точка-Окружность)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="151"/>
+        <source>Tangent (Circle-Circle)</source>
+        <translation>Касательная (Окружность-Окружность)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="179"/>
+        <source>Pol&amp;ygon (Center-Corn)</source>
+        <translation>Многоу&amp;гольник (Центр-Угол)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="186"/>
+        <source>Polygo&amp;n (Corn-Corn)</source>
+        <translation>Многоуго&amp;льник (Угол-Угол)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="196"/>
+        <source>Arc (&amp;Center, Point, Angles)</source>
+        <translation>Дуга (&amp;Центр, Точка, Углы)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="204"/>
+        <source>Arc (&amp;3 Points)</source>
+        <translation>Дуга (&amp;3 Точки)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="212"/>
+        <source>Arc &amp;Concentric</source>
+        <translation>Дуга &amp;Концентрическая</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="231"/>
+        <source>Circle (Center, &amp;Point)</source>
+        <translation>Окружность (Центр, &amp;Точка)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="237"/>
+        <source>Circle (Center, &amp;Radius)</source>
+        <translation>Окружность (Центр, &amp;Радиус)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="244"/>
+        <source>Circle (2 Points)</source>
+        <translation>Окружность (2 Точки)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="251"/>
+        <source>Circle (2 Points, Radius)</source>
+        <translation>Окружность (2 Точки, Радиус)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="258"/>
+        <source>Circle (3 Points)</source>
+        <translation>Окружность (3 Точки)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="265"/>
+        <source>Circle &amp;Concentric</source>
+        <translation>Окружность &amp;Концентрическая</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="434"/>
+        <source>Select &amp;All Entities</source>
+        <translation>Выбрать &amp;все Объекты</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="442"/>
+        <source>Deselect &amp;All Entities</source>
+        <translation>Отменить выбор &amp;всех Объектов</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="452"/>
+        <source>Select Single Entity</source>
+        <translation>Выбрать один Объект</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="618"/>
+        <source>&amp;Sort contour</source>
+        <translation>&amp;Сортировать контур</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="626"/>
+        <source>Heal Gaps</source>
+        <translation>Сшить разрывы</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="671"/>
         <source>&amp;Fillet</source>
         <translation>С&amp;кругление</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="693"/>
+        <source>&amp;Properties of Entity</source>
+        <translation>&amp;Свойства Объекта</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="701"/>
+        <source>&amp;Attributes of Layer</source>
+        <translation>А&amp;трибуты слоя</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="709"/>
         <source>&amp;Explode Text into Letters</source>
         <translation>&amp;Разрушить текст на буквы</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="716"/>
+        <source>Block Ex&amp;plode</source>
+        <translation>Ра&amp;зрушить Блок</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="745"/>
         <source>Point inside contour</source>
         <translation>Точка внутри контура</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="751"/>
         <source>&amp;Distance Point to Point</source>
         <translation>&amp;Расстояние от точки до точки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="758"/>
         <source>&amp;Distance Entity to Point</source>
         <translation>Р&amp;асстояние от объекта до точки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="765"/>
         <source>An&amp;gle between two lines</source>
         <translation>&amp;Угол между двумя линиями</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="772"/>
         <source>&amp;Total length of selected entities</source>
         <translation>Су&amp;ммарная длина выбранных объектов</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="779"/>
         <source>Polygonal &amp;Area</source>
         <translation>&amp;Многоугольная область</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1051"/>
+        <source>Import &amp;Image</source>
+        <translation>Импорт &amp;Изображения</translation>
+    </message>
+    <message>
+        <source>Import &amp;Block</source>
+        <translation type="vanished">Импорт &amp;Блока</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1073"/>
+        <source>Import Points</source>
+        <translation>Импорт Точек</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1100"/>
+        <source>Export Points</source>
+        <translation>Экспорт Точек</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1143"/>
+        <source>Direction Arrows</source>
+        <translation>Указатели направления</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1274"/>
         <source>&amp;Selection pointer</source>
         <translation>&amp;Указатель</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1284"/>
         <source>&amp;Undo</source>
         <translation>О&amp;тменить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1295"/>
         <source>&amp;Redo</source>
         <translation>&amp;Повторить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1306"/>
         <source>Cu&amp;t</source>
         <translation>Вы&amp;резать</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1317"/>
         <source>&amp;Copy</source>
         <translation>&amp;Копировать</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1328"/>
         <source>&amp;Paste</source>
         <translation>&amp;Вставить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1486"/>
+        <source>User &amp;Manual</source>
+        <translation>&amp;Руководство пользователя</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="827"/>
         <source>move to bottom</source>
         <translation>на задний план</translation>
     </message>
@@ -593,6 +903,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">на задний план</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="835"/>
         <source>lower after entity</source>
         <translation>за объектом</translation>
     </message>
@@ -601,10 +912,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">перед объектом</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="843"/>
         <source>raise over entity</source>
         <translation>перед объектом</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="851"/>
         <source>move to top</source>
         <translation>на передний план</translation>
     </message>
@@ -613,86 +926,107 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">на верх</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="862"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="926"/>
         <source>&amp;Show all</source>
         <translation>&amp;Показать все</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="869"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="933"/>
         <source>&amp;Hide all</source>
         <translation>&amp;Скрыть все</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="876"/>
         <source>&amp;Add Layer</source>
         <translation>&amp;Добавить слой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="883"/>
         <source>&amp;Remove Layer</source>
         <translation>&amp;Удалить слой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="890"/>
         <source>&amp;Edit Layer</source>
         <translation>Из&amp;менить слой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="897"/>
         <source>Toggle Layer Loc&amp;k</source>
         <translation>&amp;Защита слоя</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="903"/>
         <source>&amp;Toggle Layer Visibility</source>
         <translation>&amp;Видимость слоя</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="910"/>
         <source>Toggle Layer &amp;Print</source>
         <translation>Пе&amp;чать слоя</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="917"/>
         <source>Toggle &amp;Construction Layer</source>
         <translation>&amp;Вспомогательный</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="941"/>
         <source>&amp;Add Block</source>
         <translation>До&amp;бавить блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="948"/>
         <source>&amp;Remove Block</source>
         <translation>У&amp;далить блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="955"/>
         <source>&amp;Rename Block</source>
         <translation>&amp;Переименовать блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="962"/>
         <source>&amp;Edit Block</source>
         <translation>Из&amp;менить блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="969"/>
         <source>&amp;Save Block</source>
         <translation>&amp;Сохранить блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="976"/>
         <source>&amp;Insert Block</source>
         <translation>&amp;Вставить блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="983"/>
         <source>Toggle Block &amp;Visibility</source>
         <translation>&amp;Видимость блока</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="990"/>
         <source>&amp;Create Block</source>
         <translation>Со&amp;здать блок</translation>
     </message>
     <message>
         <source>Ex&amp;plode</source>
-        <translation>Ра&amp;зрушить</translation>
+        <translation type="vanished">Ра&amp;зрушить</translation>
     </message>
     <message>
         <source>&amp;Preferences</source>
         <translation type="obsolete">&amp;Настройки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1001"/>
         <source>&amp;Application Preferences</source>
         <translation>&amp;Настройки программы</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1009"/>
         <source>Current &amp;Drawing Preferences</source>
         <translation>Текущие настройки &amp;чертежа</translation>
     </message>
@@ -705,26 +1039,30 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Выполнить сценарий...</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="723"/>
         <source>&amp;Delete selected</source>
         <translation>У&amp;далить выбранное</translation>
     </message>
     <message>
         <source>Select &amp;All</source>
-        <translation>Выбр&amp;ать все</translation>
+        <translation type="vanished">Выбр&amp;ать все</translation>
     </message>
     <message>
         <source>Deselect &amp;all</source>
-        <translation>Отменить вы&amp;бор всех объектов</translation>
+        <translation type="vanished">Отменить вы&amp;бор всех объектов</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="444"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="501"/>
         <source>Invert Selection</source>
         <translation>Инвертировать выбор</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1080"/>
         <source>Export as &amp;MakerCAM SVG...</source>
         <translation>Экспорт в &amp;MakerCAM SVG...</translation>
     </message>
@@ -733,164 +1071,213 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Перестроить элементы размеров</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1341"/>
         <source>Zoom &amp;In</source>
         <translation>&amp;Приблизить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1351"/>
         <source>Zoom &amp;Out</source>
         <translation>О&amp;тдалить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1361"/>
         <source>&amp;Auto Zoom</source>
         <translation>П&amp;оказать всё</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1370"/>
         <source>Previous &amp;View</source>
         <translation>Предыдущий &amp;вид</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1381"/>
         <source>&amp;Redraw</source>
         <translation>&amp;Обновить изображение</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1404"/>
         <source>&amp;New</source>
         <translation>&amp;Новый</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1414"/>
         <source>New From &amp;Template</source>
         <translation>Новый из &amp;шаблона</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1423"/>
         <source>&amp;Open...</source>
         <translation>&amp;Открыть...</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1433"/>
         <source>&amp;Save</source>
         <translation>&amp;Сохранить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1443"/>
         <source>Save &amp;as...</source>
         <translation>Сохранить &amp;как...</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1093"/>
         <source>&amp;Export as image</source>
         <translation>Экспорт в &amp;изображение</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1041"/>
         <source>&amp;Close</source>
         <translation>&amp;Закрыть</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1453"/>
         <source>&amp;Print...</source>
         <translation>&amp;Печать...</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1086"/>
         <source>Export as PDF</source>
-        <translation>Экспорт в &amp;PDF</translation>
+        <translation>Экспорт как PDF</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1464"/>
         <source>Print Pre&amp;view</source>
         <translation>Предпрос&amp;мотр печати</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1475"/>
         <source>&amp;Quit</source>
         <translation>&amp;Выход</translation>
     </message>
     <message>
         <source>&amp;Block</source>
-        <translation>&amp;Блок</translation>
+        <translation type="vanished">&amp;Блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1107"/>
         <source>&amp;Fullscreen</source>
         <translation>Полный &amp;экран</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1112"/>
         <source>Ctrl+Meta+F</source>
         <translation>Ctrl+Meta+F</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1114"/>
         <source>F11</source>
         <translation>F11</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1116"/>
         <source>Ctrl+F11</source>
         <translation>Ctrl+F11</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1124"/>
         <source>&amp;Grid</source>
         <translation>&amp;Сетка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1126"/>
         <source>Ctrl+G</source>
         <comment>Toggle Grid</comment>
         <translation>Ctrl+G</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1134"/>
         <source>&amp;Draft</source>
         <translation>&amp;Черновик</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1154"/>
         <source>&amp;Statusbar</source>
         <translation>С&amp;трока состояния</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1157"/>
         <source>Ctrl+I</source>
         <comment>Hide Statusbar</comment>
         <translation>Ctrl+I</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1162"/>
         <source>Focus on &amp;Command Line</source>
         <translation>Перейти к &amp;командной строке</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1017"/>
         <source>Widget Options</source>
         <translation>Параметры интерфейса</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1059"/>
+        <source>Import file as &amp;Block</source>
+        <translation>Импорт файла как &amp;Блок</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1066"/>
+        <source>Import Font (TTF)</source>
+        <translation>Импорт файла шрифта (TTF)</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1171"/>
         <source>Left</source>
         <translation>Левые</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1180"/>
         <source>Right</source>
         <translation>Правые</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1189"/>
         <source>Top</source>
         <translation>Верхние</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1198"/>
         <source>Bottom</source>
         <translation>Нижние</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1207"/>
         <source>Floating</source>
         <translation>Плавающие</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1216"/>
         <source>Reload Style Sheet</source>
         <translation>Загрузить стили</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1023"/>
         <source>Device Options</source>
         <translation>Параметры устройства</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="596"/>
         <source>Mo&amp;ve and Rotate</source>
         <translation>Сдвиг и п&amp;оворот</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="640"/>
         <source>Tr&amp;im Two</source>
         <translation>Подог&amp;нать два</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="656"/>
         <source>O&amp;ffset</source>
         <translation>Сме&amp;щение</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1223"/>
         <source>Menu Creator</source>
         <translation>Создание меню</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1230"/>
         <source>Toolbar Creator</source>
         <translation>Создание панели</translation>
     </message>
@@ -898,6 +1285,7 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>LC_ActionFileExportMakerCam</name>
     <message>
+        <location filename="../actions/lc_actionfileexportmakercam.cpp" line="58"/>
         <source>Export as</source>
         <translation>Экспорт</translation>
     </message>
@@ -905,17 +1293,20 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>LC_CustomToolbar</name>
     <message>
+        <location filename="../ui/lc_customtoolbar.cpp" line="36"/>
         <source>Add or Remove Action</source>
-        <translation type="obsolete">Добавить или удалить действие</translation>
+        <translation>Добавить или удалить действие</translation>
     </message>
 </context>
 <context>
     <name>LC_DeviceOptions</name>
     <message>
+        <location filename="../ui/lc_deviceoptions.ui" line="14"/>
         <source>Form</source>
         <translation>Форма</translation>
     </message>
     <message>
+        <location filename="../ui/lc_deviceoptions.ui" line="20"/>
         <source>Device</source>
         <translation>Устройство</translation>
     </message>
@@ -924,91 +1315,339 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Мышь</translation>
     </message>
     <message>
+        <location filename="../ui/lc_deviceoptions.ui" line="53"/>
         <source>Save</source>
         <translation>Сохранить</translation>
     </message>
 </context>
 <context>
+    <name>LC_DlgTtf2Lff</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="235"/>
+        <source>Import Font (TTF to LFF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="244"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="252"/>
+        <source>Browse...</source>
+        <translation>Обзор...</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="247"/>
+        <source>Source TTF file:</source>
+        <translation>Исходный файл TTF:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="255"/>
+        <source>Target LFF file:</source>
+        <translation>Конечный файл LFF:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="258"/>
+        <source>Auto-detected from TTF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="259"/>
+        <source>Font name:</source>
+        <translation>Название шрифта:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="263"/>
+        <source>Nodes per spline:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="268"/>
+        <source>Decimal precision:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="273"/>
+        <source>Letter spacing:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="278"/>
+        <source>Word spacing:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="284"/>
+        <source>Line spacing factor:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="287"/>
+        <source>Author:</source>
+        <translation>Автор:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="290"/>
+        <source>License:</source>
+        <translation>Лицензия:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="296"/>
+        <source>Import</source>
+        <translation>Импорт</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="297"/>
+        <source>Cancel</source>
+        <translation>Отмена</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="311"/>
+        <source>Select TrueType Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="312"/>
+        <source>TrueType Fonts (*.ttf *.TTF);;All Files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="359"/>
+        <source>Save LibreCAD Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="360"/>
+        <source>LibreCAD Fonts (*.lff)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="373"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="379"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="385"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="401"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="435"/>
+        <source>Import Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="373"/>
+        <source>Please specify both TTF and LFF file paths.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="379"/>
+        <source>Failed to initialize FreeType library.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="385"/>
+        <source>Cannot open TTF file:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="401"/>
+        <source>Cannot create LFF file:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="436"/>
+        <source>Font &apos;%1&apos; successfully imported to:
+%2</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>LC_SimpleTests</name>
     <message>
+        <location filename="../test/lc_simpletests.cpp" line="34"/>
         <source>De&amp;bugging</source>
         <translation>От&amp;ладка</translation>
     </message>
     <message>
+        <location filename="../test/lc_simpletests.cpp" line="78"/>
         <source>Insert Image</source>
         <translation>Вставить изображение</translation>
     </message>
 </context>
 <context>
+    <name>LC_StartWidget</name>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="23"/>
+        <source>Начало</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="60"/>
+        <source>New File</source>
+        <translation>Новый файл</translation>
+    </message>
+    <message>
+        <source>New Draw</source>
+        <translation type="obsolete">Новый чертёж</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="69"/>
+        <source>New Drawing</source>
+        <translation>Новый чертёж</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="70"/>
+        <source>Create new empty 2D drawing (DXF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="80"/>
+        <source>New Drawing from Template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="81"/>
+        <source>Create new empty 2D drawing (DXF) from Template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="91"/>
+        <source>Open File</source>
+        <translation>Открыть файл</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="92"/>
+        <source>Open present file of draw (DXF, DWG) or template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="102"/>
+        <source>Import Points ASCII</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="103"/>
+        <source>Import points coordinates from text file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="114"/>
+        <source>Manual (PDF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="115"/>
+        <source>Open operator manual for LibreCAD-2.1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="125"/>
+        <source>Recent files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="145"/>
+        <source>Parameters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="153"/>
+        <source>Not show start page (start without Welcome page)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
+        <source>Recent files list is empty...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
+        <source>Файл не найден</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>LC_WidgetOptionsDialog</name>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="14"/>
         <source>Widget Options</source>
         <translation>Параметры интерфейса</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="38"/>
         <source>Toolbar</source>
         <translation>Панель</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="50"/>
         <source>Icon Size</source>
         <translation>Размер значка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="89"/>
         <source>General</source>
         <translation>Общие</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="101"/>
         <source>Style</source>
         <translation>Стиль</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="127"/>
         <source>Style Sheet</source>
         <translation>Файл стиля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="156"/>
         <source>Statusbar</source>
         <translation>Строка состояния</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="162"/>
         <source>Height</source>
         <translation>Высота</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="172"/>
         <source>Font Size</source>
         <translation>Размер шрифта</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="140"/>
         <source>Input the path of a Qt style sheet.</source>
         <translation>Укажите расположение стиля Qt.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="63"/>
         <source>side length in pixels</source>
-        <translation type="unfinished"></translation>
+        <translation>длина в пикселях</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="79"/>
         <source>Use themed icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Использовать значки из темы</translation>
     </message>
 </context>
 <context>
     <name>LG_DimzerosBox</name>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="9"/>
         <source>select:</source>
         <translation>Выберите:</translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="12"/>
         <source>remove left</source>
         <translation>Убрать слева</translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="16"/>
         <source>remove right</source>
         <translation>Убрать справа</translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="34"/>
         <source>remove 0&apos;</source>
         <translation>Убрать нулевые минуты</translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="38"/>
         <source>remove 0&quot;</source>
         <translation>Убрать нулевые секунды</translation>
     </message>
@@ -1016,18 +1655,23 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>PolylineEquidistantOptions</name>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="32"/>
         <source>Line Relative Angle Options</source>
         <translation>Параметры линии под относительным углом</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="59"/>
         <source>Spacing:</source>
         <translation>Промежуток:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="84"/>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="122"/>
         <source>Distance from original polyline</source>
         <translation>Расстояние от базовой ломаной</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="97"/>
         <source>Copies:</source>
         <translation>Копий:</translation>
     </message>
@@ -1035,10 +1679,12 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>QC_ActionGetEnt</name>
     <message>
+        <location filename="../plugins/intern/qc_actiongetent.cpp" line="42"/>
         <source>Select object:</source>
         <translation>Выберите объект:</translation>
     </message>
     <message>
+        <location filename="../plugins/intern/qc_actiongetent.cpp" line="50"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -1050,6 +1696,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Укажите точку</translation>
     </message>
     <message>
+        <location filename="../plugins/intern/qc_actiongetpoint.cpp" line="119"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -1057,10 +1704,12 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>QC_ActionGetSelect</name>
     <message>
+        <location filename="../plugins/intern/qc_actiongetselect.cpp" line="43"/>
         <source>Select objects:</source>
         <translation>Выберите объекты:</translation>
     </message>
     <message>
+        <location filename="../plugins/intern/qc_actiongetselect.cpp" line="56"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -1068,10 +1717,12 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>QC_ApplicationWindow</name>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="626"/>
         <source>&amp;File</source>
         <translation>&amp;Файл</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="663"/>
         <source>&amp;Edit</source>
         <translation>&amp;Правка</translation>
     </message>
@@ -1084,30 +1735,49 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Перейти к &amp;командной строке</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="687"/>
         <source>&amp;View</source>
         <translation>&amp;Вид</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="760"/>
         <source>&amp;Select</source>
         <translation>В&amp;ыбор</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="711"/>
         <source>&amp;Point</source>
-        <translation type="obsolete">&amp;Точка</translation>
+        <translation>&amp;Точка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="456"/>
+        <source>Point</source>
+        <translation>Точка</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="470"/>
+        <source>Arc</source>
+        <translation>Дуга</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="718"/>
         <source>&amp;Line</source>
         <translation>&amp;Линия</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="725"/>
         <source>&amp;Arc</source>
-        <translation type="obsolete">&amp;Дуга</translation>
+        <translation>&amp;Дуга</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="732"/>
         <source>&amp;Circle</source>
         <translation>&amp;Окружность</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="746"/>
         <source>&amp;Ellipse</source>
         <translation>&amp;Эллипс</translation>
     </message>
@@ -1120,6 +1790,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">&amp;Размер</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="787"/>
         <source>&amp;Modify</source>
         <translation>Из&amp;мененить</translation>
     </message>
@@ -1128,6 +1799,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Пр&amp;ивязка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="796"/>
         <source>&amp;Info</source>
         <translation>И&amp;нформация</translation>
     </message>
@@ -1140,6 +1812,8 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">&amp;Блок</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2411"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="859"/>
         <source>About</source>
         <translation>О программе</translation>
     </message>
@@ -1160,6 +1834,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">&amp;Окно</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="842"/>
         <source>&amp;Help</source>
         <translation>Помо&amp;щь</translation>
     </message>
@@ -1168,42 +1843,52 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">От&amp;ладка</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
         <source>&amp;Cascade</source>
         <translation>&amp;Стопкой</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
         <source>&amp;Tile</source>
         <translation>&amp;Мозаика</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="815"/>
         <source>Tile &amp;Horizontally</source>
         <translation>Мозаика по &amp;горизонтали</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1072"/>
         <source>Creating new file...</source>
         <translation>Создание нового файла...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1125"/>
         <source>unnamed document %1</source>
         <translation>безымянный документ %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2793"/>
         <source>Opening recent file...</source>
         <translation>Открытие последнего файла...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1523"/>
         <source>Loaded document: </source>
         <translation>Документ загружен: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1529"/>
         <source>Opening aborted</source>
         <translation>Открытие прервано</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1930"/>
         <source>Printing...</source>
         <translation>Печать...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2201"/>
         <source>Exiting application...</source>
         <translation>Выход из программы...</translation>
     </message>
@@ -1216,10 +1901,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Версия: </translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="358"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="365"/>
         <source>Edit</source>
         <translation>Правка</translation>
     </message>
@@ -1232,22 +1919,27 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Па&amp;нели инструментов</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="386"/>
         <source>View</source>
         <translation>Вид</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="407"/>
         <source>Pen</source>
         <translation>Перо</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="411"/>
         <source>Tool Options</source>
         <translation>Параметры инструмента</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="299"/>
         <source>Layer List</source>
         <translation>Слои</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="310"/>
         <source>Block List</source>
         <translation>Блоки</translation>
     </message>
@@ -1258,62 +1950,95 @@ Date: %1</source>
 Дата: %1</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="321"/>
         <source>Library Browser</source>
         <translation>Библиотека</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2137"/>
         <source>Print preview for %1</source>
         <translation>Предварительный просмотр %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1180"/>
         <source>New Drawing created.</source>
         <translation>Был создан новый чертёж.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1543"/>
         <source>Saving drawing...</source>
         <translation>Сохранение чертежа...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1555"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1618"/>
         <source>Saved drawing: %1</source>
         <translation>Чертёж сохранён: %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1586"/>
         <source>Saving drawing under new filename...</source>
         <translation>Сохранение чертежа под новым именем...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1670"/>
         <source>Exporting drawing...</source>
         <translation>Экспорт чертежа...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1760"/>
         <source>Exported: %1</source>
         <translation>Экспортирован: %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1800"/>
         <source>Exporting...</source>
         <translation>Экспорт...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
         <source>Export complete</source>
         <translation>Экспорт завершен</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1878"/>
         <source>Export failed!</source>
         <translation>Ошибка экспорта!</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2059"/>
         <source>Printing complete</source>
         <translation>Печать завершена</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2852"/>
+        <source>Help manual file (LibreCAD_%1_%2.pdf) not found in resources/docs.</source>
+        <translation>Файл Руководства пользователя (LibreCAD_%1_%2.pdf) не найден в папке &apos;resources/docs&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2859"/>
+        <source>Failed to open PDF viewer for:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2878"/>
+        <source>Начало</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3005"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="334"/>
         <source>Command line</source>
         <translation>Командная строка</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
         <source>Block &apos;%1&apos;</source>
         <translation>Блок &apos;%1&apos;</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1297"/>
         <source>Cannot open the file
 %1
 Please check the permissions.</source>
@@ -1322,6 +2047,7 @@ Please check the permissions.</source>
 Пожалуйста, проверьте, права доступа.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1610"/>
         <source>Cannot save the file
 %1
 Please check the permissions.</source>
@@ -1334,8 +2060,11 @@ Please check the permissions.</source>
         <translation type="obsolete">Запуск он-лайн руководства</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2851"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2858"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="847"/>
         <source>Manual</source>
-        <translation type="obsolete">Руководство пользователя</translation>
+        <translation>Руководство пользователя</translation>
     </message>
     <message>
         <source>&amp;Manual</source>
@@ -1396,6 +2125,7 @@ You can save your work now.</source>
         <translation type="obsolete">Вставка блока &apos;%1&apos;</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="753"/>
         <source>&amp;Polyline</source>
         <translation>&amp;Ломаная</translation>
     </message>
@@ -1408,14 +2138,17 @@ You can save your work now.</source>
         <translation type="obsolete">Вставить изображение</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1639"/>
         <source>Auto-saving drawing...</source>
         <translation>Автосохранение чертежа...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1647"/>
         <source>Auto-saved drawing</source>
         <translation>Чертёж автоматически сохранен</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1652"/>
         <source>Cannot auto-save the file
 %1
 Please check the permissions.
@@ -1434,14 +2167,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Файлы помощи не найдены.</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="630"/>
         <source>Import</source>
         <translation>Импорт</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="906"/>
         <source>&amp;Toolbars</source>
         <translation>&amp;Панели</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2435"/>
         <source>Compiled on: %1</source>
         <translation>Собран: %1</translation>
     </message>
@@ -1458,6 +2194,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">Официальный сайт: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2427"/>
         <source>Version: %1</source>
         <translation>Версия: %1</translation>
     </message>
@@ -1474,14 +2211,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">&amp;%1 %2</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1413"/>
         <source>Warning: File already opened : </source>
         <translation>Предупреждение: файл уже открыт: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
         <source>Cannot save the file </source>
         <translation>Невозможно сохранить файл </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1560"/>
         <source> , please check the filename and permissions.</source>
         <translation> , проверьте правильность имени файла и права доступа.</translation>
     </message>
@@ -1490,14 +2230,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Пожалуйста, рассмотрите возможность сделать пожертвование на поддержку исходного кода и сайта.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
         <source>Su&amp;b-Window mode</source>
         <translation>Режим &amp;окон</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="814"/>
         <source>Tile &amp;Vertically</source>
         <translation>Мозаика по &amp;вертикали</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
         <source>Ta&amp;b mode</source>
         <translation>Режим в&amp;кладок</translation>
     </message>
@@ -1506,14 +2249,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Поря&amp;док отрисовки</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1233"/>
         <source>New document from template: </source>
         <translation>Новый документ из шаблона: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1281"/>
         <source>Select Template aborted</source>
         <translation>Выбор шаблона прерван</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1657"/>
         <source>Auto-saving failed</source>
         <translation>Ошибка при автосохранении</translation>
     </message>
@@ -1522,6 +2268,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">Перо</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="402"/>
         <source>Snap Selection</source>
         <translation>Привязка</translation>
     </message>
@@ -1530,14 +2277,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Инструменты CAD</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1707"/>
         <source>Export as</source>
         <translation>Экспортировать</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2429"/>
         <source>Compiler: Clang %1.%2.%3</source>
         <translation>Компилятор: Clang %1.%2.%3</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2431"/>
         <source>Compiler: GNU GCC %1.%2.%3</source>
         <translation>Компилятор: GNU GCC %1.%2.%3</translation>
     </message>
@@ -1546,6 +2296,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">Компилятор: Microsoft Visual C++&lt;br&gt;</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2436"/>
         <source>Qt Version: %1</source>
         <translation>Версия Qt: %1</translation>
     </message>
@@ -1558,10 +2309,16 @@ Auto-save disabled.</source>
         <translation type="obsolete">&amp;Кривая</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1132"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1507"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1598"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2245"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2701"/>
         <source>Draft Mode</source>
-        <translation>режим черновика</translation>
+        <translation>Режим черновика</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1961"/>
         <source>Export as PDF</source>
         <translation>Экспорт в PDF</translation>
     </message>
@@ -1570,10 +2327,12 @@ Auto-save disabled.</source>
         <translation type="obsolete">&amp;Текст</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="636"/>
         <source>Export</source>
         <translation>Экспорт</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1450"/>
         <source>Cannot open the file
 %1
 Please check its existence and permissions.</source>
@@ -1582,14 +2341,16 @@ Please check its existence and permissions.</source>
 Проверьте его наличие и права доступа.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1528"/>
         <source>File &apos;%1&apos; does not exist. Opening aborted</source>
-        <translation>Файл «%1» не существует. Операция прервана.</translation>
+        <translation>Файл «%1» не существует. Операция прервана</translation>
     </message>
     <message>
         <source>The help files were not found.</source>
         <translation type="obsolete">Файлы справки не найдены.</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="540"/>
         <source>Categories</source>
         <translation>Категории</translation>
     </message>
@@ -1598,38 +2359,53 @@ Please check its existence and permissions.</source>
         <translation type="obsolete">Настройки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="777"/>
         <source>&amp;Order</source>
         <translation>Поря&amp;док</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="377"/>
         <source>Order</source>
         <translation>Порядок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="248"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="501"/>
         <source>Select</source>
         <translation>Выбрать</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="463"/>
         <source>Line</source>
         <translation>Линия</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="228"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="477"/>
         <source>Circle</source>
         <translation>Окружность</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="739"/>
         <source>&amp;Curve</source>
         <translation>&amp;Кривая</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="233"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="483"/>
         <source>Curve</source>
         <translation>Кривая</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="238"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="489"/>
         <source>Ellipse</source>
         <translation>Эллипс</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="243"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="495"/>
         <source>Polyline</source>
         <translation>Ломаная</translation>
     </message>
@@ -1642,14 +2418,20 @@ Please check its existence and permissions.</source>
         <translation type="obsolete">Прочее</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="253"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="507"/>
         <source>Dimension</source>
         <translation>Размер</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="258"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="513"/>
         <source>Modify</source>
         <translation>Изменить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="263"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="519"/>
         <source>Info</source>
         <translation>Информация</translation>
     </message>
@@ -1670,98 +2452,122 @@ Please check its existence and permissions.</source>
         <translation type="obsolete">&amp;Доки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="418"/>
         <source>Dock Areas</source>
         <translation>Стыкуемые области</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="174"/>
         <source>Grid Status</source>
         <translation>Сетка</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2761"/>
         <source>Toolbars</source>
         <translation>Панели</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2766"/>
         <source>Dockwidgets</source>
         <translation>Стыкуемые интерфейсы</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3047"/>
         <source>Device Options</source>
         <translation>Параметры устройства</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3050"/>
         <source>Device</source>
         <translation>Устройство</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="652"/>
         <source>&amp;Options</source>
         <translation>Пара&amp;метры</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="681"/>
         <source>Pl&amp;ugins</source>
         <translation>&amp;Дополнения</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="768"/>
         <source>Dime&amp;nsion</source>
         <translation>&amp;Размер</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="880"/>
         <source>Dock Wid&amp;gets</source>
         <translation>&amp;Стыкуемый интерфейс</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="328"/>
         <source>Recent Files</source>
         <translation>Недавние файлы</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2433"/>
         <source>Compiler: Microsoft Visual C++</source>
         <translation>Компилятор: Microsoft Visual C++</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2437"/>
         <source>Boost Version: %1.%2.%3</source>
         <translation>Версия Boost: %1.%2.%3</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2444"/>
         <source>Copy</source>
         <translation>Копировать</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2452"/>
         <source>Contributors</source>
         <translation>Участники</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2454"/>
         <source>License</source>
         <translation>Лицензия</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2468"/>
         <source>System</source>
         <translation>Система</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3080"/>
         <source>Toolbar Creator</source>
         <translation>Создать панель</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3146"/>
         <source>Menu Creator</source>
         <translation>Создать меню</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3171"/>
         <source>Menu Assigner</source>
         <translation>Назначить меню</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="705"/>
         <source>&amp;Tools</source>
         <translation>Инс&amp;трументы</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="832"/>
         <source>&amp;Drawings</source>
         <translation>&amp;Чертежи</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2734"/>
         <source>Help Links</source>
         <translation>Ссылки справки</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="852"/>
         <source>Online</source>
         <translation>Онлайн</translation>
     </message>
@@ -1773,16 +2579,19 @@ Please check its existence and permissions.</source>
         <translation type="obsolete">Загруженный документ: </translation>
     </message>
     <message>
+        <location filename="../main/qc_mdiwindow.cpp" line="516"/>
         <source>Do you really want to close the file
 %1?</source>
         <translation>Вы действительно хотите закрыть файл
 %1?</translation>
     </message>
     <message>
+        <location filename="../main/qc_mdiwindow.cpp" line="510"/>
         <source>Do you really want to close the drawing?</source>
         <translation>Вы действительно хотите закрыть чертёж?</translation>
     </message>
     <message>
+        <location filename="../main/qc_mdiwindow.cpp" line="519"/>
         <source>Closing Drawing</source>
         <translation>Закрытие чертежа</translation>
     </message>
@@ -3301,6 +4110,7 @@ Please check its existence and permissions.</source>
 <context>
     <name>QG_ActionHandler</name>
     <message>
+        <location filename="../ui/qg_actionhandler.cpp" line="1102"/>
         <source>escape</source>
         <comment>escape, go back from action steps</comment>
         <translation>отмена</translation>
@@ -3309,18 +4119,22 @@ Please check its existence and permissions.</source>
 <context>
     <name>QG_ActiveLayerName</name>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="32"/>
         <source>Selection</source>
         <translation>Выбор</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="65"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="74"/>
         <source>Current Layer</source>
         <translation>Текущий слой</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="93"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -3407,10 +4221,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_BlockDialog</name>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.ui" line="20"/>
         <source>Block Settings</source>
         <translation>Параметры блока</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.ui" line="43"/>
         <source>Block Name:</source>
         <translation>Имя блока:</translation>
     </message>
@@ -3419,10 +4235,12 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.cpp" line="78"/>
         <source>Renaming Block</source>
         <translation>Переименование блока</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.cpp" line="79"/>
         <source>Could not name block. A block named &quot;%1&quot; already exists.</source>
         <translation>Переименование блока невозможно. Блок «%1» уже существует.</translation>
     </message>
@@ -3446,80 +4264,99 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Добавить блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="195"/>
         <source>Remove the active block</source>
         <translation>Удалить активный блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="203"/>
         <source>Rename the active block</source>
         <translation>Переименовать активный блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="211"/>
         <source>Edit the active block
 in a separate window</source>
         <translation>Редактировать активный блок
 в отдельном окне</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="228"/>
         <source>Insert the active block</source>
         <translation>Вставить активный блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="329"/>
         <source>Block Menu</source>
         <translation>Меню блока</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="335"/>
         <source>&amp;Defreeze all Blocks</source>
         <translation>&amp;Разморозить все блоки</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="337"/>
         <source>&amp;Freeze all Blocks</source>
         <translation>&amp;Заморозить все блоки</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="339"/>
         <source>&amp;Add Block</source>
         <translation>До&amp;бавить блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="341"/>
         <source>&amp;Remove Block</source>
         <translation>Уд&amp;алить блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="345"/>
         <source>&amp;Edit Block</source>
         <translation>&amp;Редактировать блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="349"/>
         <source>&amp;Toggle Visibility</source>
         <translation>Изменить &amp;видимость</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="163"/>
         <source>Show all blocks</source>
         <translation>Показать все блоки</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="171"/>
         <source>Hide all blocks</source>
         <translation>Скрыть все блоки</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="343"/>
         <source>&amp;Rename Block</source>
         <translation>&amp;Переименовать все блоки</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="347"/>
         <source>&amp;Insert Block</source>
         <translation>&amp;Вставить блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="351"/>
         <source>&amp;Create New Block</source>
         <translation>Со&amp;здать новый блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="179"/>
         <source>Create Block</source>
         <translation>Создать блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="187"/>
         <source>Add an empty block</source>
         <translation>Добавить пустой блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="220"/>
         <source>save the active block to a file</source>
         <translation>Сохранить активный блок в файл</translation>
     </message>
@@ -4359,46 +5196,58 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_ColorBox</name>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="83"/>
+        <location filename="../ui/qg_colorbox.cpp" line="189"/>
         <source>By Layer</source>
         <translation>По слою</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="84"/>
         <source>By Block</source>
         <translation>По блоку</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="91"/>
         <source>Red</source>
         <translation>Красный</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="95"/>
         <source>Yellow</source>
         <translation>Желтый</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="97"/>
         <source>Green</source>
         <translation>Зеленый</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="99"/>
         <source>Cyan</source>
         <translation>Голубой</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="101"/>
         <source>Blue</source>
         <translation>Синий</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="103"/>
         <source>Magenta</source>
         <translation>Пурпурный</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="105"/>
         <source>Black / White</source>
         <translation>Черный / белый</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="108"/>
         <source>Gray</source>
         <translation>Серый</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="110"/>
         <source>Light Gray</source>
         <translation>Светлосерый</translation>
     </message>
@@ -4407,38 +5256,48 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Другой цвет...</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="80"/>
         <source>Unchanged</source>
         <translation>Без изменений</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="94"/>
         <source>Dark Red</source>
         <translation>Тёмно-красный</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="96"/>
         <source>Dark Yellow</source>
         <translation>Тёмно-жёлтый</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="98"/>
         <source>Dark Green</source>
         <translation>Тёмно-зелёный</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="100"/>
         <source>Dark Cyan</source>
         <translation>Тёмно-голубой</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="102"/>
         <source>Dark Blue</source>
         <translation>Тёмно-синий</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="104"/>
         <source>Dark Magenta</source>
         <translation>Тёмно-пурпурный</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="109"/>
         <source>Dark Gray</source>
         <translation>Тёмно-серый</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="87"/>
+        <location filename="../ui/qg_colorbox.cpp" line="229"/>
         <source>Custom</source>
         <translation>Специальный</translation>
     </message>
@@ -4446,6 +5305,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CommandEdit</name>
     <message>
+        <location filename="../ui/qg_commandedit.cpp" line="87"/>
         <source>clear</source>
         <translation>очистить</translation>
     </message>
@@ -4453,14 +5313,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CommandHistory</name>
     <message>
+        <location filename="../ui/qg_commandhistory.cpp" line="38"/>
         <source>&amp;Copy</source>
         <translation>&amp;Копировать</translation>
     </message>
     <message>
+        <location filename="../ui/qg_commandhistory.cpp" line="45"/>
         <source>Select &amp;All</source>
         <translation>Выбр&amp;ать все</translation>
     </message>
     <message>
+        <location filename="../ui/qg_commandhistory.cpp" line="50"/>
         <source>Clear</source>
         <translation>Очистить</translation>
     </message>
@@ -4468,18 +5331,23 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CommandWidget</name>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="14"/>
         <source>Command Line</source>
         <translation>Командная строка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="79"/>
+        <location filename="../ui/forms/qg_commandwidget.cpp" line="115"/>
         <source>Command:</source>
         <translation>Команда:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.cpp" line="139"/>
         <source>Unknown command: %1</source>
         <translation>Неизвестная команда: %1</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="44"/>
         <source>Command history and output</source>
         <translation>История команд и вывода</translation>
     </message>
@@ -4488,6 +5356,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Очистить</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="113"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;type in coordinates or commands&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Введите координаты или команду&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -4500,6 +5369,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Выбрать &amp;все</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.cpp" line="178"/>
         <source>escape</source>
         <comment>escape, go back from action steps</comment>
         <translation>отмена</translation>
@@ -4508,6 +5378,11 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CoordinateWidget</name>
     <message>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="32"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="76"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="92"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="131"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="141"/>
         <source>Coordinates</source>
         <translation>Координаты</translation>
     </message>
@@ -4533,27 +5408,27 @@ p, li { white-space: pre-wrap; }
         <source>Label:</source>
         <translation type="obsolete">Метка:</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>ø</source>
         <translation type="obsolete">ø</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>°</source>
         <translation type="obsolete">°</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>±</source>
         <translation type="obsolete">±</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>¶</source>
         <translation type="obsolete">¶</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>×</source>
         <translation type="obsolete">×</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>÷</source>
         <translation type="obsolete">÷</translation>
     </message>
@@ -4561,11 +5436,11 @@ p, li { white-space: pre-wrap; }
         <source>...</source>
         <translation type="obsolete">…</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>⌀</source>
         <translation type="obsolete">⌀</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>π</source>
         <translation type="obsolete">π</translation>
     </message>
@@ -4573,50 +5448,60 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DimensionLabelEditor</name>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="20"/>
         <source>Dimension Label Editor</source>
         <translation>Редактор размерных надписей</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="32"/>
         <source>Dimension Label:</source>
         <translation>Размерная надпись:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="57"/>
         <source>Label:</source>
         <translation>Метка:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="130"/>
         <source>Insert:</source>
         <translation>Вставить:</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>ø (Diameter)</source>
         <translation type="obsolete">ø (диаметр)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="152"/>
         <source>° (Degree)</source>
         <translation>° (градус)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="157"/>
         <source>± (Plus / Minus)</source>
         <translation>± (плюс-минус)</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>¶ (Pi)</source>
         <translation type="obsolete">¶ («пи»)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="167"/>
         <source>× (Times)</source>
         <translation>× (знак умножения)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="172"/>
         <source>÷ (Division)</source>
         <translation>÷ (знак деления)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="147"/>
         <source>⌀ (Diameter)</source>
         <translation>⌀ (диаметр)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="162"/>
         <source>π (Pi)</source>
         <translation>π («пи»)</translation>
     </message>
@@ -4624,38 +5509,47 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgArc</name>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="26"/>
         <source>Arc</source>
         <translation>Дуга</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="71"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="77"/>
         <source>Radius:</source>
         <translation>Радиус:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="97"/>
         <source>Center (y):</source>
         <translation>Центр (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="117"/>
         <source>Center (x):</source>
         <translation>Центр (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="137"/>
         <source>Start Angle:</source>
         <translation>Начальный угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="167"/>
         <source>End Angle:</source>
         <translation>Конечный угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="209"/>
         <source>Reversed</source>
         <translation>Обратное направление</translation>
     </message>
@@ -4679,10 +5573,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgAttributes</name>
     <message>
+        <location filename="../ui/forms/qg_dlgattributes.ui" line="26"/>
         <source>Attributes</source>
         <translation>Атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgattributes.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
@@ -4706,26 +5602,32 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgCircle</name>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="26"/>
         <source>Circle</source>
         <translation>Окружность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="71"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="77"/>
         <source>Radius:</source>
         <translation>Радиус:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="97"/>
         <source>Center (y):</source>
         <translation>Центр (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="117"/>
         <source>Center (x):</source>
         <translation>Центр (x):</translation>
     </message>
@@ -4749,18 +5651,22 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgDimLinear</name>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="20"/>
         <source>Linear Dimension</source>
         <translation>Линейный размер</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="47"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="79"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="103"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
@@ -4788,6 +5694,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Выровненный размер</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimension.ui" line="47"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
@@ -4808,6 +5715,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimension.ui" line="20"/>
         <source>Dimension</source>
         <translation>Размер</translation>
     </message>
@@ -4815,46 +5723,57 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgEllipse</name>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="26"/>
         <source>Ellipse</source>
         <translation>Эллипс</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="71"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="77"/>
         <source>Center (y):</source>
         <translation>Центр (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="97"/>
         <source>Center (x):</source>
         <translation>Центр (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="149"/>
         <source>End Angle:</source>
         <translation>Конечный угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="179"/>
         <source>Start Angle:</source>
         <translation>Начальный угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="189"/>
         <source>Rotation:</source>
         <translation>Поворот:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="219"/>
         <source>Minor:</source>
         <translation>Меньшая:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="229"/>
         <source>Major:</source>
         <translation>Большая:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="249"/>
         <source>Reversed</source>
         <translation>Обратное направление</translation>
     </message>
@@ -4878,30 +5797,37 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgHatch</name>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="14"/>
         <source>Choose Hatch Attributes</source>
         <translation>Выберите атрибуты штриховки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="22"/>
         <source>Pattern</source>
         <translation>Рисунок</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="34"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="44"/>
         <source>Scale:</source>
         <translation>Масштаб:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="57"/>
         <source>Solid Fill</source>
         <translation>Заливка цветом</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="67"/>
         <source>Preview</source>
         <translation>Просмотр</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="73"/>
         <source>Enable Preview</source>
         <translation>Включить просмотр</translation>
     </message>
@@ -4921,46 +5847,57 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgImage</name>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="26"/>
         <source>Image</source>
         <translation>Изображение</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="80"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="86"/>
         <source>Width:</source>
         <translation>Ширина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="116"/>
         <source>Height:</source>
         <translation>Высота:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="123"/>
         <source>insert (x):</source>
         <translation>Положение (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="130"/>
         <source>Scale:</source>
         <translation>Масштаб:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="166"/>
         <source>Size (px):</source>
         <translation>Размер (пиксел):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="183"/>
         <source>path:</source>
         <translation>Расположение:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="206"/>
         <source>insert (y):</source>
         <translation>Положение (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="223"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
@@ -4981,6 +5918,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="260"/>
         <source>DPI</source>
         <translation>DPI</translation>
     </message>
@@ -4988,6 +5926,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgInitial</name>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="14"/>
         <source>Welcome</source>
         <translation>Добро пожаловать</translation>
     </message>
@@ -5004,14 +5943,22 @@ You can changes these settings later in the Options Dialog of QCad.</source>
 Эти установки Вы можете изменить в меню Настройки программы QCad.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="88"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:large; font-weight:600;&quot;&gt;Welcome to LibreCAD&lt;/span&gt;&lt;span style=&quot; font-size:large;&quot;/&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language.&lt;br/&gt;(You can changes these settings later.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="151"/>
         <source>Default Unit:</source>
         <translation>Единица измерения:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="161"/>
         <source>GUI Language:</source>
         <translation>Язык интерфейса:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="171"/>
         <source>Command Language:</source>
         <translation>Язык команд:</translation>
     </message>
@@ -5029,7 +5976,7 @@ You can changes these settings later in the Options Dialog of QCad.</source>
 &lt;br&gt;
 Please choose the unit you want to use for new drawings and your preferred language.&lt;br&gt;
 (You can changes these settings later.)</source>
-        <translation>&lt;font size=&quot;+1&quot;&gt;&lt;b&gt;Добро пожаловать в LibreCAD&lt;/b&gt;
+        <translation type="vanished">&lt;font size=&quot;+1&quot;&gt;&lt;b&gt;Добро пожаловать в LibreCAD&lt;/b&gt;
 &lt;/font&gt;
 &lt;br&gt;
 Выберите желаемые единицы измерения для новых чертежей и предпочитаемый язык.&lt;br&gt;
@@ -5039,22 +5986,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgInsert</name>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="26"/>
         <source>Insert</source>
         <translation>Вставка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="71"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="129"/>
         <source>Insertion point (x):</source>
         <translation>Точка вставки (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="139"/>
         <source>Insertion point (y):</source>
         <translation>Точка вставки (y):</translation>
     </message>
@@ -5063,22 +6015,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Масштаб:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="189"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="209"/>
         <source>Rows:</source>
         <translation>Ряды:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="239"/>
         <source>Columns:</source>
         <translation>Столбцы:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="249"/>
         <source>Row Spacing:</source>
         <translation>Расстояние между рядами:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="279"/>
         <source>Column Spacing:</source>
         <translation>Расстояние между столбцами:</translation>
     </message>
@@ -5095,10 +6052,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="159"/>
         <source>Scale X:</source>
         <translation>Масштаб по X:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="179"/>
         <source>Scale Y:</source>
         <translation>Мастштаб по Y:</translation>
     </message>
@@ -5106,30 +6065,37 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgLine</name>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="29"/>
         <source>Line</source>
         <translation>Линия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="47"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="80"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="86"/>
         <source>End point (x):</source>
         <translation>Конечная точка (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="116"/>
         <source>End point (y):</source>
         <translation>Конечная точка (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="126"/>
         <source>Start point (y):</source>
         <translation>Начальная точка (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="146"/>
         <source>Start point (x):</source>
         <translation>Начальная точка (x):</translation>
     </message>
@@ -5149,18 +6115,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgMText</name>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="14"/>
         <source>MText</source>
         <translation>Многострочный текст</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="39"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="72"/>
         <source>Font</source>
         <translation>Шрифт</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="91"/>
         <source>&amp;Height:</source>
         <translation>Высо&amp;та:</translation>
     </message>
@@ -5169,605 +6139,754 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Ме&amp;жстрочный интервал:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="175"/>
         <source>&amp;Default line spacing</source>
         <translation>Меж&amp;строчный интервал по умолчанию</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="178"/>
         <source>Alt+D</source>
         <translation>Alt+D</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="198"/>
         <source>Alignment</source>
         <translation>Выравнивание</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="216"/>
         <source>Top Right</source>
         <translation>По правому верхнему краю</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="245"/>
         <source>Top Left</source>
         <translation>По левому верхнему краю</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="274"/>
         <source>Middle Left</source>
         <translation>По середине слева</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="303"/>
         <source>Middle Center</source>
         <translation>По центру</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="332"/>
         <source>Middle Right</source>
         <translation>По середине справа</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="361"/>
         <source>Bottom Left</source>
         <translation>По левому нижнему краю</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="390"/>
         <source>Bottom Right</source>
         <translation>По правому нижнему краю</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="419"/>
         <source>Bottom Center</source>
         <translation>Внизу и по центру</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="448"/>
         <source>Top Center</source>
         <translation>Вверху и по центру</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="480"/>
         <source>Angle</source>
         <translation>Угол</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="523"/>
         <source>Text:</source>
         <translation>Текст:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="549"/>
         <source>Clear Text</source>
         <translation>Очистить текст</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="563"/>
         <source>Load Text From File</source>
         <translation>Загрузить текст из файла</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="577"/>
         <source>Save Text To File</source>
         <translation>Сохранить текст в файл</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="591"/>
         <source>Cut</source>
         <translation>Вырезать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="605"/>
         <source>Copy</source>
         <translation>Копировать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="619"/>
         <source>Paste</source>
         <translation>Вставить</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="660"/>
         <source>Insert Symbol</source>
         <translation>Вставить символ</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>Diameter (ø)</source>
         <translation type="obsolete">⌀ (диаметр)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="678"/>
         <source>Degree (°)</source>
         <translation>° (градус)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="683"/>
         <source>Plus / Minus (±)</source>
         <translation>± (плюс-минус)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="688"/>
         <source>At (@)</source>
         <translation>@ (эт коммерческое)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="693"/>
         <source>Hash (#)</source>
         <translation># (октоторп)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="698"/>
         <source>Dollar ($)</source>
         <translation>$ (знак доллара)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="703"/>
         <source>Copyright (©)</source>
         <translation>© (знак авторского права)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="708"/>
         <source>Registered (®)</source>
         <translation>® (знак зарегистрированной марки)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="713"/>
         <source>Paragraph (§)</source>
         <translation>§ (знак параграфа)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="718"/>
         <source>Pi (π)</source>
         <translation>π («пи»)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="723"/>
         <source>Pound (£)</source>
         <translation>£ (знак фунта стерлингов)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="728"/>
         <source>Yen (¥)</source>
         <translation>¥ (знак иены)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="733"/>
         <source>Times (×)</source>
         <translation>× (знак умножения)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="738"/>
         <source>Division (÷)</source>
         <translation>÷ (знак деления)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="749"/>
         <source>Insert Unicode</source>
         <translation>Вставить символ Юникода</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="755"/>
         <source>Page:</source>
         <translation>Страница:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="765"/>
         <source>Char:</source>
         <translation>Символ:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="788"/>
         <source>[0000-007F] Basic Latin</source>
         <translation>[0000-007F] Основная латиница</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="793"/>
         <source>[0080-00FF] Latin-1 Supplementary</source>
         <translation>[0080-00FF] Дополнительная латиница 1</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="798"/>
         <source>[0100-017F] Latin Extended-A</source>
         <translation>[0100-017F] Расширенная латиница A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="803"/>
         <source>[0180-024F] Latin Extended-B</source>
         <translation>[0180-024F] Расширенная латиница B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="808"/>
         <source>[0250-02AF] IPA Extensions</source>
         <translation>[0250-02AF] Расширения МФА</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="813"/>
         <source>[02B0-02FF] Spacing Modifier Letters</source>
         <translation>[02B0-02FF] Некомбинируемые протяжённые символы-модификаторы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="818"/>
         <source>[0300-036F] Combining Diacritical Marks</source>
         <translation>[0300-036F] Комбинируемые диакритические знаки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="823"/>
         <source>[0370-03FF] Greek and Coptic</source>
         <translation>[0370-03FF] Греческий и коптский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="828"/>
         <source>[0400-04FF] Cyrillic</source>
         <translation>[0400-04FF] Кириллица</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="833"/>
         <source>[0500-052F] Cyrillic Supplementary</source>
         <translation>[0500-052F] Дополнительная кириллица</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="838"/>
         <source>[0530-058F] Armenian</source>
         <translation>[0530-058F] Армянский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="843"/>
         <source>[0590-05FF] Hebrew</source>
         <translation>[0590-05FF] Иврит</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="848"/>
         <source>[0600-06FF] Arabic</source>
         <translation>[0600-06FF] Арабский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="853"/>
         <source>[0700-074F] Syriac</source>
         <translation>[0700-074F] Сирийский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="858"/>
         <source>[0780-07BF] Thaana</source>
         <translation type="unfinished">[0780-07BF] Тана (Мальдивский)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="863"/>
         <source>[0900-097F] Devanagari</source>
         <translation>[0900-097F] Деванагари</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="868"/>
         <source>[0980-09FF] Bengali</source>
         <translation>[0980-09FF] Бенгальская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="873"/>
         <source>[0A00-0A7F] Gurmukhi</source>
         <translation>[0A00-0A7F] Гурмукхи</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="878"/>
         <source>[0A80-0AFF] Gujarati</source>
         <translation>[0A80-0AFF] Гуджарати</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="883"/>
         <source>[0B00-0B7F] Oriya</source>
         <translation>[0B00-0B7F] Ория</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="888"/>
         <source>[0B80-0BFF] Tamil</source>
         <translation>[0B80-0BFF] Тамильская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="893"/>
         <source>[0C00-0C7F] Telugu</source>
         <translation>[0C00-0C7F] Телугу</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="898"/>
         <source>[0C80-0CFF] Kannada</source>
         <translation>[0C80-0CFF] Каннада</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="903"/>
         <source>[0D00-0D7F] Malayalam</source>
         <translation>[0D00-0D7F] Малаялам</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="908"/>
         <source>[0D80-0DFF] Sinhala</source>
         <translation>[0D80-0DFF] Сингальская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="913"/>
         <source>[0E00-0E7F] Thai</source>
         <translation>[0E00-0E7F] Тайская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="918"/>
         <source>[0E80-0EFF] Lao</source>
         <translation>[0E80-0EFF] Лаосская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="923"/>
         <source>[0F00-0FFF] Tibetan</source>
         <translation>[0F00-0FFF] Тибетская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="928"/>
         <source>[1000-109F] Myanmar</source>
         <translation>[1000-109F] Мьянманская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="933"/>
         <source>[10A0-10FF] Georgian</source>
         <translation>[10A0-10FF] Грузинский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="938"/>
         <source>[1100-11FF] Hangul Jamo</source>
         <translation>[1100-11FF] Хангыль (корейский)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="943"/>
         <source>[1200-137F] Ethiopic</source>
         <translation>[1200-137F] Эфиопская слоговая письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="948"/>
         <source>[13A0-13FF] Cherokee</source>
         <translation>[13A0-13FF] Письменность чероки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="953"/>
         <source>[1400-167F] Unified Canadian Aboriginal Syllabic</source>
         <translation>[1400-167F] Канадское слоговое письмо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="958"/>
         <source>[1680-169F] Ogham</source>
         <translation>[1680-169F] Огам</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="963"/>
         <source>[16A0-16FF] Runic</source>
         <translation>[16A0-16FF] Руническая письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="968"/>
         <source>[1700-171F] Tagalog</source>
         <translation>[1700-171F] Тагальская (байбайин)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="973"/>
         <source>[1720-173F] Hanunoo</source>
         <translation>[1720-173F] Хануноо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="978"/>
         <source>[1740-175F] Buhid</source>
         <translation>[1740-175F] Бухид</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="983"/>
         <source>[1760-177F] Tagbanwa</source>
         <translation>[1760-177F] Тагбанва</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="988"/>
         <source>[1780-17FF] Khmer</source>
         <translation>[1780-17FF] Кхмерская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="993"/>
         <source>[1800-18AF] Mongolian</source>
         <translation>[1800-18AF] Старомонгольское письмо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="998"/>
         <source>[1E00-1EFF] Latin Extended Additional</source>
         <translation>[1E00-1EFF] Дополнительная расширенная латиница</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1003"/>
         <source>[1F00-1FFF] Greek Extended</source>
         <translation>[1F00-1FFF] Расширенный греческий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1008"/>
         <source>[2000-206F] General Punctuation</source>
         <translation>[2000-206F] Знаки пунктуации</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1013"/>
         <source>[2070-209F] Superscripts and Subscripts</source>
         <translation>[2070-209F] Надстрочные и подстрочные знаки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1018"/>
         <source>[20A0-20CF] Currency Symbols</source>
         <translation>[20A0-20CF] Символы валют</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1023"/>
         <source>[20D0-20FF] Combining Marks for Symbols</source>
         <translation>[20D0-20FF] Комбинируемые диакритические знаки для символов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1028"/>
         <source>[2100-214F] Letterlike Symbols</source>
         <translation>[2100-214F] Буквоподобные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1033"/>
         <source>[2150-218F] Number Forms</source>
         <translation>[2150-218F] Числовые формы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1038"/>
         <source>[2190-21FF] Arrows</source>
         <translation>[2190-21FF] Стрелки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1043"/>
         <source>[2200-22FF] Mathematical Operators</source>
         <translation>[2200-22FF] Математические операторы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1048"/>
         <source>[2300-23FF] Miscellaneous Technical</source>
         <translation>[2300-23FF] Технические символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1053"/>
         <source>[2400-243F] Control Pictures</source>
         <translation>[2400-243F] Значки управляющих кодов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1058"/>
         <source>[2440-245F] Optical Character Recognition</source>
         <translation>[2440-245F] Символы оптического распознавания</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1063"/>
         <source>[2460-24FF] Enclosed Alphanumerics</source>
         <translation>[2460-24FF] Вложенные буквы и цифры</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1068"/>
         <source>[2500-257F] Box Drawing</source>
         <translation>[2500-257F] Символы для рисования рамок</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1073"/>
         <source>[2580-259F] Block Elements</source>
         <translation>[2580-259F] Блочные элементы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1078"/>
         <source>[25A0-25FF] Geometric Shapes</source>
         <translation>[25A0-25FF] Геометрические фигуры</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1083"/>
         <source>[2600-26FF] Miscellaneous Symbols</source>
         <translation>[2600-26FF] Разнообразные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1088"/>
         <source>[2700-27BF] Dingbats</source>
         <translation>[2700-27BF] Графические метки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1093"/>
         <source>[27C0-27EF] Miscellaneous Mathematical Symbols-A</source>
         <translation>[27C0-27EF] Разнообразные математические символы A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1098"/>
         <source>[27F0-27FF] Supplemental Arrows-A</source>
         <translation>[27F0-27FF] Дополнительные стрелки A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1103"/>
         <source>[2800-28FF] Braille Patterns</source>
         <translation>[2800-28FF] Азбука Брайля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1108"/>
         <source>[2900-297F] Supplemental Arrows-B</source>
         <translation>[2900-297F] Дополнительные стрелки B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1113"/>
         <source>[2980-29FF] Miscellaneous Mathematical Symbols-B</source>
         <translation>[2980-29FF] Разнообразные математические символы B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1118"/>
         <source>[2A00-2AFF] Supplemental Mathematical Operators</source>
         <translation>[2A00-2AFF] Дополнительные математические операторы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1123"/>
         <source>[2E80-2EFF] CJK Radicals Supplement</source>
         <translation>[2E80-2EFF] Дополнительные иероглифические ключи ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1128"/>
         <source>[2F00-2FDF] Kangxi Radicals</source>
         <translation>[2F00-2FDF] Иероглифические ключи словаря Канси</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1133"/>
         <source>[2FF0-2FFF] Ideographic Description Characters</source>
         <translation>[2FF0-2FFF] Символы описания иероглифов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1138"/>
         <source>[3000-303F] CJK Symbols and Punctuation</source>
         <translation>[3000-303F] Символы и знаки пунктуации ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1143"/>
         <source>[3040-309F] Hiragana</source>
         <translation>[3040-309F] Хирагана</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1148"/>
         <source>[30A0-30FF] Katakana</source>
         <translation>[30A0-30FF] Катакана</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1153"/>
         <source>[3100-312F] Bopomofo</source>
         <translation>[3100-312F] Чжуинь (бопомофо)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1158"/>
         <source>[3130-318F] Hangul Compatibility Jamo</source>
         <translation>[3130-318F] Чамо, комбинируемое с хангылем</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1163"/>
         <source>[3190-319F] Kanbun</source>
         <translation>[3190-319F] Камбун</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1168"/>
         <source>[31A0-31BF] Bopomofo Extended</source>
         <translation>[31A0-31BF] Расширенный набор символов бопомофо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1173"/>
         <source>[3200-32FF] Enclosed CJK Letters and Months</source>
         <translation>[3200-32FF] Вложенные буквы и месяцы ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1178"/>
         <source>[3300-33FF] CJK Compatibility</source>
         <translation>[3300-33FF] Знаки совместимости ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1183"/>
         <source>[3400-4DBF] CJK Unified Ideographs Extension A</source>
         <translation>[3400-4DBF] Унифицированные иероглифы ККЯ (расширение А)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1188"/>
         <source>[4E00-9FAF] CJK Unified Ideographs</source>
         <translation>[4E00-9FAF] Унифицированные идеограммы ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1193"/>
         <source>[A000-A48F] Yi Syllables</source>
         <translation>[A000-A48F] Слоги, письмо И</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1198"/>
         <source>[A490-A4CF] Yi Radicals</source>
         <translation>[A490-A4CF] Радикалы, письмо И</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1203"/>
         <source>[AC00-D7AF] Hangul Syllables</source>
         <translation>[AC00-D7AF] Слоги хангыля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1208"/>
         <source>[D800-DBFF] High Surrogates</source>
         <translation>[D800-DBFF] Верхняя часть суррогатных пар</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1213"/>
         <source>[DC00-DFFF] Low Surrogate Area</source>
         <translation>[DC00-DFFF] Нижняя часть суррогатных пар</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1218"/>
         <source>[E000-F8FF] Private Use Area</source>
         <translation>[E000-F8FF] Область для частного использования</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1223"/>
         <source>[F900-FAFF] CJK Compatibility Ideographs</source>
         <translation>[F900-FAFF] Совместимые иероглифы ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1228"/>
         <source>[FB00-FB4F] Alphabetic Presentation Forms</source>
         <translation>[FB00-FB4F] Алфавитные формы представления</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1233"/>
         <source>[FB50-FDFF] Arabic Presentation Forms-A</source>
         <translation>[FB50-FDFF] Формы представления арабских букв A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1238"/>
         <source>[FE00-FE0F] Variation Selectors</source>
         <translation>[FE00-FE0F] Селекторы вариантов начертания</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1243"/>
         <source>[FE20-FE2F] Combining Half Marks</source>
         <translation>[FE20-FE2F] Комбинируемые половинки символов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1248"/>
         <source>[FE30-FE4F] CJK Compatibility Forms</source>
         <translation>[FE30-FE4F] Формы совместимости ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1253"/>
         <source>[FE50-FE6F] Small Form Variants</source>
         <translation>[FE50-FE6F] Варианты малого размера</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1258"/>
         <source>[FE70-FEFF] Arabic Presentation Forms-B</source>
         <translation>[FE70-FEFF] Формы представления арабских букв B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1263"/>
         <source>[FF00-FFEF] Halfwidth and Fullwidth Forms</source>
         <translation>[FF00-FFEF] Полуширинные и полноширинные формы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1268"/>
         <source>[FFF0-FFFF] Specials</source>
         <translation>[FFF0-FFFF] Специальные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1273"/>
         <source>[10300-1032F] Old Italic</source>
         <translation>[10300-1032F] Старый курсив</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1278"/>
         <source>[10330-1034F] Gothic</source>
         <translation>[10330-1034F] Готический</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1283"/>
         <source>[10400-1044F] Deseret</source>
         <translation>[10400-1044F] Десерет</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1288"/>
         <source>[1D000-1D0FF] Byzantine Musical Symbols</source>
         <translation>[1D000-1D0FF] Византийские музыкальные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1293"/>
         <source>[1D100-1D1FF] Musical Symbols</source>
         <translation>[1D100-1D1FF] Музыкальные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1298"/>
         <source>[1D400-1D7FF] Mathematical Alphanumeric Symbols</source>
         <translation>[1D400-1D7FF] Математические буквенно-цифровые символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1303"/>
         <source>[20000-2A6DF] CJK Unified Ideographs Extension B</source>
         <translation>[20000-2A6DF] Унифицированные иероглифы ККЯ (расширение B)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1308"/>
         <source>[2F800-2FA1F] CJK Compatibility Ideographs Supplement</source>
         <translation>[2F800-2FA1F] Дополнение совместимых иероглифов ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1313"/>
         <source>[E0000-E007F] Tags</source>
         <translation>[E0000-E007F] Символы тегов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1318"/>
         <source>[F0000-FFFFD] Supplementary Private Use Area-A</source>
         <translation>[F0000-FFFFD] Дополнительная частная плоскость А</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1323"/>
         <source>[100000-10FFFD] Supplementary Private Use Area-B</source>
         <translation>[100000-10FFFD] Дополнительная частная плоскость B</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="673"/>
         <source>Diameter (⌀)</source>
         <translation>⌀ (диаметр)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="146"/>
         <source>&amp;Line spacing:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ме&amp;жстрочный интервал:</translation>
     </message>
 </context>
 <context>
     <name>QG_DlgMirror</name>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="26"/>
         <source>Mirroring Options</source>
         <translation>Параметры отражения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="70"/>
         <source>Number of copies</source>
         <translation>Число копий</translation>
     </message>
@@ -5776,18 +6895,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="88"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Удалить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="107"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Сохранить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="39"/>
         <source>Use current &amp;attributes</source>
         <translation>Использовать текущие &amp;атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="46"/>
         <source>Use current &amp;layer</source>
         <translation>Использовать текущий с&amp;лой</translation>
     </message>
@@ -5800,6 +6923,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="53"/>
         <source>...</source>
         <translation>…</translation>
     </message>
@@ -5811,6 +6935,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Параметры перемещения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="32"/>
         <source>Number of copies</source>
         <translation>Число копий</translation>
     </message>
@@ -5819,22 +6944,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="50"/>
         <source>&amp;Delete Original</source>
         <translation>У&amp;далить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="69"/>
         <source>&amp;Keep Original</source>
         <translation>С&amp;охранить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="88"/>
         <source>&amp;Multiple Copies</source>
         <translation>&amp;Несколько копий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="121"/>
         <source>Use current &amp;attributes</source>
         <translation>Использовать текущие &amp;атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="128"/>
         <source>Use current &amp;layer</source>
         <translation>Использовать текущий с&amp;лой</translation>
     </message>
@@ -5851,14 +6981,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="135"/>
         <source>...</source>
         <translation>…</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="26"/>
         <source>Move/Copy Options</source>
         <translation>Параметры сдвига и копирования</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="95"/>
         <source>Number of copies. Maximum 100</source>
         <translation>Количество копий, не более 100</translation>
     </message>
@@ -5866,6 +6999,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgMoveRotate</name>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="26"/>
         <source>Move/Rotate Options</source>
         <translation>Параметры сдвига и поворота</translation>
     </message>
@@ -5874,6 +7008,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="113"/>
         <source>Number of copies</source>
         <translation>Количество копий</translation>
     </message>
@@ -5886,34 +7021,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="63"/>
         <source>&amp;Angle (a):</source>
         <translation>Под &amp;углом (a):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="97"/>
         <source>Use current &amp;attributes</source>
         <translation>Использовать текущие &amp;атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="104"/>
         <source>Use current &amp;layer</source>
         <translation>Использовать текущий с&amp;лой</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="131"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Удалить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="150"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Сохранить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="169"/>
         <source>&amp;Multiple Copies</source>
         <translation>&amp;Несколько копий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="41"/>
         <source>...</source>
         <translation>…</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="54"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
@@ -5921,54 +7064,68 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsDrawing</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="181"/>
         <source>Main Unit</source>
         <translation>Основная единица измерения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="226"/>
         <source>Length</source>
         <translation>Длина</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="108"/>
         <source>Decimal</source>
         <translation>Десятичный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="107"/>
         <source>Scientific</source>
         <translation>Научный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="109"/>
         <source>Engineering</source>
         <translation>Инженерный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="110"/>
         <source>Architectural</source>
         <translation>Архитектурный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="111"/>
         <source>Fractional</source>
         <translation>Дробный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="322"/>
         <source>Angle</source>
         <translation>Угол</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="117"/>
         <source>Decimal Degrees</source>
         <translation>Десятичные градусы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="120"/>
         <source>Radians</source>
         <translation>Радианы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="299"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="395"/>
         <source>Preview</source>
         <translation>Просмотр</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="305"/>
         <source>linear</source>
         <translation>линейный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="401"/>
         <source>angular</source>
         <translation>угловой</translation>
     </message>
@@ -5977,14 +7134,23 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;OK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="40"/>
         <source>Paper Format</source>
         <translation>Формат бумаги</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="948"/>
         <source>Text Height:</source>
         <translation>Высота текста:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="762"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="772"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="906"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1209"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1318"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1328"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1376"/>
         <source>units</source>
         <translation>единицы измерения</translation>
     </message>
@@ -6001,22 +7167,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">5</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="118"/>
         <source>Deg/min/sec</source>
         <translation>Град/мин/сек</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="119"/>
         <source>Gradians</source>
         <translation>Грады</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="121"/>
         <source>Surveyor&apos;s units</source>
         <translation>Геодезические единицы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="376"/>
         <source>Options</source>
         <translation>Параметры</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="377"/>
         <source>For the length formats &apos;Engineering&apos; and &apos;Architectural&apos;, the unit must be set to Inch.</source>
         <translation>Для форматов длин &apos;Инженерный&apos; и &apos;Архитектурный&apos; в качестве единиц измерения должны быть выбраны дюймы.</translation>
     </message>
@@ -6025,6 +7196,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Выступ линии-выноски:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1186"/>
         <source>Arrow size:</source>
         <translation>Величина стрелки:</translation>
     </message>
@@ -6033,58 +7205,72 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Смещение линии-выноски:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1393"/>
         <source>Dimension line gap:</source>
         <translation>Расстояние от текста до размерной линии:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="14"/>
         <source>Drawing Preferences</source>
         <translation>Параметры чертежа</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="34"/>
         <source>&amp;Paper</source>
         <translation>&amp;Бумага</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="71"/>
         <source>&amp;Landscape</source>
         <translation>&amp;Альбомный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="78"/>
         <source>P&amp;ortrait</source>
         <translation>По&amp;ртретный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="124"/>
         <source>Paper &amp;Height:</source>
         <translation>&amp;Высота бумаги:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="137"/>
         <source>Paper &amp;Width:</source>
         <translation>&amp;Ширина бумаги:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="175"/>
         <source>&amp;Units</source>
         <translation>&amp;Единицы измерения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="187"/>
         <source>&amp;Main drawing unit:</source>
         <translation>&amp;Основная единица измерения чертежа:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="232"/>
         <source>&amp;Format:</source>
         <translation>&amp;Формат:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="251"/>
         <source>P&amp;recision:</source>
         <translation>То&amp;чность:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="328"/>
         <source>F&amp;ormat:</source>
         <translation>Ф&amp;ормат:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="376"/>
         <source>Pre&amp;cision:</source>
         <translation>Точ&amp;ность:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="709"/>
         <source>&amp;Dimensions</source>
         <translation>&amp;Размеры</translation>
     </message>
@@ -6105,34 +7291,47 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Сетка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="431"/>
         <source>Grid Settings</source>
         <translation>Параметры сетки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="437"/>
         <source>Show Grid</source>
         <translation>Отображать сетку</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="590"/>
         <source>X Spacing:</source>
         <translation>Промежуток по X:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="638"/>
         <source>Y Spacing:</source>
         <translation>Промежуток по Y:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="610"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="652"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="234"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="237"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="416"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="421"/>
         <source>auto</source>
         <translation>авто</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="419"/>
         <source>&amp;Grid</source>
         <translation>&amp;Сетка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1455"/>
         <source>Splines</source>
         <translation>Сплайны</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1463"/>
         <source>Number of line segments per spline patch:</source>
         <translation>Количество сегментов по длине сплайна:</translation>
     </message>
@@ -6169,54 +7368,67 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">10</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="569"/>
         <source>Crosshair</source>
         <translation>Перекрестье</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="503"/>
         <source>Left crosshair with isometric grid</source>
         <translation>Левое перекрестье на изометрической сетке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="506"/>
         <source>Left</source>
         <translation>Левое</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="525"/>
         <source>Top crosshair with isometric grid</source>
         <translation>Вернее перекрестье на изометрической сетке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="528"/>
         <source>Top</source>
         <translation>Верхнее</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="547"/>
         <source>Right crosshair with isometric grid</source>
         <translation>Правое перекрестье на изометрической сетке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="550"/>
         <source>Right</source>
         <translation>Правое</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="444"/>
         <source>Use orthogonal grid</source>
         <translation>Использовать прямоугольную сетку</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="447"/>
         <source>Orthogonal Grid</source>
         <translation>Прямоугольная сетка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="457"/>
         <source>Use isometric grid</source>
         <translation>Использовать изометрическую сетку</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="460"/>
         <source>Isometric Grid</source>
         <translation>Изометрическая сетка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="896"/>
         <source>Tick size:</source>
         <translation>Длина засечки:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="965"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dimension Tick size. Set it to 0 will disable the dimension tick. Dimension arrow won&apos;t be drawn when dimension tick is enabled.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Засечки на размерных линиях. Установите 0 для отключения засечек. Стрелок на концах размерных линий не будет, если засечки включены.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -6237,14 +7449,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Размер выровнен</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1310"/>
         <source>Horizontal</source>
         <translation>Горизонтальный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1082"/>
         <source>General Scale:</source>
         <translation>Общий масштаб:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="818"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Scale to multiply all dimension values.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Масштабный множитель всех параметров размера.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -6297,6 +7512,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">1000</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1027"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Scale to multiply all dimension geometries.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Масштабный коэффициент размеров.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -6305,114 +7521,145 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Выравнивание текста.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="734"/>
         <source>Text style:</source>
         <translation>Стиль текста:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="742"/>
         <source>&apos;.&apos; (Period)</source>
         <translation>. (точка)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="747"/>
         <source>&apos;,&apos; (Comma)</source>
         <translation>, (запятая)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="755"/>
         <source>Decimal separator:</source>
         <translation>Десятичный разделитель:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="782"/>
         <source>Linear units:</source>
         <translation>Линейные единицы:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="798"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1233"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1420"/>
         <source>Color:</source>
         <translation>Цвет:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="808"/>
         <source>Length Factor:</source>
         <translation>Коэффициент длины:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="935"/>
         <source>Angular units:</source>
         <translation>Угловые единицы:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="958"/>
         <source>Linear zeros:</source>
         <translation>Линейные нули:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="995"/>
         <source>Format units</source>
         <translation>Единицы формата</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1002"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Distance gap around text&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Отступ вокруг текста&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1075"/>
         <source>Text size &amp; position</source>
         <translation>Размер и положение текста</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1120"/>
         <source>Length to enlarge over dimension line</source>
         <translation>Длина увеличения размерной линии.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1145"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dimension arrow size. &lt;a name=&quot;result_box&quot;/&gt;without effect when tick size &lt;a name=&quot;result_box&quot;/&gt;is other than 0&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Размер стрелок.&lt;a name=&quot;result_box&quot;/&gt;Не имеет эффекта, если размер засечки&lt;a name=&quot;result_box&quot;/&gt;не равен 0&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1199"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1427"/>
         <source>Width:</source>
         <translation>Ширина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1219"/>
         <source>Dimension lines, arrows &amp; ticks</source>
         <translation>Размерные линии, стрелки и засечки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1226"/>
         <source>Angular zeros:</source>
         <translation>Угловые нули:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1240"/>
         <source>Angular precision:</source>
         <translation>Угловая точность:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1253"/>
         <source>Enlarge:</source>
         <translation>Увеличить:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1263"/>
         <source>Offset:</source>
         <translation>Сместить:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1276"/>
         <source>Linear precision:</source>
         <translation>Линейная точность:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1295"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Text alignment &lt;a name=&quot;result_box&quot;/&gt;relative to the dimension line.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Выравнивание текста&lt;a name=&quot;result_box&quot;/&gt;относительно размерной линии.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1305"/>
         <source>Aligned</source>
         <translation>Выравненный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1351"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Offset from origin point.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Смещение от точки отсчёта.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1383"/>
         <source>Text alignment:</source>
         <translation>Выравнивание текста:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1403"/>
         <source>Extension lines</source>
         <translation>Линии-выноски</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1410"/>
         <source>Fixed length:</source>
         <translation>Фиксированная длина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1447"/>
         <source>fixed extension line legth</source>
         <translation>Фиксированная длина линии-выноски</translation>
     </message>
@@ -6420,18 +7667,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsGeneral</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="317"/>
         <source>Preferences</source>
         <translation>Настройки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="845"/>
         <source>Translations:</source>
         <translation>Переводы:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="855"/>
         <source>Hatch Patterns:</source>
         <translation>Стили штриховки:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="760"/>
         <source>Fonts:</source>
         <translation>Шрифты:</translation>
     </message>
@@ -6440,6 +7691,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Скрипты:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="773"/>
         <source>Part Libraries:</source>
         <translation>Библиотеки элементов:</translation>
     </message>
@@ -6448,10 +7700,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;OK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="58"/>
         <source>Language</source>
         <translation>Язык</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="105"/>
         <source>Graphic View</source>
         <translation>Графический вид</translation>
     </message>
@@ -6476,22 +7730,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Перезапустите, пожалуйста, QCad чтобы изменения вступили в силу.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="14"/>
         <source>Application Preferences</source>
         <translation>Настройки программы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="992"/>
         <source>Defaults for new drawings</source>
         <translation>Значения по умолчанию для новых чертежей</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="46"/>
         <source>&amp;Appearance</source>
         <translation>&amp;Внешний вид</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="64"/>
         <source>&amp;GUI Language:</source>
         <translation>&amp;Язык интерфейса:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="80"/>
         <source>&amp;Command Language:</source>
         <translation>Я&amp;зык командной строки:</translation>
     </message>
@@ -6500,18 +7759,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Показывать визирные линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="268"/>
         <source>Number of p&amp;review entities:</source>
         <translation>Количество объ&amp;ектов при предпросмотре:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="754"/>
         <source>&amp;Paths</source>
         <translation>&amp;Пути</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="866"/>
         <source>&amp;Defaults</source>
         <translation>&amp;Умолчания</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1004"/>
         <source>&amp;Unit:</source>
         <translation>&amp;Единица измерения:</translation>
     </message>
@@ -6532,14 +7795,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Цвета</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="619"/>
         <source>Backgr&amp;ound:</source>
         <translation>Фо&amp;н:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="361"/>
         <source>G&amp;rid Color:</source>
         <translation>Ц&amp;вет сетки:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="553"/>
         <source>&amp;Meta Grid Color:</source>
         <translation>&amp;Цвет дополнительной сетки:</translation>
     </message>
@@ -6616,10 +7882,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">#808080</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="198"/>
         <source>A&amp;utomatically scale grid</source>
         <translation>Масштабировать сетку а&amp;втоматически</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="581"/>
         <source>S&amp;elected Color:</source>
         <translation>В&amp;ыбранный цвет:</translation>
     </message>
@@ -6628,6 +7896,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">#739373</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="525"/>
         <source>&amp;Highlighted Color:</source>
         <translation>&amp;Подсвеченный цвет:</translation>
     </message>
@@ -6648,26 +7917,37 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">20</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="318"/>
         <source>Please restart the application to apply all changes.</source>
         <translation>Пожалуйста перезапустите приложение для изменения настроек.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="114"/>
         <source>Alt+S</source>
         <translation>Alt+S</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="201"/>
         <source>Alt+U</source>
         <translation>Alt+U</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="208"/>
         <source>Minimal Grid Spacing (px):</source>
         <translation>Минимальный шаг сетки (px):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1039"/>
         <source>Program Defaults</source>
         <translation>Настройки по умолчанию</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1055"/>
+        <source>Automatically create new drawing on startup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1064"/>
         <source>Auto save time:</source>
         <translation>Интервал автосохранения:</translation>
     </message>
@@ -6692,22 +7972,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">800</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1017"/>
         <source>Drawing unit.</source>
         <translation>Единицы измерения чертежа.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1071"/>
         <source>Time between automatic saving of the document in minutes.</source>
         <translation>Время между автоматическими сохранениями документа в минутах.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1045"/>
         <source>When set, LibreCAD will automatically generate a backup of your current drawing.</source>
         <translation>Автоматически создавать резервную копию текущего чертежа.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1048"/>
         <source>Auto backup</source>
         <translation>Создавать резервную копию</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="786"/>
         <source>Template:</source>
         <translation>Шаблон:</translation>
     </message>
@@ -6728,14 +8013,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">#FF00FF</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="609"/>
         <source>St&amp;art Handle Color:</source>
         <translation>Цвет маркера &amp;начала:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="693"/>
         <source>&amp;Handle Color:</source>
         <translation>Цвет маркера &amp;продолжения:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="351"/>
         <source>&amp;End Handle Color:</source>
         <translation>Цвет маркера &amp;конца:</translation>
     </message>
@@ -6748,6 +8036,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Отображать заставку</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="327"/>
         <source>Graphic Colors</source>
         <translation>Графические цвета</translation>
     </message>
@@ -6804,10 +8093,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Пшеничный</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="703"/>
         <source>Snap indicator:</source>
         <translation>Указатель привязки:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="184"/>
         <source>Anti-aliasing</source>
         <translation>Антиалиасинг</translation>
     </message>
@@ -6817,7 +8108,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
     </message>
     <message>
         <source>Crosshair</source>
-        <translation type="obsolete">Перекрестье</translation>
+        <translation type="vanished">Перекрестье</translation>
     </message>
     <message>
         <source>Spiderweb</source>
@@ -6848,38 +8139,47 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;При изменении слоя все выбранные элементы будут перенесены на этот слой. Для изменения слоя нескольких элементов: выберите элементы и укажите слой в списке слоёв. Все выбранные элементы будут перенесены на указанный слой.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1089"/>
         <source>Modify layer of selected entities, at  layer activation</source>
         <translation>Изменять слой выбранных элементов при переключении слоя</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="939"/>
         <source>Clear Settings</source>
         <translation>Сброс настроек</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="951"/>
         <source>restores program geometry/layout to original state</source>
-        <translation>Восстановить геометрию и расположение программы в состояние по умолчанию.</translation>
+        <translation>Восстановить геометрию и расположение программы в исходное состояние</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="954"/>
         <source>Layout</source>
         <translation>Расположение</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="967"/>
         <source>restores the program to its original state</source>
-        <translation>Восстановить программу в состояние по умолчанию.</translation>
+        <translation>Восстановить программу в исходное состояние</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="970"/>
         <source>All</source>
         <translation>Всё</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="191"/>
         <source>Scrollbars</source>
         <translation>Полосы прокрутки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="111"/>
         <source>Snap indicator lines</source>
         <translation>Линии указателя привязки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="148"/>
         <source>Snap indicator shape</source>
         <translation>Форма указателя привязки</translation>
     </message>
@@ -6892,54 +8192,83 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Точка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="177"/>
         <source>Hide cursor when snapping</source>
         <translation>Скрывать указатель при привязке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="885"/>
         <source>Start in tab mode</source>
         <translation>Начинать в режиме вкладок</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="872"/>
         <source>Startup</source>
         <translation>Запуск</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="878"/>
         <source>Display loading screen</source>
         <translation>Отображать экран загрузки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="892"/>
         <source>Start with main window maximized</source>
         <translation>Максимально раскрыть окно</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="899"/>
         <source>Enable CAD dockwidgets</source>
         <translation>Включить стыкуемые интерфейсы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="906"/>
         <source>Enable CAD toolbars</source>
         <translation>Включить панели</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="916"/>
         <source>Keycode mode</source>
         <translation>Режим кодов клавиш</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="725"/>
         <source>#1E90FF</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="182"/>
+        <source>Select Fonts Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="394"/>
         <source>Clear settings</source>
         <translation>Сбросить настройки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="395"/>
         <source>This will also include custom menus and toolbars. Continue?</source>
         <translation>Включая пользовательские меню и панели?</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="400"/>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="407"/>
+        <source>You must restart LibreCAD to see the changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="412"/>
+        <source>Select Fonts Directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="913"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Commands 2 characters in length are automatically accepted.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Автоматически выполнять команды из двух символов.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1086"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When enabled, activating a layer would modify all selected entities to that new layer. To change layer of multiple entities: first select needed entities; activate a layer in the layer widget. This makes all selected entities modified to belong to the new layer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6947,46 +8276,57 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsMakerCam</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="40"/>
         <source>Export as MakerCAM SVG</source>
         <translation>Экспорт в MakerCAM SVG</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="49"/>
         <source>Layers</source>
         <translation>Слои</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="63"/>
         <source>MakerCAM as of November 2014 does not hide SVG content that has been set invisibe (&quot;display: none;&quot; or &quot;visibility: hidden;&quot;).</source>
         <translation>MakerCAM выпуска раннее ноября 2014 года не скрывает SVG контент имеющий установку параметра (&quot;display: none;&quot; или &quot;visibility: hidden;&quot;).</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="73"/>
         <source>Export invisible layers</source>
         <translation>Экспорт невидимых слоёв</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="80"/>
         <source>Export visible construction layers</source>
         <translation>Экспорт видимых вспомогательных слоёв</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="92"/>
         <source>Blocks</source>
         <translation>Блоки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="106"/>
         <source>MakerCAM as of November 2014 cannot correctly deal with blocks, because it does not take into account the reference point in the &lt;use&gt;.</source>
         <translation>MakerCAM выпуска до ноября 2014 года, не может правильно удалять блоки, потому что он не учитывает точку отсчета в &lt;use&gt;.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="116"/>
         <source>Convert blocks to safe inline SVG content</source>
         <translation>Преобразование блоков в безопасное линейное SVG содержимое</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="131"/>
         <source>Ellipses / Ellipse arcs</source>
         <translation>Эллипсы и эллиптические дуги</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="145"/>
         <source>MakerCAM as of March 2015 cannot display ellipses and ellipse arcs correctly, when they are created using the &lt;ellipse&gt; tag  with a rotation in the &quot;transform&quot; attribute or as &lt;path&gt; using elliptic arc segments.</source>
         <translation>MakerCAM по состоянию на март 2015 не корректно отображает эллипсы и эллиптические дуги созданные тегом &lt;ellipse&gt; с поворотом атрибутом &quot;transfrom&quot; или тегом &lt;path&gt; сегментами эллиптических дуг.</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="155"/>
         <source>Approximate ellipses and ellipse arcs with cubic béziers</source>
         <translation>Аппроксимировать эллипсы и эллиптические дуги кубическими кривыми Безье</translation>
     </message>
@@ -6994,41 +8334,70 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsVariables</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="17"/>
+        <source>Drawing Variables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="54"/>
+        <source>Variable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="59"/>
+        <source>Code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="64"/>
+        <source>Value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="96"/>
         <source>&amp;OK</source>
-        <translation type="obsolete">&amp;OK</translation>
+        <translation type="unfinished">&amp;OK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="99"/>
         <source>Alt+O</source>
-        <translation type="obsolete">Alt+O</translation>
+        <translation type="unfinished">Alt+O</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="112"/>
         <source>Cancel</source>
-        <translation type="obsolete">Отмена</translation>
+        <translation type="unfinished">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="115"/>
         <source>Esc</source>
-        <translation type="obsolete">Esc</translation>
+        <translation type="unfinished">Esc</translation>
     </message>
 </context>
 <context>
     <name>QG_DlgPoint</name>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="26"/>
         <source>Point</source>
         <translation>Точка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="71"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="77"/>
         <source>Position (y):</source>
         <translation>Координата (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="97"/>
         <source>Position (x):</source>
         <translation>Координата (x):</translation>
     </message>
@@ -7048,18 +8417,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgPolyline</name>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="26"/>
         <source>Polyline</source>
         <translation>Ломаная</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="77"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="115"/>
         <source>Closed</source>
         <translation>Закрыта</translation>
     </message>
@@ -7083,10 +8456,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgRotate</name>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="26"/>
         <source>Rotation Options</source>
         <translation>Параметры поворота</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="32"/>
         <source>Number of copies</source>
         <translation>Количество копий</translation>
     </message>
@@ -7103,30 +8478,37 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="50"/>
         <source>&amp;Delete Original</source>
         <translation>У&amp;далить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="69"/>
         <source>&amp;Keep Original</source>
         <translation>С&amp;охранить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="88"/>
         <source>&amp;Multiple Copies:</source>
         <translation>&amp;Множество копий:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="138"/>
         <source>&amp;Angle (a):</source>
         <translation>&amp;Угол (a):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="179"/>
         <source>Use current &amp;attributes</source>
         <translation>Использовать текущие &amp;атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="186"/>
         <source>Use current &amp;layer</source>
         <translation>Использовать текущий с&amp;лой</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="119"/>
         <source>...</source>
         <translation>…</translation>
     </message>
@@ -7134,6 +8516,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgRotate2</name>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="26"/>
         <source>Rotate Two Options</source>
         <translation>Параметры вращения вокруг двух центров</translation>
     </message>
@@ -7142,6 +8525,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="32"/>
         <source>Number of copies</source>
         <translation>Число копий</translation>
     </message>
@@ -7150,34 +8534,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;OK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="50"/>
         <source>&amp;Delete Original</source>
         <translation>У&amp;далить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="69"/>
         <source>&amp;Keep Original</source>
         <translation>С&amp;охранить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="88"/>
         <source>&amp;Multiple Copies</source>
         <translation>&amp;Несколько копий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="138"/>
         <source>Angle (&amp;a):</source>
         <translation>Угол (&amp;a):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="174"/>
         <source>Angle (&amp;b):</source>
         <translation>Угол (&amp;b):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="208"/>
         <source>Use current &amp;attributes</source>
         <translation>Использовать текущие &amp;атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="215"/>
         <source>Use current &amp;layer</source>
         <translation>Использовать текущий с&amp;лой</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="119"/>
         <source>...</source>
         <translation>…</translation>
     </message>
@@ -7185,10 +8577,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgScale</name>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="26"/>
         <source>Scaling Options</source>
         <translation>Параметры масштабирования</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="38"/>
         <source>Number of copies</source>
         <translation>Число копий</translation>
     </message>
@@ -7209,38 +8603,47 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Ко&amp;эффициент (f):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="190"/>
         <source>Use current &amp;attributes</source>
         <translation>Использовать текущие &amp;атрибуты</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="177"/>
         <source>Use current &amp;layer</source>
         <translation>Использовать текущий с&amp;лой</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="56"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Удалить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="75"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Сохранить оригинал</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="94"/>
         <source>&amp;Multiple Copies</source>
         <translation>&amp;Несколько копий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="129"/>
         <source>...</source>
         <translation>…</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="155"/>
         <source>Scale by the same factor at both x- and y- directions</source>
         <translation>Одинаковый коэффициент масштабирования по X и Y</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="158"/>
         <source>Isotropic Scaling</source>
         <translation>Изотропное масштабирование</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="206"/>
         <source>X</source>
         <translation>X</translation>
     </message>
@@ -7249,6 +8652,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">1.0</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="236"/>
         <source>Y</source>
         <translation>Y</translation>
     </message>
@@ -7256,22 +8660,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgSpline</name>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="26"/>
         <source>Spline</source>
         <translation>Сплайн</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="44"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="77"/>
         <source>Geometry</source>
         <translation>Геометрия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="115"/>
         <source>Degree:</source>
         <translation>Степень:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="125"/>
         <source>Closed</source>
         <translation>Закрытый</translation>
     </message>
@@ -7307,34 +8716,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgText</name>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="20"/>
         <source>Text</source>
         <translation>Текст</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="33"/>
         <source>Text:</source>
         <translation>Текст:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="59"/>
         <source>Clear Text</source>
         <translation>Очистить текст</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="73"/>
         <source>Load Text From File</source>
         <translation>Загрузить текст из файла</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="87"/>
         <source>Save Text To File</source>
         <translation>Сохранить текст в файл</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="101"/>
         <source>Cut</source>
         <translation>Вырезать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="115"/>
         <source>Copy</source>
         <translation>Копировать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="129"/>
         <source>Paste</source>
         <translation>Вставить</translation>
     </message>
@@ -7343,42 +8760,52 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Шрифт</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="349"/>
         <source>Alignment</source>
         <translation>Выравнивание</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="681"/>
         <source>Top Right</source>
         <translation>По правому краю вверху</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="646"/>
         <source>Top Left</source>
         <translation>По левому краю вверху</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="507"/>
         <source>Middle Left</source>
         <translation>По середине слева</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="716"/>
         <source>Middle Center</source>
         <translation>По середине и по центру</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="437"/>
         <source>Middle Right</source>
         <translation>По середине справа</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="472"/>
         <source>Bottom Left</source>
         <translation>По левому краю внизу</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="402"/>
         <source>Bottom Right</source>
         <translation>По левому краю вверху</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="367"/>
         <source>Bottom Center</source>
         <translation>Внизу и по центру</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="565"/>
         <source>Top Center</source>
         <translation>Вверху и по центру</translation>
     </message>
@@ -7391,510 +8818,636 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;OK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="790"/>
         <source>Insert Symbol</source>
         <translation>Вставить символ</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>Diameter (ø)</source>
         <translation type="obsolete">Диаметр (ø)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="808"/>
         <source>Degree (°)</source>
         <translation>Градус (°)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="813"/>
         <source>Plus / Minus (±)</source>
         <translation>Плюс-минус (±)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="818"/>
         <source>At (@)</source>
         <translation>Собака (@)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="823"/>
         <source>Hash (#)</source>
         <translation>Хэш-символ (#)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="828"/>
         <source>Dollar ($)</source>
         <translation>Знак доллара ($)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="833"/>
         <source>Copyright (©)</source>
         <translation>Copyright (©)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="838"/>
         <source>Registered (®)</source>
         <translation>Registered (®)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="843"/>
         <source>Paragraph (§)</source>
         <translation>Параграф (§)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="848"/>
         <source>Pi (π)</source>
         <translation>π («пи»)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="853"/>
         <source>Pound (£)</source>
         <translation>£ (фунт стерлингов)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="858"/>
         <source>Yen (¥)</source>
         <translation>¥ (йена)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="863"/>
         <source>Times (×)</source>
         <translation>Знак умножения (×)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="868"/>
         <source>Division (÷)</source>
         <translation>Знак деления (÷)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="879"/>
         <source>Insert Unicode</source>
         <translation>Вставить символ Юникод</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="885"/>
         <source>Page:</source>
         <translation>Страница:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="895"/>
         <source>Char:</source>
         <translation>Символ:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="918"/>
         <source>[0000-007F] Basic Latin</source>
         <translation>[0000-007F] Основная латиница</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="923"/>
         <source>[0080-00FF] Latin-1 Supplementary</source>
         <translation>[0080-00FF] Латиница-1</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="928"/>
         <source>[0100-017F] Latin Extended-A</source>
         <translation>[0100-017F] Расширенная латиница-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="933"/>
         <source>[0180-024F] Latin Extended-B</source>
         <translation>[0180-024F] Расширенная латиница-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="938"/>
         <source>[0250-02AF] IPA Extensions</source>
         <translation>[0250-02AF] Фонетические знаки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="943"/>
         <source>[02B0-02FF] Spacing Modifier Letters</source>
         <translation>[02B0-02FF] Символы изменения пробела</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="948"/>
         <source>[0300-036F] Combining Diacritical Marks</source>
         <translation>[0300-036F] Дополняющие диакритические знаки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="953"/>
         <source>[0370-03FF] Greek and Coptic</source>
         <translation>[0370-03FF] Греческий и египетский (коптский)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="958"/>
         <source>[0400-04FF] Cyrillic</source>
         <translation>[0400-04FF] Кириллица</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="963"/>
         <source>[0500-052F] Cyrillic Supplementary</source>
         <translation>[0500-052F] Дополнительная кириллица</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="968"/>
         <source>[0530-058F] Armenian</source>
         <translation>[0530-058F] Армянский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="973"/>
         <source>[0590-05FF] Hebrew</source>
         <translation>[0590-05FF] Иврит</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="978"/>
         <source>[0600-06FF] Arabic</source>
         <translation>[0600-06FF] Арабский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="983"/>
         <source>[0700-074F] Syriac</source>
         <translation>[0700-074F] Сирийский</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="988"/>
         <source>[0780-07BF] Thaana</source>
         <translation>[0780-07BF] Тана (Мальдивский)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="993"/>
         <source>[0900-097F] Devanagari</source>
         <translation>[0900-097F] Деванагари</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="998"/>
         <source>[0980-09FF] Bengali</source>
         <translation>[0980-09FF] Бенгальская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1003"/>
         <source>[0A00-0A7F] Gurmukhi</source>
         <translation>[0A00-0A7F] Гурмукхи</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1008"/>
         <source>[0A80-0AFF] Gujarati</source>
         <translation>[0A80-0AFF] Гуджарати</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1013"/>
         <source>[0B00-0B7F] Oriya</source>
         <translation>[0B00-0B7F] Ория</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1018"/>
         <source>[0B80-0BFF] Tamil</source>
         <translation>[0B80-0BFF] Тамильская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1023"/>
         <source>[0C00-0C7F] Telugu</source>
         <translation>[0C00-0C7F] Телугу</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1028"/>
         <source>[0C80-0CFF] Kannada</source>
         <translation>[0C80-0CFF] Каннада</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1033"/>
         <source>[0D00-0D7F] Malayalam</source>
         <translation>[0D00-0D7F] Малаялам</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1038"/>
         <source>[0D80-0DFF] Sinhala</source>
         <translation>[0D80-0DFF] Сингальская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1043"/>
         <source>[0E00-0E7F] Thai</source>
         <translation>[0E00-0E7F] Тайская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1048"/>
         <source>[0E80-0EFF] Lao</source>
         <translation>[0E80-0EFF] Лаосская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1053"/>
         <source>[0F00-0FFF] Tibetan</source>
         <translation>[0F00-0FFF] Тибетская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1058"/>
         <source>[1000-109F] Myanmar</source>
         <translation>[1000-109F] Мьянманская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1063"/>
         <source>[10A0-10FF] Georgian</source>
         <translation>[10A0-10FF] Грузинский алфавит</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1068"/>
         <source>[1100-11FF] Hangul Jamo</source>
         <translation>[1100-11FF] Хангыль (корейский)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1073"/>
         <source>[1200-137F] Ethiopic</source>
         <translation>[1200-137F] Эфиопская слоговая письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1078"/>
         <source>[13A0-13FF] Cherokee</source>
         <translation>[13A0-13FF] Письменность чероки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1083"/>
         <source>[1400-167F] Unified Canadian Aboriginal Syllabic</source>
         <translation>[1400-167F] Канадское слоговое письмо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1088"/>
         <source>[1680-169F] Ogham</source>
         <translation>[1680-169F] Огам</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1093"/>
         <source>[16A0-16FF] Runic</source>
         <translation>[16A0-16FF] Руническая письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1098"/>
         <source>[1700-171F] Tagalog</source>
         <translation>[1700-171F] Тагальская (байбайин)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1103"/>
         <source>[1720-173F] Hanunoo</source>
         <translation>[1720-173F] Хануноо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1108"/>
         <source>[1740-175F] Buhid</source>
         <translation>[1740-175F] Бухид</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1113"/>
         <source>[1760-177F] Tagbanwa</source>
         <translation>[1760-177F] Тагбанва</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1118"/>
         <source>[1780-17FF] Khmer</source>
         <translation>[1780-17FF] Кхмерская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1123"/>
         <source>[1800-18AF] Mongolian</source>
         <translation>[1800-18AF] Старомонгольская письменность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1128"/>
         <source>[1E00-1EFF] Latin Extended Additional</source>
         <translation>[1E00-1EFF] Дополнительная расширенная латиница</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1133"/>
         <source>[1F00-1FFF] Greek Extended</source>
         <translation>[1F00-1FFF] Расширенный греческий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1138"/>
         <source>[2000-206F] General Punctuation</source>
         <translation>[2000-206F] Знаки пунктуации</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1143"/>
         <source>[2070-209F] Superscripts and Subscripts</source>
         <translation>[2070-209F] Надстрочные и подстрочные знаки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1148"/>
         <source>[20A0-20CF] Currency Symbols</source>
         <translation>[20A0-20CF] Символы валют</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1153"/>
         <source>[20D0-20FF] Combining Marks for Symbols</source>
         <translation>[20D0-20FF] Комбинируемые диакритические знаки для символов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1158"/>
         <source>[2100-214F] Letterlike Symbols</source>
         <translation>[2100-214F] Буквоподобные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1163"/>
         <source>[2150-218F] Number Forms</source>
         <translation>[2150-218F] Числовые формы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1168"/>
         <source>[2190-21FF] Arrows</source>
         <translation>[2190-21FF] Стрелки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1173"/>
         <source>[2200-22FF] Mathematical Operators</source>
         <translation>[2200-22FF] Математические операторы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1178"/>
         <source>[2300-23FF] Miscellaneous Technical</source>
         <translation>[2300-23FF] Технические символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1183"/>
         <source>[2400-243F] Control Pictures</source>
         <translation>[2400-243F] Значки управляющих кодов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1188"/>
         <source>[2440-245F] Optical Character Recognition</source>
         <translation>[2440-245F] Символы оптического распознавания</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1193"/>
         <source>[2460-24FF] Enclosed Alphanumerics</source>
         <translation>[2460-24FF] Вложенные буквы и цифры</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1198"/>
         <source>[2500-257F] Box Drawing</source>
         <translation>[2500-257F] Символы для рисования рамок</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1203"/>
         <source>[2580-259F] Block Elements</source>
         <translation>[2580-259F] Блочные элементы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1208"/>
         <source>[25A0-25FF] Geometric Shapes</source>
         <translation>[25A0-25FF] Геометрические фигуры</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1213"/>
         <source>[2600-26FF] Miscellaneous Symbols</source>
         <translation>[2600-26FF] Разнообразные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1218"/>
         <source>[2700-27BF] Dingbats</source>
         <translation>[2700-27BF] Графические метки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1223"/>
         <source>[27C0-27EF] Miscellaneous Mathematical Symbols-A</source>
         <translation>[27C0-27EF] Разнообразные математические символы-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1228"/>
         <source>[27F0-27FF] Supplemental Arrows-A</source>
         <translation>[27F0-27FF] Дополнительные стрелки-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1233"/>
         <source>[2800-28FF] Braille Patterns</source>
         <translation>[2800-28FF] Азбука Брайля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1238"/>
         <source>[2900-297F] Supplemental Arrows-B</source>
         <translation>[2900-297F] Дополнительные стрелки-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1243"/>
         <source>[2980-29FF] Miscellaneous Mathematical Symbols-B</source>
         <translation>[2980-29FF] Разнообразные математические символы B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1248"/>
         <source>[2A00-2AFF] Supplemental Mathematical Operators</source>
         <translation>[2A00-2AFF] Дополнительные математические операторы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1253"/>
         <source>[2E80-2EFF] CJK Radicals Supplement</source>
         <translation>[2E80-2EFF] Дополнительные иероглифические ключи ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1258"/>
         <source>[2F00-2FDF] Kangxi Radicals</source>
         <translation>[2F00-2FDF] Иероглифические ключи словаря Канси</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1263"/>
         <source>[2FF0-2FFF] Ideographic Description Characters</source>
         <translation>[2FF0-2FFF] Символы описания иероглифов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1268"/>
         <source>[3000-303F] CJK Symbols and Punctuation</source>
         <translation>[3000-303F] Символы и пунктуация ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1273"/>
         <source>[3040-309F] Hiragana</source>
         <translation>[3040-309F] Хирагана</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1278"/>
         <source>[30A0-30FF] Katakana</source>
         <translation>[30A0-30FF] Катакана</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1283"/>
         <source>[3100-312F] Bopomofo</source>
         <translation>[3100-312F] Чжуинь (бопомофо)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1288"/>
         <source>[3130-318F] Hangul Compatibility Jamo</source>
         <translation>[3130-318F] Чамо, комбинируемое с хангылем</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1293"/>
         <source>[3190-319F] Kanbun</source>
         <translation>[3190-319F] Камбун</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1298"/>
         <source>[31A0-31BF] Bopomofo Extended</source>
         <translation>[31A0-31BF] Расширенный набор символов бопомофо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1303"/>
         <source>[3200-32FF] Enclosed CJK Letters and Months</source>
         <translation>[3200-32FF] Вложенные буквы и месяцы ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1308"/>
         <source>[3300-33FF] CJK Compatibility</source>
         <translation>[3300-33FF] Знаки совместимости ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1313"/>
         <source>[3400-4DBF] CJK Unified Ideographs Extension A</source>
         <translation>[3400-4DBF] Унифицированные иероглифы ККЯ (расширение А)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1318"/>
         <source>[4E00-9FAF] CJK Unified Ideographs</source>
         <translation>[4E00-9FAF] Унифицированные идеограммы ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1323"/>
         <source>[A000-A48F] Yi Syllables</source>
         <translation>[A000-A48F] Слоги и</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1328"/>
         <source>[A490-A4CF] Yi Radicals</source>
         <translation>[A490-A4CF] Радикалы и</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1333"/>
         <source>[AC00-D7AF] Hangul Syllables</source>
         <translation>[AC00-D7AF] Слоги хангыля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1338"/>
         <source>[D800-DBFF] High Surrogates</source>
         <translation>[D800-DBFF] Верхняя часть суррогатных пар</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1343"/>
         <source>[DC00-DFFF] Low Surrogate Area</source>
         <translation>[DC00-DFFF] Нижняя часть суррогатных пар</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1348"/>
         <source>[E000-F8FF] Private Use Area</source>
         <translation>[E000-F8FF] Область для частного использования</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1353"/>
         <source>[F900-FAFF] CJK Compatibility Ideographs</source>
         <translation>[F900-FAFF] Совместимые иероглифы ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1358"/>
         <source>[FB00-FB4F] Alphabetic Presentation Forms</source>
         <translation>[FB00-FB4F] Алфавитные формы представления</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1363"/>
         <source>[FB50-FDFF] Arabic Presentation Forms-A</source>
         <translation>[FB50-FDFF] Формы представления арабских букв-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1368"/>
         <source>[FE00-FE0F] Variation Selectors</source>
         <translation>[FE00-FE0F] Селекторы вариантов начертания</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1373"/>
         <source>[FE20-FE2F] Combining Half Marks</source>
         <translation>[FE20-FE2F] Комбинируемые половинки символов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1378"/>
         <source>[FE30-FE4F] CJK Compatibility Forms</source>
         <translation>[FE30-FE4F] Формы совместимости ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1383"/>
         <source>[FE50-FE6F] Small Form Variants</source>
         <translation>[FE50-FE6F] Варианты малого размера</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1388"/>
         <source>[FE70-FEFF] Arabic Presentation Forms-B</source>
         <translation>[FE70-FEFF] Формы представления арабских букв-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1393"/>
         <source>[FF00-FFEF] Halfwidth and Fullwidth Forms</source>
         <translation>[FF00-FFEF] Полуширинные и полноширинные формы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1398"/>
         <source>[FFF0-FFFF] Specials</source>
         <translation>[FFF0-FFFF] Специальные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1403"/>
         <source>[10300-1032F] Old Italic</source>
         <translation>[10300-1032F] Старый курсив</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1408"/>
         <source>[10330-1034F] Gothic</source>
         <translation>[10330-1034F] Готический</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1413"/>
         <source>[10400-1044F] Deseret</source>
         <translation>[10400-1044F] Дезерет</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1418"/>
         <source>[1D000-1D0FF] Byzantine Musical Symbols</source>
         <translation>[1D000-1D0FF] Византийские музыкальные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1423"/>
         <source>[1D100-1D1FF] Musical Symbols</source>
         <translation>[1D100-1D1FF] Музыкальные символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1428"/>
         <source>[1D400-1D7FF] Mathematical Alphanumeric Symbols</source>
         <translation>[1D400-1D7FF] Математические буквенно-цифровые символы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1433"/>
         <source>[20000-2A6DF] CJK Unified Ideographs Extension B</source>
         <translation>[20000-2A6DF] Унифицированные иероглифы ККЯ (расширение B)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1438"/>
         <source>[2F800-2FA1F] CJK Compatibility Ideographs Supplement</source>
         <translation>[2F800-2FA1F] Дополнение совместимых иероглифов ККЯ</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1443"/>
         <source>[E0000-E007F] Tags</source>
         <translation>[E0000-E007F] Символы тегов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1448"/>
         <source>[F0000-FFFFD] Supplementary Private Use Area-A</source>
         <translation>[F0000-FFFFD] Дополнительные плоскости-А</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1453"/>
         <source>[100000-10FFFD] Supplementary Private Use Area-B</source>
         <translation>[100000-10FFFD] Дополнительные плоскости-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="224"/>
         <source>&amp;Height:</source>
         <translation>&amp;Высота:</translation>
     </message>
@@ -7923,46 +9476,59 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Alt+D</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="169"/>
         <source>Layer:</source>
         <translation>Слой:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="202"/>
         <source>Font settings</source>
         <translation>Параметры шрифта</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="237"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="286"/>
         <source>Oblique:</source>
         <translation>Наклон:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="296"/>
         <source>Width factor:</source>
         <translation>Коэф. ширины:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="303"/>
         <source>Font:</source>
         <translation>Шрифт:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="530"/>
         <source>Baseline Left</source>
         <translation>Слева от базовой линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="533"/>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="591"/>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="614"/>
         <source>...</source>
         <translation>…</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="588"/>
         <source>Baseline Right</source>
         <translation>Справа от базовой линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="611"/>
         <source>Baseline Center</source>
         <translation>По центру базовой линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="739"/>
         <source>Fit</source>
         <translation>Подогнать</translation>
     </message>
@@ -7974,15 +9540,18 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <source>Middle</source>
         <translation type="obsolete">Середина</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="803"/>
         <source>Diameter (⌀)</source>
         <translation>⌀ (диаметр)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="749"/>
         <source>A&amp;ligned</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="759"/>
         <source>&amp;Middle</source>
         <translation type="unfinished">&amp;Середина</translation>
     </message>
@@ -8006,6 +9575,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Не введен текст.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_exitdialog.ui" line="26"/>
         <source>QCad</source>
         <translation>QCad</translation>
     </message>
@@ -8022,10 +9592,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Alt+L</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_exitdialog.ui" line="44"/>
         <source>again Still No Text supplied.</source>
         <translation>Не введен текст</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_exitdialog.cpp" line="75"/>
         <source>Save As...</source>
         <translation>Сохранить как...</translation>
     </message>
@@ -8033,30 +9605,37 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_FileDialog</name>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="87"/>
         <source>Drawing Exchange DXF 2000 %1</source>
         <translation>Формат обмена графическими данными DXF 2000 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="89"/>
         <source>Drawing Exchange DXF R12 %1</source>
         <translation>Формат обмена графическими данными DXF R12 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="92"/>
         <source>LFF Font %1</source>
         <translation>Шрифт LFF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="96"/>
         <source>QCad Font %1</source>
         <translation>Шрифт QCad %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="97"/>
         <source>Jww Drawing %1</source>
         <translation>Чертёж Jww %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="90"/>
         <source>Drawing Exchange %1</source>
         <translation>Формат обмена графическими данными %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="98"/>
         <source>QCad 1.x file %1</source>
         <translation>Файл QCad 1.x %1</translation>
     </message>
@@ -8069,40 +9648,49 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Сохранить чертёж как</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="85"/>
         <source>Drawing Exchange DXF 2007 %1</source>
         <translation>Формат обмена графическими данными DXF 2007 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="86"/>
         <source>Drawing Exchange DXF 2004 %1</source>
         <translation>Формат обмена графическими данными DXF 2004 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="88"/>
         <source>Drawing Exchange DXF R14 %1</source>
         <translation>Формат обмена графическими данными DXF R14 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="101"/>
         <source>Block</source>
         <comment>block file</comment>
         <translation>Блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="104"/>
         <source>Drawing</source>
         <comment>drawing file</comment>
         <translation>Чертёж</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="147"/>
         <source>Open %1</source>
         <translation>Открыть %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="230"/>
         <source>Save %1 As</source>
         <translation>Сохранить %1 как</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="94"/>
         <source>dwg Drawing %1</source>
         <translation>Чертёж DWG %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="219"/>
         <source>Untitled</source>
         <translation>Безымянный</translation>
     </message>
@@ -8141,10 +9729,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_ImageOptionsDialog</name>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="14"/>
         <source>Image Export Options</source>
         <translation>Параметры экспорта изображения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="23"/>
         <source>Bitmap Size</source>
         <translation>Размер растра</translation>
     </message>
@@ -8157,18 +9747,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">480</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="144"/>
         <source>Width:</source>
         <translation>Ширина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="154"/>
         <source>Height:</source>
         <translation>Высота:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="203"/>
         <source>Background</source>
         <translation>Фон</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="209"/>
         <source>White</source>
         <translation>Белый</translation>
     </message>
@@ -8193,10 +9787,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="29"/>
         <source>Resolution:</source>
         <translation>Разрешение:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="43"/>
         <source>auto</source>
         <translation>авто</translation>
     </message>
@@ -8265,34 +9861,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">1200</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="258"/>
         <source>Colouring</source>
         <translation>Цветность</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="264"/>
         <source>Black / White</source>
         <translation>Черно-белый</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="274"/>
         <source>Coloured</source>
         <translation>Цветное</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="310"/>
         <source>Borders</source>
         <translation>Границы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="326"/>
         <source>Top / Bottom - Border:</source>
         <translation>Верхняя/нижняя граница:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="333"/>
         <source>Left / Right - Border:</source>
         <translation>Левая/правая граница:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="353"/>
         <source>set same size</source>
         <translation>установить одинаковый размер</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="219"/>
         <source>B&amp;lack</source>
         <translation>&amp;Чёрный</translation>
     </message>
@@ -8347,6 +9951,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_LayerBox</name>
     <message>
+        <location filename="../ui/qg_layerbox.cpp" line="71"/>
         <source>- Unchanged -</source>
         <translation>- Без изменений -</translation>
     </message>
@@ -8354,10 +9959,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_LayerDialog</name>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="20"/>
         <source>Layer Settings</source>
         <translation>Установки слоя</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="46"/>
         <source>Layer Name:</source>
         <translation>Название слоя:</translation>
     </message>
@@ -8366,6 +9973,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.cpp" line="65"/>
         <source>Default Pen</source>
         <translation>Перо по умолчанию</translation>
     </message>
@@ -8392,12 +10000,14 @@ The contents of a Help Layer should not appear in printout.</source>
         <translation type="obsolete">Вспомогательный слой</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="29"/>
         <source>A Construction Layer has entities of infinite straight lines intended to be used for geometric construction.
 The contents of a Construction Layer should not appear in printout.</source>
         <translation>Вспомогательный слой содержит бесконечные прямые, предназначенные для геометрических построений.
 Содержимое вспомогательного слоя не выводится на печать.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="33"/>
         <source>Construction Layer</source>
         <translation>Вспомогательный слой</translation>
     </message>
@@ -8405,42 +10015,52 @@ The contents of a Construction Layer should not appear in printout.</source>
 <context>
     <name>QG_LayerWidget</name>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="204"/>
         <source>Show all layers</source>
         <translation>Показать все слои</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="212"/>
         <source>Hide all layers</source>
         <translation>Скрыть все слои</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="220"/>
         <source>Add a layer</source>
         <translation>Добавить слой</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="228"/>
         <source>Remove the current layer</source>
         <translation>Удалить текущий слой</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="236"/>
         <source>Modify layer attributes / rename</source>
         <translation>Изменить атрибуты слоя или переименовать</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="418"/>
         <source>Layer Menu</source>
         <translation>Меню слоя</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="424"/>
         <source>&amp;Defreeze all Layers</source>
         <translation>&amp;Разморозить все слои</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="426"/>
         <source>&amp;Freeze all Layers</source>
         <translation>З&amp;аморозить все слои</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="429"/>
         <source>&amp;Add Layer</source>
         <translation>&amp;Добавить слой</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="431"/>
         <source>&amp;Remove Layer</source>
         <translation>&amp;Удалить слой</translation>
     </message>
@@ -8453,22 +10073,27 @@ The contents of a Construction Layer should not appear in printout.</source>
         <translation type="obsolete">Изменить &amp;видимость</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="245"/>
         <source>Looking for matching layer names</source>
         <translation>Поиск подходящих названий слоёв</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="433"/>
         <source>Edit Layer &amp;Attributes</source>
         <translation>Из&amp;менить слой</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="435"/>
         <source>Toggle Layer &amp;Visibility</source>
         <translation>Переключить &amp;видимость</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="437"/>
         <source>Toggle Layer &amp;Printing</source>
         <translation>Переключить &amp;печать</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="439"/>
         <source>Toggle &amp;Construction Layer</source>
         <translation>Переключить &amp;вспомогательный</translation>
     </message>
@@ -8503,10 +10128,12 @@ The contents of a Construction Layer should not appear in printout.</source>
         <translation type="obsolete">Обзор библиотеки</translation>
     </message>
     <message>
+        <location filename="../ui/qg_librarywidget.cpp" line="93"/>
         <source>Directories</source>
         <translation>Каталоги</translation>
     </message>
     <message>
+        <location filename="../ui/qg_librarywidget.cpp" line="74"/>
         <source>Insert</source>
         <translation>Вставка</translation>
     </message>
@@ -8698,118 +10325,148 @@ The contents of a Construction Layer should not appear in printout.</source>
 <context>
     <name>QG_LineTypeBox</name>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="79"/>
+        <location filename="../ui/qg_linetypebox.cpp" line="189"/>
         <source>By Layer</source>
         <translation>По слою</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="80"/>
         <source>By Block</source>
         <translation>По блоку</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="82"/>
         <source>No Pen</source>
         <translation>Нет пера</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="83"/>
         <source>Continuous</source>
         <translation>Сплошная</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="84"/>
         <source>Dot</source>
         <translation>Пунктирная</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="86"/>
         <source>Dot (small)</source>
         <translation>Пунктирная (малая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="87"/>
         <source>Dot (large)</source>
         <translation>Пунктирная (большая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="88"/>
         <source>Dash</source>
         <translation>Штриховая</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="90"/>
         <source>Dash (small)</source>
         <translation>Штриховая (малая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="91"/>
         <source>Dash (large)</source>
         <translation>Штриховая (большая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="92"/>
         <source>Dash Dot</source>
         <translation>Штрихпунктирная</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="94"/>
         <source>Dash Dot (small)</source>
         <translation>Штрихпунктирная (малая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="95"/>
         <source>Dash Dot (large)</source>
         <translation>Штрихпунктирная (большая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="96"/>
         <source>Divide</source>
         <translation>Пунктир 2</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="98"/>
         <source>Divide (small)</source>
         <translation>Пунктир 2 (малая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="99"/>
         <source>Divide (large)</source>
         <translation>Пунктир 2 (большая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="100"/>
         <source>Center</source>
         <translation>Осевая</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="102"/>
         <source>Center (small)</source>
         <translation>Осевая (малая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="103"/>
         <source>Center (large)</source>
         <translation>Осевая (большая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="104"/>
         <source>Border</source>
         <translation>Граничная</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="106"/>
         <source>Border (small)</source>
         <translation>Граничная (малая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="107"/>
         <source>Border (large)</source>
         <translation>Граничная (большая)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="75"/>
         <source>- Unchanged -</source>
         <translation>- Без изменений -</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="85"/>
         <source>Dot (tiny)</source>
         <translation>Пунктирная (крошечная)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="89"/>
         <source>Dash (tiny)</source>
         <translation>Штриховая (крошечная)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="93"/>
         <source>Dash Dot (tiny)</source>
         <translation>Штрихпунктирная (крошечная)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="97"/>
         <source>Divide (tiny)</source>
         <translation>Пунктир 2 (крошечная)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="101"/>
         <source>Center (tiny)</source>
         <translation>Осевая (крошечная)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="105"/>
         <source>Border (tiny)</source>
         <translation>Граничная (крошечная)</translation>
     </message>
@@ -8830,6 +10487,42 @@ The contents of a Construction Layer should not appear in printout.</source>
     </message>
 </context>
 <context>
+    <name>QG_ModifyHealGapsOptions</name>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="29"/>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="81"/>
+        <source>Tolerance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="36"/>
+        <source>Maximum gap distance to heal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="38"/>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="82"/>
+        <source>Close contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="40"/>
+        <source>Also close the gap between start and end of contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="42"/>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="83"/>
+        <source>Apply</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="45"/>
+        <source>Heal gaps now (or press Enter)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>QG_ModifyOffsetOptions</name>
     <message>
         <source>Modify Offset Options</source>
@@ -8847,14 +10540,17 @@ The contents of a Construction Layer should not appear in printout.</source>
 <context>
     <name>QG_MouseWidget</name>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="32"/>
         <source>Mouse</source>
         <translation>Мышь</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="71"/>
         <source>Right</source>
         <translation>Правая</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="108"/>
         <source>Left</source>
         <translation>Левая</translation>
     </message>
@@ -8863,6 +10559,7 @@ The contents of a Construction Layer should not appear in printout.</source>
         <translation type="obsolete">…</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="130"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -8889,16 +10586,19 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_PenToolBar</name>
     <message>
+        <location filename="../ui/qg_pentoolbar.cpp" line="44"/>
         <source>Line color</source>
-        <translation type="obsolete">Цвет лини</translation>
+        <translation type="unfinished">Цвет лини</translation>
     </message>
     <message>
+        <location filename="../ui/qg_pentoolbar.cpp" line="48"/>
         <source>Line width</source>
-        <translation type="obsolete">Толщина линии</translation>
+        <translation type="unfinished">Толщина линии</translation>
     </message>
     <message>
+        <location filename="../ui/qg_pentoolbar.cpp" line="52"/>
         <source>Line type</source>
-        <translation type="obsolete">Тип линии</translation>
+        <translation type="unfinished">Тип линии</translation>
     </message>
 </context>
 <context>
@@ -8971,6 +10671,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Против часовой стрелки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.cpp" line="103"/>
         <source>wrong action type</source>
         <translation>неверный тип действия</translation>
     </message>
@@ -9005,6 +10706,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_RecentFiles</name>
     <message>
+        <location filename="../ui/qg_recentfiles.cpp" line="148"/>
         <source>&amp;%1 %2</source>
         <translation>&amp;%1 %2</translation>
     </message>
@@ -9035,6 +10737,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_SelectionWidget</name>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="32"/>
         <source>Selection</source>
         <translation>Выбор</translation>
     </message>
@@ -9047,14 +10750,17 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">0</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="74"/>
         <source>Selected</source>
         <translation>Выбранные</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="102"/>
         <source>Total Length</source>
         <translation>Полная длина</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="121"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -9067,6 +10773,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Число выбранных объектов&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="153"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -9108,114 +10815,142 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_SnapToolBar</name>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="26"/>
         <source>Snap</source>
         <translation>Привязка</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="47"/>
         <source>Snap to Endpoints</source>
         <translation>Привязка к вершинам кривых</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="64"/>
         <source>Snap to equidistant points of entity</source>
         <translation>К равноудаленным точкам объекта</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="81"/>
         <source>Snap to center points</source>
         <translation>К центру</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="98"/>
         <source>Snap to intersections automatically</source>
         <translation>Привязка к точкам пересечения автоматически</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="115"/>
         <source>Snap to closest point on entity</source>
         <translation>Привязка к ближайшей точке на объекте</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="132"/>
         <source>Snap to point with given distance to endpoint</source>
         <translation>Привязка на заданном расстоянии от вершины</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="149"/>
         <source>Snap to intersections manually</source>
         <translation>Привязка к точкам пересечения вручную</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="166"/>
         <source>Snap to grid</source>
         <translation>К сетке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="183"/>
         <source>Restrict Horizontally</source>
         <translation>Ограничить горизонтально</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="200"/>
         <source>Restrict Vertically</source>
         <translation>Ограничить вертикально</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="217"/>
         <source>Move relative Zero</source>
         <translation>Переместить относительный ноль</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="234"/>
         <source>Lock relative Zero</source>
         <translation>Зафиксировать относительный ноль</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="51"/>
         <source>Free Snap</source>
         <translation>Без привязки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="56"/>
         <source>Snap on grid</source>
         <translation>К сетке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="61"/>
         <source>Snap on Endpoints</source>
         <translation>К конечным точками</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="66"/>
         <source>Snap on Entity</source>
         <translation>К объекту</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="71"/>
         <source>Snap Center</source>
         <translation>К точкам центра</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="76"/>
         <source>Snap Middle</source>
         <translation>К середине</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="81"/>
         <source>Snap Distance</source>
         <translation>На заданном расстоянии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="86"/>
         <source>Snap Intersection</source>
         <translation>К точкам пересечения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="95"/>
         <source>Restrict Horizontal</source>
         <translation>Ограничить горизонтально</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="101"/>
         <source>Restrict Vertical</source>
         <translation>Ограничить вертикально</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="108"/>
         <source>Restrict Orthogonal</source>
         <translation>Ограничить ортагонально</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="116"/>
         <source>Restrict Nothing</source>
         <translation>Без ограничений</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="123"/>
         <source>Set relative zero position</source>
         <translation>Задать положение относительного нуля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="129"/>
         <source>Lock relative zero position</source>
         <translation>Заблокировать положение относительного нуля</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="43"/>
         <source>Exclusive Snap Mode</source>
         <translation>Режим единственной привязки</translation>
     </message>
@@ -9296,18 +11031,23 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_WidgetPen</name>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="26"/>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="38"/>
         <source>Pen</source>
         <translation>Перо</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="66"/>
         <source>Line type:</source>
         <translation>Тип линии:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="98"/>
         <source>Width:</source>
         <translation>Ширина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="120"/>
         <source>Color:</source>
         <translation>Цвет:</translation>
     </message>
@@ -9315,114 +11055,143 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_WidthBox</name>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="78"/>
+        <location filename="../ui/qg_widthbox.cpp" line="286"/>
         <source>By Layer</source>
         <translation>По слою</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="79"/>
         <source>By Block</source>
         <translation>По блоку</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="81"/>
         <source>Default</source>
         <translation>По умолчанию</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="82"/>
         <source>0.00mm</source>
         <translation>0.00мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="83"/>
         <source>0.05mm</source>
         <translation>0.05мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="84"/>
         <source>0.09mm</source>
         <translation>0.09мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="85"/>
         <source>0.13mm (ISO)</source>
         <translation>0.13мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="86"/>
         <source>0.15mm</source>
         <translation>0.15мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="87"/>
         <source>0.18mm (ISO)</source>
         <translation>0.18мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="88"/>
         <source>0.20mm</source>
         <translation>0.20мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="89"/>
         <source>0.25mm (ISO)</source>
         <translation>0.25мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="90"/>
         <source>0.30mm</source>
         <translation>0.30мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="91"/>
         <source>0.35mm (ISO)</source>
         <translation>0.35мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="92"/>
         <source>0.40mm</source>
         <translation>0.40мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="93"/>
         <source>0.50mm (ISO)</source>
         <translation>0.50мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="94"/>
         <source>0.53mm</source>
         <translation>0.53мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="95"/>
         <source>0.60mm</source>
         <translation>0.60мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="96"/>
         <source>0.70mm (ISO)</source>
         <translation>0.70мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="97"/>
         <source>0.80mm</source>
         <translation>0.80мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="98"/>
         <source>0.90mm</source>
         <translation>0.90мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="99"/>
         <source>1.00mm (ISO)</source>
         <translation>1.00мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="100"/>
         <source>1.06mm</source>
         <translation>1.06мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="101"/>
         <source>1.20mm</source>
         <translation>1.20мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="102"/>
         <source>1.40mm (ISO)</source>
         <translation>1.40мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="103"/>
         <source>1.58mm</source>
         <translation>1.58мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="104"/>
         <source>2.00mm (ISO)</source>
         <translation>2.00мм (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="105"/>
         <source>2.11mm</source>
         <translation>2.11мм</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="75"/>
         <source>- Unchanged -</source>
         <translation>- Без изменений -</translation>
     </message>
@@ -9430,10 +11199,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QMessageBox</name>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1300"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1454"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1609"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1651"/>
+        <location filename="../ui/qg_dialogfactory.cpp" line="171"/>
         <source>Warning</source>
         <translation>Предупреждение</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="250"/>
+        <location filename="../ui/qg_dialogfactory.cpp" line="262"/>
         <source>Remove Layer</source>
         <translation>Удалить слой</translation>
     </message>
@@ -9442,30 +11218,37 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Слой «%1» и все объекты на нём будут удалены.</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="263"/>
         <source>Layer &quot;%1&quot; can never be removed.</source>
         <translation>Слой «%1» никогда нельзя удалить.</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="308"/>
         <source>Layer Dialog</source>
         <translation>Диалоговое окно слоя</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="423"/>
         <source>Remove Block</source>
         <translation>Удалить блок</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="424"/>
         <source>Block &quot;%1&quot; and all its entities will be removed.</source>
         <translation>Блок «%1» и все его объекты будут удалены.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.cpp" line="85"/>
         <source>Layer Properties</source>
         <translation>Свойства слоя</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.cpp" line="86"/>
         <source>Layer with a name &quot;%1&quot; already exists. Please specify a different name.</source>
         <translation>Слой «%1» уже существует. Укажите другое имя.</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="251"/>
         <source>Layer &quot;%1&quot; and all entities on it will be removed.
 This action can NOT be undone.</source>
         <translation>Слой «%1» и всё его содержимое будет удалено.
@@ -9475,10 +11258,13 @@ This action can NOT be undone.</source>
 <context>
     <name>QObject</name>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="310"/>
+        <location filename="../ui/qg_filedialog.cpp" line="363"/>
         <source>Save Drawing As</source>
         <translation>Сохранить чертёж как</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="364"/>
         <source>%1 already exists.
 Do you want to replace it?</source>
         <translation>%1 уже существует.
@@ -9497,70 +11283,87 @@ Do you want to replace it?</source>
         <translation type="obsolete">Отмена</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="462"/>
         <source>Open Drawing</source>
         <translation>Открыть чертёж</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="478"/>
         <source>Open Image</source>
         <translation>Открыть изображение</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1871"/>
         <source>Windows Bitmap</source>
         <translation>Растровое изображение Windows</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1873"/>
         <source>Joint Photographic Experts Group</source>
         <translation>Joint Photographic Experts Group</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1877"/>
         <source>Multiple-image Network Graphics</source>
         <translation>Multiple-image Network Graphics</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1879"/>
         <source>Portable Bit Map</source>
         <translation>Portable Bit Map</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1881"/>
         <source>Portable Grey Map</source>
         <translation>Portable Grey Map</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1883"/>
         <source>Portable Network Graphic</source>
         <translation>Portable Network Graphic</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1885"/>
         <source>Portable Pixel Map</source>
         <translation>Portable Pixel Map</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1887"/>
         <source>X Bitmap Format</source>
         <translation>X Bitmap Format</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1889"/>
         <source>X Pixel Map</source>
         <translation>X Pixel Map</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="471"/>
         <source>All Image Files (%1)</source>
         <translation>Все файлы изображений (%1)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1875"/>
         <source>Graphics Interchange Format</source>
         <translation>Graphics Interchange Format</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="430"/>
         <source>Drawing Exchange %1</source>
         <translation>Drawing Exchange %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="435"/>
         <source>QCad 1.x file %1</source>
         <translation>Файл QCad 1.x %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="437"/>
         <source>Font %1</source>
         <translation>Шрифт %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="473"/>
         <source>All Files (*.*)</source>
         <translation>Все файлы (*.*)</translation>
     </message>
@@ -9569,82 +11372,122 @@ Do you want to replace it?</source>
         <translation type="obsolete">Нет</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="179"/>
+        <location filename="../lib/engine/rs_units.cpp" line="235"/>
         <source>Inch</source>
         <translation>Дюйм</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="181"/>
+        <location filename="../lib/engine/rs_units.cpp" line="237"/>
         <source>Foot</source>
         <translation>Фут</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="183"/>
+        <location filename="../lib/engine/rs_units.cpp" line="239"/>
         <source>Mile</source>
         <translation>Миля</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="185"/>
+        <location filename="../lib/engine/rs_units.cpp" line="241"/>
         <source>Millimeter</source>
         <translation>Миллиметр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="187"/>
+        <location filename="../lib/engine/rs_units.cpp" line="243"/>
         <source>Centimeter</source>
         <translation>Сантиметр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="189"/>
+        <location filename="../lib/engine/rs_units.cpp" line="245"/>
         <source>Meter</source>
         <translation>Метр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="191"/>
+        <location filename="../lib/engine/rs_units.cpp" line="247"/>
         <source>Kilometer</source>
         <translation>Километр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="193"/>
+        <location filename="../lib/engine/rs_units.cpp" line="249"/>
         <source>Microinch</source>
         <translation>Микродюйм</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="195"/>
+        <location filename="../lib/engine/rs_units.cpp" line="251"/>
         <source>Mil</source>
         <translation>Мил</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="197"/>
+        <location filename="../lib/engine/rs_units.cpp" line="253"/>
         <source>Yard</source>
         <translation>Ярд</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="199"/>
+        <location filename="../lib/engine/rs_units.cpp" line="255"/>
         <source>Angstrom</source>
         <translation>Ангстрем</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="201"/>
+        <location filename="../lib/engine/rs_units.cpp" line="257"/>
         <source>Nanometer</source>
         <translation>Нанометр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="203"/>
+        <location filename="../lib/engine/rs_units.cpp" line="259"/>
         <source>Micron</source>
         <translation>Микрон</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="205"/>
+        <location filename="../lib/engine/rs_units.cpp" line="261"/>
         <source>Decimeter</source>
         <translation>Дециметр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="207"/>
+        <location filename="../lib/engine/rs_units.cpp" line="263"/>
         <source>Decameter</source>
         <translation>Декаметр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="209"/>
+        <location filename="../lib/engine/rs_units.cpp" line="265"/>
         <source>Hectometer</source>
         <translation>Гектометр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="211"/>
+        <location filename="../lib/engine/rs_units.cpp" line="267"/>
         <source>Gigameter</source>
         <translation>Гигаметр</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="213"/>
+        <location filename="../lib/engine/rs_units.cpp" line="269"/>
         <source>Astro</source>
         <translation>Астрономическая единица</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="215"/>
+        <location filename="../lib/engine/rs_units.cpp" line="271"/>
         <source>Lightyear</source>
         <translation>Световой год</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="217"/>
+        <location filename="../lib/engine/rs_units.cpp" line="273"/>
         <source>Parsec</source>
         <translation>Парсек</translation>
     </message>
@@ -9654,41 +11497,81 @@ Do you want to replace it?</source>
     </message>
     <message>
         <source>Loading..</source>
-        <translation>Загрузка..</translation>
+        <translation type="vanished">Загрузка..</translation>
     </message>
     <message>
         <source>Loading Library Paths..</source>
         <translation type="obsolete">Загрузка библиотечных элементов..</translation>
     </message>
     <message>
+        <location filename="../main/main.cpp" line="345"/>
+        <source>Инициализация системных путей и настроек...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="350"/>
+        <source>Загрузка шрифтов (LFF)...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="355"/>
+        <source>Загрузка штриховок...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="362"/>
+        <source>Создание рабочего пространства и панелей...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="407"/>
+        <source>Загрузка документов и плагинов...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="413"/>
         <source>Loading File %1..</source>
         <translation>Загрузка файла %1..</translation>
     </message>
     <message>
+        <location filename="../main/main.cpp" line="439"/>
+        <source>Готово</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="396"/>
         <source>Loading...</source>
         <translation>Загрузка...</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1360"/>
         <source>enter an integer number</source>
         <translation>введите целое число</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1364"/>
+        <location filename="../main/doc_plugin_interface.cpp" line="1386"/>
+        <location filename="../main/doc_plugin_interface.cpp" line="1403"/>
         <source>LibreCAD query</source>
         <translation>Запрос LibreCAD</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1382"/>
         <source>enter a number</source>
         <translation>Введите число</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1399"/>
         <source>enter text</source>
         <translation>Введите текст</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="436"/>
         <source>LFF Font %1</source>
         <translation>Шрифт LFF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="438"/>
         <source>Jww %1</source>
         <translation>Jww %1</translation>
     </message>
@@ -9701,1451 +11584,1803 @@ Do you want to replace it?</source>
         <translation type="obsolete">Все файлы изображений (%1) </translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1891"/>
         <source>Scalable Vector Graphics</source>
         <translation>Векторный формат SVG</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1893"/>
         <source>SGI Black &amp; White</source>
         <translation>Чёрно-белый SGI</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1895"/>
         <source>Encapsulated PostScript</source>
         <translation>Встраиваемый Postscript</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1897"/>
         <source>Encapsulated PostScript Format</source>
         <translation>Встраиваемый формат Postscript</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1899"/>
         <source>Encapsulated PostScript Interchange</source>
         <translation>Встраиваемый формат Postscript для обмена</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1901"/>
         <source>Windows Icon</source>
         <translation>Значок Windows</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1903"/>
         <source>JPEG 2000</source>
         <translation>JPEG 2000</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1905"/>
         <source>ZSoft Paintbrush</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1907"/>
         <source>PC Paint</source>
         <translation>PC Paint</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1909"/>
         <source>SGI-Bilddatei</source>
         <translation>SGI-Bilddatei</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1911"/>
         <source>Targa Image File</source>
         <translation>Файл изображения Targa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1913"/>
         <source>Tagged Image File Format</source>
         <translation>Теговый формат растровых изображений</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="429"/>
         <source>Old Drawing Exchange %1</source>
         <translation>Старый DXF %1</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="137"/>
         <source>Opened dwg file version %1.</source>
         <translation>Открыт файл DWG версии %1.</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3945"/>
         <source>unknown error opening dwg file</source>
         <translation>неизвестная ошибка при открытии файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3949"/>
         <source>can&apos;t open this dwg file</source>
         <translation>невозможно открыть данный файл DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3953"/>
         <source>unsupported dwg version</source>
         <translation>неподдерживаемая версия DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3961"/>
         <source>error reading file header in dwg file</source>
         <translation>ошибка чтения заголовка файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3965"/>
         <source>error reading header vars in dwg file</source>
         <translation>ошибка чтения заголовка переменных файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3969"/>
         <source>error reading classes in dwg file</source>
         <translation>ошибка чтения классов файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3973"/>
         <source>error reading offsets in dwg file</source>
         <translation>ошибка чтения смещений файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3977"/>
         <source>error reading tables in dwg file</source>
         <translation>ошибка чтения таблиц файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3985"/>
         <source>error reading entities in dwg file</source>
         <translation>ошибка чтения объектов файла DWG</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="433"/>
         <source>dwg Drawing %1</source>
         <translation>Чертёж DWG %1</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_graphic.cpp" line="338"/>
         <source>File on disk modified. Please save to another file to avoid data loss! File modified: %1</source>
         <translation>Изменён файл на диске. Для избежания потери данных сохраните в файл с другим именем! Файл изменён: %1</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_entitycontainer.cpp" line="1569"/>
         <source>Hatch failed due to a gap=%1 between (%2, %3) and (%4, %5)</source>
         <translation>Ошибка штриховки из-за расстояния %1 между (%2; %3) и (%4; %5)</translation>
     </message>
     <message>
+        <location filename="../lib/fileio/rs_fileio.cpp" line="69"/>
         <source>Warning</source>
         <translation>Предупреждение</translation>
     </message>
     <message>
+        <location filename="../lib/fileio/rs_fileio.cpp" line="70"/>
         <source>experimental, save your work first.
 Continue?</source>
         <translation>Экспериментально, сперва сохраните свою работу.
 Продолжить?</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3981"/>
         <source>error reading blocks in dwg file</source>
         <translation>Ошибка чтения блоков файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3989"/>
         <source>error reading objects in dwg file</source>
         <translation>Ошибка чтения объектов файла DWG</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="51"/>
         <source>: duplicated command: %1 is already taken by %2</source>
         <translation>: повтор команды: «%1» уже занято «%2»</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="84"/>
         <source>point</source>
         <comment>draw point</comment>
         <translation>точка</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="87"/>
         <source>po</source>
         <comment>draw point</comment>
         <translation>тч</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="94"/>
         <source>line</source>
         <comment>draw line</comment>
         <translation>линия</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="95"/>
         <source>li</source>
         <comment>draw line</comment>
         <translation>ли</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="96"/>
         <source>l</source>
         <comment>draw line</comment>
         <translation>л</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="101"/>
         <source>polyline</source>
         <comment>draw polyline</comment>
         <translation>ломаная</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="102"/>
         <source>pl</source>
         <comment>draw polyline</comment>
         <translation>ло</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="107"/>
         <source>free</source>
         <comment>draw freehand line</comment>
         <translation>произвольная</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="108"/>
         <source>fhl</source>
         <comment>draw freehand line</comment>
         <translation>произ</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="113"/>
         <source>spline</source>
         <comment>draw spline</comment>
         <translation>сплайн</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="114"/>
         <source>spl</source>
         <comment>draw spline</comment>
         <translation>спл</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="119"/>
         <source>spline2</source>
         <comment>spline through points</comment>
         <translation>сплайн2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="120"/>
         <source>stp</source>
         <comment>spline through points</comment>
         <translatorcomment>счт -- сплайн через точку</translatorcomment>
         <translation>счт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="125"/>
         <source>offset</source>
         <comment>create offset</comment>
         <translation>смещение</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="126"/>
         <source>parallel</source>
         <comment>create offset</comment>
         <translation>параллельно</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="127"/>
         <source>o</source>
         <comment>create offset</comment>
         <translation>с</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="128"/>
         <source>pa</source>
         <comment>create offset</comment>
         <translation>па</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="133"/>
         <source>ptp</source>
         <comment>parallel through point</comment>
         <translatorcomment>пчт -- параллельно через точку</translatorcomment>
         <translation>пчт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="134"/>
         <source>pp</source>
         <comment>parallel through point</comment>
         <translatorcomment>пт -- параллельно через точку</translatorcomment>
         <translation>пт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="139"/>
         <source>bisect</source>
         <comment>angle bisector</comment>
         <translation>бисекция</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="140"/>
         <source>bi</source>
         <comment>angle bisector</comment>
         <translation>би</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="145"/>
         <source>tangentpc</source>
         <comment>tangent point and circle</comment>
         <translatorcomment>кастелто -- касательная точка окружность</translatorcomment>
         <translation>касателто</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="146"/>
         <source>tanpc</source>
         <comment>tangent point and circle</comment>
         <translatorcomment>касто -- касательная точка окружность</translatorcomment>
         <translation>касто</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="151"/>
         <source>perp</source>
         <comment>perpendicular line</comment>
         <translation>перп</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="152"/>
         <source>ortho</source>
         <comment>perpendicular line</comment>
         <translation>орто</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="157"/>
         <source>vertical</source>
         <comment>vertical line</comment>
         <translation>вертикаль</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="158"/>
         <source>ver</source>
         <comment>vertical line</comment>
         <translation>вер</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="163"/>
         <source>horizontal</source>
         <comment>horizontal line</comment>
         <translation>горизонт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="164"/>
         <source>hor</source>
         <comment>horizontal line</comment>
         <translation>гор</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="169"/>
         <source>rectangle</source>
         <comment>draw rectangle</comment>
         <translation>прямоугольник</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="170"/>
         <source>rectang</source>
         <comment>draw rectangle</comment>
         <translation>прямоуг</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="171"/>
         <source>rect</source>
         <comment>draw rectangle</comment>
         <translation>прям</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="172"/>
         <source>rec</source>
         <comment>draw rectangle</comment>
         <translation>пр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="177"/>
         <source>polygon2v</source>
         <comment>polygon by 2 vertices</comment>
         <translation>многоуг2в</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="178"/>
         <source>poly2</source>
         <comment>polygon by 2 vertices</comment>
         <translation>мног2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="183"/>
         <source>arc</source>
         <comment>draw arc</comment>
         <translation>дуга</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="185"/>
         <source>a</source>
         <comment>draw arc</comment>
         <translation>д</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="190"/>
         <source>circle</source>
         <comment>draw circle</comment>
         <translation>окружность</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="191"/>
         <source>ci</source>
         <comment>draw circle</comment>
         <translation>ок</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="196"/>
         <source>circle2</source>
         <comment>circle 2 points</comment>
         <translation>окружность2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="197"/>
         <source>c2</source>
         <comment>circle 2 points</comment>
         <translation>о2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="202"/>
         <source>circle3</source>
         <comment>circle 3 points</comment>
         <translation>окружность3</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="203"/>
         <source>c3</source>
         <comment>circle 3 points</comment>
         <translation>о3</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="208"/>
         <source>circlecr</source>
         <comment>circle with center and radius</comment>
         <translatorcomment>окрцр -- окружность центр радиус</translatorcomment>
         <translation>окрцр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="209"/>
         <source>cc</source>
         <comment>circle with center and radius</comment>
         <translation>ор</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="214"/>
         <source>tan3</source>
         <comment>circle tangent to 3</comment>
         <translation>кас3</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="215"/>
         <source>ct3</source>
         <comment>circle tangent to 3</comment>
         <translation>ок3</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="220"/>
         <source>ellipseinscribed</source>
         <comment>inscribed ellipse</comment>
         <translation>эллипсвписанный</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="221"/>
         <source>ei</source>
         <comment>inscribed ellipse</comment>
         <translatorcomment>эв -- эллипс вписанный</translatorcomment>
         <translation>эв</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="222"/>
         <source>ie</source>
         <comment>inscribed ellipse</comment>
         <translatorcomment>вэ -- вписанный эллипс</translatorcomment>
         <translation>вэ</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="227"/>
         <source>hatch</source>
         <comment>draw hatch</comment>
         <translation>штриховка</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="228"/>
         <source>ha</source>
         <comment>draw hatch</comment>
         <translation>шт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="233"/>
         <source>mtext</source>
         <comment>draw mtext</comment>
         <translation>мтекст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="234"/>
         <source>mtxt</source>
         <comment>draw mtext</comment>
         <translation>мтек</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="239"/>
         <source>text</source>
         <comment>draw text</comment>
         <translation>текст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="240"/>
         <source>txt</source>
         <comment>draw text</comment>
         <translation>тек</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="245"/>
         <source>regen</source>
         <comment>zoom - redraw</comment>
         <translation>перестроить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="246"/>
         <source>redraw</source>
         <comment>zoom - redraw</comment>
         <translation>обновить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="247"/>
         <source>rg</source>
         <comment>zoom - redraw</comment>
         <translation>об</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="248"/>
         <source>zr</source>
         <comment>zoom - redraw</comment>
         <translation>уоб</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="253"/>
         <source>zoomwindow</source>
         <comment>zoom - window</comment>
         <translation>увеличитьокном</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="254"/>
         <source>zw</source>
         <comment>zoom - window</comment>
         <translation>уо</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="259"/>
         <source>zoomauto</source>
         <comment>zoom - auto</comment>
         <translation>увеличитьавто</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="260"/>
         <source>za</source>
         <comment>zoom - auto</comment>
         <translation>уа</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="265"/>
         <source>zoompan</source>
         <comment>zoom - pan</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="266"/>
         <source>zp</source>
         <comment>zoom - pan</comment>
         <translation type="unfinished">ус</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="271"/>
         <source>zoomprevious</source>
         <comment>zoom - previous</comment>
         <translation>увеличитьпредыдущий</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="272"/>
         <source>zv</source>
         <comment>zoom - previous</comment>
         <translation>уп</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="277"/>
         <source>kill</source>
         <comment>kill all actions</comment>
         <translation>прекратить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="278"/>
         <source>k</source>
         <comment>kill all actions</comment>
         <translation>пр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="283"/>
         <source>undo</source>
         <comment>undo cycle</comment>
         <translation>отменить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="284"/>
         <source>u</source>
         <comment>undo cycle</comment>
         <translation>о</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="289"/>
         <source>redo</source>
         <comment>redo cycle</comment>
         <translation>повторить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="290"/>
         <source>r</source>
         <comment>redo cycle</comment>
         <translation>п</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="295"/>
         <source>dimaligned</source>
         <comment>dimension - aligned</comment>
         <translation>размвыравн</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="296"/>
         <source>da</source>
         <comment>dimension - aligned</comment>
         <translation>рв</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="301"/>
         <source>dimhorizontal</source>
         <comment>dimension - horizontal</comment>
         <translation>размгориз</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="302"/>
         <source>dh</source>
         <comment>dimension - horizontal</comment>
         <translation>рг</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="307"/>
         <source>dimvertical</source>
         <comment>dimension - vertical</comment>
         <translation>размверт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="308"/>
         <source>dv</source>
         <comment>dimension - vertical</comment>
         <translation>рв</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="313"/>
         <source>dimlinear</source>
         <comment>dimension - linear</comment>
         <translation>размлин</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="314"/>
         <source>dl</source>
         <comment>dimension - linear</comment>
         <translation>рл</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="315"/>
         <source>dr</source>
         <comment>dimension - linear</comment>
         <translatorcomment>рл -- размер линейный</translatorcomment>
         <translation>рл</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="320"/>
         <source>dimangular</source>
         <comment>dimension - angular</comment>
         <translation>размугл</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="321"/>
         <source>dan</source>
         <comment>dimension - angular</comment>
         <translation>руг</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="326"/>
         <source>dimradial</source>
         <comment>dimension - radial</comment>
         <translation>размрадиал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="327"/>
         <source>dimradius</source>
         <comment>dimension - radius</comment>
         <translation>размрадиус</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="332"/>
         <source>dimdiametric</source>
         <comment>dimension - diametric</comment>
         <translation>размдиаметр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="333"/>
         <source>dimdiameter</source>
         <comment>dimension - diametric</comment>
         <translation>размдиам</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="334"/>
         <source>dd</source>
         <comment>dimension - diametric</comment>
         <translation>рд</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="339"/>
         <source>dimleader</source>
         <comment>dimension - leader</comment>
         <translation>размвын</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="340"/>
         <source>ld</source>
         <comment>dimension - leader</comment>
         <translation>пв</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="345"/>
         <source>dimregen</source>
         <comment>dimension - regenerate</comment>
         <translation>размпер</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="351"/>
         <source>restrictnothing</source>
         <comment>restrict - nothing</comment>
         <translation>безограничения</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="352"/>
         <source>rn</source>
         <comment>restrict - nothing</comment>
         <translation>он</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="357"/>
         <source>restrictorthogonal</source>
         <comment>restrict - orthogonal</comment>
         <translation>огрорт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="358"/>
         <source>rr</source>
         <comment>restrict - orthogonal</comment>
         <translation>оо</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="363"/>
         <source>restricthorizontal</source>
         <comment>restrict - horizontal</comment>
         <translation>огргор</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="364"/>
         <source>rh</source>
         <comment>restrict - horizontal</comment>
         <translation>ог</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="369"/>
         <source>restrictvertical</source>
         <comment>restrict - vertical</comment>
         <translation>огрверт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="370"/>
         <source>rv</source>
         <comment>restrict - vertical</comment>
         <translation>ов</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="375"/>
         <source>move</source>
         <comment>modify - move (copy)</comment>
         <translation>сдвиг</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="376"/>
         <source>mv</source>
         <comment>modify - move (copy)</comment>
         <translation>сд</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="381"/>
         <source>bevel</source>
         <comment>modify - bevel</comment>
         <translation>фаска</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="382"/>
         <source>bev</source>
         <comment>modify - bevel</comment>
         <translation>фас</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="383"/>
         <source>ch</source>
         <comment>modify - bevel</comment>
         <translation>иф</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="388"/>
         <source>fillet</source>
         <comment>modify - fillet</comment>
         <translation>скругление</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="389"/>
         <source>fi</source>
         <comment>modify - fillet</comment>
         <translatorcomment>ск -- скруглить</translatorcomment>
         <translation>ск</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="394"/>
         <source>divide</source>
         <comment>modify - divide (cut)</comment>
         <translation>разделить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="395"/>
         <source>cut</source>
         <comment>modify - divide (cut)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="396"/>
         <source>div</source>
         <comment>modify - divide (cut)</comment>
         <translation>разд</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="402"/>
         <source>mirror</source>
         <comment>modify -  mirror</comment>
         <translation>отразить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="403"/>
         <source>mi</source>
         <comment>modify -  mirror</comment>
         <translation>от</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="408"/>
         <source>revert</source>
         <comment>modify -  revert direction</comment>
         <translation>обратить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="409"/>
         <source>rev</source>
         <comment>modify -  revert direction</comment>
         <translation>обр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="414"/>
+        <source>sortc</source>
+        <comment>sort -  sort contour</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="415"/>
+        <source>sort</source>
+        <comment>sort -  sort contour</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="420"/>
+        <source>heal</source>
+        <comment>heal - heal gaps</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="421"/>
+        <source>healgaps</source>
+        <comment>heal - heal gaps</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="426"/>
         <source>rotate</source>
         <comment>modify - rotate</comment>
         <translation>повернуть</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="427"/>
         <source>ro</source>
         <comment>modify - rotate</comment>
         <translation>по</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="432"/>
         <source>scale</source>
         <comment>modify - scale</comment>
         <translation>масштаб</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="433"/>
         <source>sz</source>
         <comment>modify - scale</comment>
         <translation>ма</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="438"/>
         <source>trim</source>
         <comment>modify - trim (extend)</comment>
         <translation>подогнать</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="439"/>
         <source>tm</source>
         <comment>modify - trim (extend)</comment>
         <translation>под</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="444"/>
         <source>trim2</source>
         <comment>modify - multi trim (extend)</comment>
         <translation>подогнать2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="445"/>
         <source>tm2</source>
         <comment>modify - multi trim (extend)</comment>
         <translation>под2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="451"/>
         <source>lengthen</source>
         <comment>modify - lengthen</comment>
         <translation>удлинить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="452"/>
         <source>le</source>
         <comment>modify - lengthen</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="457"/>
         <source>stretch</source>
         <comment>modify - stretch</comment>
         <translation>вытянуть</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="458"/>
         <source>ss</source>
         <comment>modify - stretch</comment>
         <translation type="unfinished">вы</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="463"/>
         <source>delete</source>
         <comment>modify - delete (erase)</comment>
         <translation>удалить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="464"/>
         <source>er</source>
         <comment>modify - delete (erase)</comment>
         <translation>уд</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="465"/>
         <source>del</source>
         <comment>modify - delete (erase)</comment>
         <translation>удал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="470"/>
         <source>explode</source>
         <comment>explode block/polyline into entities</comment>
         <translation>разрушить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="471"/>
         <source>xp</source>
         <comment>explode block/polyline into entities</comment>
         <translation>ра</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="476"/>
         <source>snapfree</source>
         <comment>snap - free</comment>
         <translation>привнет</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="477"/>
         <source>os</source>
         <comment>snap - free</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="478"/>
         <source>sf</source>
         <comment>snap - free</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="483"/>
         <source>snapcenter</source>
         <comment>snap - center</comment>
         <translation>привцентр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="484"/>
         <source>sc</source>
         <comment>snap - center</comment>
         <translation>пц</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="489"/>
         <source>snapdist</source>
         <comment>snap - distance to endpoints</comment>
         <translation>привраст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="490"/>
         <source>sd</source>
         <comment>snap - distance to endpoints</comment>
         <translation>пр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="495"/>
         <source>snapend</source>
         <comment>snap - end points</comment>
         <translation>привкон</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="496"/>
         <source>se</source>
         <comment>snap - end points</comment>
         <translation>пк</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="501"/>
         <source>snapgrid</source>
         <comment>snap - grid</comment>
         <translation>привсет</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="502"/>
         <source>sg</source>
         <comment>snap - grid</comment>
         <translation>пс</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="507"/>
         <source>snapintersection</source>
         <comment>snap - intersection</comment>
         <translation>привпресеч</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="508"/>
         <source>si</source>
         <comment>snap - intersection</comment>
         <translation>пп</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="513"/>
         <source>snapmiddle</source>
         <comment>snap - middle points</comment>
         <translation>привсеред</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="514"/>
         <source>sm</source>
         <comment>snap - middle points</comment>
         <translation>пср</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="519"/>
         <source>snaponentity</source>
         <comment>snap - on entity</comment>
         <translation>привобъект</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="520"/>
         <source>sn</source>
         <comment>snap - on entity</comment>
         <translation>по</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="521"/>
         <source>np</source>
         <comment>snap - on entity</comment>
         <translation>пр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="526"/>
         <source>setrelativezero</source>
         <comment>set relative zero position</comment>
         <translation>отнноль</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="527"/>
         <source>rz</source>
         <comment>set relative zero position</comment>
         <translation>он</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="532"/>
         <source>selectall</source>
         <comment>Select all entities</comment>
         <translation>выбратьвсе</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="533"/>
         <source>sa</source>
         <comment>Select all entities</comment>
         <translatorcomment>вв -- выбрать все</translatorcomment>
         <translation>вв</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="538"/>
         <source>deselectall</source>
         <comment>deselect all entities</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="539"/>
         <source>tn</source>
         <comment>deselect all entities</comment>
         <translation type="unfinished">ов</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="544"/>
         <source>modifyattr</source>
         <comment>modify attribute</comment>
         <translation>изматр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="545"/>
         <source>attr</source>
         <comment>modify attribute</comment>
         <translation>атр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="546"/>
         <source>ma</source>
         <comment>modify attribute</comment>
         <translation>иа</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="551"/>
         <source>properties</source>
         <comment>modify properties</comment>
         <translation>свойства</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="552"/>
         <source>prop</source>
         <comment>modify properties</comment>
         <translation>свойст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="558"/>
         <source>distance</source>
         <comment>distance point to point</comment>
         <translation>расстояние</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="559"/>
         <source>dist</source>
         <comment>distance point to point</comment>
         <translation>расст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="560"/>
         <source>dpp</source>
         <comment>distance point to point</comment>
         <translatorcomment>ртт -- расстояние точка точка</translatorcomment>
         <translation>ртт</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="565"/>
         <source>angle</source>
         <comment>measure angle</comment>
         <translation>угол</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="566"/>
         <source>ang</source>
         <comment>measure angle</comment>
         <translation>уг</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="571"/>
         <source>area</source>
         <comment>measure area</comment>
         <translation>область</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="572"/>
         <source>ar</source>
         <comment>measure area</comment>
         <translation>об</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="597"/>
+        <location filename="../cmd/rs_commands.cpp" line="617"/>
         <source>angle</source>
         <translation>угол</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="598"/>
         <source>dpi</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="599"/>
+        <location filename="../cmd/rs_commands.cpp" line="629"/>
         <source>close</source>
         <translation>закрыть</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="600"/>
+        <location filename="../cmd/rs_commands.cpp" line="625"/>
         <source>chord length</source>
         <translation>длина хорды</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="601"/>
+        <location filename="../cmd/rs_commands.cpp" line="632"/>
         <source>columns</source>
         <translation>столбцов</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="602"/>
         <source>columnspacing</source>
         <translation>столбинтервал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="603"/>
+        <location filename="../cmd/rs_commands.cpp" line="640"/>
         <source>factor</source>
         <translation>коэффициент</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="604"/>
         <source>length</source>
         <translation>длина</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="605"/>
         <source>length1</source>
         <comment>bevel/fillet lenght1</comment>
         <translation>длина1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="606"/>
         <source>length2</source>
         <comment>bevel/fillet lenght2</comment>
         <translation>длина2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="607"/>
         <source>number</source>
         <translation>номер</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="608"/>
+        <location filename="../cmd/rs_commands.cpp" line="663"/>
         <source>radius</source>
         <translation>радиус</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="609"/>
         <source>rows</source>
         <translation>строк</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="610"/>
         <source>rowspacing</source>
         <translation>рядинтервал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="611"/>
+        <location filename="../cmd/rs_commands.cpp" line="678"/>
         <source>through</source>
         <translation>через</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="612"/>
         <source>trim</source>
         <translation>подогнать</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="618"/>
         <source>ang</source>
         <comment>angle</comment>
         <translation>уго</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="619"/>
         <source>an</source>
         <comment>angle</comment>
         <translation>уг</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="621"/>
         <source>center</source>
         <translation>центр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="622"/>
         <source>cen</source>
         <comment>center</comment>
         <translation>цен</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="623"/>
         <source>ce</source>
         <comment>center</comment>
         <translation>це</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="627"/>
         <source>cl</source>
         <comment>chord length</comment>
         <translatorcomment>дх -- длинна хорды</translatorcomment>
         <translation>дх</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="630"/>
         <source>c</source>
         <comment>close</comment>
         <translation>з</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="633"/>
         <source>cols</source>
         <comment>columns</comment>
         <translation>столб</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="634"/>
         <source>co</source>
         <comment>columns</comment>
         <translation>ст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="636"/>
         <source>columnspacing</source>
         <comment>columnspacing for inserts</comment>
         <translation>столбинтервал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="637"/>
         <source>colspacing</source>
         <comment>columnspacing for inserts</comment>
         <translation>стинтервал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="638"/>
         <source>cs</source>
         <comment>columnspacing for inserts</comment>
         <translation>си</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="641"/>
         <source>fact</source>
         <comment>factor</comment>
         <translation>коэф</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="642"/>
         <source>f</source>
         <comment>factor</comment>
         <translation>к</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="644"/>
         <source>help</source>
         <translation>помощь</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="645"/>
         <source>?</source>
         <comment>help</comment>
         <translation>?</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="647"/>
         <source>length</source>
         <comment>length</comment>
         <translation>длина</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="648"/>
         <source>len</source>
         <comment>length</comment>
         <translation>дл</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="649"/>
         <source>l</source>
         <comment>length</comment>
         <translation>д</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="651"/>
         <source>length1</source>
         <comment>length1</comment>
         <translation>длина1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="652"/>
         <source>len1</source>
         <comment>length1</comment>
         <translation>дл1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="653"/>
         <source>l1</source>
         <comment>length1</comment>
         <translation>д1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="655"/>
         <source>length2</source>
         <comment>length2</comment>
         <translation>длина2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="656"/>
         <source>len2</source>
         <comment>length2</comment>
         <translation>дл2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="657"/>
         <source>l2</source>
         <comment>length2</comment>
         <translation>д2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="659"/>
         <source>number</source>
         <comment>number</comment>
         <translation>номер</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="660"/>
         <source>num</source>
         <comment>number</comment>
         <translation>ном</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="661"/>
         <source>n</source>
         <comment>number</comment>
         <translation>н</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="664"/>
         <source>ra</source>
         <comment>radius</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="666"/>
         <source>reversed</source>
         <comment>reversed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="667"/>
+        <location filename="../cmd/rs_commands.cpp" line="668"/>
         <source>rev</source>
         <comment>reversed</comment>
         <translation>обр</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="670"/>
         <source>row</source>
         <comment>row</comment>
         <translation>ряд</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="672"/>
         <source>rowspacing</source>
         <comment>rowspacing for inserts</comment>
         <translation>рядинтервал</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="673"/>
         <source>rs</source>
         <comment>rowspacing for inserts</comment>
         <translation>ри</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="675"/>
         <source>text</source>
         <translation>текст</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="676"/>
         <source>t</source>
         <comment>text</comment>
         <translation>т</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="679"/>
         <source>t</source>
         <comment>through</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="681"/>
         <source>undo</source>
         <translation>отменить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="682"/>
         <source>u</source>
         <comment>undo</comment>
         <translation>о</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="684"/>
         <source>redo</source>
         <translation>повторить</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="685"/>
         <source>r</source>
         <comment>redo</comment>
         <translation>п</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="687"/>
         <source>back</source>
         <translation>назад</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="688"/>
         <source>b</source>
         <comment>back</comment>
         <translation>н</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="693"/>
         <source>paperoffset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="694"/>
         <source>graphoffset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="824"/>
         <source>Command: %1 (%2)</source>
         <translation>Команда: %1 (%2)</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="831"/>
         <source>RS_Commands:: command not found: %1</source>
         <translation>RS_Commands:: команда не найдена: %1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="866"/>
+        <location filename="../cmd/rs_commands.cpp" line="885"/>
         <source>Command not found: %1</source>
         <translation>Команда не найдена: %1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="871"/>
         <source>Accepted keycode: %1</source>
         <translation>Принята клавиатурная последовательность: %1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="924"/>
         <source>Available commands:</source>
         <translation>Доступные команды:</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="938"/>
         <source>cal</source>
         <comment>command to trigger cli calculator</comment>
         <translation>выч</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="939"/>
         <source>calculate</source>
         <comment>command to trigger cli calculator</comment>
         <translation>вычислить</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="177"/>
         <source>None</source>
         <comment>unknown length unit</comment>
         <translation>Нет</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3957"/>
         <source>error reading file metadata in dwg file</source>
         <translation>ошибка чтения метаданных файла DWG</translation>
     </message>
     <message>
+        <location filename="../lib/gui/rs_eventhandler.cpp" line="240"/>
         <source>Calculator error for input: </source>
         <translation>Ошибка вычисления в: </translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="690"/>
         <source>bw</source>
         <translation>чб</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="691"/>
         <source>blackwhite</source>
         <translation>чернобелый</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="692"/>
         <source>color</source>
         <translation>цветной</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="397"/>
         <source>di</source>
         <comment>modify - divide (cut)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="446"/>
         <source>t2</source>
         <comment>modify - multi trim (extend)</comment>
         <translation>п2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="553"/>
         <source>mp</source>
         <comment>modify properties</comment>
         <translatorcomment>ис -- изменить свойства</translatorcomment>
         <translation>ис</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="64"/>
+        <source>Arc</source>
+        <translation type="unfinished">Дуга</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="65"/>
         <source>Block</source>
         <translation>Блок</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="66"/>
         <source>Circle</source>
         <translation>Окружность</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="67"/>
         <source>Curve</source>
         <translation>Кривая</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="68"/>
         <source>Edit</source>
         <translation>Правка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="69"/>
         <source>Ellipse</source>
         <translation>Эллипс</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="70"/>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="90"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="71"/>
         <source>Dimension</source>
         <translation>Размер</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="72"/>
         <source>Info</source>
         <translation>Информация</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="73"/>
         <source>Layer</source>
         <translation>Слой</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="74"/>
         <source>Line</source>
         <translation>Линия</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="75"/>
         <source>Modify</source>
         <translation>Изменить</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="76"/>
         <source>Options</source>
         <translation>Параметры</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="77"/>
         <source>Other</source>
         <translation>Прочее</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="78"/>
+        <source>Point</source>
+        <translation type="unfinished">Точка</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="79"/>
         <source>Polyline</source>
         <translation>Полилиния</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="80"/>
         <source>Restriction</source>
         <translation>Ограничение</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="81"/>
         <source>Select</source>
         <translation>Выбрать</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="82"/>
         <source>Snap</source>
         <translation>Привязка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="83"/>
         <source>Snap Extras</source>
         <translation>Дополнительная привязка</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="84"/>
         <source>View</source>
         <translation>Вид</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2741"/>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="85"/>
         <source>Widgets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="430"/>
         <source>Creators</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2737"/>
         <source>Wiki</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2738"/>
         <source>User&apos;s Manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2739"/>
         <source>Commands</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
         <source>Style Sheets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Custom Widgets</source>
+        <location filename="../main/qc_applicationwindow.cpp" line="2743"/>
+        <source>Release Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2742"/>
         <source>Forum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.cpp" line="57"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="168"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="222"/>
         <source>All</source>
         <translation type="unfinished">Всё</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1491"/>
         <source>Invalid objects removed:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11179,10 +13414,12 @@ Continue?</source>
 <context>
     <name>RS_ActionBlocksCreate</name>
     <message>
+        <location filename="../actions/rs_actionblockscreate.cpp" line="149"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblockscreate.cpp" line="150"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -11263,38 +13500,52 @@ Continue?</source>
 <context>
     <name>RS_ActionBlocksInsert</name>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="200"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="213"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="226"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="239"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="252"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="265"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="364"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="365"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="368"/>
         <source>Enter angle:</source>
         <translation>Введите угол:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="372"/>
         <source>Enter factor:</source>
         <translation>Введите коэффициент:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="376"/>
         <source>Enter columns:</source>
         <translation>Введите количество столбцов:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="380"/>
         <source>Enter rows:</source>
         <translation>Введите количество рядов:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="384"/>
         <source>Enter column spacing:</source>
         <translation>Введите промежуток между столбцами:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="388"/>
         <source>Enter row spacing:</source>
         <translation>Введите промежуток между рядами:</translation>
     </message>
@@ -11325,6 +13576,7 @@ Continue?</source>
         <translation type="obsolete">&amp;Сохранить блок</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblockssave.cpp" line="94"/>
         <source>No block activated to save</source>
         <translation>Не выбран блок для сохранения</translation>
     </message>
@@ -11351,10 +13603,12 @@ Continue?</source>
 <context>
     <name>RS_ActionDefault</name>
     <message>
+        <location filename="../actions/rs_actiondefault.cpp" line="364"/>
         <source>Choose second edge</source>
         <translation>Выберите вторую границу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondefault.cpp" line="365"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -11362,26 +13616,33 @@ Continue?</source>
 <context>
     <name>RS_ActionDimAligned</name>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="252"/>
         <source>Specify first extension line origin</source>
         <translation>Укажите точку привязки первой размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="253"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="257"/>
         <source>Specify second extension line origin</source>
         <translation>Укажите точку привязки второй размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="258"/>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="263"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="262"/>
         <source>Specify dimension line location</source>
         <translation>Укажите положение размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="266"/>
         <source>Enter dimension text:</source>
         <translation>Введите текст размерной надписи:</translation>
     </message>
@@ -11401,22 +13662,29 @@ Continue?</source>
 <context>
     <name>RS_ActionDimAngular</name>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="279"/>
         <source>Select first line</source>
         <translation>Выделите первую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="280"/>
+        <location filename="../actions/rs_actiondimangular.cpp" line="284"/>
+        <location filename="../actions/rs_actiondimangular.cpp" line="288"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="283"/>
         <source>Select second line</source>
         <translation>Выделите вторую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="288"/>
         <source>Specify dimension arc line location</source>
         <translation>Укажите положение размерной дуги</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="291"/>
         <source>Enter dimension text:</source>
         <translation>Введите текст размерной надписи:</translation>
     </message>
@@ -11436,26 +13704,33 @@ Continue?</source>
 <context>
     <name>RS_ActionDimDiametric</name>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="180"/>
         <source>Not a circle or arc entity</source>
         <translation>Не является окружностью или дугой</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="258"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="286"/>
         <source>Select arc or circle entity</source>
         <translation>Выделите дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="287"/>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="291"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="291"/>
         <source>Specify dimension line location</source>
         <translation>Укажите положение размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="294"/>
         <source>Enter dimension text:</source>
         <translation>Введите текст размерной надписи:</translation>
     </message>
@@ -11475,18 +13750,22 @@ Continue?</source>
 <context>
     <name>RS_ActionDimLeader</name>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="223"/>
         <source>Specify target point</source>
         <translation>Укажите исходную точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="224"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="227"/>
         <source>Specify next point</source>
         <translation>Укажите следующую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="228"/>
         <source>Finish</source>
         <translation>Закончить</translation>
     </message>
@@ -11506,34 +13785,43 @@ Continue?</source>
 <context>
     <name>RS_ActionDimLinear</name>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="240"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="288"/>
         <source>Specify first extension line origin</source>
         <translation>Укажите точку привязки первой размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="289"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="293"/>
         <source>Specify second extension line origin</source>
         <translation>Укажите точку привязки второй размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="294"/>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="299"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="298"/>
         <source>Specify dimension line location</source>
         <translation>Укажите положение размерной линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="302"/>
         <source>Enter dimension text:</source>
         <translation>Введите текст размерной надписи:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="306"/>
         <source>Enter dimension line angle:</source>
         <translation>Введите угол размерной надписи:</translation>
     </message>
@@ -11577,26 +13865,33 @@ Continue?</source>
 <context>
     <name>RS_ActionDimRadial</name>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="174"/>
         <source>Not a circle or arc entity</source>
         <translation>Не является окружностью или дугой</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="252"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="280"/>
         <source>Select arc or circle entity</source>
         <translation>Выделите дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="281"/>
+        <location filename="../actions/rs_actiondimradial.cpp" line="286"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="285"/>
         <source>Specify dimension line position or enter angle:</source>
         <translation>Укажите положение размерной линии или введите угол:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="289"/>
         <source>Enter dimension text:</source>
         <translation>Введите текст размерной надписи:</translation>
     </message>
@@ -11616,30 +13911,45 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawArc</name>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="267"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="279"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="296"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="309"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="324"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="321"/>
         <source>Not a valid chord length</source>
         <translation>Недопустимая длина хорды</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="345"/>
         <source>Specify center</source>
         <translation>Укажите центр</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="345"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="348"/>
         <source>Specify radius</source>
         <translation>Укажите радиус</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="348"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="352"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="357"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="361"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="365"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="352"/>
         <source>Specify start angle:</source>
         <translation>Укажите начальный угол:</translation>
     </message>
@@ -11648,6 +13958,7 @@ Continue?</source>
         <translation type="obsolete">Укажите конечный угол или [Угол/длину хорды]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="364"/>
         <source>Specify chord length:</source>
         <translation>Укажите длину хорды:</translation>
     </message>
@@ -11664,10 +13975,12 @@ Continue?</source>
         <translation type="obsolete">Начертить дугу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="360"/>
         <source>Specify included angle:</source>
         <translation>Укажите внутренний угол:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="356"/>
         <source>Specify end angle or [angle/chord length]</source>
         <translation>Укажите конечный угол или [угол/длину хорды]</translation>
     </message>
@@ -11675,6 +13988,7 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawArc3P</name>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="110"/>
         <source>Invalid arc data.</source>
         <translation>Некорректные данные дуги.</translation>
     </message>
@@ -11683,18 +13997,23 @@ Continue?</source>
         <translation type="obsolete">Укажите начальную точку или [Центр]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="239"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="243"/>
         <source>Specify second point</source>
         <translation>Укажите вторую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="243"/>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="247"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="247"/>
         <source>Specify endpoint</source>
         <translation>Укажите конечную точку</translation>
     </message>
@@ -11711,6 +14030,7 @@ Continue?</source>
         <translation type="obsolete">Начертить дугу по 3 точкам</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="238"/>
         <source>Specify startpoint or [center]</source>
         <translation>Укажите начальную точку или [центр]</translation>
     </message>
@@ -11722,22 +14042,28 @@ Continue?</source>
         <translation type="obsolete">Дуга: Касательна</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="253"/>
         <source>Specify base entity</source>
         <translation>Укажите базовый объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="254"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="259"/>
         <source>Specify end angle</source>
         <translation>Укажите конечный угол</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="259"/>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="262"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="262"/>
         <source>Specify end point</source>
         <translation>Укажите конечную точку</translation>
     </message>
@@ -11749,22 +14075,27 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawCircle</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="181"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="201"/>
         <source>Specify center</source>
         <translation>Укажите центр</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="201"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="204"/>
         <source>Specify radius</source>
         <translation>Укажите радиус</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="204"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -11784,22 +14115,27 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawCircle2P</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="103"/>
         <source>Invalid Circle data.</source>
         <translation>Некорректные данные окружности.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="208"/>
         <source>Specify first point</source>
         <translation>Укажите первую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="208"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="212"/>
         <source>Specify second point</source>
         <translation>Укажите вторую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="212"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -11819,26 +14155,33 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawCircle3P</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="97"/>
         <source>Invalid circle data.</source>
         <translation>Некорректные данные окружности.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="208"/>
         <source>Specify first point</source>
         <translation>Укажите первую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="209"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="212"/>
         <source>Specify second point</source>
         <translation>Укажите вторую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="213"/>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="217"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="216"/>
         <source>Specify third point</source>
         <translation>Укажите третью точку</translation>
     </message>
@@ -11858,22 +14201,27 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawCircleCR</name>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="188"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="218"/>
         <source>Specify circle center</source>
         <translation>Укажите центр окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="219"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="222"/>
         <source>Specify circle radius</source>
         <translation>Укажите радиус окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="223"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -11890,6 +14238,7 @@ Continue?</source>
         <translation type="obsolete">Начертить окружность по центру и радиусу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="107"/>
         <source>radius=%1 is invalid</source>
         <translation>радиус %1 не действителен</translation>
     </message>
@@ -11901,22 +14250,28 @@ Continue?</source>
         <translation type="obsolete">&amp;Вписанная</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="277"/>
         <source>Specify the first line</source>
         <translation>Укажите первую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="278"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="282"/>
         <source>Specify the second line</source>
         <translation>Укажите вторую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="283"/>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="288"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="287"/>
         <source>Specify the third line</source>
         <translation>Укажите третью линию</translation>
     </message>
@@ -11928,26 +14283,34 @@ Continue?</source>
         <translation type="obsolete">По &amp;касательной и 2 точкам</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="435"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="439"/>
         <source>Specify the first point on the tangent circle</source>
         <translation>Укажите первую точку на касательной окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="440"/>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="445"/>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="449"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="444"/>
         <source>Specify the second point on the tangent circle</source>
         <translation>Укажите вторую точку на касательной окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="448"/>
         <source>Select the center of the tangent circle</source>
         <translation>Укажите центр касательной окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="434"/>
         <source>Specify a line/arc/circle</source>
         <translation>Укажите линию, дугу или окружность</translation>
     </message>
@@ -11963,22 +14326,28 @@ Continue?</source>
         <translation type="obsolete">По двум касательным</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="309"/>
         <source>Specify the first line/arc/circle</source>
         <translation>Укажите первую прямую, дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="310"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="314"/>
         <source>Specify the second line/arc/circle</source>
         <translation>Укажите вторую прямую, дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="315"/>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="320"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="319"/>
         <source>Select the center of the tangent circle</source>
         <translation>Укажите центр касательной окружности</translation>
     </message>
@@ -11995,26 +14364,34 @@ Continue?</source>
         <translation type="obsolete">По двум касательным и точке</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="327"/>
         <source>Specify a line/arc/circle</source>
         <translation>Укажите прямую, дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="328"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="332"/>
         <source>Specify the another arc/circle</source>
         <translation>Укажите другую дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="333"/>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="338"/>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="342"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="337"/>
         <source>Specify a point on the tangent circle</source>
         <translation>Укажите точку на окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="341"/>
         <source>Select the center of the tangent circle</source>
         <translation>Укажите центр окружности</translation>
     </message>
@@ -12030,26 +14407,34 @@ Continue?</source>
         <translation type="obsolete">По &amp;трём касательным</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="454"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="459"/>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="463"/>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="468"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="467"/>
         <source>Select the center of the tangent circle</source>
         <translation>Укажите центр окружности</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="453"/>
         <source>Specify the first line/arc/circle</source>
         <translation>Укажите первую линию, дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="458"/>
         <source>Specify the second line/arc/circle</source>
         <translation>Укажите вторую линию, дугу или окружность</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="462"/>
         <source>Specify the third line/arc/circle</source>
         <translation>Укажите третью линию, дугу или окружность</translation>
     </message>
@@ -12065,30 +14450,39 @@ Continue?</source>
         <translation type="obsolete">Эллипс по &amp;4 точкам</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="288"/>
         <source>Specify the first point on ellipse</source>
         <translation>Укажите первую точку на эллипсе</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="289"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="293"/>
         <source>Specify the second point on ellipse</source>
         <translation>Укажите вторую точку на эллипсе</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="294"/>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="299"/>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="304"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="298"/>
         <source>Specify the third point on ellipse</source>
         <translation>Укажите третью точку на эллипсе</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="303"/>
         <source>Specify the fourth point on ellipse</source>
         <translation>Укажите четвёртую точку на эллипсе</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="160"/>
         <source>Can not determine uniquely an ellipse</source>
         <translation>Точки не обеспечивают однозначности построения эллипса</translation>
     </message>
@@ -12096,34 +14490,47 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawEllipseAxis</name>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="311"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="323"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="335"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="356"/>
         <source>Specify ellipse center</source>
         <translation>Укажите центр эллипса</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="357"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="361"/>
         <source>Specify endpoint of major axis</source>
         <translation>Укажите конечную точку большей оси</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="362"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="368"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="373"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="378"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="367"/>
         <source>Specify endpoint or length of minor axis:</source>
         <translation>Укажите конечную точку или длины меньшей оси:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="372"/>
         <source>Specify start angle</source>
         <translation>Укажите начальный угол</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="377"/>
         <source>Specify end angle</source>
         <translation>Укажите конечный угол</translation>
     </message>
@@ -12163,26 +14570,34 @@ Continue?</source>
         <translation type="obsolete">Эллипс по центру и &amp;3 точкам</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="282"/>
         <source>Specify the center of ellipse</source>
         <translation>Укажите центр эллипса</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="283"/>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="288"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="287"/>
         <source>Specify the first point on ellipse</source>
         <translation>Укажите первую точку на эллипсе</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="291"/>
         <source>Specify the second point on ellipse</source>
         <translation>Укажите вторую точку на эллипсе</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="292"/>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="297"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="296"/>
         <source>Specify the third point on ellipse</source>
         <translation>Укажите третью точку на эллипсе</translation>
     </message>
@@ -12194,34 +14609,43 @@ Continue?</source>
         <translation type="obsolete">Эллипс по точкам &amp;фокусов</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="220"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="236"/>
         <source>Specify first focus of ellipse</source>
         <translation>Укажите первый фокус эллипса</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="237"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="241"/>
         <source>Specify second focus of ellipse</source>
         <translation>Укажите второй фокус эллипса</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="242"/>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="248"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="247"/>
         <source>Specify a point on ellipse or total distance to foci</source>
         <translation>Укажите точку на эллипсе или общее расстояние между фокусами</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="204"/>
         <source>specify a point on ellipse, or total distance to foci</source>
         <translation>укажите точку на эллипсе или общее расстояние между фокусами</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="218"/>
         <source>Total distance %1 is smaller than distance between foci</source>
         <translation>Общее расстояние %1 меньше чем расстояние между фокусами</translation>
     </message>
@@ -12233,30 +14657,39 @@ Continue?</source>
         <translation type="obsolete">&amp;Вписанный эллипс</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="277"/>
         <source>Specify the first line</source>
         <translation>Укажите первую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="278"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="282"/>
         <source>Specify the second line</source>
         <translation>Укажите вторую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="283"/>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="288"/>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="293"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="287"/>
         <source>Specify the third line</source>
         <translation>Укажите третью линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="292"/>
         <source>Specify the fourth line</source>
         <translation>Укажите четвёртую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="154"/>
         <source>Can not determine uniquely an ellipse</source>
         <translation>Точки не обеспечивают однозначности построения эллипса</translation>
     </message>
@@ -12276,34 +14709,42 @@ Continue?</source>
         <translation type="obsolete">Заштриховать или залить цветом</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="181"/>
         <source>Invalid hatch area. Please check that the entities chosen form one or more closed contours.</source>
         <translation>Неправильно задана область штриховки. Пожалуйста, проверьте, что выбранные объекты формируют один или более закрытых контуров.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="152"/>
         <source>Hatch created successfully.</source>
         <translation>Штриховка создана успешно.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="155"/>
         <source>Hatch Error: Invalid contour found!</source>
         <translation>Ошибка штриховки: неверный контур!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="159"/>
         <source>Hatch Error: Pattern not found!</source>
         <translation>Ошибка штриховки: вид штриховки не найден!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="162"/>
         <source>Hatch Error: Contour or pattern too small!</source>
         <translation>Ошибка штриховки: контур или вид штриховки слишком мал!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="165"/>
         <source>Hatch Error: Contour too big!</source>
         <translation>Ошибка штриховки: контур слишком велик!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="168"/>
         <source>Hatch Error: Undefined Error!</source>
         <translation>Ошибка штриховки: непредусмотренная ошибка!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="173"/>
         <source>Total hatch area = %1</source>
         <translation>Общая площадь штриховки = %1</translation>
     </message>
@@ -12311,22 +14752,29 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawImage</name>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="196"/>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="209"/>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="223"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="307"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="308"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="311"/>
         <source>Enter angle:</source>
         <translation>Введите угол:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="315"/>
         <source>Enter factor:</source>
         <translation>Введите коэффициент:</translation>
     </message>
@@ -12347,6 +14795,7 @@ Continue?</source>
         <translation type="obsolete">Вставить &amp;изображение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="319"/>
         <source>Enter dpi:</source>
         <translation>Введите DPI:</translation>
     </message>
@@ -12354,22 +14803,28 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLine</name>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="270"/>
         <source>Specify first point</source>
         <translation>Укажите первую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="271"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="290"/>
         <source>Specify next point or [%1]</source>
         <translation>Укажите следующую точку или [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="291"/>
+        <location filename="../actions/rs_actiondrawline.cpp" line="295"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="294"/>
         <source>Specify next point</source>
         <translation>Укажите следующую точку</translation>
     </message>
@@ -12378,6 +14833,7 @@ Continue?</source>
         <translation type="obsolete">Невозможно замкнуть последовательность линий: не достаточно объектов определено.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="355"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>Отмена невозможна: не достаточно объектов определено.</translation>
     </message>
@@ -12394,10 +14850,12 @@ Continue?</source>
         <translation type="obsolete">Начертить линии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="333"/>
         <source>Cannot close sequence of lines: Not enough entities defined yet, or already closed.</source>
         <translation>Невозможно замкнуть последовательность отрезков — выбрано недостаточно или уже замкнуто.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="376"/>
         <source>Cannot redo: Not previous line segment defined.</source>
         <translation>Невозможно повторить: не определен предыдущий сегмент линии.</translation>
     </message>
@@ -12405,26 +14863,34 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineAngle</name>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="219"/>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="233"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="300"/>
         <source>Specify position</source>
         <translation>Укажите положение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="301"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="305"/>
         <source>Enter angle:</source>
         <translation>Введите угол:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="305"/>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="309"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="309"/>
         <source>Enter length:</source>
         <translation>Введите длину:</translation>
     </message>
@@ -12472,30 +14938,40 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineBisector</name>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="292"/>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="309"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="343"/>
         <source>Select first line</source>
         <translation>Выделите первую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="344"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="347"/>
         <source>Select second line</source>
         <translation>Выделите вторую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="348"/>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="352"/>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="356"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="351"/>
         <source>Enter bisector length:</source>
         <translation>Укажите длину биссектрисы:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="355"/>
         <source>Enter number of bisectors:</source>
         <translation>Укажите количество биссектрис:</translation>
     </message>
@@ -12512,6 +14988,7 @@ Continue?</source>
         <translation type="obsolete">Начертить бисектриссу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="307"/>
         <source>Number sector lines not in range: </source>
         <comment>number of bisector to create must be in [1, 200]</comment>
         <translation>Количество биссектрис не в диапазоне: </translation>
@@ -12520,10 +14997,12 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineFree</name>
     <message>
+        <location filename="../actions/rs_actiondrawlinefree.cpp" line="140"/>
         <source>Click and drag to draw a line</source>
         <translation>Щелкните мышью и потяните, чтобы нарисовать линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinefree.cpp" line="140"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -12543,18 +15022,22 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineHorVert</name>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="157"/>
         <source>Specify first point</source>
         <translation>Укажите первую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="158"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="161"/>
         <source>Specify second point</source>
         <translation>Укажите вторую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="162"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -12582,18 +15065,22 @@ Continue?</source>
         <translation type="obsolete">&amp;Перпендикулярно касательной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="185"/>
         <source>Select a line</source>
         <translation>Выберите линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="186"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="189"/>
         <source>Select circle, arc or ellipse</source>
         <translation>Выделите окружность, дугу или эллипс</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="190"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -12601,22 +15088,28 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineParallel</name>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="127"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="131"/>
         <source>Enter number:</source>
         <translation>Введите число:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="179"/>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="198"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="195"/>
         <source>Not a valid number. Try 1..99</source>
         <translation>Недопустимое число. Попробуйте от 1 до 99</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="125"/>
         <source>Specify Distance &lt;%1&gt; or select entity or [%2]</source>
         <translation>Укажите расстояние &lt;%1&gt; или выберите объект или [%2]</translation>
     </message>
@@ -12648,30 +15141,38 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineParallelThrough</name>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="176"/>
         <source>Select entity</source>
         <translation>Выберите объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="176"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="180"/>
         <source>Specify through point</source>
         <translation>Укажите точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="181"/>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="185"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="185"/>
         <source>Number:</source>
         <translation>Число:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="241"/>
         <source>Not a valid number. Try 1..99</source>
         <translation>Недопустимое число. Попробуйте от 1 до 99</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="245"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
@@ -12773,22 +15274,27 @@ Continue?</source>
         <translation type="obsolete">Многоу&amp;гольник (по центру и вершине)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="138"/>
         <source>Specify center</source>
         <translation>Укажите центр</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="143"/>
         <source>Specify a corner</source>
         <translation>Укажите вершину</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="147"/>
         <source>Enter number:</source>
         <translation>Введите число:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="197"/>
         <source>Not a valid number. Try 1..9999</source>
         <translation>Недопустимое число. Попробуйте от 1 до 9999</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="200"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
@@ -12800,30 +15306,38 @@ Continue?</source>
         <translation type="obsolete">Мног&amp;оугольник по 2 вершинам</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="144"/>
         <source>Specify first corner</source>
         <translation>Укажите первую вершину</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="145"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="149"/>
         <source>Specify second corner</source>
         <translation>Укажите вторую вершину</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="150"/>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="154"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="154"/>
         <source>Number:</source>
         <translation>Количество:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="208"/>
         <source>Not a valid number. Try 1..9999</source>
         <translation>Недопустимое число. Попробуйте от 1 до 9999</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="211"/>
         <source>Not a valid expression.</source>
         <translation>Недопустимое выражение.</translation>
     </message>
@@ -12874,18 +15388,22 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineRectangle</name>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="155"/>
         <source>Specify first corner</source>
         <translation>Укажите первый угол</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="156"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="159"/>
         <source>Specify second corner</source>
         <translation>Укажите второй угол</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="160"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -12905,22 +15423,28 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineRelAngle</name>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="254"/>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="266"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="301"/>
         <source>Select base entity</source>
         <translation>Выберите базовый объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="302"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="305"/>
         <source>Specify position</source>
         <translation>Укажите положение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="306"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -12952,10 +15476,12 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawLineTangent1</name>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="187"/>
         <source>Specify point</source>
         <translation>Укажите точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="188"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -12964,10 +15490,12 @@ Continue?</source>
         <translation type="obsolete">Выделите окружность или дугу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="192"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="191"/>
         <source>Select circle, arc or ellipse</source>
         <translation>Выделите окружность, дугу или эллипс</translation>
     </message>
@@ -12991,6 +15519,7 @@ Continue?</source>
         <translation type="obsolete">Выделите первую окружность или дугу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="161"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -12999,6 +15528,7 @@ Continue?</source>
         <translation type="obsolete">Выделите вторую окружность или дугу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="165"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13015,10 +15545,12 @@ Continue?</source>
         <translation type="obsolete">Начертить касательную (окружность, окружность)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="160"/>
         <source>Select first circle or ellipse</source>
         <translation>Укажите первую окружность или эллипс</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="164"/>
         <source>Select second circle or ellipse</source>
         <translation>Укажите вторую окружность или эллипс</translation>
     </message>
@@ -13030,18 +15562,22 @@ Continue?</source>
         <translation type="obsolete">&amp;Многострочный текст</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="256"/>
         <source>Specify insertion point</source>
         <translation>Укажите точку вставки</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="257"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="261"/>
         <source>Enter text:</source>
         <translation>Введите текст:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="262"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13049,10 +15585,12 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawPoint</name>
     <message>
+        <location filename="../actions/rs_actiondrawpoint.cpp" line="117"/>
         <source>Specify location</source>
         <translation>Укажите местоположение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpoint.cpp" line="117"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -13084,30 +15622,38 @@ Continue?</source>
         <translation type="obsolete">Начертить ломаную</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="432"/>
         <source>Specify first point</source>
         <translation>Укажите первую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="433"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="448"/>
         <source>Specify next point or [%1]</source>
         <translation>Укажите следующую точку или [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="449"/>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="453"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="452"/>
         <source>Specify next point</source>
         <translation>Укажите следующую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="499"/>
         <source>Cannot close sequence of lines: Not enough entities defined yet.</source>
         <translation>Невозможно замкнуть последовательность линий. Указано недостаточно элементов.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="526"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>Невозможно отменить. Недостаточно элементов.</translation>
     </message>
@@ -13119,26 +15665,33 @@ Continue?</source>
         <translation type="obsolete">&amp;Кривая</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="274"/>
         <source>Specify first control point</source>
         <translation>Укажите первую контрольную точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="275"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="287"/>
         <source>Specify next control point or [%1]</source>
         <translation>Укажите следующую контрольную точку или [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="288"/>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="292"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="291"/>
         <source>Specify next control point</source>
         <translation>Укажите следующую контрольную точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="363"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>Невозможно отменить. Недостаточно элементов.</translation>
     </message>
@@ -13146,18 +15699,23 @@ Continue?</source>
 <context>
     <name>RS_ActionDrawText</name>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="281"/>
         <source>Specify insertion point</source>
         <translation>Укажите точку вставки</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="282"/>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="286"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="290"/>
         <source>Enter text:</source>
         <translation>Введите текст:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="291"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13174,6 +15732,7 @@ Continue?</source>
         <translation type="obsolete">Создать текстовый объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="285"/>
         <source>Specify second point</source>
         <translation>Укажите вторую точку</translation>
     </message>
@@ -13181,10 +15740,12 @@ Continue?</source>
 <context>
     <name>RS_ActionEditCopy</name>
     <message>
+        <location filename="../actions/rs_actioneditcopy.cpp" line="104"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditcopy.cpp" line="105"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -13216,10 +15777,12 @@ Continue?</source>
 <context>
     <name>RS_ActionEditPaste</name>
     <message>
+        <location filename="../actions/rs_actioneditpaste.cpp" line="123"/>
         <source>Set reference point</source>
         <translation>Установите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditpaste.cpp" line="124"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -13263,10 +15826,12 @@ Continue?</source>
         <translation type="obsolete">Отменяет последнее действие</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditundo.cpp" line="58"/>
         <source>Nothing to undo!</source>
         <translation>Нечего отменять!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditundo.cpp" line="61"/>
         <source>Nothing to redo!</source>
         <translation>Нечего повторять!</translation>
     </message>
@@ -13345,22 +15910,27 @@ Continue?</source>
         <translation type="obsolete">Угол: %1%2</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="96"/>
         <source>Lines are parallel</source>
         <translation>Линии параллельны</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="138"/>
         <source>Specify first line</source>
         <translation>Укажите первую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="139"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="143"/>
         <source>Specify second line</source>
         <translation>Укажите вторую линию</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="144"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13381,6 +15951,7 @@ Continue?</source>
         <translation type="obsolete">&amp;Угол между двумя линиями</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="93"/>
         <source>Angle: %1</source>
         <translation>Угол: %1</translation>
     </message>
@@ -13396,22 +15967,28 @@ Continue?</source>
         <translation type="obsolete">Площадь: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="91"/>
         <source>Circumference: %1</source>
         <translation>Периметр: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="144"/>
         <source>Point: %1/%2</source>
         <translation>Точка: %1; %2</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="164"/>
         <source>Specify first point of polygon</source>
         <translation>Укажите первую точку многоугольника</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="165"/>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="170"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="169"/>
         <source>Specify next point of polygon</source>
         <translation>Укажите следующую точку многоугольника</translation>
     </message>
@@ -13420,10 +15997,12 @@ Continue?</source>
         <translation type="obsolete">&amp;Полигональная область</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="136"/>
         <source>Closing Point: %1/%2</source>
         <translation>Завершающая точка: %1; %2</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="92"/>
         <source>Area: %1 %2^2</source>
         <translation>Площадь: %1 %2²</translation>
     </message>
@@ -13435,18 +16014,22 @@ Continue?</source>
         <translation type="obsolete">Расстояние: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="167"/>
         <source>Specify first point of distance</source>
         <translation>Укажите первую точку измеряемого расстояния</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="168"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="172"/>
         <source>Specify second point of distance</source>
         <translation>Укажите вторую точку измеряемого расстояния</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="173"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13467,6 +16050,7 @@ Continue?</source>
         <translation type="obsolete">Расстояние: %1; прямоугольные координаты (%2, %3); полярные (%4∠%5 </translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="78"/>
         <source>Distance: %1 Cartesian: (%2 , %3), Polar: (%4&lt;%5)</source>
         <translation>Расстояние: %1; прямоугольные координаты (%2, %3); полярные (%4∠%5)</translation>
     </message>
@@ -13474,22 +16058,27 @@ Continue?</source>
 <context>
     <name>RS_ActionInfoDist2</name>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="71"/>
         <source>Distance: %1</source>
         <translation>Расстояние: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="153"/>
         <source>Specify entity</source>
         <translation>Укажите объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="154"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="158"/>
         <source>Specify point</source>
         <translation>Укажите точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="159"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13509,18 +16098,22 @@ Continue?</source>
 <context>
     <name>RS_ActionInfoInside</name>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="55"/>
         <source>Point is inside selected contour.</source>
         <translation>Точка находится внутри выбранного контура.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="57"/>
         <source>Point is outside selected contour.</source>
         <translation>Точка находится снаружи выбранного контура.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="83"/>
         <source>Specify point</source>
         <translation>Укажите точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="84"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -13540,10 +16133,12 @@ Continue?</source>
 <context>
     <name>RS_ActionInfoTotalLength</name>
     <message>
+        <location filename="../actions/rs_actioninfototallength.cpp" line="58"/>
         <source>Total Length of selected entities: %1</source>
         <translation>Суммарная длина выбранных объектов: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfototallength.cpp" line="60"/>
         <source>At least one of the selected entities cannot be measured.</source>
         <translation>По крайней мере один из выбранных объектов не может быть измерен.</translation>
     </message>
@@ -13676,26 +16271,33 @@ Continue?</source>
 <context>
     <name>RS_ActionLibraryInsert</name>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="185"/>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="198"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="247"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="248"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="251"/>
         <source>Enter angle:</source>
         <translation>Введите угол:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="255"/>
         <source>Enter factor:</source>
         <translation>Введите коэффициент:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="59"/>
         <source>Insert Library Object</source>
         <translation>Вставить библиотечный объект</translation>
     </message>
@@ -13708,6 +16310,7 @@ Continue?</source>
         <translation type="obsolete">Вставляет объект из библиотеки.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="77"/>
         <source>Cannot open file &apos;%1&apos;</source>
         <translation>Невозможно открыть файл &apos;%1&apos;</translation>
     </message>
@@ -13719,6 +16322,7 @@ Continue?</source>
         <translation type="obsolete">Вкл./Выкл. относительный ноль</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlockrelativezero.cpp" line="43"/>
         <source>(Un-)&amp;Lock Relative Zero</source>
         <translation>Вкл. / в&amp;ыкл. относительный ноль</translation>
     </message>
@@ -13745,30 +16349,40 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyBevel</name>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="176"/>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="189"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="255"/>
         <source>Select first entity</source>
         <translation>Выберите первый объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="256"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="259"/>
         <source>Select second entity</source>
         <translation>Выберите второй объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="260"/>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="264"/>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="268"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="263"/>
         <source>Enter length 1:</source>
         <translation>Введите длину 1:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="267"/>
         <source>Enter length 2:</source>
         <translation>Введите длину 2:</translation>
     </message>
@@ -13788,6 +16402,8 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyCut</name>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="102"/>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="115"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
@@ -13800,18 +16416,22 @@ Continue?</source>
         <translation type="obsolete">Точка разбиения не принадлежит объекту.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="144"/>
         <source>Specify entity to cut</source>
         <translation>Укажите объект для разделения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="145"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="148"/>
         <source>Specify cutting point</source>
         <translation>Укажите точку разделения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="149"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13820,10 +16440,12 @@ Continue?</source>
         <translation type="obsolete">Объект должен быть линией, дугой или окружностью.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="117"/>
         <source>Cutting point is invalid.</source>
         <translation>Недопустимая точка разделения.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="120"/>
         <source>Cutting point is not on entity.</source>
         <translation>Точка разделения не принадлежит объекту.</translation>
     </message>
@@ -13848,6 +16470,7 @@ Continue?</source>
         <translation type="obsolete">Объект может быть линией, дугой, окружностью или эллипсом.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="109"/>
         <source>Entity must be a line, arc, circle, ellipse or interpolation spline.</source>
         <translation>Объект должен быть линией, дугой, окружностью, эллипсом или интерполированной кривой.</translation>
     </message>
@@ -13870,18 +16493,22 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyDeleteFree</name>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="166"/>
         <source>Specify first break point on a polyline</source>
         <translation>Укажите первую точку разделения ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="167"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="170"/>
         <source>Specify second break point on the same polyline</source>
         <translation>Укажите вторую точку разделения на той же ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="172"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -13894,10 +16521,12 @@ Continue?</source>
         <translation type="obsolete">Удали&amp;ть произвольную кривую</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="101"/>
         <source>Entities not in the same polyline.</source>
         <translation>Объекты не принадлежат ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="104"/>
         <source>Parent of second entity is not a polyline</source>
         <translation>Второй родительский объект не является ломаной.</translation>
     </message>
@@ -13910,6 +16539,7 @@ Continue?</source>
         <translation type="obsolete">Один из выбраных объектов — NULL</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="133"/>
         <source>Parent of first entity is not a polyline</source>
         <translation>Родитель первого объекта — не ломаная</translation>
     </message>
@@ -13926,22 +16556,27 @@ Continue?</source>
         <translation type="obsolete">Второй объект — NULL</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="107"/>
         <source>Parent of second entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="110"/>
         <source>One of the chosen entities is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="137"/>
         <source>Parent of first entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="141"/>
         <source>First entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="153"/>
         <source>Second entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13949,10 +16584,12 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyDeleteQuick</name>
     <message>
+        <location filename="../actions/rs_actionmodifydeletequick.cpp" line="92"/>
         <source>Pick entity to delete</source>
         <translation>Выберите объект для удаления</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletequick.cpp" line="93"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14000,20 +16637,57 @@ Continue?</source>
     </message>
 </context>
 <context>
+    <name>RS_ActionModifyHealGaps</name>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="140"/>
+        <source>Heal gaps: select at least two connected entities (line, arc or spline).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="337"/>
+        <source>Heal gaps: %1 gap(s) healed (tol=%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="338"/>
+        <source>, contour closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="339"/>
+        <source>, %1 not connected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="347"/>
+        <source>Set tolerance and click Apply (or enter tolerance in command line)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="348"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Отмена</translation>
+    </message>
+</context>
+<context>
     <name>RS_ActionModifyMirror</name>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="157"/>
         <source>Specify first point of mirror line</source>
         <translation>Укажите первую точку на линии симметрии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="158"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="162"/>
         <source>Specify second point of mirror line</source>
         <translation>Укажите вторую точку на линии симметрии</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="163"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14033,18 +16707,22 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyMove</name>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="153"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="154"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="157"/>
         <source>Specify target point</source>
         <translation>Укажите точку назначения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="158"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14073,6 +16751,7 @@ Continue?</source>
         <translation type="obsolete">Переместить или скопировать объекты один или несколько раз</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="133"/>
         <source>Invalid number of copies, use %1 </source>
         <translation>Неверное количество копий, используйте %1 </translation>
     </message>
@@ -14080,26 +16759,33 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyMoveRotate</name>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="177"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="235"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="236"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="239"/>
         <source>Specify target point</source>
         <translation>Укажите точку назначения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="240"/>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="244"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="243"/>
         <source>Enter rotation angle:</source>
         <translation>Введите угол поворота:</translation>
     </message>
@@ -14123,10 +16809,12 @@ Continue?</source>
         <translation type="obsolete">&amp;Смещение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyoffset.cpp" line="101"/>
         <source>Specify direction of offset</source>
         <translation>Укажите направление смещения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyoffset.cpp" line="101"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14145,10 +16833,14 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyRotate</name>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="149"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="145"/>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="150"/>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="154"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14165,10 +16857,12 @@ Continue?</source>
         <translation type="obsolete">Вращать объекты</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="144"/>
         <source>Specify rotation center</source>
         <translation>Укажите центр вращения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="153"/>
         <source>Specify target point to rotate to</source>
         <translation>Укажите целевую точку вращения</translation>
     </message>
@@ -14176,18 +16870,22 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyRotate2</name>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="148"/>
         <source>Specify absolute reference point</source>
         <translation>Укажите абсолютную точку отсчета</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="149"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="152"/>
         <source>Specify relative reference point</source>
         <translation>Укажите относительную базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="153"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14207,26 +16905,33 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyRound</name>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="231"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="308"/>
         <source>Specify first entity</source>
         <translation>Укажите первый объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="309"/>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="313"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="312"/>
         <source>Specify second entity</source>
         <translation>Укажите второй объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="316"/>
         <source>Enter radius:</source>
         <translation>Введите радиус:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="317"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14250,10 +16955,12 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyScale</name>
     <message>
+        <location filename="../actions/rs_actionmodifyscale.cpp" line="128"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyscale.cpp" line="129"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14271,28 +16978,54 @@ Continue?</source>
     </message>
 </context>
 <context>
+    <name>RS_ActionModifySortContour</name>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="48"/>
+        <source>Sort contour: select at least two connected entities (line, arc or spline).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="51"/>
+        <source>Sort contour: %1 entities chained, %2 not connected (gap?)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="55"/>
+        <source>Sort contour: %1 entities chained.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>RS_ActionModifyStretch</name>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="176"/>
         <source>Specify first corner</source>
         <translation>Укажите первый угол</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="177"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="180"/>
         <source>Specify second corner</source>
         <translation>Укажите второй угол</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="181"/>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="185"/>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="189"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="184"/>
         <source>Specify reference point</source>
         <translation>Укажите базовую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="188"/>
         <source>Specify target point</source>
         <translation>Укажите точку назначения</translation>
     </message>
@@ -14312,26 +17045,34 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyTrim</name>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="181"/>
         <source>Select first trim entity</source>
         <translation>Выберите первый объект для подгона</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="182"/>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="191"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="184"/>
         <source>Select limiting entity</source>
         <translation>Выберите ограничивающий объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="185"/>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="194"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="190"/>
         <source>Select second trim entity</source>
         <translation>Выберите второй объект для подгона</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="193"/>
         <source>Select entity to trim</source>
         <translation>Выберите объект для подгона</translation>
     </message>
@@ -14363,26 +17104,32 @@ Continue?</source>
 <context>
     <name>RS_ActionModifyTrimAmount</name>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="101"/>
         <source>No entity found. </source>
         <translation>Объект не найден. </translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="104"/>
         <source>The chosen Entity is in a block. Please edit the block.</source>
         <translation>Выбранный объект находится внутри блока. Отредактируйте, пожалуйста, блок.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="108"/>
         <source>The chosen Entity is not an atomic entity or cannot be trimmed.</source>
         <translation>Выбранный объект не является элементарным объектом или его невозможно подогнать.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="139"/>
         <source>Not a valid expression</source>
         <translation>Недопустимое выражение</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="186"/>
         <source>Select entity to trim or enter distance:</source>
         <translation>Выберите объект для подгона или введите расстояние:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="187"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14445,14 +17192,17 @@ Continue?</source>
         <translation type="obsolete">на верх</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionorder.cpp" line="124"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionorder.cpp" line="150"/>
         <source>Choose entity for order</source>
         <translation>Укажите объект для упорядочивания</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionorder.cpp" line="151"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14460,10 +17210,12 @@ Continue?</source>
 <context>
     <name>RS_ActionPolylineAdd</name>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="165"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="169"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14476,26 +17228,33 @@ Continue?</source>
         <translation type="obsolete">Добавить вершину ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="108"/>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="126"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="112"/>
         <source>Entity must be a polyline.</source>
         <translation>Объект должен быть ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="128"/>
         <source>Adding point is invalid.</source>
         <translation>Точка не может быть добавлена.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="136"/>
         <source>Adding point is not on entity.</source>
         <translation>Добавленная точка не принадлежит объекту.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="164"/>
         <source>Specify polyline to add nodes</source>
         <translation>Укажите ломаную для добавления вершин</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="168"/>
         <source>Specify adding node&apos;s point</source>
         <translation>Укажите точку добавляемой вершины</translation>
     </message>
@@ -14503,6 +17262,7 @@ Continue?</source>
 <context>
     <name>RS_ActionPolylineAppend</name>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="225"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14515,38 +17275,48 @@ Continue?</source>
         <translation type="obsolete">Добавить вершину ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="124"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="128"/>
         <source>Entity must be a polyline.</source>
         <translation>Объект должен быть ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="152"/>
         <source>Click somewhere near the beginning or end of existing polyline.</source>
         <translation>Щёлкните рядом с началом или концом существующей ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="224"/>
         <source>Specify the polyline somewhere near the beginning or end point</source>
         <translation>Укажите ломаную рядом с началом или концом точки</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="240"/>
         <source>Specify next point or [%1]</source>
         <translation>Укажите следующую точку или [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="241"/>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="245"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="244"/>
         <source>Specify next point</source>
         <translation>Укажите следующую точку</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="132"/>
         <source>Can not append nodes in a closed polyline.</source>
         <translation>Нельзя прикрепить узел к замкнутой ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="263"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>Не могу отменить: мало объектов.</translation>
     </message>
@@ -14554,10 +17324,12 @@ Continue?</source>
 <context>
     <name>RS_ActionPolylineDel</name>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="159"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="163"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14570,10 +17342,13 @@ Continue?</source>
         <translation type="obsolete">Удалить вершину ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="108"/>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="127"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="112"/>
         <source>Entity must be a polyline.</source>
         <translation>Объект должен быть ломаной.</translation>
     </message>
@@ -14582,18 +17357,22 @@ Continue?</source>
         <translation type="obsolete">Добавляемая точка не принадлежит объекту.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="158"/>
         <source>Specify polyline to delete node</source>
         <translation>Укажите ломаную для удаления вершины</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="162"/>
         <source>Specify deleting node&apos;s point</source>
         <translation>Укажите удаляемую вершину</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="129"/>
         <source>Deleting point is invalid.</source>
         <translation>Некорректная удаляемая точка.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="132"/>
         <source>Deleting point is not on entity.</source>
         <translation>Удаляемая точка не принадлежит объекту.</translation>
     </message>
@@ -14601,10 +17380,13 @@ Continue?</source>
 <context>
     <name>RS_ActionPolylineDelBetween</name>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="190"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="194"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="198"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14617,10 +17399,14 @@ Continue?</source>
         <translation type="obsolete">Удалить отрезок между двумя вершинами</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="119"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="144"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="157"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="123"/>
         <source>Entity must be a polyline.</source>
         <translation>Объект должен быть ломаной.</translation>
     </message>
@@ -14629,6 +17415,8 @@ Continue?</source>
         <translation type="obsolete">Некорректная удаляемая точка.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="149"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="162"/>
         <source>Deleting point is not on entity.</source>
         <translation>Удаляемая точка не принадлежит объекту.</translation>
     </message>
@@ -14637,18 +17425,23 @@ Continue?</source>
         <translation type="obsolete">Удаляемая точка не принадлежит объекту.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="189"/>
         <source>Specify polyline to delete between two nodes</source>
         <translation>Укажите ломаную для удаления отрезка между двумя вершинами</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="193"/>
         <source>Specify first node</source>
         <translation>Укажите первый узел</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="197"/>
         <source>Specify second node</source>
         <translation>Укажите вторую вершину</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="146"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="159"/>
         <source>Deleting point is invalid.</source>
         <translation>Некорректная удаляемая точка.</translation>
     </message>
@@ -14664,18 +17457,22 @@ Continue?</source>
         <translation type="obsolete">Создание равноудаленных ломаных</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="308"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="312"/>
         <source>Entity must be a polyline.</source>
         <translation>Объект должен быть ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="372"/>
         <source>Choose the original polyline</source>
         <translation>Укажите исходную ломаную</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="373"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14691,14 +17488,17 @@ Continue?</source>
         <translation type="obsolete">Создать ломаную из существующих отрезков</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="285"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="329"/>
         <source>Choose one of the segments on the original polyline</source>
         <translation>Выберите один из отрезков на исходной ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="330"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14707,10 +17507,12 @@ Continue?</source>
         <translation type="obsolete">Объект должен быть линией, дугой или ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="288"/>
         <source>Entity can not be a closed polyline.</source>
         <translation>Объект не может быть замкнутой ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="66"/>
         <source>Polyline created</source>
         <translation>Полилиния создана</translation>
     </message>
@@ -14718,10 +17520,13 @@ Continue?</source>
 <context>
     <name>RS_ActionPolylineTrim</name>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="182"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="186"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="190"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -14734,30 +17539,41 @@ Continue?</source>
         <translation type="obsolete">Подогнать отрезок ломаной</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="107"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="124"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="143"/>
         <source>No Entity found.</source>
         <translation>Объект не найден.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="110"/>
         <source>Entity must be a polyline.</source>
         <translation>Объект должен быть ломаной.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="126"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="145"/>
         <source>Specifying point is invalid.</source>
         <translation>Указанная точка недопустима.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="129"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="148"/>
         <source>No Segment found on entity.</source>
         <translation>Нет отрезков принадлежащих объекту.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="181"/>
         <source>Specify polyline to trim</source>
         <translation>Укажите ломаную для подгона</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="185"/>
         <source>Specify first segment</source>
         <translation>Укажите первый отрезок</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="189"/>
         <source>Specify second segment</source>
         <translation>Укажите второй отрезок</translation>
     </message>
@@ -14777,42 +17593,52 @@ Continue?</source>
         <translation type="obsolete">Отображает предварительный просмотр перед печатью</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="259"/>
         <source>RS_ActionPrintPreview::fit(): Invalid paper size</source>
         <translation>RS_ActionPrintPreview::fit(): некорректный размер бумаги</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="124"/>
         <source>Printout offset in paper coordinates by (%1, %2)</source>
         <translation>Смещение вывода на печать в координатах бумаги (%1, %2)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="127"/>
         <source>Printout offset in graph coordinates by (%1, %2)</source>
         <translation>Смещение вывода на печать в графических координатах (%1, %2)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="154"/>
         <source>Printout offset in graph coordinates</source>
         <translation>Смещение вывода на печать в графических координатах</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="159"/>
         <source>Printout offset in paper coordinates</source>
         <translation>Смещение вывода на печать в координатах бумаг</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="164"/>
         <source>: select printout offset coordinates</source>
         <translation>: выберите координаты смещения вывода на печать</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="165"/>
         <source>type in offset from command line to offset printout</source>
         <translation>введите значение смещения вывода на печать в командной строке</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="173"/>
         <source>Printout offset ignores relative zero. Ignoring &apos;@&apos;</source>
         <translation>Игнорирование относительного нуля в смещении вывода на печать. Игнорирование &apos;@&apos;</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="144"/>
         <source>Printout in Black/White</source>
         <translation>Печать в чёрно-белом</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="149"/>
         <source>Printout in color</source>
         <translation>Печать в цвете</translation>
     </message>
@@ -14820,78 +17646,125 @@ Continue?</source>
 <context>
     <name>RS_ActionSelect</name>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="87"/>
         <source>Select to modify attributes</source>
         <translation>Выберите для изменения атрибутов</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="87"/>
+        <location filename="../actions/rs_actionselect.cpp" line="90"/>
+        <location filename="../actions/rs_actionselect.cpp" line="93"/>
+        <location filename="../actions/rs_actionselect.cpp" line="96"/>
+        <location filename="../actions/rs_actionselect.cpp" line="99"/>
+        <location filename="../actions/rs_actionselect.cpp" line="102"/>
+        <location filename="../actions/rs_actionselect.cpp" line="105"/>
+        <location filename="../actions/rs_actionselect.cpp" line="108"/>
+        <location filename="../actions/rs_actionselect.cpp" line="111"/>
+        <location filename="../actions/rs_actionselect.cpp" line="114"/>
+        <location filename="../actions/rs_actionselect.cpp" line="117"/>
+        <location filename="../actions/rs_actionselect.cpp" line="120"/>
+        <location filename="../actions/rs_actionselect.cpp" line="123"/>
+        <location filename="../actions/rs_actionselect.cpp" line="126"/>
+        <location filename="../actions/rs_actionselect.cpp" line="129"/>
+        <location filename="../actions/rs_actionselect.cpp" line="132"/>
+        <location filename="../actions/rs_actionselect.cpp" line="135"/>
+        <location filename="../actions/rs_actionselect.cpp" line="138"/>
+        <location filename="../actions/rs_actionselect.cpp" line="141"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="93"/>
         <source>Select to delete</source>
         <translation>Выберите объекты для удаления</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="96"/>
         <source>Select to delete immediately</source>
         <translation>Выберите для немедленного удаления</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="99"/>
         <source>Select to move</source>
         <translation>Выберите для перемещения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="111"/>
+        <source>Select to sort contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionselect.cpp" line="114"/>
+        <source>Select contour to heal gaps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionselect.cpp" line="117"/>
         <source>Select to rotate</source>
         <translation>Выберите объекты для поворота</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="120"/>
         <source>Select to scale</source>
         <translation>Выберите для масштабирования</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="123"/>
         <source>Select to mirror</source>
         <translation>Выберите для отражения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="126"/>
         <source>Select to move and rotate</source>
         <translation>Выберите для перемещения и поворота</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="132"/>
         <source>Select for two axis rotation</source>
         <translation>Выберите для двухосного вращения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="135"/>
         <source>Select to explode text</source>
         <translation>Выберите для разрушения текста</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="141"/>
         <source>Select to create block</source>
         <translation>Выберите для создания блока</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="102"/>
         <source>Select to copy</source>
         <translation>Выберите объекты для копирования</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="105"/>
         <source>Select to cut</source>
         <translation>Выберите объекты для вырезки</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="79"/>
         <source>No entity selected!</source>
         <translation>Нет выбранных объектов!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="129"/>
         <source>Select to create offset</source>
         <translation>Выберите для смещения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="90"/>
         <source>Select entities to order</source>
         <translation>Выберите объекты для упорядочивания</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="138"/>
         <source>Select to explode block</source>
         <translation>Выберите блок для разрушения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="108"/>
         <source>Select to revert direction</source>
         <translation>Выберите объекты для обращения направления</translation>
     </message>
@@ -14930,6 +17803,7 @@ Continue?</source>
 <context>
     <name>RS_ActionSelectContour</name>
     <message>
+        <location filename="../actions/rs_actionselectcontour.cpp" line="57"/>
         <source>Entity must be an Atomic Entity.</source>
         <translation>Объект должен быть элементарным.</translation>
     </message>
@@ -14949,6 +17823,7 @@ Continue?</source>
 <context>
     <name>RS_ActionSelectIntersected</name>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="139"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -14957,14 +17832,17 @@ Continue?</source>
         <translation type="obsolete">Выберите вторую границу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="142"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="139"/>
         <source>Choose first point of intersection line</source>
         <translation>Укажите первую точку линии пересечения</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="142"/>
         <source>Choose second point of intersection line</source>
         <translation>Укажите вторую точку линии пересечения</translation>
     </message>
@@ -15041,14 +17919,17 @@ Continue?</source>
         <translation type="obsolete">Выберите первую границу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="167"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="170"/>
         <source>Choose second edge</source>
         <translation>Выберите вторую границу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="170"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -15077,6 +17958,7 @@ Continue?</source>
         <translation type="obsolete">Отменяет выбор объектов, захваченных рамкой</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="167"/>
         <source>Click and drag for the selection window</source>
         <translation>Нажмите и растяните рамку для выбора</translation>
     </message>
@@ -15084,10 +17966,12 @@ Continue?</source>
 <context>
     <name>RS_ActionSetRelativeZero</name>
     <message>
+        <location filename="../actions/rs_actionsetrelativezero.cpp" line="98"/>
         <source>Set relative Zero</source>
         <translation>Установите относительный ноль координат</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsetrelativezero.cpp" line="98"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -15104,6 +17988,7 @@ Continue?</source>
         <translation type="obsolete">Задать положение относительного начала координат</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsetrelativezero.cpp" line="49"/>
         <source>Set &amp;Relative Zero</source>
         <translation>Установить &amp;относительный ноль</translation>
     </message>
@@ -15111,14 +17996,18 @@ Continue?</source>
 <context>
     <name>RS_ActionSnapIntersectionManual</name>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="181"/>
         <source>Select first entity</source>
         <translation>Выберите первый объект</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="182"/>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="186"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="185"/>
         <source>Select second entity</source>
         <translation>Выберите второй объект</translation>
     </message>
@@ -15127,6 +18016,7 @@ Continue?</source>
         <translation type="obsolete">Пересечения вручную</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="57"/>
         <source>I&amp;ntersection Manually</source>
         <translation>П&amp;ересечения вручную</translation>
     </message>
@@ -15150,10 +18040,12 @@ Continue?</source>
         <translation type="obsolete">Перестроить все элементы размеров</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiontoolregeneratedimensions.cpp" line="70"/>
         <source>Regenerated %1 dimension entities</source>
         <translation>Перестроено %1 элементов размеров</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiontoolregeneratedimensions.cpp" line="72"/>
         <source>No dimension entities found</source>
         <translation>Не найдены элементы размеров</translation>
     </message>
@@ -15219,14 +18111,18 @@ Continue?</source>
         <translation type="obsolete">Масштабное пано&amp;рамирование</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoompan.cpp" line="109"/>
         <source>Click and drag to pan zoom</source>
         <translation>Нажмите и перетаскивайте для просмотра</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoompan.cpp" line="110"/>
+        <location filename="../actions/rs_actionzoompan.cpp" line="114"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoompan.cpp" line="113"/>
         <source>Zoom panning</source>
         <translation>Панорамирование</translation>
     </message>
@@ -15264,18 +18160,22 @@ Continue?</source>
 <context>
     <name>RS_ActionZoomWindow</name>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="153"/>
         <source>Specify first edge</source>
         <translation>Укажите первую границу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="153"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="156"/>
         <source>Specify second edge</source>
         <translation>Укажите вторую границу</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="156"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -16012,14 +18912,17 @@ Continue?</source>
 <context>
     <name>Ui_ArcOptions</name>
     <message>
+        <location filename="../ui/forms/qg_arcoptions.ui" line="26"/>
         <source>Arc Options</source>
         <translation>Параметры дуги</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arcoptions.ui" line="77"/>
         <source>Counterclockwise</source>
         <translation>Против часовой стрелке</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arcoptions.ui" line="122"/>
         <source>Clockwise</source>
         <translation>По часовой стрелке</translation>
     </message>
@@ -16027,23 +18930,28 @@ Continue?</source>
 <context>
     <name>Ui_ArcTangentialOptions</name>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="26"/>
         <source>Tangential Arc Options</source>
         <translation>Параметры касательной дуги</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="66"/>
         <source>Radius of the tangential arc</source>
         <translation>Радиус касательной дуги</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="85"/>
         <source>Total subtending angle of the tangential arc</source>
         <translation>Общий стягивающий угол касательной дуги</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="98"/>
         <source>Radius</source>
         <extracomment>Draw Tangential Arc by the given radius</extracomment>
         <translation>Радиус</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="120"/>
         <source>Angle</source>
         <extracomment>Draw Tangential Arc by the given radius</extracomment>
         <translation>Угол</translation>
@@ -16052,22 +18960,27 @@ Continue?</source>
 <context>
     <name>Ui_BevelOptions</name>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="32"/>
         <source>Bevel Options</source>
         <translation>Параметры фаски</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="53"/>
         <source>Check to trim both entities to the bevel</source>
         <translation>Установите, чтобы подогнать два объекта к фаске</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="56"/>
         <source>Trim</source>
         <translation>Подогнать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="79"/>
         <source>Length 1:</source>
         <translation>Длина 1:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="92"/>
         <source>Length 2:</source>
         <translation>Длина 2:</translation>
     </message>
@@ -16075,10 +18988,12 @@ Continue?</source>
 <context>
     <name>Ui_CircleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_circleoptions.ui" line="32"/>
         <source>Circle Options</source>
         <translation>Параметры окружности</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circleoptions.ui" line="50"/>
         <source>Radius:</source>
         <translation>Радиус:</translation>
     </message>
@@ -16086,18 +19001,22 @@ Continue?</source>
 <context>
     <name>Ui_CircleTan2Options</name>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="32"/>
         <source>Circle Tangential2 Options</source>
         <translation>Параметры окружности касательной к двум объектам</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Radius of the tangential circle to draw&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Радиус новой касательной окружности&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="59"/>
         <source>Radius:</source>
         <translation>Радиус:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="69"/>
         <source>Radius of tangential circle</source>
         <translation>Радиус касательной окружности</translation>
     </message>
@@ -16105,10 +19024,12 @@ Continue?</source>
 <context>
     <name>Ui_DimLinearOptions</name>
     <message>
+        <location filename="../ui/forms/qg_dimlinearoptions.ui" line="32"/>
         <source>Linear Dimension Options</source>
         <translation>Параметры линейного размера</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimlinearoptions.ui" line="68"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
@@ -16116,38 +19037,48 @@ Continue?</source>
 <context>
     <name>Ui_DimOptions</name>
     <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="32"/>
         <source>Dimension Options</source>
         <translation>Параметры размера</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="62"/>
         <source>Label:</source>
         <translation>Метка:</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="109"/>
         <source>⌀</source>
         <translation>⌀</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="114"/>
         <source>°</source>
         <translation>°</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="119"/>
         <source>±</source>
         <translation>±</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="124"/>
         <source>π</source>
         <translation>π</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="129"/>
         <source>×</source>
         <translation>×</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="134"/>
         <source>÷</source>
         <translation>÷</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="142"/>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="163"/>
         <source>...</source>
         <translation>…</translation>
     </message>
@@ -16155,30 +19086,37 @@ Continue?</source>
 <context>
     <name>Ui_ImageOptions</name>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="32"/>
         <source>Insert Options</source>
         <translation>Параметры вставки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="53"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="63"/>
         <source>Rotation Angle</source>
         <translation>Угол поворота</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="70"/>
         <source>Factor:</source>
         <translation>Коэффициент:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="86"/>
         <source>Scale Factor</source>
         <translation>Коэффициент масштабирования</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="93"/>
         <source>DPI</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="100"/>
         <source>DPI of Image</source>
         <translation>DPI изображения</translation>
     </message>
@@ -16186,46 +19124,57 @@ Continue?</source>
 <context>
     <name>Ui_InsertOptions</name>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="32"/>
         <source>Insert Options</source>
         <translation>Параметры вставки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="65"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="87"/>
         <source>Rotation Angle</source>
         <translation>Угол поворота</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="106"/>
         <source>Factor:</source>
         <translation>Коэффициент:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="128"/>
         <source>Scale Factor</source>
         <translation>Коэффициент масштабирования</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="163"/>
         <source>Array:</source>
         <translation>Массив:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="185"/>
         <source>Number of Columns</source>
         <translation>Число столбцов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="210"/>
         <source>Number of Rows</source>
         <translation>Число рядов</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="235"/>
         <source>Spacing:</source>
         <translation>Промежуток:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="257"/>
         <source>Column Spacing</source>
         <translation>Расстояние между столбцами</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="276"/>
         <source>Row Spacing</source>
         <translation>Расстояние между рядами</translation>
     </message>
@@ -16233,22 +19182,27 @@ Continue?</source>
 <context>
     <name>Ui_LibraryInsertOptions</name>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="32"/>
         <source>Library Insert Options</source>
         <translation>Параметры вставки библиотечного элемента</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="53"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="63"/>
         <source>Rotation Angle</source>
         <translation>Угол поворота</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="70"/>
         <source>Factor:</source>
         <translation>Коэффициент:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="80"/>
         <source>Scale Factor</source>
         <translation>Коэффициент масштабирования</translation>
     </message>
@@ -16256,38 +19210,47 @@ Continue?</source>
 <context>
     <name>Ui_LineAngleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="32"/>
         <source>Line Angle Options</source>
         <translation>Параметры линии под заданным углом</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="65"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="90"/>
         <source>Line angle</source>
         <translation>Угол линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="109"/>
         <source>Length:</source>
         <translation>Длина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="134"/>
         <source>Length of line</source>
         <translation>Длина линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="141"/>
         <source>Snap Point:</source>
         <translation>Точка привязки:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="158"/>
         <source>Start</source>
         <translation>Начало</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="163"/>
         <source>Middle</source>
         <translation>Середина</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="168"/>
         <source>End</source>
         <translation>Конец</translation>
     </message>
@@ -16295,53 +19258,75 @@ Continue?</source>
 <context>
     <name>Ui_LineBisectorOptions</name>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="32"/>
         <source>Line Bisector Options</source>
         <translation>Параметры биссектрисы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="56"/>
         <source>Length:</source>
         <translation>Длина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="66"/>
         <source>Length of bisector</source>
         <translation>Длина биссектрисы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="73"/>
         <source>Number:</source>
         <translation>Количество:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="83"/>
         <source>Number of bisectors to create</source>
         <translation>Количество создаваемых биссектрис</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="93"/>
+        <source>Draw bisector between midpoints of start and end points of two lines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="96"/>
+        <source>Between lines</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>Ui_LineOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="32"/>
         <source>Line Options</source>
         <translation>Параметры линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="53"/>
         <source>Form a closed contour from lines drawn</source>
         <translation>Создать замкнутый контур из существующих линий</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="56"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="72"/>
         <source>Undo the last line drawing</source>
         <translation>Отменить последнюю начерченную линию</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="75"/>
         <source>Undo</source>
         <translation>Отменить</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="82"/>
         <source>Redo the last line drawing</source>
         <translation>Повторить последнюю начерченную линию</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="85"/>
         <source>Redo</source>
         <translation>Повторить</translation>
     </message>
@@ -16349,22 +19334,27 @@ Continue?</source>
 <context>
     <name>Ui_LineParallelOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="32"/>
         <source>Line Parallel Options</source>
         <translation>Параметры параллельной линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="56"/>
         <source>Distance:</source>
         <translation>Расстояние:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="72"/>
         <source>Distance to original entity</source>
         <translation>Расстояние до исходного объекта</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="85"/>
         <source>Number:</source>
         <translation>Количество:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="95"/>
         <source>Number of parallels to create</source>
         <translation>Количество создаваемых параллельных линий</translation>
     </message>
@@ -16372,14 +19362,17 @@ Continue?</source>
 <context>
     <name>Ui_LineParallelThroughOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineparallelthroughoptions.ui" line="32"/>
         <source>Line Parallel Through Options</source>
         <translation>Параметры параллельной линии через точку</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparallelthroughoptions.ui" line="56"/>
         <source>Number:</source>
         <translation>Количество:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparallelthroughoptions.ui" line="66"/>
         <source>Number of parallels to create</source>
         <translation>Количество создаваемых параллельных линий</translation>
     </message>
@@ -16387,14 +19380,17 @@ Continue?</source>
 <context>
     <name>Ui_LinePolygon2Options</name>
     <message>
+        <location filename="../ui/forms/qg_linepolygon2options.ui" line="32"/>
         <source>Polygon Options</source>
         <translation>Параметры многоугольника</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygon2options.ui" line="56"/>
         <source>Number:</source>
         <translation>Количество:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygon2options.ui" line="66"/>
         <source>Number of edges</source>
         <translation>Количество углов</translation>
     </message>
@@ -16402,14 +19398,17 @@ Continue?</source>
 <context>
     <name>Ui_LinePolygonOptions</name>
     <message>
+        <location filename="../ui/forms/qg_linepolygonoptions.ui" line="32"/>
         <source>Polygon Options</source>
         <translation>Параметры многоугольника</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygonoptions.ui" line="56"/>
         <source>Number:</source>
         <translation>Количество</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygonoptions.ui" line="66"/>
         <source>Number of edges</source>
         <translation>Количество углов</translation>
     </message>
@@ -16417,22 +19416,27 @@ Continue?</source>
 <context>
     <name>Ui_LineRelAngleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="32"/>
         <source>Line Relative Angle Options</source>
         <translation>Параметры линии под относительным углом</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="56"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="72"/>
         <source>Line angle</source>
         <translation>Угол линии</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="85"/>
         <source>Length:</source>
         <translation>Длина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="101"/>
         <source>Length of line</source>
         <translation>Длина линии</translation>
     </message>
@@ -16440,14 +19444,17 @@ Continue?</source>
 <context>
     <name>Ui_MTextOptions</name>
     <message>
+        <location filename="../ui/forms/qg_mtextoptions.ui" line="32"/>
         <source>Text Options</source>
         <translation>Параметры текста</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mtextoptions.ui" line="53"/>
         <source>Text:</source>
         <translation>Текст:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mtextoptions.ui" line="91"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
@@ -16455,14 +19462,17 @@ Continue?</source>
 <context>
     <name>Ui_ModifyOffsetOptions</name>
     <message>
+        <location filename="../ui/forms/qg_modifyoffsetoptions.ui" line="32"/>
         <source>Modify Offset Options</source>
         <translation>Изменить параметры смещения</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_modifyoffsetoptions.ui" line="56"/>
         <source>Distance:</source>
         <translation>Расстояние:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_modifyoffsetoptions.ui" line="72"/>
         <source>Offset from original entity</source>
         <translation>Смещение от исходного объекта</translation>
     </message>
@@ -16470,10 +19480,12 @@ Continue?</source>
 <context>
     <name>Ui_MoveRotateOptions</name>
     <message>
+        <location filename="../ui/forms/qg_moverotateoptions.ui" line="32"/>
         <source>Move Rotate Options</source>
         <translation>Параметры сдвига и поворота</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_moverotateoptions.ui" line="50"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
@@ -16481,46 +19493,57 @@ Continue?</source>
 <context>
     <name>Ui_PolylineOptions</name>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="32"/>
         <source>Polyline Options</source>
         <translation>Параметры ломаной</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="53"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="60"/>
         <source>Undo</source>
         <translation>Отменить</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="80"/>
         <source>Line</source>
         <translation>Линия</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="85"/>
         <source>Tangential</source>
         <translation>Касательно</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="90"/>
         <source>Tan Radius</source>
         <translation>Радиус касательной</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="95"/>
         <source>Angle</source>
         <translation>Угол</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="103"/>
         <source>Radius:</source>
         <translation>Радиус:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="126"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="181"/>
         <source>Counter Clockwise</source>
         <translation>Против часовой стрелки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="204"/>
         <source>Clockwise</source>
         <translation>По часовой стрелке</translation>
     </message>
@@ -16528,26 +19551,32 @@ Continue?</source>
 <context>
     <name>Ui_PrintPreviewOptions</name>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="20"/>
         <source>Print Preview Options</source>
         <translation>Параметры предварительного просмотра</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Print Scale is locked to the current value&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Зафиксировать масштаб печати на текущем значении&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="87"/>
         <source>fixed</source>
         <translation>Зафиксировать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="113"/>
         <source>Toggle Black / White mode</source>
         <translation>Переключить чёрно-белый режим</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="142"/>
         <source>Center to page</source>
         <translation>По центру страницы</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="168"/>
         <source>Fit to page</source>
         <translation>Вписать в страницу</translation>
     </message>
@@ -16555,18 +19584,22 @@ Continue?</source>
 <context>
     <name>Ui_RoundOptions</name>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="32"/>
         <source>Round Options</source>
         <translation>Параметры скругления</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="53"/>
         <source>Check to trim both edges to the rounding</source>
         <translation>Включите, чтобы подогнать две линии при скруглении</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="56"/>
         <source>Trim</source>
         <translation>Подогнать</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="79"/>
         <source>Radius:</source>
         <translation>Радиус:</translation>
     </message>
@@ -16574,10 +19607,12 @@ Continue?</source>
 <context>
     <name>Ui_SnapDistOptions</name>
     <message>
+        <location filename="../ui/forms/qg_snapdistoptions.ui" line="32"/>
         <source>Snap Distance Options</source>
         <translation>Параметры расстояния привязки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snapdistoptions.ui" line="50"/>
         <source>Distance:</source>
         <translation>Расстояние:</translation>
     </message>
@@ -16585,14 +19620,17 @@ Continue?</source>
 <context>
     <name>Ui_SnapMiddleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_snapmiddleoptions.ui" line="35"/>
         <source>Snap Distance Options</source>
         <translation>Параметры расстояния привязки</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snapmiddleoptions.ui" line="47"/>
         <source>Middle Points:</source>
         <translation>Средних точек:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snapmiddleoptions.ui" line="63"/>
         <source>Number of equidistant division points</source>
         <translation>Число точек разделяющих кривую на равные отрезки</translation>
     </message>
@@ -16600,18 +19638,22 @@ Continue?</source>
 <context>
     <name>Ui_SplineOptions</name>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="32"/>
         <source>Spline Options</source>
         <translation>Параметры сплайна</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="56"/>
         <source>Degree:</source>
         <translation>Степень:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="91"/>
         <source>Closed</source>
         <translation>Закрытый</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="104"/>
         <source>Undo</source>
         <translation>Отменить</translation>
     </message>
@@ -16619,14 +19661,17 @@ Continue?</source>
 <context>
     <name>Ui_TextOptions</name>
     <message>
+        <location filename="../ui/forms/qg_textoptions.ui" line="32"/>
         <source>Text Options</source>
         <translation>Параметры текста</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_textoptions.ui" line="53"/>
         <source>Text:</source>
         <translation>Текст:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_textoptions.ui" line="91"/>
         <source>Angle:</source>
         <translation>Угол:</translation>
     </message>
@@ -16634,22 +19679,27 @@ Continue?</source>
 <context>
     <name>Ui_TrimAmountOptions</name>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="20"/>
         <source>Trim Amount Options</source>
         <translation>Параметры подгона на величину</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="23"/>
         <source>Distance. Negative values for trimming, positive values for extending.</source>
         <translation>Расстояние. Отрицательные значения для обрезки, положительные для удлинения.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="56"/>
         <source>Length:</source>
         <translation>Длина:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="78"/>
         <source>Distance. Negative values for trimming, positive values for extending. Negative sign is ignored when trimming to final total length.</source>
         <translation>Расстояние. Отрицательные значения для обрезки, положительные для удлинения. Отрицательный знак не учитывается, когда установлена окончательная длина отрезка.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="94"/>
         <source>The input length is used as total length after trimming, instead of length increase</source>
         <translation>Используется введенная длина как окончательная длина отрезка после обрезки, вместо размера увеличения.</translation>
     </message>
@@ -16657,36 +19707,324 @@ Continue?</source>
 <context>
     <name>WidgetCreator</name>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="14"/>
         <source>Frame</source>
         <translation>Рамка</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="96"/>
         <source>&gt;</source>
         <translation>⇒</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="115"/>
         <source>&lt;</source>
         <translation>⇐</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="155"/>
         <source>Name</source>
         <translation>Название</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="196"/>
         <source>Create</source>
         <translation>Создать</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="209"/>
         <source>Destroy</source>
         <translation>Удалить</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="216"/>
         <source>Assign</source>
         <translation>Назначить</translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="223"/>
         <source>Update</source>
         <translation>Обновить</translation>
+    </message>
+</context>
+<context>
+    <name>dibPunto</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="230"/>
+        <source>Export ascii points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="230"/>
+        <source>Read ascii points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="236"/>
+        <source>File...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="243"/>
+        <source>Format:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Space Separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Tab Separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Comma Separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Space in Columns</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>*.odb for Psion 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="247"/>
+        <source>Connect points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="248"/>
+        <source>Selected entities only</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="269"/>
+        <source>2D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="269"/>
+        <source>Export 2D Point (filter by layer if checked)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="269"/>
+        <source>Draw 2D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="270"/>
+        <source>3D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="270"/>
+        <source>Export 3D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="270"/>
+        <source>Draw 3D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="271"/>
+        <source>Point Number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="271"/>
+        <source>Export point number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="271"/>
+        <source>Draw point number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="272"/>
+        <source>Point Elevation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="272"/>
+        <source>Export point elevation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="272"/>
+        <source>Draw point elevation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="273"/>
+        <source>Point Code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="273"/>
+        <source>Export point code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="273"/>
+        <source>Draw point code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="287"/>
+        <source>Accept</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="292"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Отмена</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="314"/>
+        <source>File name is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="332"/>
+        <source>Export ASCII file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="333"/>
+        <source>Text files (*.txt *.csv *.asc);;All files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="335"/>
+        <source>Select file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="365"/>
+        <source>Point 2D layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="368"/>
+        <source>Point 3D layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="371"/>
+        <source>Point elevation layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="372"/>
+        <source>Point elevation height is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="373"/>
+        <source>Point elevation separation is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="376"/>
+        <source>Point number layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="377"/>
+        <source>Point number height is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="378"/>
+        <source>Point number separation is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="381"/>
+        <source>Point code layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="382"/>
+        <source>Point code height is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="383"/>
+        <source>Point code separation is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="411"/>
+        <source>The file %1 not exist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="416"/>
+        <source>Can&apos;t open the file %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="460"/>
+        <source>Select points to export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="463"/>
+        <source>No entities found for export.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="513"/>
+        <source>No POINT entities found   matching criteria.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="518"/>
+        <source>Can&apos;t create file    %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="589"/>
+        <source>Exported %1 points to:
+%2</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>pointBox</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="176"/>
+        <source>Layer:</source>
+        <translation type="unfinished">Слой:</translation>
+    </message>
+</context>
+<context>
+    <name>textBox</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="208"/>
+        <source>Style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="209"/>
+        <source>Height:</source>
+        <translation type="unfinished">Высота:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="210"/>
+        <source>Separation</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

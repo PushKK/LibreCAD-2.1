@@ -57,7 +57,7 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
     );
 
     // --- СЕКЦИЯ 1: НОВЫЙ ФАЙЛ ---
-    auto* lblNewHeader = new QLabel(tr("Новый файл"), content);
+    auto* lblNewHeader = new QLabel(tr("New File"), content);
     lblNewHeader->setObjectName("SectionHeader");
     contentLayout->addWidget(lblNewHeader);
 
@@ -66,8 +66,8 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
 
     newGrid->addWidget(createActionCard(
         QIcon(":/icons/new.svg"),
-        tr("Новый чертёж"),
-        tr("Создать новый пустой 2D-чертёж DXF"),
+        tr("New Drawing"),
+        tr("Create new empty 2D drawing (DXF)"),
         [this]() {
             if (appWin) {
                 appWin->slotFileNewNew();
@@ -77,8 +77,8 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
 
     newGrid->addWidget(createActionCard(
         QIcon(":/icons/new_from_template.svg"),
-        tr("Создать новый чертёж из шаблона"),
-        tr("Выбрать рамку, формат листа и единицы из шаблона"),
+        tr("New Drawing from Template"),
+        tr("Create new empty 2D drawing (DXF) from Template"),
         [this]() {
             if (appWin) {
                 appWin->slotFileNewTemplate();
@@ -88,8 +88,8 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
 
     newGrid->addWidget(createActionCard(
         QIcon(":/icons/open.svg"),
-        tr("Открыть файл"),
-        tr("Открыть существующий чертёж DXF, DWG или шаблон"),
+        tr("Open File"),
+        tr("Open present file of draw (DXF, DWG) or template"),
         [this]() {
             if (appWin) {
                 appWin->slotFileOpen();
@@ -99,8 +99,8 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
 
     newGrid->addWidget(createActionCard(
         QIcon(":/icons/import.svg"),
-        tr("Импорт точек ASCII"),
-        tr("Загрузить координаты точек из текстового файла"),
+        tr("Import Points ASCII"),
+        tr("Import points coordinates from text file"),
         [this]() {
             if (appWin) {
                 appWin->slotFileNewNew();
@@ -111,8 +111,8 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
 
     newGrid->addWidget(createActionCard(
         QIcon(":/icons/help.svg"),
-        tr("Справка PDF"),
-        tr("Открыть руководство пользователя LibreCAD"),
+        tr("Manual (PDF)"),
+        tr("Open operator manual for LibreCAD-2.1"),
         [this]() {
             if (appWin) {
                 appWin->slotHelpManual();
@@ -122,7 +122,7 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
     contentLayout->addLayout(newGrid);
 
     // --- СЕКЦИЯ 2: НЕДАВНИЕ ФАЙЛЫ ---
-    auto* lblRecentHeader = new QLabel(tr("Недавние файлы"), content);
+    auto* lblRecentHeader = new QLabel(tr("Recent files"), content);
     lblRecentHeader->setObjectName("SectionHeader");
     contentLayout->addWidget(lblRecentHeader);
 
@@ -142,7 +142,7 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
     bottomLayout->setContentsMargins(16, 8, 16, 8);
 
     auto* btnPrefs = new QPushButton(QIcon(":/icons/options.svg"),
-                                     tr("Настройки приложения"), bottomBar);
+                                     tr("Parameters"), bottomBar);
     connect(btnPrefs, &QPushButton::clicked, this, [this]() {
         if (appWin) {
             appWin->slotOptionsGeneral();
@@ -150,7 +150,7 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
     });
 
     cbDontShowAgain = new QCheckBox(
-        tr("Больше не показывать эту начальную страницу (начинать с пустого экрана)"),
+        tr("Not show start page (start without Welcome page)"),
         bottomBar);
     RS_SETTINGS->beginGroup("/Defaults");
     bool showStart = (RS_SETTINGS->readNumEntry("/ShowStartPage", 1) != 0);
@@ -273,7 +273,7 @@ void LC_StartWidget::populateRecentFiles() {
     settings.endGroup();
 
     if (files.isEmpty()) {
-        auto* emptyLbl = new QLabel(tr("Список недавних файлов пока пуст."), this);
+        auto* emptyLbl = new QLabel(tr("Recent files list is empty..."), this);
         recentGrid->addWidget(emptyLbl, 0, 0);
         return;
     }

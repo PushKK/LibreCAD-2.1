@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.0" language="ru">
+<TS version="2.1" language="ru">
 <context>
     <name>AsciiFile</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="37"/>
-        <location filename="../asciifile/asciifile.cpp" line="43"/>
         <source>Read ascii points</source>
-        <translation>Точки в формате ASCII</translation>
+        <translation type="vanished">Точки в формате ASCII</translation>
     </message>
 </context>
 <context>
@@ -100,168 +98,168 @@
         <translation>Толщина линии</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="78"/>
+        <location filename="../list/list.cpp" line="81"/>
         <source>ID</source>
         <translation>Идентификатор</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="84"/>
+        <location filename="../list/list.cpp" line="91"/>
         <source>POINT</source>
         <translation>ТОЧКА</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="85"/>
-        <location filename="../list/list.cpp" line="195"/>
+        <location filename="../list/list.cpp" line="92"/>
+        <location filename="../list/list.cpp" line="202"/>
         <source>in point</source>
         <translation>в точке</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="90"/>
+        <location filename="../list/list.cpp" line="97"/>
         <source>LINE</source>
         <translation>ЛИНИЯ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="95"/>
+        <location filename="../list/list.cpp" line="102"/>
         <source>from point</source>
         <translation>от точки</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="98"/>
+        <location filename="../list/list.cpp" line="105"/>
         <source>to point</source>
         <translation>до точки</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="103"/>
-        <location filename="../list/list.cpp" line="127"/>
+        <location filename="../list/list.cpp" line="110"/>
+        <location filename="../list/list.cpp" line="134"/>
         <source>length</source>
         <translation>длина</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="108"/>
+        <location filename="../list/list.cpp" line="115"/>
         <source>Angle in XY plane</source>
         <translation>угол в плоскости XY</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="109"/>
+        <location filename="../list/list.cpp" line="116"/>
         <source>Inc.</source>
         <translation>ув.</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="114"/>
+        <location filename="../list/list.cpp" line="121"/>
         <source>ARC</source>
         <translation>ДУГА</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="115"/>
-        <location filename="../list/list.cpp" line="131"/>
-        <location filename="../list/list.cpp" line="141"/>
+        <location filename="../list/list.cpp" line="122"/>
+        <location filename="../list/list.cpp" line="138"/>
+        <location filename="../list/list.cpp" line="148"/>
         <source>center point</source>
         <translation>центральная точка</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="121"/>
-        <location filename="../list/list.cpp" line="135"/>
-        <location filename="../list/list.cpp" line="199"/>
+        <location filename="../list/list.cpp" line="128"/>
+        <location filename="../list/list.cpp" line="142"/>
+        <location filename="../list/list.cpp" line="206"/>
         <source>radius</source>
         <translation>радиус</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="122"/>
+        <location filename="../list/list.cpp" line="129"/>
         <source>initial angle</source>
         <translation>начальный угол</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="123"/>
+        <location filename="../list/list.cpp" line="130"/>
         <source>final angle</source>
         <translation>конечный угол</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="130"/>
+        <location filename="../list/list.cpp" line="137"/>
         <source>CIRCLE</source>
         <translation>ОКРУЖНОСТЬ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="136"/>
+        <location filename="../list/list.cpp" line="143"/>
         <source>circumference</source>
         <translation>периметр</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="137"/>
+        <location filename="../list/list.cpp" line="144"/>
         <source>area</source>
         <translation>площадь</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="140"/>
+        <location filename="../list/list.cpp" line="147"/>
         <source>ELLIPSE</source>
         <translation>ЭЛЛИПС</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="144"/>
+        <location filename="../list/list.cpp" line="151"/>
         <source>major axis</source>
         <translation>главные оси</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="162"/>
+        <location filename="../list/list.cpp" line="169"/>
         <source>CONSTRUCTIONLINE</source>
         <translation>ЛИНИЯПОСТРОЕНИЯ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="165"/>
+        <location filename="../list/list.cpp" line="172"/>
         <source>OVERLAYBOX</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="168"/>
+        <location filename="../list/list.cpp" line="175"/>
         <source>SOLID</source>
         <translation>СПЛОШНАЯ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="172"/>
+        <location filename="../list/list.cpp" line="179"/>
         <source>MTEXT</source>
         <translation>МТЕКСТ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="175"/>
+        <location filename="../list/list.cpp" line="182"/>
         <source>TEXT</source>
         <translation>ТЕКСТ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="178"/>
+        <location filename="../list/list.cpp" line="185"/>
         <source>INSERT</source>
         <translation>ВСТАВКА</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="181"/>
+        <location filename="../list/list.cpp" line="188"/>
         <source>Name</source>
         <translation>Имя</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="182"/>
+        <location filename="../list/list.cpp" line="189"/>
         <source>Insertion point</source>
         <translation>Точка вставки</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="187"/>
+        <location filename="../list/list.cpp" line="194"/>
         <source>POLYLINE</source>
         <translation>ЛОМАНАЯ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="188"/>
+        <location filename="../list/list.cpp" line="195"/>
         <source>Closed</source>
         <translation>Замкнута</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="189"/>
+        <location filename="../list/list.cpp" line="196"/>
         <source>No</source>
         <translation>Нет</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="189"/>
+        <location filename="../list/list.cpp" line="196"/>
         <source>Yes</source>
         <translation>Да</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="190"/>
+        <location filename="../list/list.cpp" line="197"/>
         <source>Vertices</source>
         <translation>Вершины</translation>
     </message>
@@ -270,57 +268,57 @@
         <translation type="obsolete">кривизна</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="204"/>
+        <location filename="../list/list.cpp" line="211"/>
         <source>IMAGE</source>
         <translation>ИЗОБРАЖЕНИЕ</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="207"/>
+        <location filename="../list/list.cpp" line="214"/>
         <source>SPLINE</source>
         <translation>СПЛАЙН</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="210"/>
+        <location filename="../list/list.cpp" line="217"/>
         <source>SPLINEPOINTS</source>
         <translation>ТОЧКИСПЛАЙНА</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="213"/>
+        <location filename="../list/list.cpp" line="220"/>
         <source>HATCH</source>
         <translation>ШТРИХОВКА</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="216"/>
+        <location filename="../list/list.cpp" line="223"/>
         <source>DIMLEADER</source>
         <translation>ВЫНОСКА</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="219"/>
+        <location filename="../list/list.cpp" line="226"/>
         <source>DIMALIGNED</source>
         <translation>ВЫРАВНЕННЫЙРАЗМЕР</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="222"/>
+        <location filename="../list/list.cpp" line="229"/>
         <source>DIMLINEAR</source>
         <translation>ЛИНЕЙНЫЙРАЗМЕР</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="225"/>
+        <location filename="../list/list.cpp" line="232"/>
         <source>DIMRADIAL</source>
         <translation>РАДИАЛЬНЫЙРАЗМЕР</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="228"/>
+        <location filename="../list/list.cpp" line="235"/>
         <source>DIMDIAMETRIC</source>
         <translation>ДИАМЕТРАЛЬНЫЙРАЗМЕР</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="231"/>
+        <location filename="../list/list.cpp" line="238"/>
         <source>DIMANGULAR</source>
         <translation>УГЛОВОЙРАЗМЕР</translation>
     </message>
     <message>
-        <location filename="../list/list.cpp" line="234"/>
+        <location filename="../list/list.cpp" line="241"/>
         <source>UNKNOWN</source>
         <translation>НЕИЗВЕСТНО</translation>
     </message>
@@ -369,179 +367,144 @@
 <context>
     <name>dibPunto</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="235"/>
         <source>Read ascii points</source>
-        <translation>Точки в формате ASCII</translation>
+        <translation type="vanished">Точки в формате ASCII</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="241"/>
         <source>File...</source>
-        <translation>Файл...</translation>
+        <translation type="vanished">Файл...</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="248"/>
         <source>Format:</source>
-        <translation>Формат:</translation>
+        <translation type="vanished">Формат:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Space Separator</source>
-        <translation>Разделение пробелами</translation>
+        <translation type="vanished">Разделение пробелами</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Tab Separator</source>
-        <translation>Разделение табуляцией</translation>
+        <translation type="vanished">Разделение табуляцией</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Comma Separator</source>
-        <translation>Разделение запятой</translation>
+        <translation type="vanished">Разделение запятой</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>Space in Columns</source>
-        <translation>Пробелы в столбцах</translation>
+        <translation type="vanished">Пробелы в столбцах</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="250"/>
         <source>*.odb for Psion 2</source>
-        <translation>*.odb для Psion 2</translation>
+        <translation type="vanished">*.odb для Psion 2</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="252"/>
         <source>Connect points</source>
-        <translation>Соединить точки</translation>
+        <translation type="vanished">Соединить точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="260"/>
         <source>2D Point</source>
-        <translation>2D точка</translation>
+        <translation type="vanished">2D точка</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="260"/>
         <source>Draw 2D Point</source>
-        <translation>Построить 2D точку</translation>
+        <translation type="vanished">Построить 2D точку</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="261"/>
         <source>3D Point</source>
-        <translation>3D точка</translation>
+        <translation type="vanished">3D точка</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="261"/>
         <source>Draw 3D Point</source>
-        <translation>Построить 3D точку</translation>
+        <translation type="vanished">Построить 3D точку</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="262"/>
         <source>Point Number</source>
-        <translation>Номер точки</translation>
+        <translation type="vanished">Номер точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="262"/>
         <source>Draw point number</source>
-        <translation>Нумеровать точки</translation>
+        <translation type="vanished">Нумеровать точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="263"/>
         <source>Point Elevation</source>
-        <translation>Отметка высоты</translation>
+        <translation type="vanished">Отметка высоты</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="263"/>
         <source>Draw point elevation</source>
-        <translation>Надписать высоту точки</translation>
+        <translation type="vanished">Надписать высоту точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="264"/>
         <source>Point Code</source>
-        <translation>Код точки</translation>
+        <translation type="vanished">Код точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="264"/>
         <source>Draw point code</source>
-        <translation>Надписать код точки</translation>
+        <translation type="vanished">Надписать код точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="278"/>
         <source>Accept</source>
-        <translation>Применить</translation>
+        <translation type="vanished">Применить</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="283"/>
         <source>Cancel</source>
-        <translation>Отмена</translation>
+        <translation type="vanished">Отмена</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="313"/>
         <source>Select file</source>
-        <translation>Выберите файл</translation>
+        <translation type="vanished">Выберите файл</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="320"/>
         <source>Point 2D layer is empty</source>
-        <translation>Слой для 2D точек пуст</translation>
+        <translation type="vanished">Слой для 2D точек пуст</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="323"/>
         <source>Point 3D layer is empty</source>
-        <translation>Слой для 3D точек пуст</translation>
+        <translation type="vanished">Слой для 3D точек пуст</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="326"/>
         <source>Point elevation layer is empty</source>
-        <translation>Не указан слой для высоты точки</translation>
+        <translation type="vanished">Не указан слой для высоты точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="327"/>
         <source>Point elevation height is empty</source>
-        <translation>Не указана высота шрифта высоты точки</translation>
+        <translation type="vanished">Не указана высота шрифта высоты точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="328"/>
         <source>Point elevation separation is empty</source>
-        <translation>Не указано разделение высоты точки</translation>
+        <translation type="vanished">Не указано разделение высоты точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="331"/>
         <source>Point number layer is empty</source>
-        <translation>Не указан слой нумерации точки</translation>
+        <translation type="vanished">Не указан слой нумерации точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="332"/>
         <source>Point number height is empty</source>
-        <translation>Не указана высота шрифта нумерации точки</translation>
+        <translation type="vanished">Не указана высота шрифта нумерации точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="333"/>
         <source>Point number separation is empty</source>
-        <translation>Не указано разделение нумерации точки</translation>
+        <translation type="vanished">Не указано разделение нумерации точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="336"/>
         <source>Point code layer is empty</source>
-        <translation>Не указан слой кода точки</translation>
+        <translation type="vanished">Не указан слой кода точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="337"/>
         <source>Point code height is empty</source>
-        <translation>Не указана высота шрифта кода точки</translation>
+        <translation type="vanished">Не указана высота шрифта кода точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="338"/>
         <source>Point code separation is empty</source>
-        <translation>Не указано разделение кода точки</translation>
+        <translation type="vanished">Не указано разделение кода точки</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="366"/>
         <source>The file %1 not exist</source>
-        <translation>Не существует файл %1</translation>
+        <translation type="vanished">Не существует файл %1</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="371"/>
         <source>Can&apos;t open the file %1</source>
-        <translation>Невозможно открыть файл %1</translation>
+        <translation type="vanished">Невозможно открыть файл %1</translation>
     </message>
 </context>
 <context>
@@ -708,7 +671,7 @@
 <context>
     <name>lc_Listdlg</name>
     <message>
-        <location filename="../list/list.cpp" line="251"/>
+        <location filename="../list/list.cpp" line="258"/>
         <source>List entities</source>
         <translation>Перечень элементов</translation>
     </message>
@@ -930,31 +893,27 @@ Use t or x in your equation as a variable/parameter.
 <context>
     <name>pointBox</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="177"/>
         <source>Layer:</source>
-        <translation>Слой:</translation>
+        <translation type="vanished">Слой:</translation>
     </message>
 </context>
 <context>
     <name>textBox</name>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="210"/>
         <source>Style:</source>
-        <translation>Стиль:</translation>
+        <translation type="vanished">Стиль:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="211"/>
         <source>Height:</source>
-        <translation>Высота:</translation>
+        <translation type="vanished">Высота:</translation>
     </message>
     <message>
         <source>Heigth:</source>
         <translation type="obsolete">Высота:</translation>
     </message>
     <message>
-        <location filename="../asciifile/asciifile.cpp" line="212"/>
         <source>Separation</source>
-        <translation>Разделение:</translation>
+        <translation type="vanished">Разделение:</translation>
     </message>
 </context>
 </TS>

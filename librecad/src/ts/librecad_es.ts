@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.0" language="es">
+<TS version="2.1" language="es">
 <context>
     <name></name>
     <message>
@@ -30,45 +30,117 @@
 <context>
     <name>ComboBoxOption</name>
     <message>
+        <location filename="../ui/generic/comboboxoption.ui" line="14"/>
         <source>Frame</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/comboboxoption.ui" line="26"/>
         <source>GroupBox</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/comboboxoption.ui" line="41"/>
         <source>Set</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CustomToolbarCreator</name>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="14"/>
+        <source>Frame</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="86"/>
+        <source>&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="105"/>
+        <source>&lt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="139"/>
+        <source>+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="149"/>
+        <source>-</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="156"/>
+        <source>input a name and then press +</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customtoolbarcreator.ui" line="193"/>
+        <source>Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CustomWidgetCreator</name>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="14"/>
+        <source>Frame</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="65"/>
+        <source>-&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="72"/>
+        <source>&lt;-</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/generic/customwidgetcreator.ui" line="115"/>
+        <source>Save</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>DlgSplinePoints</name>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="26"/>
         <source>SplinePoints</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="62"/>
         <source>Layer:</source>
         <translation type="unfinished">Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="95"/>
         <source>Geometry</source>
         <translation type="unfinished">Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="101"/>
         <source>Closed</source>
         <translation type="unfinished">Cerrado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="110"/>
         <source>Spline Points</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="120"/>
         <source>Control Points</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="135"/>
+        <location filename="../ui/forms/lc_dlgsplinepoints.ui" line="138"/>
         <source>Points on Spline</source>
         <translation type="unfinished"></translation>
     </message>
@@ -80,32 +152,40 @@
         <translation type="obsolete">2 Puntos, Radio</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="189"/>
         <source>radius=%1 is too small for points selected
 distance between points=%2 is larger than diameter=%3</source>
         <translation>radio=%1 es demasiado pequeño para los puntos seleccionados
 distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="199"/>
         <source>Select from two possible circle centers</source>
         <translation>Seleccione entre los dos posibles centros del círculo</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="232"/>
         <source>Specify first point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="233"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="236"/>
         <source>Specify second point</source>
         <translation>Especifique segundo punto</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="237"/>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="241"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="240"/>
         <source>Select circle center</source>
         <translation>Seleccione el centro del circulo</translation>
     </message>
@@ -117,30 +197,39 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">&amp;Spline pasando por puntos</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="251"/>
         <source>Specify first control point</source>
         <translation>Especifique primer punto de control</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="252"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="275"/>
         <source>Specify next control point or [%1]</source>
         <translation>Especifique siguiente punto de control o [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="276"/>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="282"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="281"/>
         <source>Specify next control point</source>
         <translation>Especifique siguiente punto de control</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="334"/>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="359"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>No se puede deshacer: No hay suficientes entidades definidas.</translation>
     </message>
     <message>
+        <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="380"/>
         <source>Cannot undo: Nothing could be redone.</source>
         <translation>No se puede deshacer: Nada puede ser rehecho.</translation>
     </message>
@@ -148,199 +237,198 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>LC_ActionFactory</name>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1392"/>
         <source>&amp;Window Zoom</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="53"/>
         <source>Zoom &amp;Panning</source>
         <translation type="unfinished">&amp;Encuadre</translation>
     </message>
     <message>
-        <source>Select Entity</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="466"/>
         <source>Select Window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="473"/>
         <source>Deselect Window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="459"/>
         <source>(De-)Select &amp;Contour</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="480"/>
         <source>Select Intersected Entities</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="487"/>
         <source>Deselect Intersected Entities</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="494"/>
         <source>(De-)Select Layer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>&amp;Points</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="75"/>
         <source>&amp;2 Points</source>
         <translation type="unfinished">&amp;2 puntos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="82"/>
         <source>&amp;Angle</source>
         <translation type="unfinished">&amp;Ángulo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="89"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="524"/>
         <source>&amp;Horizontal</source>
         <translation type="unfinished">&amp;Horizontal</translation>
     </message>
     <message>
         <source>Vertical</source>
-        <translation type="unfinished">Vertical</translation>
+        <translation type="obsolete">Vertical</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="109"/>
         <source>&amp;Freehand Line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="116"/>
         <source>&amp;Parallel</source>
         <translation type="unfinished">&amp;Paralela</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="123"/>
         <source>Parallel through point</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="130"/>
         <source>Rectangle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="137"/>
         <source>Bisector</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Tangent (P,C)</source>
-        <translation type="unfinished">Tangente (P,C)</translation>
+        <translation type="obsolete">Tangente (P,C)</translation>
     </message>
     <message>
-        <source>Tangent (C,C)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="158"/>
         <source>Tangent &amp;Orthogonal</source>
         <translation type="unfinished">Tangente &amp;Ortogonal</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="165"/>
         <source>Orthogonal</source>
         <translation type="unfinished">Ortogonal</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="172"/>
         <source>Relative angle</source>
         <translation type="unfinished">Ángulo relativo</translation>
     </message>
     <message>
-        <source>Pol&amp;ygon (Cen,Cor)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Polygo&amp;n (Cor,Cor)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Center, &amp;Point</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Center, &amp;Radius</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>2 Points</source>
-        <translation type="unfinished">3 Puntos {2 ?}</translation>
+        <translation type="obsolete">3 Puntos {2 ?}</translation>
     </message>
     <message>
         <source>2 Points, Radius</source>
-        <translation type="unfinished">2 Puntos, Radio</translation>
-    </message>
-    <message>
-        <source>3 Points</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">2 Puntos, Radio</translation>
     </message>
     <message>
         <source>&amp;Concentric</source>
-        <translation type="unfinished">&amp;Concéntrico</translation>
+        <translation type="obsolete">&amp;Concéntrico</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="273"/>
         <source>Circle &amp;Inscribed</source>
         <translation type="unfinished">Circulo &amp;Inscrito</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="280"/>
         <source>Tangential 2 Circles, Radius</source>
         <comment>circle tangential with two circles, and given radius</comment>
         <translation type="unfinished">Tangencial 2 Círculos, Radio</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="287"/>
         <source>Tangential 2 Circles, 1 Point</source>
         <translation type="unfinished">Tangencial 2 Círculos, 1 Punto</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="294"/>
         <source>Tangential &amp;3 Circles</source>
         <translation type="unfinished">Tangencial &amp;3 Círculos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="301"/>
         <source>Tangential, 2 P&amp;oints</source>
         <translation type="unfinished">&amp;Tangencial, 2 puntos</translation>
     </message>
     <message>
-        <source>&amp;Center, Point, Angles</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>&amp;3 Points</source>
-        <translation type="unfinished">&amp;2 puntos {3 ?}</translation>
+        <translation type="obsolete">&amp;2 puntos {3 ?}</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="220"/>
         <source>Arc &amp;Tangential</source>
         <translation type="unfinished">Arco &amp;Tangente</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="310"/>
         <source>&amp;Ellipse (Axis)</source>
         <translation type="unfinished">&amp;Elipse (ejes)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="317"/>
         <source>Ellipse &amp;Arc (Axis)</source>
         <translation type="unfinished">&amp;Arco de Elipse (Ejes)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="324"/>
         <source>Ellipse &amp;Foci Point</source>
         <translation type="unfinished">Elipse y punto de &amp;Foco</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="331"/>
         <source>Ellipse &amp;4 Point</source>
         <translation type="unfinished">Elipse &amp;4 Puntos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="338"/>
         <source>Ellipse Center and &amp;3 Points</source>
         <translation type="unfinished">Centro de elipse y &amp;3 puntos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="345"/>
         <source>Ellipse &amp;Inscribed</source>
         <translation type="unfinished">Elipse &amp;Inscrita</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="354"/>
         <source>&amp;Spline</source>
         <translation type="unfinished">&amp;Spline</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="361"/>
         <source>&amp;Spline through points</source>
         <translation type="unfinished">&amp;Spline pasando por puntos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="370"/>
         <source>&amp;Polyline</source>
         <translation type="unfinished">&amp;Polilínea</translation>
     </message>
@@ -349,6 +437,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Dibujar polilíneas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="377"/>
         <source>&amp;Add node</source>
         <translation type="unfinished">&amp;Añadir punto</translation>
     </message>
@@ -357,6 +446,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Añadir nodo en Polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="385"/>
         <source>A&amp;ppend node</source>
         <translation type="unfinished">&amp;Añadir punto</translation>
     </message>
@@ -365,6 +455,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Añadir punto a polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="393"/>
         <source>&amp;Delete node</source>
         <translation type="unfinished">&amp;Borrar punto</translation>
     </message>
@@ -373,10 +464,12 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Borrar punto en polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="401"/>
         <source>Delete &amp;between two nodes</source>
         <translation type="unfinished">&amp;Borrar entre dos puntos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="409"/>
         <source>&amp;Trim segments</source>
         <translation type="unfinished">Recor&amp;tar segmentos</translation>
     </message>
@@ -385,6 +478,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Recortar segmentos de polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="417"/>
         <source>Create &amp;Equidistant Polylines</source>
         <translation type="unfinished">Crear Polilínea &amp;equidistante</translation>
     </message>
@@ -393,102 +487,125 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Crear Polilínea equidistante</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="424"/>
         <source>Create Polyline from Existing &amp;Segments</source>
         <translation type="unfinished">Crear Polilínea desde &amp;segmentos existentes</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="791"/>
         <source>&amp;MText</source>
         <translation type="unfinished">&amp;Multitexto</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="799"/>
         <source>&amp;Text</source>
         <translation type="unfinished">&amp;Texto</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="807"/>
         <source>&amp;Hatch</source>
         <translation type="unfinished">&amp;Sombreado</translation>
     </message>
     <message>
         <source>Insert &amp;Image</source>
-        <translation type="unfinished">Insertar &amp;Imagen</translation>
+        <translation type="obsolete">Insertar &amp;Imagen</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="510"/>
         <source>&amp;Aligned</source>
         <translation type="unfinished">&amp;Alineado</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="517"/>
         <source>&amp;Linear</source>
         <translation type="unfinished">&amp;Lineal</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="96"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="531"/>
         <source>&amp;Vertical</source>
         <translation type="unfinished">&amp;Vertical</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="538"/>
         <source>&amp;Radial</source>
         <translation type="unfinished">&amp;Radial</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="545"/>
         <source>&amp;Diametric</source>
         <translation type="unfinished">&amp;Diámetro</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="552"/>
         <source>&amp;Angular</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="559"/>
         <source>&amp;Leader</source>
         <translation type="unfinished">&amp;Directriz</translation>
     </message>
     <message>
         <source>&amp;Attributes</source>
-        <translation type="unfinished">&amp;Atributos</translation>
+        <translation type="obsolete">&amp;Atributos</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="731"/>
         <source>&amp;Delete</source>
         <translation type="unfinished">&amp;Borrar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="737"/>
         <source>Delete Freehand</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="568"/>
         <source>&amp;Move / Copy</source>
         <translation type="unfinished">&amp;Mover / Copiar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="609"/>
         <source>Re&amp;vert direction</source>
         <translation type="unfinished">&amp;Revertir dirección</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="611"/>
         <source>Ctrl+R</source>
         <translation type="unfinished">Ctrl+R</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="575"/>
         <source>&amp;Rotate</source>
         <translation type="unfinished">&amp;Girar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="582"/>
         <source>&amp;Scale</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="589"/>
         <source>&amp;Mirror</source>
         <translation type="unfinished">&amp;Simetría</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="602"/>
         <source>Rotate T&amp;wo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>&amp;Properties</source>
-        <translation type="unfinished">&amp;Propiedades</translation>
+        <translation type="obsolete">&amp;Propiedades</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="632"/>
         <source>&amp;Trim</source>
         <translation type="unfinished">&amp;Recortar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="648"/>
         <source>&amp;Lengthen</source>
         <translation type="unfinished">&amp;Alargar</translation>
     </message>
@@ -497,74 +614,227 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Des&amp;fase</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="678"/>
         <source>&amp;Divide</source>
         <translation type="unfinished">&amp;Dividir</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="686"/>
         <source>&amp;Stretch</source>
         <translation type="unfinished">&amp;Estirar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="663"/>
         <source>&amp;Bevel</source>
         <translation type="unfinished">&amp;Chaflán</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="64"/>
+        <source>&amp;Points1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="144"/>
+        <source>Tangent (Point-Circle)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="151"/>
+        <source>Tangent (Circle-Circle)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="179"/>
+        <source>Pol&amp;ygon (Center-Corn)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="186"/>
+        <source>Polygo&amp;n (Corn-Corn)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="196"/>
+        <source>Arc (&amp;Center, Point, Angles)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="204"/>
+        <source>Arc (&amp;3 Points)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="212"/>
+        <source>Arc &amp;Concentric</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="231"/>
+        <source>Circle (Center, &amp;Point)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="237"/>
+        <source>Circle (Center, &amp;Radius)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="244"/>
+        <source>Circle (2 Points)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="251"/>
+        <source>Circle (2 Points, Radius)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="258"/>
+        <source>Circle (3 Points)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="265"/>
+        <source>Circle &amp;Concentric</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="434"/>
+        <source>Select &amp;All Entities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="442"/>
+        <source>Deselect &amp;All Entities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="452"/>
+        <source>Select Single Entity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="618"/>
+        <source>&amp;Sort contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="626"/>
+        <source>Heal Gaps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="671"/>
         <source>&amp;Fillet</source>
         <translation type="unfinished">&amp;Redondear</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="693"/>
+        <source>&amp;Properties of Entity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="701"/>
+        <source>&amp;Attributes of Layer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="709"/>
         <source>&amp;Explode Text into Letters</source>
         <translation type="unfinished">&amp;Descomponer Texto en Letras</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="716"/>
+        <source>Block Ex&amp;plode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="745"/>
         <source>Point inside contour</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="751"/>
         <source>&amp;Distance Point to Point</source>
         <translation type="unfinished">&amp;Distancia de punto a punto</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="758"/>
         <source>&amp;Distance Entity to Point</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="765"/>
         <source>An&amp;gle between two lines</source>
         <translation type="unfinished">Án&amp;gulo entre dos lineas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="772"/>
         <source>&amp;Total length of selected entities</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="779"/>
         <source>Polygonal &amp;Area</source>
         <translation type="unfinished">&amp;Area poligonal</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1051"/>
+        <source>Import &amp;Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1073"/>
+        <source>Import Points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1100"/>
+        <source>Export Points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1143"/>
+        <source>Direction Arrows</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1274"/>
         <source>&amp;Selection pointer</source>
         <translation type="unfinished">Puntero de &amp;selección</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1284"/>
         <source>&amp;Undo</source>
         <translation type="unfinished">&amp;Deshacer</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1295"/>
         <source>&amp;Redo</source>
         <translation type="unfinished">&amp;Rehacer</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1306"/>
         <source>Cu&amp;t</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1317"/>
         <source>&amp;Copy</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1328"/>
         <source>&amp;Paste</source>
         <translation type="unfinished">&amp;Pegar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1486"/>
+        <source>User &amp;Manual</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="827"/>
         <source>move to bottom</source>
         <translation type="unfinished">Mover al fondo</translation>
     </message>
@@ -573,6 +843,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Poner al fondo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="835"/>
         <source>lower after entity</source>
         <translation type="unfinished">Poner debajo de otra entidad</translation>
     </message>
@@ -581,10 +852,12 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Poner encima de otra entidad</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="843"/>
         <source>raise over entity</source>
         <translation type="unfinished">Poner por encima de otra entidad</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="851"/>
         <source>move to top</source>
         <translation type="unfinished">Mover arriba</translation>
     </message>
@@ -593,86 +866,107 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Poner arriba</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="862"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="926"/>
         <source>&amp;Show all</source>
         <translation type="unfinished">&amp;Mostrar todo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="869"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="933"/>
         <source>&amp;Hide all</source>
         <translation type="unfinished">&amp;Ocultar todo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="876"/>
         <source>&amp;Add Layer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="883"/>
         <source>&amp;Remove Layer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="890"/>
         <source>&amp;Edit Layer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="897"/>
         <source>Toggle Layer Loc&amp;k</source>
         <translation type="unfinished">Invertir &amp;Bloqueo de Capas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="903"/>
         <source>&amp;Toggle Layer Visibility</source>
         <translation type="unfinished">Invertir &amp;Visibilidad de Capas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="910"/>
         <source>Toggle Layer &amp;Print</source>
         <translation type="unfinished">Invertir Im&amp;primir capa</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="917"/>
         <source>Toggle &amp;Construction Layer</source>
         <translation type="unfinished">Alternar construcción de capa</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="941"/>
         <source>&amp;Add Block</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="948"/>
         <source>&amp;Remove Block</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="955"/>
         <source>&amp;Rename Block</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="962"/>
         <source>&amp;Edit Block</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="969"/>
         <source>&amp;Save Block</source>
         <translation type="unfinished">&amp;Guardar Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="976"/>
         <source>&amp;Insert Block</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="983"/>
         <source>Toggle Block &amp;Visibility</source>
         <translation type="unfinished">Alternar &amp;Visibilidad de Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="990"/>
         <source>&amp;Create Block</source>
         <translation type="unfinished">&amp;Crear bloque</translation>
     </message>
     <message>
         <source>Ex&amp;plode</source>
-        <translation type="unfinished">&amp;Descomponer</translation>
+        <translation type="obsolete">&amp;Descomponer</translation>
     </message>
     <message>
         <source>&amp;Preferences</source>
         <translation type="obsolete">&amp;Preferencias</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1001"/>
         <source>&amp;Application Preferences</source>
         <translation type="unfinished">&amp;Preferencias de LibreCAD</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1009"/>
         <source>Current &amp;Drawing Preferences</source>
         <translation type="unfinished"></translation>
     </message>
@@ -685,26 +979,26 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Ejecutar guión..</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="723"/>
         <source>&amp;Delete selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Select &amp;All</source>
-        <translation type="unfinished">Seleccionar &amp;todo</translation>
+        <translation type="obsolete">Seleccionar &amp;todo</translation>
     </message>
     <message>
-        <source>Deselect &amp;all</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="444"/>
         <source>Ctrl+K</source>
         <translation type="unfinished">Ctrl+K</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="501"/>
         <source>Invert Selection</source>
         <translation type="unfinished">Invertir selección</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1080"/>
         <source>Export as &amp;MakerCAM SVG...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -713,164 +1007,209 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Regenerar objetos de cota</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1341"/>
         <source>Zoom &amp;In</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1351"/>
         <source>Zoom &amp;Out</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1361"/>
         <source>&amp;Auto Zoom</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1370"/>
         <source>Previous &amp;View</source>
         <translation type="unfinished">Vista &amp;Previa</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1381"/>
         <source>&amp;Redraw</source>
         <translation type="unfinished">&amp;Redibujar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1404"/>
         <source>&amp;New</source>
         <translation type="unfinished">&amp;Nuevo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1414"/>
         <source>New From &amp;Template</source>
         <translation type="unfinished">Nuevo desde &amp;plantilla</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1423"/>
         <source>&amp;Open...</source>
         <translation type="unfinished">&amp;Abrir...</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1433"/>
         <source>&amp;Save</source>
         <translation type="unfinished">&amp;Guardar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1443"/>
         <source>Save &amp;as...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1093"/>
         <source>&amp;Export as image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1041"/>
         <source>&amp;Close</source>
         <translation type="unfinished">&amp;Cerrar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1453"/>
         <source>&amp;Print...</source>
         <translation type="unfinished">&amp;Imprimir...</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1086"/>
         <source>Export as PDF</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1464"/>
         <source>Print Pre&amp;view</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1475"/>
         <source>&amp;Quit</source>
         <translation type="unfinished">&amp;Salir</translation>
     </message>
     <message>
-        <source>&amp;Block</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1107"/>
         <source>&amp;Fullscreen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1059"/>
+        <source>Import file as &amp;Block</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1066"/>
+        <source>Import Font (TTF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1112"/>
         <source>Ctrl+Meta+F</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1114"/>
         <source>F11</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1116"/>
         <source>Ctrl+F11</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1124"/>
         <source>&amp;Grid</source>
         <translation type="unfinished">&amp;Rejilla</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1126"/>
         <source>Ctrl+G</source>
         <comment>Toggle Grid</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1134"/>
         <source>&amp;Draft</source>
         <translation type="unfinished">&amp;Borrador</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1154"/>
         <source>&amp;Statusbar</source>
         <translation type="unfinished">&amp;Barra de estado</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1157"/>
         <source>Ctrl+I</source>
         <comment>Hide Statusbar</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1162"/>
         <source>Focus on &amp;Command Line</source>
         <translation type="unfinished">Usar linea de &amp;Comando</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1017"/>
         <source>Widget Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1171"/>
         <source>Left</source>
         <translation type="unfinished">Izquierdo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1180"/>
         <source>Right</source>
         <translation type="unfinished">Derecho</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1189"/>
         <source>Top</source>
         <translation type="unfinished">Arriba</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1198"/>
         <source>Bottom</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1207"/>
         <source>Floating</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1216"/>
         <source>Reload Style Sheet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1023"/>
         <source>Device Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="596"/>
         <source>Mo&amp;ve and Rotate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="640"/>
         <source>Tr&amp;im Two</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="656"/>
         <source>O&amp;ffset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1223"/>
         <source>Menu Creator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1230"/>
         <source>Toolbar Creator</source>
         <translation type="unfinished"></translation>
     </message>
@@ -878,17 +1217,28 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>LC_ActionFileExportMakerCam</name>
     <message>
+        <location filename="../actions/lc_actionfileexportmakercam.cpp" line="58"/>
         <source>Export as</source>
         <translation>Exportar como</translation>
     </message>
 </context>
 <context>
+    <name>LC_CustomToolbar</name>
+    <message>
+        <location filename="../ui/lc_customtoolbar.cpp" line="36"/>
+        <source>Add or Remove Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>LC_DeviceOptions</name>
     <message>
+        <location filename="../ui/lc_deviceoptions.ui" line="14"/>
         <source>Form</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_deviceoptions.ui" line="20"/>
         <source>Device</source>
         <translation type="unfinished"></translation>
     </message>
@@ -897,68 +1247,307 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Ratón</translation>
     </message>
     <message>
+        <location filename="../ui/lc_deviceoptions.ui" line="53"/>
         <source>Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>LC_DlgTtf2Lff</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="235"/>
+        <source>Import Font (TTF to LFF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="244"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="252"/>
+        <source>Browse...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="247"/>
+        <source>Source TTF file:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="255"/>
+        <source>Target LFF file:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="258"/>
+        <source>Auto-detected from TTF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="259"/>
+        <source>Font name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="263"/>
+        <source>Nodes per spline:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="268"/>
+        <source>Decimal precision:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="273"/>
+        <source>Letter spacing:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="278"/>
+        <source>Word spacing:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="284"/>
+        <source>Line spacing factor:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="287"/>
+        <source>Author:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="290"/>
+        <source>License:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="296"/>
+        <source>Import</source>
+        <translation type="unfinished">Importar</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="297"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="311"/>
+        <source>Select TrueType Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="312"/>
+        <source>TrueType Fonts (*.ttf *.TTF);;All Files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="359"/>
+        <source>Save LibreCAD Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="360"/>
+        <source>LibreCAD Fonts (*.lff)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="373"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="379"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="385"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="401"/>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="435"/>
+        <source>Import Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="373"/>
+        <source>Please specify both TTF and LFF file paths.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="379"/>
+        <source>Failed to initialize FreeType library.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="385"/>
+        <source>Cannot open TTF file:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="401"/>
+        <source>Cannot create LFF file:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="436"/>
+        <source>Font &apos;%1&apos; successfully imported to:
+%2</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>LC_SimpleTests</name>
     <message>
+        <location filename="../test/lc_simpletests.cpp" line="34"/>
         <source>De&amp;bugging</source>
         <translation>Depu&amp;rando</translation>
     </message>
     <message>
+        <location filename="../test/lc_simpletests.cpp" line="78"/>
         <source>Insert Image</source>
         <translation>Insertar Imagen</translation>
     </message>
 </context>
 <context>
+    <name>LC_StartWidget</name>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="23"/>
+        <source>Начало</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="60"/>
+        <source>New File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="69"/>
+        <source>New Drawing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="70"/>
+        <source>Create new empty 2D drawing (DXF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="80"/>
+        <source>New Drawing from Template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="81"/>
+        <source>Create new empty 2D drawing (DXF) from Template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="91"/>
+        <source>Open File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="92"/>
+        <source>Open present file of draw (DXF, DWG) or template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="102"/>
+        <source>Import Points ASCII</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="103"/>
+        <source>Import points coordinates from text file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="114"/>
+        <source>Manual (PDF)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="115"/>
+        <source>Open operator manual for LibreCAD-2.1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="125"/>
+        <source>Recent files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="145"/>
+        <source>Parameters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="153"/>
+        <source>Not show start page (start without Welcome page)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
+        <source>Recent files list is empty...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
+        <source>Файл не найден</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>LC_WidgetOptionsDialog</name>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="14"/>
         <source>Widget Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="38"/>
         <source>Toolbar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="50"/>
         <source>Icon Size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="89"/>
         <source>General</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="101"/>
         <source>Style</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="127"/>
         <source>Style Sheet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="156"/>
         <source>Statusbar</source>
         <translation type="unfinished">Barra de estado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="162"/>
         <source>Height</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="172"/>
         <source>Font Size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="140"/>
         <source>Input the path of a Qt style sheet.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="63"/>
         <source>side length in pixels</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_widgetoptionsdialog.ui" line="79"/>
         <source>Use themed icons</source>
         <translation type="unfinished"></translation>
     </message>
@@ -966,22 +1555,27 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>LG_DimzerosBox</name>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="9"/>
         <source>select:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="12"/>
         <source>remove left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="16"/>
         <source>remove right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="34"/>
         <source>remove 0&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lg_dimzerosbox.cpp" line="38"/>
         <source>remove 0&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -989,18 +1583,23 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>PolylineEquidistantOptions</name>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="32"/>
         <source>Line Relative Angle Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="59"/>
         <source>Spacing:</source>
         <translation type="unfinished">Espaciado:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="84"/>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="122"/>
         <source>Distance from original polyline</source>
         <translation type="unfinished">Distancia desde la polilínea original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineequidistantoptions.ui" line="97"/>
         <source>Copies:</source>
         <translation type="unfinished">Copias:</translation>
     </message>
@@ -1008,10 +1607,12 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>QC_ActionGetEnt</name>
     <message>
+        <location filename="../plugins/intern/qc_actiongetent.cpp" line="42"/>
         <source>Select object:</source>
         <translation>Seleccionar objeto:</translation>
     </message>
     <message>
+        <location filename="../plugins/intern/qc_actiongetent.cpp" line="50"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -1023,6 +1624,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Indique un punto</translation>
     </message>
     <message>
+        <location filename="../plugins/intern/qc_actiongetpoint.cpp" line="119"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -1030,10 +1632,12 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>QC_ActionGetSelect</name>
     <message>
+        <location filename="../plugins/intern/qc_actiongetselect.cpp" line="43"/>
         <source>Select objects:</source>
         <translation>Seleccionar objetos:</translation>
     </message>
     <message>
+        <location filename="../plugins/intern/qc_actiongetselect.cpp" line="56"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -1041,10 +1645,12 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
 <context>
     <name>QC_ApplicationWindow</name>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="626"/>
         <source>&amp;File</source>
         <translation>&amp;Archivo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="663"/>
         <source>&amp;Edit</source>
         <translation>&amp;Editar</translation>
     </message>
@@ -1057,30 +1663,37 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Usar linea de &amp;Comando</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="687"/>
         <source>&amp;View</source>
         <translation>&amp;Ver</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="760"/>
         <source>&amp;Select</source>
         <translation>&amp;Seleccionar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="711"/>
         <source>&amp;Point</source>
-        <translation type="obsolete">Pu&amp;nto</translation>
+        <translation type="unfinished">Pu&amp;nto</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="718"/>
         <source>&amp;Line</source>
         <translation>&amp;Línea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="725"/>
         <source>&amp;Arc</source>
-        <translation type="obsolete">&amp;Arco</translation>
+        <translation type="unfinished">&amp;Arco</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="732"/>
         <source>&amp;Circle</source>
         <translation>&amp;Círculo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="746"/>
         <source>&amp;Ellipse</source>
         <translation>&amp;Elipse</translation>
     </message>
@@ -1093,6 +1706,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">&amp;Acotar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="787"/>
         <source>&amp;Modify</source>
         <translation>&amp;Modificar</translation>
     </message>
@@ -1101,6 +1715,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">&amp;Forzar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="796"/>
         <source>&amp;Info</source>
         <translation>&amp;Información</translation>
     </message>
@@ -1113,6 +1728,8 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">&amp;Bloque</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2411"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="859"/>
         <source>About</source>
         <translation>Acerca de</translation>
     </message>
@@ -1133,6 +1750,7 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">&amp;Ventanas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="842"/>
         <source>&amp;Help</source>
         <translation>A&amp;yuda</translation>
     </message>
@@ -1141,42 +1759,52 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Depu&amp;rando</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
         <source>&amp;Cascade</source>
         <translation>&amp;Cascada</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
         <source>&amp;Tile</source>
         <translation>&amp;Mosaico</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="815"/>
         <source>Tile &amp;Horizontally</source>
         <translation>Mosaico &amp;horizontal</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1072"/>
         <source>Creating new file...</source>
         <translation>Creando un archivo nuevo...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1125"/>
         <source>unnamed document %1</source>
         <translation>documento sin nombre %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2793"/>
         <source>Opening recent file...</source>
         <translation>Abriendo archivo reciente...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1523"/>
         <source>Loaded document: </source>
         <translation>Documento cargado: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1529"/>
         <source>Opening aborted</source>
         <translation>Carga cancelada</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1930"/>
         <source>Printing...</source>
         <translation>Imprimiendo...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2201"/>
         <source>Exiting application...</source>
         <translation>Saliendo de la aplicación...</translation>
     </message>
@@ -1189,10 +1817,12 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">Versión:</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="358"/>
         <source>File</source>
         <translation>Archivo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="365"/>
         <source>Edit</source>
         <translation>Edición</translation>
     </message>
@@ -1205,22 +1835,27 @@ distancia entre puntos=%2 es mayor que el diámetro=%3</translation>
         <translation type="obsolete">&amp;Barras de herramientas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="386"/>
         <source>View</source>
         <translation>Vista</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="407"/>
         <source>Pen</source>
         <translation type="unfinished">Trazador</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="411"/>
         <source>Tool Options</source>
         <translation>Opciones de herramientas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="299"/>
         <source>Layer List</source>
         <translation>Lista de capas</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="310"/>
         <source>Block List</source>
         <translation>Lista de bloques</translation>
     </message>
@@ -1230,54 +1865,85 @@ Date: %1</source>
         <translation type="obsolete">Fecha: %1</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="321"/>
         <source>Library Browser</source>
         <translation>Visor de Biblioteca</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2137"/>
         <source>Print preview for %1</source>
         <translation>Previsualización de impresión %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1180"/>
         <source>New Drawing created.</source>
         <translation>Nuevo dibujo creado.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1543"/>
         <source>Saving drawing...</source>
         <translation>Guardando el dibujo...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1555"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1618"/>
         <source>Saved drawing: %1</source>
         <translation>Dibujo guardado: %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1586"/>
         <source>Saving drawing under new filename...</source>
         <translation>Guardando el dibujo con un nombre nuevo...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1670"/>
         <source>Exporting drawing...</source>
         <translation>Exportando el dibujo...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1760"/>
         <source>Exported: %1</source>
         <translation>Exportado: %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1800"/>
         <source>Exporting...</source>
         <translation>Exportando...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
         <source>Export complete</source>
         <translation>Exportación completada</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1878"/>
         <source>Export failed!</source>
         <translation>¡Falló la exportación!</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2059"/>
         <source>Printing complete</source>
         <translation>Impresión completa</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2852"/>
+        <source>Help manual file (LibreCAD_%1_%2.pdf) not found in resources/docs.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2859"/>
+        <source>Failed to open PDF viewer for:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2878"/>
+        <source>Начало</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3005"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="334"/>
         <source>Command line</source>
         <translation>Línea de comandos</translation>
     </message>
@@ -1290,8 +1956,11 @@ Date: %1</source>
         <translation type="obsolete">&amp;Sobre LibreCAD %1</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2851"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2858"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="847"/>
         <source>Manual</source>
-        <translation type="obsolete">Manual</translation>
+        <translation type="unfinished">Manual</translation>
     </message>
     <message>
         <source>&amp;Manual</source>
@@ -1306,10 +1975,12 @@ Date: %1</source>
         <translation type="obsolete">Controles de Simulación</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
         <source>Block &apos;%1&apos;</source>
         <translation>Bloque &apos;%1&apos;</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1297"/>
         <source>Cannot open the file
 %1
 Please check the permissions.</source>
@@ -1318,6 +1989,7 @@ Please check the permissions.</source>
 Compruebe los permisos.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1610"/>
         <source>Cannot save the file
 %1
 Please check the permissions.</source>
@@ -1372,6 +2044,7 @@ Ahora puede guardar su trabajo.</translation>
         <translation type="obsolete">Insertando bloque &apos;%1&apos;</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="753"/>
         <source>&amp;Polyline</source>
         <translation>&amp;Polilínea</translation>
     </message>
@@ -1384,14 +2057,17 @@ Ahora puede guardar su trabajo.</translation>
         <translation type="obsolete">Insertar imagen</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1639"/>
         <source>Auto-saving drawing...</source>
         <translation>Guardando el dibujo automáticamente...</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1647"/>
         <source>Auto-saved drawing</source>
         <translation>Dibujo guardado automáticamente</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1652"/>
         <source>Cannot auto-save the file
 %1
 Please check the permissions.
@@ -1418,14 +2094,17 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">&amp;Plugins</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="630"/>
         <source>Import</source>
         <translation>Importar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="906"/>
         <source>&amp;Toolbars</source>
         <translation>&amp;Barras de herramientas</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2435"/>
         <source>Compiled on: %1</source>
         <translation>Compilado en: %1</translation>
     </message>
@@ -1442,6 +2121,7 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">Sitio Web principal: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2427"/>
         <source>Version: %1</source>
         <translation>Versión: %1</translation>
     </message>
@@ -1458,14 +2138,17 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">&amp;%1 %2</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1413"/>
         <source>Warning: File already opened : </source>
         <translation>Advertencia: Archivo ya abierto: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
         <source>Cannot save the file </source>
         <translation>No se puede guardar el archivo </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1560"/>
         <source> , please check the filename and permissions.</source>
         <translation> , por favor, compruebe el nombre y los permisos.</translation>
     </message>
@@ -1474,14 +2157,17 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">Por favor, considere donar a LibreCAD para ayudar a mantener el código y la página web.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
         <source>Su&amp;b-Window mode</source>
         <translation>Modo Su&amp;b-Ventana</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="814"/>
         <source>Tile &amp;Vertically</source>
         <translation>Mosaico &amp;Vertical</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
         <source>Ta&amp;b mode</source>
         <translation>Modo de &amp;Pestaña</translation>
     </message>
@@ -1490,14 +2176,17 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">&amp;Orden de dibujo</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1233"/>
         <source>New document from template: </source>
         <translation>Nuevo documento desde plantilla: </translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1281"/>
         <source>Select Template aborted</source>
         <translation>Selección de plantilla cancelada</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1657"/>
         <source>Auto-saving failed</source>
         <translation>Fallo de autoguardado</translation>
     </message>
@@ -1506,6 +2195,7 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">Selección de plumilla</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="402"/>
         <source>Snap Selection</source>
         <translation>Forzar selección</translation>
     </message>
@@ -1514,14 +2204,17 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">Herramientas CAD</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1707"/>
         <source>Export as</source>
         <translation>Exportar como</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2429"/>
         <source>Compiler: Clang %1.%2.%3</source>
         <translation>Compilador: Clang %1.%2.%3</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2431"/>
         <source>Compiler: GNU GCC %1.%2.%3</source>
         <translation>Compilador: GNU GCC %1.%2.%3</translation>
     </message>
@@ -1530,6 +2223,7 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">Compilador: Microsoft Visual C++&lt;br&gt;</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2436"/>
         <source>Qt Version: %1</source>
         <translation>Version Qt: %1</translation>
     </message>
@@ -1538,10 +2232,16 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">No se encontraron los archivos de ayuda</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1132"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1507"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1598"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2245"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2701"/>
         <source>Draft Mode</source>
         <translation>Modo borrador</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1961"/>
         <source>Export as PDF</source>
         <translation>Exportar como PDF</translation>
     </message>
@@ -1550,10 +2250,12 @@ Guardado automático desactivado.</translation>
         <translation type="obsolete">&amp;Texto</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="636"/>
         <source>Export</source>
         <translation>Exportar</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1450"/>
         <source>Cannot open the file
 %1
 Please check its existence and permissions.</source>
@@ -1562,154 +2264,213 @@ Please check its existence and permissions.</source>
 Por favor revise su existencia y permisos.</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1528"/>
         <source>File &apos;%1&apos; does not exist. Opening aborted</source>
         <translation>El archivo &apos;%1&apos; no existe. Apertura del archivo cancelada</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="540"/>
         <source>Categories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="777"/>
         <source>&amp;Order</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="377"/>
         <source>Order</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="248"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="501"/>
         <source>Select</source>
         <translation type="unfinished">Seleccionar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="463"/>
         <source>Line</source>
         <translation type="unfinished">Línea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="228"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="477"/>
         <source>Circle</source>
         <translation type="unfinished">Círculo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="739"/>
         <source>&amp;Curve</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="233"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="483"/>
         <source>Curve</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="456"/>
+        <source>Point</source>
+        <translation type="unfinished">Punto</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="470"/>
+        <source>Arc</source>
+        <translation type="unfinished">Arco</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="238"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="489"/>
         <source>Ellipse</source>
         <translation type="unfinished">Elipse</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="243"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="495"/>
         <source>Polyline</source>
         <translation type="unfinished">Polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="253"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="507"/>
         <source>Dimension</source>
         <translation type="unfinished">Cota</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="258"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="513"/>
         <source>Modify</source>
         <translation type="unfinished">Modificar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="263"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="519"/>
         <source>Info</source>
         <translation type="unfinished">Información</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="418"/>
         <source>Dock Areas</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="174"/>
         <source>Grid Status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2761"/>
         <source>Toolbars</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2766"/>
         <source>Dockwidgets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3047"/>
         <source>Device Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3050"/>
         <source>Device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="652"/>
         <source>&amp;Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="681"/>
         <source>Pl&amp;ugins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="768"/>
         <source>Dime&amp;nsion</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="880"/>
         <source>Dock Wid&amp;gets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="328"/>
         <source>Recent Files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2433"/>
         <source>Compiler: Microsoft Visual C++</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2437"/>
         <source>Boost Version: %1.%2.%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2444"/>
         <source>Copy</source>
         <translation type="unfinished">Copiar</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2452"/>
         <source>Contributors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2454"/>
         <source>License</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2468"/>
         <source>System</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3080"/>
         <source>Toolbar Creator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3146"/>
         <source>Menu Creator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3171"/>
         <source>Menu Assigner</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="705"/>
         <source>&amp;Tools</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="832"/>
         <source>&amp;Drawings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2734"/>
         <source>Help Links</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="852"/>
         <source>Online</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1721,16 +2482,19 @@ Por favor revise su existencia y permisos.</translation>
         <translation type="obsolete">Documento cargado:</translation>
     </message>
     <message>
+        <location filename="../main/qc_mdiwindow.cpp" line="516"/>
         <source>Do you really want to close the file
 %1?</source>
         <translation>¿Desea cerrar el archivo
 %1?</translation>
     </message>
     <message>
+        <location filename="../main/qc_mdiwindow.cpp" line="510"/>
         <source>Do you really want to close the drawing?</source>
         <translation>¿Desea realmente cerrar el dibujo?</translation>
     </message>
     <message>
+        <location filename="../main/qc_mdiwindow.cpp" line="519"/>
         <source>Closing Drawing</source>
         <translation>Cerrando el dibujo</translation>
     </message>
@@ -3254,6 +4018,7 @@ Por favor revise su existencia y permisos.</translation>
 <context>
     <name>QG_ActionHandler</name>
     <message>
+        <location filename="../ui/qg_actionhandler.cpp" line="1102"/>
         <source>escape</source>
         <comment>escape, go back from action steps</comment>
         <translation>atrás</translation>
@@ -3262,18 +4027,22 @@ Por favor revise su existencia y permisos.</translation>
 <context>
     <name>QG_ActiveLayerName</name>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="32"/>
         <source>Selection</source>
         <translation>Selección</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="65"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="74"/>
         <source>Current Layer</source>
         <translation>Capa Actual</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_activelayername.ui" line="93"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -3360,10 +4129,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_BlockDialog</name>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.ui" line="20"/>
         <source>Block Settings</source>
         <translation>Atributos del bloque</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.ui" line="43"/>
         <source>Block Name:</source>
         <translation>Nombre del bloque:</translation>
     </message>
@@ -3372,10 +4143,12 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.cpp" line="78"/>
         <source>Renaming Block</source>
         <translation>Renombrando bloque</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_blockdialog.cpp" line="79"/>
         <source>Could not name block. A block named &quot;%1&quot; already exists.</source>
         <translation>No se pudo nombrar el bloque. El bloque llamado &quot;%1&quot; ya existe.</translation>
     </message>
@@ -3399,80 +4172,99 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Añadir un bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="195"/>
         <source>Remove the active block</source>
         <translation>Eliminar el bloque activo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="203"/>
         <source>Rename the active block</source>
         <translation>Renombrar el bloque activo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="211"/>
         <source>Edit the active block
 in a separate window</source>
         <translation>Editar el bloque activo
 en otra ventana</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="228"/>
         <source>Insert the active block</source>
         <translation>Insertar el bloque activo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="329"/>
         <source>Block Menu</source>
         <translation>Menú de bloques</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="335"/>
         <source>&amp;Defreeze all Blocks</source>
         <translation>&amp;Mostrar todos los Bloques</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="337"/>
         <source>&amp;Freeze all Blocks</source>
         <translation>&amp;Ocultar todos los bloques</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="339"/>
         <source>&amp;Add Block</source>
         <translation>&amp;Añadir un bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="341"/>
         <source>&amp;Remove Block</source>
         <translation>&amp;Eliminar un bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="345"/>
         <source>&amp;Edit Block</source>
         <translation>&amp;Editar un bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="349"/>
         <source>&amp;Toggle Visibility</source>
         <translation>Alternar &amp;visibilidad</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="163"/>
         <source>Show all blocks</source>
         <translation>Mostrar todos los bloques</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="171"/>
         <source>Hide all blocks</source>
         <translation>Ocultar todos los bloques</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="343"/>
         <source>&amp;Rename Block</source>
         <translation>&amp;Renombrar el bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="347"/>
         <source>&amp;Insert Block</source>
         <translation>&amp;Insertar un bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="351"/>
         <source>&amp;Create New Block</source>
         <translation>&amp;Crear un bloque nuevo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="179"/>
         <source>Create Block</source>
         <translation>Crear Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="187"/>
         <source>Add an empty block</source>
         <translation>Añadir un bloque vacío</translation>
     </message>
     <message>
+        <location filename="../ui/qg_blockwidget.cpp" line="220"/>
         <source>save the active block to a file</source>
         <translation>guardar el bloque activo en un archivo</translation>
     </message>
@@ -4308,46 +5100,58 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_ColorBox</name>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="83"/>
+        <location filename="../ui/qg_colorbox.cpp" line="189"/>
         <source>By Layer</source>
         <translation>Por capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="84"/>
         <source>By Block</source>
         <translation>Por bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="91"/>
         <source>Red</source>
         <translation>Rojo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="95"/>
         <source>Yellow</source>
         <translation>Amarillo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="97"/>
         <source>Green</source>
         <translation>Verde</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="99"/>
         <source>Cyan</source>
         <translation>Celeste</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="101"/>
         <source>Blue</source>
         <translation>Azul</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="103"/>
         <source>Magenta</source>
         <translation>Magenta</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="105"/>
         <source>Black / White</source>
         <translation>Negro / Blanco</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="108"/>
         <source>Gray</source>
         <translation>Gris</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="110"/>
         <source>Light Gray</source>
         <translation>Gris claro</translation>
     </message>
@@ -4356,38 +5160,48 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Otros..</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="80"/>
         <source>Unchanged</source>
         <translation>Sin alterar</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="94"/>
         <source>Dark Red</source>
         <translation>Rojo oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="96"/>
         <source>Dark Yellow</source>
         <translation>Amarillo oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="98"/>
         <source>Dark Green</source>
         <translation>Verde oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="100"/>
         <source>Dark Cyan</source>
         <translation>Cian oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="102"/>
         <source>Dark Blue</source>
         <translation>Azul oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="104"/>
         <source>Dark Magenta</source>
         <translation>Magenta oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="109"/>
         <source>Dark Gray</source>
         <translation>Gris oscuro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_colorbox.cpp" line="87"/>
+        <location filename="../ui/qg_colorbox.cpp" line="229"/>
         <source>Custom</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4395,6 +5209,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CommandEdit</name>
     <message>
+        <location filename="../ui/qg_commandedit.cpp" line="87"/>
         <source>clear</source>
         <translation>Limpiar</translation>
     </message>
@@ -4402,14 +5217,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CommandHistory</name>
     <message>
+        <location filename="../ui/qg_commandhistory.cpp" line="38"/>
         <source>&amp;Copy</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/qg_commandhistory.cpp" line="45"/>
         <source>Select &amp;All</source>
         <translation type="unfinished">Seleccionar &amp;todo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_commandhistory.cpp" line="50"/>
         <source>Clear</source>
         <translation type="unfinished">Limpiar</translation>
     </message>
@@ -4417,18 +5235,23 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CommandWidget</name>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="14"/>
         <source>Command Line</source>
         <translation>Línea de comandos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="79"/>
+        <location filename="../ui/forms/qg_commandwidget.cpp" line="115"/>
         <source>Command:</source>
         <translation>Comando:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.cpp" line="139"/>
         <source>Unknown command: %1</source>
         <translation>Comando desconocido: %1</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="44"/>
         <source>Command history and output</source>
         <translation>Historial de comandos y salidas</translation>
     </message>
@@ -4437,6 +5260,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Limpiar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.ui" line="113"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;type in coordinates or commands&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;teclear coordenadas o comandos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -4449,6 +5273,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Seleccionar &amp;todo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_commandwidget.cpp" line="178"/>
         <source>escape</source>
         <comment>escape, go back from action steps</comment>
         <translatorcomment>atrás</translatorcomment>
@@ -4458,6 +5283,11 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_CoordinateWidget</name>
     <message>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="32"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="76"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="92"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="131"/>
+        <location filename="../ui/forms/qg_coordinatewidget.ui" line="141"/>
         <source>Coordinates</source>
         <translation>Coordenadas</translation>
     </message>
@@ -4483,27 +5313,27 @@ p, li { white-space: pre-wrap; }
         <source>Label:</source>
         <translation type="obsolete">Etiqueta:</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>ø</source>
         <translation type="obsolete">ø</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>°</source>
         <translation type="obsolete">°</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>±</source>
         <translation type="obsolete">±</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>¶</source>
         <translation type="obsolete">¶</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>×</source>
         <translation type="obsolete">×</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>÷</source>
         <translation type="obsolete">÷</translation>
     </message>
@@ -4511,11 +5341,11 @@ p, li { white-space: pre-wrap; }
         <source>...</source>
         <translation type="obsolete">...</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>⌀</source>
         <translation type="obsolete">⌀</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>π</source>
         <translation type="obsolete">π</translation>
     </message>
@@ -4523,54 +5353,64 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DimensionLabelEditor</name>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="20"/>
         <source>Dimension Label Editor</source>
         <translation>Editor de etiquetas de acotación</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="32"/>
         <source>Dimension Label:</source>
         <translation>Etiqueta de cota:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="57"/>
         <source>Label:</source>
         <translation>Etiqueta:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="130"/>
         <source>Insert:</source>
         <translation>Insertar:</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>ø (Diameter)</source>
         <translation type="obsolete">ø (Diámetro)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="152"/>
         <source>° (Degree)</source>
         <translation>° (Grados)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="157"/>
         <source>± (Plus / Minus)</source>
         <translation>± (Mas / Menos)</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>¶ (Pi)</source>
         <translation type="obsolete">¶ (Pi)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="167"/>
         <source>× (Times)</source>
         <translation>× (Multiplicación)</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>÷ (División)</source>
         <translation type="obsolete">÷ (División)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="172"/>
         <source>÷ (Division)</source>
         <translation>÷ (División)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="147"/>
         <source>⌀ (Diameter)</source>
         <translation>⌀ (Diámetro)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimensionlabeleditor.ui" line="162"/>
         <source>π (Pi)</source>
         <translation>π (Pi)</translation>
     </message>
@@ -4578,38 +5418,47 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgArc</name>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="26"/>
         <source>Arc</source>
         <translation>Arco</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="71"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="77"/>
         <source>Radius:</source>
         <translation>Radio:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="97"/>
         <source>Center (y):</source>
         <translation>Centro (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="117"/>
         <source>Center (x):</source>
         <translation>Centro (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="137"/>
         <source>Start Angle:</source>
         <translation>Ángulo inicial:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="167"/>
         <source>End Angle:</source>
         <translation>Ángulo final:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgarc.ui" line="209"/>
         <source>Reversed</source>
         <translation>Invertido</translation>
     </message>
@@ -4633,10 +5482,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgAttributes</name>
     <message>
+        <location filename="../ui/forms/qg_dlgattributes.ui" line="26"/>
         <source>Attributes</source>
         <translation>Atributos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgattributes.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
@@ -4660,26 +5511,32 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgCircle</name>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="26"/>
         <source>Circle</source>
         <translation>Círculo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="71"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="77"/>
         <source>Radius:</source>
         <translation>Radio:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="97"/>
         <source>Center (y):</source>
         <translation>Centro (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgcircle.ui" line="117"/>
         <source>Center (x):</source>
         <translation>Centro (x):</translation>
     </message>
@@ -4703,18 +5560,22 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgDimLinear</name>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="20"/>
         <source>Linear Dimension</source>
         <translation>Cota lineal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="47"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="79"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimlinear.ui" line="103"/>
         <source>Angle:</source>
         <translation>Ángulo:</translation>
     </message>
@@ -4742,6 +5603,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Cota alineada</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimension.ui" line="47"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
@@ -4762,6 +5624,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgdimension.ui" line="20"/>
         <source>Dimension</source>
         <translation>Cota</translation>
     </message>
@@ -4769,46 +5632,57 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgEllipse</name>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="26"/>
         <source>Ellipse</source>
         <translation>Elipse</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="71"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="77"/>
         <source>Center (y):</source>
         <translation>Centro (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="97"/>
         <source>Center (x):</source>
         <translation>Centro (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="149"/>
         <source>End Angle:</source>
         <translation>Ángulo final:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="179"/>
         <source>Start Angle:</source>
         <translation>Ángulo inicial:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="189"/>
         <source>Rotation:</source>
         <translation>Giro:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="219"/>
         <source>Minor:</source>
         <translation>Menor:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="229"/>
         <source>Major:</source>
         <translation>Mayor:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgellipse.ui" line="249"/>
         <source>Reversed</source>
         <translation>Inverso</translation>
     </message>
@@ -4832,30 +5706,37 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgHatch</name>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="14"/>
         <source>Choose Hatch Attributes</source>
         <translation>Escoger Atributos de Sombreado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="22"/>
         <source>Pattern</source>
         <translation>Patrón</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="34"/>
         <source>Angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="44"/>
         <source>Scale:</source>
         <translation>Escala:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="57"/>
         <source>Solid Fill</source>
         <translation>Relleno sólido</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="67"/>
         <source>Preview</source>
         <translation>Previsualización</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlghatch.ui" line="73"/>
         <source>Enable Preview</source>
         <translation>Activar previsualización</translation>
     </message>
@@ -4875,46 +5756,57 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgImage</name>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="26"/>
         <source>Image</source>
         <translation>Imagen</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="80"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="86"/>
         <source>Width:</source>
         <translation>Ancho:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="116"/>
         <source>Height:</source>
         <translation>Altura:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="123"/>
         <source>insert (x):</source>
         <translation>insertar (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="130"/>
         <source>Scale:</source>
         <translation>Escala:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="166"/>
         <source>Size (px):</source>
         <translation>Tamaño (px):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="183"/>
         <source>path:</source>
         <translation>ruta:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="206"/>
         <source>insert (y):</source>
         <translation>insertar (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="223"/>
         <source>Angle:</source>
         <translation>Ángulo:</translation>
     </message>
@@ -4935,6 +5827,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimage.ui" line="260"/>
         <source>DPI</source>
         <translation>DPI</translation>
     </message>
@@ -4942,6 +5835,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_DlgInitial</name>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="14"/>
         <source>Welcome</source>
         <translation>Bienvenido</translation>
     </message>
@@ -4958,14 +5852,22 @@ Por favor seleccione la unidad a utilizar en sus nuevos dibujos y el idioma pref
 Puede cambiar estos parámetros posteriormente en Edición/Preferencias de LibreCAD.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="88"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:large; font-weight:600;&quot;&gt;Welcome to LibreCAD&lt;/span&gt;&lt;span style=&quot; font-size:large;&quot;/&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language.&lt;br/&gt;(You can changes these settings later.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="151"/>
         <source>Default Unit:</source>
         <translation>Unidad por defecto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="161"/>
         <source>GUI Language:</source>
         <translation>Idioma del menú:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginitial.ui" line="171"/>
         <source>Command Language:</source>
         <translation>Idioma de comandos:</translation>
     </message>
@@ -4977,34 +5879,31 @@ Puede cambiar estos parámetros posteriormente en Edición/Preferencias de Libre
         <source>Enter</source>
         <translation type="obsolete">Entrar</translation>
     </message>
-    <message>
-        <source>&lt;font size=&quot;+1&quot;&gt;&lt;b&gt;Welcome to LibreCAD&lt;/b&gt;
-&lt;/font&gt;
-&lt;br&gt;
-Please choose the unit you want to use for new drawings and your preferred language.&lt;br&gt;
-(You can changes these settings later.)</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>QG_DlgInsert</name>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="26"/>
         <source>Insert</source>
         <translation>Insertar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="71"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="129"/>
         <source>Insertion point (x):</source>
         <translation>Punto de inserción (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="139"/>
         <source>Insertion point (y):</source>
         <translation>Punto de inserción (y):</translation>
     </message>
@@ -5013,22 +5912,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Escala:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="189"/>
         <source>Angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="209"/>
         <source>Rows:</source>
         <translation>Filas:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="239"/>
         <source>Columns:</source>
         <translation>Columnas:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="249"/>
         <source>Row Spacing:</source>
         <translation>Espacio entre filas:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="279"/>
         <source>Column Spacing:</source>
         <translation>Espacio entre columnas:</translation>
     </message>
@@ -5045,10 +5949,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="159"/>
         <source>Scale X:</source>
         <translation>Escala X:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlginsert.ui" line="179"/>
         <source>Scale Y:</source>
         <translation>Escala Y:</translation>
     </message>
@@ -5056,30 +5962,37 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgLine</name>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="29"/>
         <source>Line</source>
         <translation>Línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="47"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="80"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="86"/>
         <source>End point (x):</source>
         <translation>Punto final (x):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="116"/>
         <source>End point (y):</source>
         <translation>Punto final (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="126"/>
         <source>Start point (y):</source>
         <translation>Punto inicial (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgline.ui" line="146"/>
         <source>Start point (x):</source>
         <translation>Punto inicial (x):</translation>
     </message>
@@ -5099,18 +6012,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgMText</name>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="14"/>
         <source>MText</source>
         <translation>TextoM</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="39"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="72"/>
         <source>Font</source>
         <translation>Fuente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="91"/>
         <source>&amp;Height:</source>
         <translation>&amp;Altura:</translation>
     </message>
@@ -5119,594 +6036,741 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Espaciado de líneas:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="175"/>
         <source>&amp;Default line spacing</source>
         <translation>&amp;Espacio entre líneas por defecto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="178"/>
         <source>Alt+D</source>
         <translation>Alt+D</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="198"/>
         <source>Alignment</source>
         <translation>Alineación</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="216"/>
         <source>Top Right</source>
         <translation>Arriba Derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="245"/>
         <source>Top Left</source>
         <translation>Arriba Izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="274"/>
         <source>Middle Left</source>
         <translation>Medio Izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="303"/>
         <source>Middle Center</source>
         <translation>Medio Centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="332"/>
         <source>Middle Right</source>
         <translation>Medio Derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="361"/>
         <source>Bottom Left</source>
         <translation>Abajo Izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="390"/>
         <source>Bottom Right</source>
         <translation>Abajo Derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="419"/>
         <source>Bottom Center</source>
         <translation>Abajo Centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="448"/>
         <source>Top Center</source>
         <translation>Arriba Centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="480"/>
         <source>Angle</source>
         <translation>Ángulo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="523"/>
         <source>Text:</source>
         <translation>Texto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="549"/>
         <source>Clear Text</source>
         <translation>Limpiar Texto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="563"/>
         <source>Load Text From File</source>
         <translation>Cargar texto desde archivo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="577"/>
         <source>Save Text To File</source>
         <translation>Guardar texto en Archivo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="591"/>
         <source>Cut</source>
         <translation>Cortar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="605"/>
         <source>Copy</source>
         <translation>Copiar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="619"/>
         <source>Paste</source>
         <translation>Pegar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="660"/>
         <source>Insert Symbol</source>
         <translation>Insertar símbolo</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>Diameter (ø)</source>
         <translation type="obsolete">Diámetro (ø)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="678"/>
         <source>Degree (°)</source>
         <translation>Grados (°)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="683"/>
         <source>Plus / Minus (±)</source>
         <translation>Más / Menos (±)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="688"/>
         <source>At (@)</source>
         <translation>Arroba (@)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="693"/>
         <source>Hash (#)</source>
         <translation>Numeral (#)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="698"/>
         <source>Dollar ($)</source>
         <translation>Dolar ($)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="703"/>
         <source>Copyright (©)</source>
         <translation>Copyright (©)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="708"/>
         <source>Registered (®)</source>
         <translation>Registrado (®)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="713"/>
         <source>Paragraph (§)</source>
         <translation>Parágrafo (§)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="718"/>
         <source>Pi (π)</source>
         <translation>Pi (π)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="723"/>
         <source>Pound (£)</source>
         <translation>Libra (£)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="728"/>
         <source>Yen (¥)</source>
         <translation>Yen (¥)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="733"/>
         <source>Times (×)</source>
         <translation>Multiplicar (×)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="738"/>
         <source>Division (÷)</source>
         <translation>Dividir (÷)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="749"/>
         <source>Insert Unicode</source>
         <translation>Insertar Unicode</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="755"/>
         <source>Page:</source>
         <translation>Página:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="765"/>
         <source>Char:</source>
         <translation>Carácter:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="788"/>
         <source>[0000-007F] Basic Latin</source>
         <translation>[0000-007F] Latín Básico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="793"/>
         <source>[0080-00FF] Latin-1 Supplementary</source>
         <translation>[0080-00FF] Latín-1 Suplementario</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="798"/>
         <source>[0100-017F] Latin Extended-A</source>
         <translation>[0100-017F] Latín Extendido-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="803"/>
         <source>[0180-024F] Latin Extended-B</source>
         <translation>[0180-024F] Latín Extendido-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="808"/>
         <source>[0250-02AF] IPA Extensions</source>
         <translation>[0250-02AF] Extensiones IPA</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="813"/>
         <source>[02B0-02FF] Spacing Modifier Letters</source>
         <translation>[02B0-02FF] Letras Modificadoras de Espaciado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="818"/>
         <source>[0300-036F] Combining Diacritical Marks</source>
         <translation>[0300-036F] Signos Diacríticos para Combinar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="823"/>
         <source>[0370-03FF] Greek and Coptic</source>
         <translation>[0370-03FF] Griego y Copto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="828"/>
         <source>[0400-04FF] Cyrillic</source>
         <translation>[0400-04FF] Cirílico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="833"/>
         <source>[0500-052F] Cyrillic Supplementary</source>
         <translation>[0500-052F] Cirílico Suplementario</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="838"/>
         <source>[0530-058F] Armenian</source>
         <translation>[0530-058F] Armenio</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="843"/>
         <source>[0590-05FF] Hebrew</source>
         <translation>[0590-05FF] Hebreo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="848"/>
         <source>[0600-06FF] Arabic</source>
         <translation>[0600-06FF] Árabe</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="853"/>
         <source>[0700-074F] Syriac</source>
         <translation>[0700-074F] Siriaco</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="858"/>
         <source>[0780-07BF] Thaana</source>
         <translation>[0780-07BF] Thaana</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="863"/>
         <source>[0900-097F] Devanagari</source>
         <translation>[0900-097F] Devanagari</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="868"/>
         <source>[0980-09FF] Bengali</source>
         <translation>[0980-09FF] Bengali</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="873"/>
         <source>[0A00-0A7F] Gurmukhi</source>
         <translation>[0A00-0A7F] Gurmukhi</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="878"/>
         <source>[0A80-0AFF] Gujarati</source>
         <translation>[0A80-0AFF] Gujarati</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="883"/>
         <source>[0B00-0B7F] Oriya</source>
         <translation>[0B00-0B7F] Oriya</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="888"/>
         <source>[0B80-0BFF] Tamil</source>
         <translation>[0B80-0BFF] Tamil</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="893"/>
         <source>[0C00-0C7F] Telugu</source>
         <translation>[0C00-0C7F] Telugu</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="898"/>
         <source>[0C80-0CFF] Kannada</source>
         <translation>[0C80-0CFF] Kannada (canarés)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="903"/>
         <source>[0D00-0D7F] Malayalam</source>
         <translation>[0D00-0D7F] Malayalam (malabar)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="908"/>
         <source>[0D80-0DFF] Sinhala</source>
         <translation>[0D80-0DFF] Sinhala (singalés)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="913"/>
         <source>[0E00-0E7F] Thai</source>
         <translation>[0E00-0E7F] Tailandés</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="918"/>
         <source>[0E80-0EFF] Lao</source>
         <translation>[0E80-0EFF] Lao (laosiano)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="923"/>
         <source>[0F00-0FFF] Tibetan</source>
         <translation>[0F00-0FFF] Tibetano</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="928"/>
         <source>[1000-109F] Myanmar</source>
         <translation>[1000-109F] Myanmar (birmano)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="933"/>
         <source>[10A0-10FF] Georgian</source>
         <translation>[10A0-10FF] Georgiano</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="938"/>
         <source>[1100-11FF] Hangul Jamo</source>
         <translation>[1100-11FF] Hangul Jamo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="943"/>
         <source>[1200-137F] Ethiopic</source>
         <translation>[1200-137F] Etíope</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="948"/>
         <source>[13A0-13FF] Cherokee</source>
         <translation>[13A0-13FF] Cheroqui</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="953"/>
         <source>[1400-167F] Unified Canadian Aboriginal Syllabic</source>
         <translation>[1400-167F] Silabarios Indígenas Canadienses Unificados</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="958"/>
         <source>[1680-169F] Ogham</source>
         <translation>[1680-169F] Ogham</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="963"/>
         <source>[16A0-16FF] Runic</source>
         <translation>[16A0-16FF] Rúnico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="968"/>
         <source>[1700-171F] Tagalog</source>
         <translation>[1700-171F] Tagalo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="973"/>
         <source>[1720-173F] Hanunoo</source>
         <translation>[1720-173F] Hanuno&apos;o</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="978"/>
         <source>[1740-175F] Buhid</source>
         <translation>[1740-175F] Buhid</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="983"/>
         <source>[1760-177F] Tagbanwa</source>
         <translation>[1760-177F] Tagbanwa</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="988"/>
         <source>[1780-17FF] Khmer</source>
         <translation>[1780-17FF] Khmer (camboyano)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="993"/>
         <source>[1800-18AF] Mongolian</source>
         <translation>[1800-18AF] Mongol</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="998"/>
         <source>[1E00-1EFF] Latin Extended Additional</source>
         <translation>[1E00-1EFF] Latín Extendido Adicional</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1003"/>
         <source>[1F00-1FFF] Greek Extended</source>
         <translation>[1F00-1FFF] Griego Extendido</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1008"/>
         <source>[2000-206F] General Punctuation</source>
         <translation>[2000-206F] Puntuación General</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1013"/>
         <source>[2070-209F] Superscripts and Subscripts</source>
         <translation>[2070-209F] Superíndices y Subíndices</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1018"/>
         <source>[20A0-20CF] Currency Symbols</source>
         <translation>[20A0-20CF] Símbolos Monetarios</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1023"/>
         <source>[20D0-20FF] Combining Marks for Symbols</source>
         <translation>[20D0-20FF]⃐ Signos diacríticos para combinar en símbolos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1028"/>
         <source>[2100-214F] Letterlike Symbols</source>
         <translation>[2100-214F] Símbolos semejantes a letras</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1033"/>
         <source>[2150-218F] Number Forms</source>
         <translation>[2150-218F] Símbolos Numéricos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1038"/>
         <source>[2190-21FF] Arrows</source>
         <translation>[2190-21FF] Flechas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1043"/>
         <source>[2200-22FF] Mathematical Operators</source>
         <translation>[2200-22FF] Operadores Matemáticos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1048"/>
         <source>[2300-23FF] Miscellaneous Technical</source>
         <translation>[2300-23FF] Técnicos diversos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1053"/>
         <source>[2400-243F] Control Pictures</source>
         <translation>[2400-243F] Dibujos de control</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1058"/>
         <source>[2440-245F] Optical Character Recognition</source>
         <translation>[2440-245F] Reconocimiento óptico de caracteres</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1063"/>
         <source>[2460-24FF] Enclosed Alphanumerics</source>
         <translation>[2460-24FF] Alfanuméricos rodeados</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1068"/>
         <source>[2500-257F] Box Drawing</source>
         <translation>[2500-257F] Dibujo de cajas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1073"/>
         <source>[2580-259F] Block Elements</source>
         <translation>[2580-259F] Elementos de Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1078"/>
         <source>[25A0-25FF] Geometric Shapes</source>
         <translation>[25A0-25FF] Formas geométricas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1083"/>
         <source>[2600-26FF] Miscellaneous Symbols</source>
         <translation>[2600-26FF] Símbolos misceláneos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1088"/>
         <source>[2700-27BF] Dingbats</source>
         <translation>[2700-27BF] Adornos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1093"/>
         <source>[27C0-27EF] Miscellaneous Mathematical Symbols-A</source>
         <translation>[27C0-27EF] Símbolos matemáticos varios-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1098"/>
         <source>[27F0-27FF] Supplemental Arrows-A</source>
         <translation>[27F0-27FF] Flechas suplementarias-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1103"/>
         <source>[2800-28FF] Braille Patterns</source>
         <translation>[2800-28FF] Patrones Braille</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1108"/>
         <source>[2900-297F] Supplemental Arrows-B</source>
         <translation>[2900-297F] Flechas suplementarias-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1113"/>
         <source>[2980-29FF] Miscellaneous Mathematical Symbols-B</source>
         <translation>[2980-29FF] Símbolos matemáticos varios-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1118"/>
         <source>[2A00-2AFF] Supplemental Mathematical Operators</source>
         <translation>[2A00-2AFF] Operadores matemáticos suplementarios</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1123"/>
         <source>[2E80-2EFF] CJK Radicals Supplement</source>
         <translation>[2E80-2EFF] Suplemento de Radicales CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1128"/>
         <source>[2F00-2FDF] Kangxi Radicals</source>
         <translation>[2F00-2FDF] Radicales Kangxi</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1133"/>
         <source>[2FF0-2FFF] Ideographic Description Characters</source>
         <translation>[2FF0-2FFF] Caracteres de descripción Ideográfica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1138"/>
         <source>[3000-303F] CJK Symbols and Punctuation</source>
         <translation>[3000-303F] Símbolos y puntuación CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1143"/>
         <source>[3040-309F] Hiragana</source>
         <translation>[3040-309F] Hiragana</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1148"/>
         <source>[30A0-30FF] Katakana</source>
         <translation>[30A0-30FF] Katakana</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1153"/>
         <source>[3100-312F] Bopomofo</source>
         <translation>[3100-312F] Bopomofo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1158"/>
         <source>[3130-318F] Hangul Compatibility Jamo</source>
         <translation>[3130-318F] Hangul Compatibilidad Jamo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1163"/>
         <source>[3190-319F] Kanbun</source>
         <translation>[3190-319F] Kanbun</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1168"/>
         <source>[31A0-31BF] Bopomofo Extended</source>
         <translation>[31A0-31BF] Bopomofo Extendido</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1173"/>
         <source>[3200-32FF] Enclosed CJK Letters and Months</source>
         <translation>[3200-32FF] Letras y meses CJK encerrados</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1178"/>
         <source>[3300-33FF] CJK Compatibility</source>
         <translation>[3300-33FF] Compatibilidad CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1183"/>
         <source>[3400-4DBF] CJK Unified Ideographs Extension A</source>
         <translation>[3400-4DBF] Ideografías unificadas CJK Estensión A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1188"/>
         <source>[4E00-9FAF] CJK Unified Ideographs</source>
         <translation>[4E00-9FAF] Ideografías unificadas CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1193"/>
         <source>[A000-A48F] Yi Syllables</source>
         <translation>[A000-A48F] Sílabas del lenguaje Yi</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1198"/>
         <source>[A490-A4CF] Yi Radicals</source>
         <translation>[A490-A4CF] Radicales Yi</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1203"/>
         <source>[AC00-D7AF] Hangul Syllables</source>
         <translation>[AC00-D7AF] Sílabas del lenguaje Hangul</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1208"/>
         <source>[D800-DBFF] High Surrogates</source>
         <translation>[D800-DBFF] Sustitución elevada</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1213"/>
         <source>[DC00-DFFF] Low Surrogate Area</source>
         <translation>[DC00-DFFF] Área de baja sustitución</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1218"/>
         <source>[E000-F8FF] Private Use Area</source>
         <translation>[E000-F8FF] Área para uso privativo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1223"/>
         <source>[F900-FAFF] CJK Compatibility Ideographs</source>
         <translation>[F900-FAFF] Ideografías compatibles con CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1228"/>
         <source>[FB00-FB4F] Alphabetic Presentation Forms</source>
         <translation>[FB00-FB4F] Formas de presentación alfabéticas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1233"/>
         <source>[FB50-FDFF] Arabic Presentation Forms-A</source>
         <translation>[FB50-FDFF] Formas de presentación árabes-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1238"/>
         <source>[FE00-FE0F] Variation Selectors</source>
         <translation>[FE00-FE0F] Selectores de variación</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1243"/>
         <source>[FE20-FE2F] Combining Half Marks</source>
         <translation>[FE20-FE2F] Signos medios de combinación</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1248"/>
         <source>[FE30-FE4F] CJK Compatibility Forms</source>
         <translation>[FE30-FE4F] Formas de compatibilidad con CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1253"/>
         <source>[FE50-FE6F] Small Form Variants</source>
         <translation>[FE50-FE6F] Variantes de Formas Pequeñas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1258"/>
         <source>[FE70-FEFF] Arabic Presentation Forms-B</source>
         <translation>[FE70-FEFF] Formas de presentación árabes-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1263"/>
         <source>[FF00-FFEF] Halfwidth and Fullwidth Forms</source>
         <translation>[FF00-FFEF] Formas con media anchura y anchura completa</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1268"/>
         <source>[FFF0-FFFF] Specials</source>
         <translation>[FFF0-FFFF] Especiales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1273"/>
         <source>[10300-1032F] Old Italic</source>
         <translation>[10300-1032F] Itálica antigua</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1278"/>
         <source>[10330-1034F] Gothic</source>
         <translation>[10330-1034F] Gótica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1283"/>
         <source>[10400-1044F] Deseret</source>
         <translation>[10400-1044F] Deseret</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1288"/>
         <source>[1D000-1D0FF] Byzantine Musical Symbols</source>
         <translation>[1D000-1D0FF] Símbolos musicales bizantinos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1293"/>
         <source>[1D100-1D1FF] Musical Symbols</source>
         <translation>[1D100-1D1FF] Símbolos musicales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1298"/>
         <source>[1D400-1D7FF] Mathematical Alphanumeric Symbols</source>
         <translation>[1D400-1D7FF] Símbolos alfanuméricos matemáticos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1303"/>
         <source>[20000-2A6DF] CJK Unified Ideographs Extension B</source>
         <translation>[20000-2A6DF] Ideografías unificadas CJK Extensión B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1308"/>
         <source>[2F800-2FA1F] CJK Compatibility Ideographs Supplement</source>
         <translation>[2F800-2FA1F] Suplemento de ideografías compatibles con CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1313"/>
         <source>[E0000-E007F] Tags</source>
         <translation>[E0000-E007F] Indicadores comunes</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1318"/>
         <source>[F0000-FFFFD] Supplementary Private Use Area-A</source>
         <translation>[F0000-FFFFD] Área de uso privativo suplementaria-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="1323"/>
         <source>[100000-10FFFD] Supplementary Private Use Area-B</source>
         <translation>[100000-10FFFD] Área de uso privativo suplementaria-B</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="673"/>
         <source>Diameter (⌀)</source>
         <translation>Diámetro (⌀)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmtext.ui" line="146"/>
         <source>&amp;Line spacing:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5714,10 +6778,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgMirror</name>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="26"/>
         <source>Mirroring Options</source>
         <translation>Opciones de Simetría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="70"/>
         <source>Number of copies</source>
         <translation>Número de copias</translation>
     </message>
@@ -5726,18 +6792,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="88"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Eliminar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="107"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Conservar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="39"/>
         <source>Use current &amp;attributes</source>
         <translation>Usar &amp;atributos actuales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="46"/>
         <source>Use current &amp;layer</source>
         <translation>Usar &amp;capa actual</translation>
     </message>
@@ -5750,6 +6820,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmirror.ui" line="53"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -5761,6 +6832,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Opciones de Desplazamiento</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="32"/>
         <source>Number of copies</source>
         <translation>Número de copias</translation>
     </message>
@@ -5769,22 +6841,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="50"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Eliminar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="69"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Conservar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="88"/>
         <source>&amp;Multiple Copies</source>
         <translation>Copias &amp;Múltiples</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="121"/>
         <source>Use current &amp;attributes</source>
         <translation>Usar &amp;atributos actuales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="128"/>
         <source>Use current &amp;layer</source>
         <translation>Usar &amp;capa actual</translation>
     </message>
@@ -5801,14 +6878,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="135"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="26"/>
         <source>Move/Copy Options</source>
         <translation>Opciones Desplazar/Copiar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmove.ui" line="95"/>
         <source>Number of copies. Maximum 100</source>
         <translation>Número de copias, Máximo 100</translation>
     </message>
@@ -5816,6 +6896,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgMoveRotate</name>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="26"/>
         <source>Move/Rotate Options</source>
         <translation>Opciones Desplazar/Girar</translation>
     </message>
@@ -5824,6 +6905,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="113"/>
         <source>Number of copies</source>
         <translation>Número de copias</translation>
     </message>
@@ -5836,34 +6918,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="63"/>
         <source>&amp;Angle (a):</source>
         <translation>&amp;Ángulo (a):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="97"/>
         <source>Use current &amp;attributes</source>
         <translation>Usar &amp;atributos actuales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="104"/>
         <source>Use current &amp;layer</source>
         <translation>Usar &amp;capa actual</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="131"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Eliminar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="150"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Conservar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="169"/>
         <source>&amp;Multiple Copies</source>
         <translation>Copias &amp;Múltiples</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="41"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgmoverotate.ui" line="54"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
@@ -5871,54 +6961,68 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsDrawing</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="181"/>
         <source>Main Unit</source>
         <translation>Unidad Principal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="226"/>
         <source>Length</source>
         <translation>Longitud</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="108"/>
         <source>Decimal</source>
         <translation>Decimal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="107"/>
         <source>Scientific</source>
         <translation>Científico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="109"/>
         <source>Engineering</source>
         <translation>Ingenieria</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="110"/>
         <source>Architectural</source>
         <translation>Arquitectónico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="111"/>
         <source>Fractional</source>
         <translation>Fraccional</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="322"/>
         <source>Angle</source>
         <translation>Ángulo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="117"/>
         <source>Decimal Degrees</source>
         <translation>Grados Decimales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="120"/>
         <source>Radians</source>
         <translation>Radianes</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="299"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="395"/>
         <source>Preview</source>
         <translation>Previsualización</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="305"/>
         <source>linear</source>
         <translation>lineal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="401"/>
         <source>angular</source>
         <translation>angular</translation>
     </message>
@@ -5927,14 +7031,23 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Aceptar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="40"/>
         <source>Paper Format</source>
         <translation>Tamaño de hoja</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="948"/>
         <source>Text Height:</source>
         <translation>Altura del Texto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="762"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="772"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="906"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1209"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1318"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1328"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1376"/>
         <source>units</source>
         <translation>unidades</translation>
     </message>
@@ -5951,22 +7064,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">5</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="118"/>
         <source>Deg/min/sec</source>
         <translation>Grad/min/seg</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="119"/>
         <source>Gradians</source>
         <translation>Gradianes</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="121"/>
         <source>Surveyor&apos;s units</source>
         <translation>Unidades topográficas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="376"/>
         <source>Options</source>
         <translation>Opciones</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="377"/>
         <source>For the length formats &apos;Engineering&apos; and &apos;Architectural&apos;, the unit must be set to Inch.</source>
         <translation>Para mediciones de &quot;Ingenieria&quot; y &quot;Arquitectónicas&quot;, la unidad debe ser la Pulgada.</translation>
     </message>
@@ -5975,6 +7093,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Extensión línea de referencia:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1186"/>
         <source>Arrow size:</source>
         <translation>Tamaño flecha:</translation>
     </message>
@@ -5983,58 +7102,72 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Desfase línea de referencia:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1393"/>
         <source>Dimension line gap:</source>
         <translation>Espacio línea de cota:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="14"/>
         <source>Drawing Preferences</source>
         <translation>Preferencias del Dibujo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="34"/>
         <source>&amp;Paper</source>
         <translation>&amp;Hoja</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="71"/>
         <source>&amp;Landscape</source>
         <translation>&amp;Horizontal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="78"/>
         <source>P&amp;ortrait</source>
         <translation>&amp;Vertical</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="124"/>
         <source>Paper &amp;Height:</source>
         <translation>A&amp;ltura:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="137"/>
         <source>Paper &amp;Width:</source>
         <translation>A&amp;nchura:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="175"/>
         <source>&amp;Units</source>
         <translation>&amp;Unidades</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="187"/>
         <source>&amp;Main drawing unit:</source>
         <translation>&amp;Unidad de dibujo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="232"/>
         <source>&amp;Format:</source>
         <translation>&amp;Formato:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="251"/>
         <source>P&amp;recision:</source>
         <translation>P&amp;recisión:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="328"/>
         <source>F&amp;ormat:</source>
         <translation>F&amp;ormato:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="376"/>
         <source>Pre&amp;cision:</source>
         <translation>Pre&amp;cisión:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="709"/>
         <source>&amp;Dimensions</source>
         <translation>&amp;Cotas</translation>
     </message>
@@ -6051,34 +7184,47 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Alt+O</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="419"/>
         <source>&amp;Grid</source>
         <translation>&amp;Rejilla</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="431"/>
         <source>Grid Settings</source>
         <translation>Configuración de la Rejilla</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="437"/>
         <source>Show Grid</source>
         <translation>Mostrar Rejilla</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="590"/>
         <source>X Spacing:</source>
         <translation>Espaciado X:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="638"/>
         <source>Y Spacing:</source>
         <translation>Espaciado Y:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="610"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="652"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="234"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="237"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="416"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.cpp" line="421"/>
         <source>auto</source>
         <translation>auto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1455"/>
         <source>Splines</source>
         <translation>Splines</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1463"/>
         <source>Number of line segments per spline patch:</source>
         <translation>Número de segmentos de línea por segmento Spline:</translation>
     </message>
@@ -6115,54 +7261,67 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">10</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="569"/>
         <source>Crosshair</source>
         <translation>Puntero en cruz</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="503"/>
         <source>Left crosshair with isometric grid</source>
         <translation>Puntero en cruz izquierdo con rejilla isométrica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="506"/>
         <source>Left</source>
         <translation>Izquierdo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="525"/>
         <source>Top crosshair with isometric grid</source>
         <translation>Puntero en cruz superior con rejilla isométrica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="528"/>
         <source>Top</source>
         <translation>Arriba</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="547"/>
         <source>Right crosshair with isometric grid</source>
         <translation>Puntero en cruz derecho con rejilla isométrica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="550"/>
         <source>Right</source>
         <translation>Derecho</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="444"/>
         <source>Use orthogonal grid</source>
         <translation>Usar rejilla ortogonal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="447"/>
         <source>Orthogonal Grid</source>
         <translation>Rejilla ortogonal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="457"/>
         <source>Use isometric grid</source>
         <translation>Usar rejilla isométrica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="460"/>
         <source>Isometric Grid</source>
         <translation>Rejilla isométrica</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="896"/>
         <source>Tick size:</source>
         <translation>Tamaño de las marcas:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="965"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dimension Tick size. Set it to 0 will disable the dimension tick. Dimension arrow won&apos;t be drawn when dimension tick is enabled.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tamaño de la marca de Dimensión. Configurarlo en 0 deshabilitará la marca de Dimensión. La flecha de dimensión no se dibujará cuando la marca de dimensión esté habilitada.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -6179,14 +7338,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Alineado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1310"/>
         <source>Horizontal</source>
         <translation>Horizontal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1082"/>
         <source>General Scale:</source>
         <translation>Escala general:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="818"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Scale to multiply all dimension values.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Factor por el que multiplicar los valores de todas las dimensiones.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -6239,6 +7401,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">1000</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1027"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Scale to multiply all dimension geometries.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Escala para multiplicar todas las dimensiones geométricas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -6247,114 +7410,145 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Alineamiento del texto.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="734"/>
         <source>Text style:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="742"/>
         <source>&apos;.&apos; (Period)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="747"/>
         <source>&apos;,&apos; (Comma)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="755"/>
         <source>Decimal separator:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="782"/>
         <source>Linear units:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="798"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1233"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1420"/>
         <source>Color:</source>
         <translation type="unfinished">Color:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="808"/>
         <source>Length Factor:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="935"/>
         <source>Angular units:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="958"/>
         <source>Linear zeros:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="995"/>
         <source>Format units</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1002"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Distance gap around text&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1075"/>
         <source>Text size &amp; position</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1120"/>
         <source>Length to enlarge over dimension line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1145"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dimension arrow size. &lt;a name=&quot;result_box&quot;/&gt;without effect when tick size &lt;a name=&quot;result_box&quot;/&gt;is other than 0&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1199"/>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1427"/>
         <source>Width:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1219"/>
         <source>Dimension lines, arrows &amp; ticks</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1226"/>
         <source>Angular zeros:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1240"/>
         <source>Angular precision:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1253"/>
         <source>Enlarge:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1263"/>
         <source>Offset:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1276"/>
         <source>Linear precision:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1295"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Text alignment &lt;a name=&quot;result_box&quot;/&gt;relative to the dimension line.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1305"/>
         <source>Aligned</source>
         <translation type="unfinished">Alineado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1351"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Offset from origin point.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1383"/>
         <source>Text alignment:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1403"/>
         <source>Extension lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1410"/>
         <source>Fixed length:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1447"/>
         <source>fixed extension line legth</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6362,18 +7556,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsGeneral</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="317"/>
         <source>Preferences</source>
         <translation>Preferencias</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="845"/>
         <source>Translations:</source>
         <translation>Traducciones:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="855"/>
         <source>Hatch Patterns:</source>
         <translation>Patrones de Sombreado:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="760"/>
         <source>Fonts:</source>
         <translation>Fuentes:</translation>
     </message>
@@ -6382,6 +7580,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Guiones:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="773"/>
         <source>Part Libraries:</source>
         <translation>Bibliotecas:</translation>
     </message>
@@ -6390,10 +7589,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Aceptar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="58"/>
         <source>Language</source>
         <translation>Idioma</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="105"/>
         <source>Graphic View</source>
         <translation>Vista Gráfica</translation>
     </message>
@@ -6418,22 +7619,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Para aplicar los cambios reinicie QCad.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="14"/>
         <source>Application Preferences</source>
         <translation>Preferencias de LibreCAD</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="992"/>
         <source>Defaults for new drawings</source>
         <translation>Establecer valores por defecto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="46"/>
         <source>&amp;Appearance</source>
         <translation>&amp;Apariencia</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="64"/>
         <source>&amp;GUI Language:</source>
         <translation>Idioma de &amp;Menu:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="80"/>
         <source>&amp;Command Language:</source>
         <translation>Idioma de &amp;Comandos:</translation>
     </message>
@@ -6442,18 +7648,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Mostrar cursor grande</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="268"/>
         <source>Number of p&amp;review entities:</source>
         <translation>Número de entidades p&amp;revisualizadas:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="754"/>
         <source>&amp;Paths</source>
         <translation>&amp;Rutas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="866"/>
         <source>&amp;Defaults</source>
         <translation>&amp;Valores por defecto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1004"/>
         <source>&amp;Unit:</source>
         <translation>&amp;Unidades:</translation>
     </message>
@@ -6474,10 +7684,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Colores</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="619"/>
         <source>Backgr&amp;ound:</source>
         <translation>&amp;Fondo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="361"/>
         <source>G&amp;rid Color:</source>
         <translation>&amp;Color de la Rejilla:</translation>
     </message>
@@ -6566,6 +7778,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">#808080</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="581"/>
         <source>S&amp;elected Color:</source>
         <translation>Color S&amp;eleccionado:</translation>
     </message>
@@ -6578,10 +7791,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">#739373</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="525"/>
         <source>&amp;Highlighted Color:</source>
         <translation>Color &amp;Resaltado:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="198"/>
         <source>A&amp;utomatically scale grid</source>
         <translation>Escalar rejilla a&amp;utomáticamente</translation>
     </message>
@@ -6602,26 +7817,32 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">20</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="318"/>
         <source>Please restart the application to apply all changes.</source>
         <translation>Por favor, reinicie LibreCAD para aplicar todos los cambios.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="114"/>
         <source>Alt+S</source>
         <translation>Alt+S</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="201"/>
         <source>Alt+U</source>
         <translation>Alt+U</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="208"/>
         <source>Minimal Grid Spacing (px):</source>
         <translation>Espaciado mínimo de rejilla (px):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="553"/>
         <source>&amp;Meta Grid Color:</source>
         <translation>Color de &amp;Meta-rejilla:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1039"/>
         <source>Program Defaults</source>
         <translation>Opciones por defecto</translation>
     </message>
@@ -6630,6 +7851,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Tiempo para guardado automático en minutos.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1064"/>
         <source>Auto save time:</source>
         <translation>Tiempo de autoguardado:</translation>
     </message>
@@ -6654,22 +7876,32 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">800</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1017"/>
         <source>Drawing unit.</source>
         <translation>Unidades de dibujo.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1055"/>
+        <source>Automatically create new drawing on startup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1071"/>
         <source>Time between automatic saving of the document in minutes.</source>
         <translation>Tiempo entre salvados automáticos del documento en minutos.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1045"/>
         <source>When set, LibreCAD will automatically generate a backup of your current drawing.</source>
         <translation>Si está marcado, LibreCAD genera automáticamente una copia de seguridad del dibujo actual.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1048"/>
         <source>Auto backup</source>
         <translation>Copia de seguridad automática</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="786"/>
         <source>Template:</source>
         <translation>Plantilla:</translation>
     </message>
@@ -6690,14 +7922,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">#FF00FF</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="609"/>
         <source>St&amp;art Handle Color:</source>
         <translation>Colo&amp;r punto de manejo inicial:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="693"/>
         <source>&amp;Handle Color:</source>
         <translation>Color p&amp;untos de manejo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="351"/>
         <source>&amp;End Handle Color:</source>
         <translation>Colo&amp;r punto de manejo final:</translation>
     </message>
@@ -6710,14 +7945,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Mostrar inicio</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="327"/>
         <source>Graphic Colors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="703"/>
         <source>Snap indicator:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="184"/>
         <source>Anti-aliasing</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6726,38 +7964,47 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Puntero en cruz</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1089"/>
         <source>Modify layer of selected entities, at  layer activation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="939"/>
         <source>Clear Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="951"/>
         <source>restores program geometry/layout to original state</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="954"/>
         <source>Layout</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="967"/>
         <source>restores the program to its original state</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="970"/>
         <source>All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="191"/>
         <source>Scrollbars</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="111"/>
         <source>Snap indicator lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="148"/>
         <source>Snap indicator shape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6770,54 +8017,83 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Punto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="177"/>
         <source>Hide cursor when snapping</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="885"/>
         <source>Start in tab mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="872"/>
         <source>Startup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="878"/>
         <source>Display loading screen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="892"/>
         <source>Start with main window maximized</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="899"/>
         <source>Enable CAD dockwidgets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="906"/>
         <source>Enable CAD toolbars</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="916"/>
         <source>Keycode mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="725"/>
         <source>#1E90FF</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="182"/>
+        <source>Select Fonts Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="394"/>
         <source>Clear settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="395"/>
         <source>This will also include custom menus and toolbars. Continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="400"/>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="407"/>
+        <source>You must restart LibreCAD to see the changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="412"/>
+        <source>Select Fonts Directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="913"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Commands 2 characters in length are automatically accepted.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1086"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When enabled, activating a layer would modify all selected entities to that new layer. To change layer of multiple entities: first select needed entities; activate a layer in the layer widget. This makes all selected entities modified to belong to the new layer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6825,46 +8101,57 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsMakerCam</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="40"/>
         <source>Export as MakerCAM SVG</source>
         <translation>Exportar como MakerCAM SVG</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="49"/>
         <source>Layers</source>
         <translation>Capas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="63"/>
         <source>MakerCAM as of November 2014 does not hide SVG content that has been set invisibe (&quot;display: none;&quot; or &quot;visibility: hidden;&quot;).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="73"/>
         <source>Export invisible layers</source>
         <translation>Exportar capas ocultas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="80"/>
         <source>Export visible construction layers</source>
         <translation>Exportar capas visibles de construcción</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="92"/>
         <source>Blocks</source>
         <translation>Bloques</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="106"/>
         <source>MakerCAM as of November 2014 cannot correctly deal with blocks, because it does not take into account the reference point in the &lt;use&gt;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="116"/>
         <source>Convert blocks to safe inline SVG content</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="131"/>
         <source>Ellipses / Ellipse arcs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="145"/>
         <source>MakerCAM as of March 2015 cannot display ellipses and ellipse arcs correctly, when they are created using the &lt;ellipse&gt; tag  with a rotation in the &quot;transform&quot; attribute or as &lt;path&gt; using elliptic arc segments.</source>
         <translation type="unfinished"></translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgoptionsmakercam.ui" line="155"/>
         <source>Approximate ellipses and ellipse arcs with cubic béziers</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6872,57 +8159,70 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgOptionsVariables</name>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="17"/>
         <source>Drawing Variables</source>
-        <translation type="obsolete">Variables del dibujo</translation>
+        <translation type="unfinished">Variables del dibujo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="54"/>
         <source>Variable</source>
-        <translation type="obsolete">Variable</translation>
+        <translation type="unfinished">Variable</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="59"/>
         <source>Code</source>
-        <translation type="obsolete">Código</translation>
+        <translation type="unfinished">Código</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="64"/>
         <source>Value</source>
-        <translation type="obsolete">Valor</translation>
+        <translation type="unfinished">Valor</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="96"/>
         <source>&amp;OK</source>
-        <translation type="obsolete">&amp;Aceptar</translation>
+        <translation type="unfinished">&amp;Aceptar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="99"/>
         <source>Alt+O</source>
-        <translation type="obsolete">Alt+O</translation>
+        <translation type="unfinished">Alt+O</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="112"/>
         <source>Cancel</source>
-        <translation type="obsolete">Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="115"/>
         <source>Esc</source>
-        <translation type="obsolete">Esc</translation>
+        <translation type="unfinished">Esc</translation>
     </message>
 </context>
 <context>
     <name>QG_DlgPoint</name>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="26"/>
         <source>Point</source>
         <translation>Punto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="71"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="77"/>
         <source>Position (y):</source>
         <translation>Posición (y):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpoint.ui" line="97"/>
         <source>Position (x):</source>
         <translation>Posición (x):</translation>
     </message>
@@ -6942,18 +8242,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgPolyline</name>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="26"/>
         <source>Polyline</source>
         <translation>Polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="77"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgpolyline.ui" line="115"/>
         <source>Closed</source>
         <translation>Cerrado</translation>
     </message>
@@ -6977,10 +8281,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgRotate</name>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="26"/>
         <source>Rotation Options</source>
         <translation>Opciones de Giro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="32"/>
         <source>Number of copies</source>
         <translation>Número de copias</translation>
     </message>
@@ -6997,30 +8303,37 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="50"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Eliminar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="69"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Conservar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="88"/>
         <source>&amp;Multiple Copies:</source>
         <translation>Copias &amp;Múltiples:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="138"/>
         <source>&amp;Angle (a):</source>
         <translation>&amp;Ángulo (a):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="179"/>
         <source>Use current &amp;attributes</source>
         <translation>Usar &amp;atributos actuales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="186"/>
         <source>Use current &amp;layer</source>
         <translation>Usar ca&amp;pa actual</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate.ui" line="119"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -7028,6 +8341,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgRotate2</name>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="26"/>
         <source>Rotate Two Options</source>
         <translation>Opciones de Girar con dos centros</translation>
     </message>
@@ -7036,6 +8350,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="32"/>
         <source>Number of copies</source>
         <translation>Número de copias</translation>
     </message>
@@ -7044,34 +8359,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Aceptar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="50"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Eliminar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="69"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Conservar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="88"/>
         <source>&amp;Multiple Copies</source>
         <translation>Copias &amp;Múltiples</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="138"/>
         <source>Angle (&amp;a):</source>
         <translation>Ángulo (&amp;a):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="174"/>
         <source>Angle (&amp;b):</source>
         <translation>Ángulo (&amp;b):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="208"/>
         <source>Use current &amp;attributes</source>
         <translation>Usar &amp;atributos actuales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="215"/>
         <source>Use current &amp;layer</source>
         <translation>Usar ca&amp;pa actual</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgrotate2.ui" line="119"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -7079,10 +8402,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgScale</name>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="26"/>
         <source>Scaling Options</source>
         <translation>Opciones de Escalado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="38"/>
         <source>Number of copies</source>
         <translation>Número de copias</translation>
     </message>
@@ -7103,38 +8428,47 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Factor (f):</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="190"/>
         <source>Use current &amp;attributes</source>
         <translation>Usar &amp;atributos actuales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="177"/>
         <source>Use current &amp;layer</source>
         <translation>Usar ca&amp;pa actual</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="56"/>
         <source>&amp;Delete Original</source>
         <translation>&amp;Eliminar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="75"/>
         <source>&amp;Keep Original</source>
         <translation>&amp;Conservar Original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="94"/>
         <source>&amp;Multiple Copies</source>
         <translation>Copias &amp;Múltiples</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="129"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="155"/>
         <source>Scale by the same factor at both x- and y- directions</source>
         <translation>Escalar con el mismo factor en ambas direcciones X e Y</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="158"/>
         <source>Isotropic Scaling</source>
         <translation>Escalado isotrópico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="206"/>
         <source>X</source>
         <translation>X</translation>
     </message>
@@ -7143,6 +8477,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">1.0</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgscale.ui" line="236"/>
         <source>Y</source>
         <translation>Y</translation>
     </message>
@@ -7150,22 +8485,27 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgSpline</name>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="26"/>
         <source>Spline</source>
         <translation>Spline</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="44"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="77"/>
         <source>Geometry</source>
         <translation>Geometría</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="115"/>
         <source>Degree:</source>
         <translation>Grados:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgspline.ui" line="125"/>
         <source>Closed</source>
         <translation>Cerrado</translation>
     </message>
@@ -7201,34 +8541,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_DlgText</name>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="20"/>
         <source>Text</source>
         <translation>Texto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="33"/>
         <source>Text:</source>
         <translation>Texto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="59"/>
         <source>Clear Text</source>
         <translation>Limpiar Texto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="73"/>
         <source>Load Text From File</source>
         <translation>Cargar texto desde archivo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="87"/>
         <source>Save Text To File</source>
         <translation>Guardar texto en Archivo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="101"/>
         <source>Cut</source>
         <translation>Cortar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="115"/>
         <source>Copy</source>
         <translation>Copiar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="129"/>
         <source>Paste</source>
         <translation>Pegar</translation>
     </message>
@@ -7237,42 +8585,52 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Fuente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="349"/>
         <source>Alignment</source>
         <translation>Alineación</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="681"/>
         <source>Top Right</source>
         <translation>Arriba derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="646"/>
         <source>Top Left</source>
         <translation>Arriba izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="507"/>
         <source>Middle Left</source>
         <translation>Medio izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="716"/>
         <source>Middle Center</source>
         <translation>Medio centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="437"/>
         <source>Middle Right</source>
         <translation>Medio derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="472"/>
         <source>Bottom Left</source>
         <translation>Abajo izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="402"/>
         <source>Bottom Right</source>
         <translation>Abajo derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="367"/>
         <source>Bottom Center</source>
         <translation>Abajo centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="565"/>
         <source>Top Center</source>
         <translation>Arriba centro</translation>
     </message>
@@ -7285,510 +8643,636 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">&amp;Aceptar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="790"/>
         <source>Insert Symbol</source>
         <translation>Insertar símbolo</translation>
     </message>
-    <message utf8="true">
+    <message>
         <source>Diameter (ø)</source>
         <translation type="obsolete">Diámetro (ø)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="808"/>
         <source>Degree (°)</source>
         <translation>Grados (°)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="813"/>
         <source>Plus / Minus (±)</source>
         <translation>Más / Menos (±)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="818"/>
         <source>At (@)</source>
         <translation>Arroba (@)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="823"/>
         <source>Hash (#)</source>
         <translation>Numeral (#)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="828"/>
         <source>Dollar ($)</source>
         <translation>Dolar ($)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="833"/>
         <source>Copyright (©)</source>
         <translation>Copyright (©)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="838"/>
         <source>Registered (®)</source>
         <translation>Registrado (®)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="843"/>
         <source>Paragraph (§)</source>
         <translation>Parágrafo (§)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="848"/>
         <source>Pi (π)</source>
         <translation>Pi (π)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="853"/>
         <source>Pound (£)</source>
         <translation>Libra (£)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="858"/>
         <source>Yen (¥)</source>
         <translation>Yen (¥)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="863"/>
         <source>Times (×)</source>
         <translation>Multiplicar (×)</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="868"/>
         <source>Division (÷)</source>
         <translation>Dividir (÷)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="879"/>
         <source>Insert Unicode</source>
         <translation>Insertar Unicode</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="885"/>
         <source>Page:</source>
         <translation>Página:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="895"/>
         <source>Char:</source>
         <translation>Carácter:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="918"/>
         <source>[0000-007F] Basic Latin</source>
         <translation>[0000-007F] Latín Básico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="923"/>
         <source>[0080-00FF] Latin-1 Supplementary</source>
         <translation>[0080-00FF] Latín-1 Suplementario</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="928"/>
         <source>[0100-017F] Latin Extended-A</source>
         <translation>[0100-017F] Latín Extendido-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="933"/>
         <source>[0180-024F] Latin Extended-B</source>
         <translation>[0180-024F] Latín Extendido-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="938"/>
         <source>[0250-02AF] IPA Extensions</source>
         <translation>[0250-02AF] Extensiones IPA</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="943"/>
         <source>[02B0-02FF] Spacing Modifier Letters</source>
         <translation>[02B0-02FF] Letras Modificadoras de Espaciado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="948"/>
         <source>[0300-036F] Combining Diacritical Marks</source>
         <translation>[0300-036F] Signos Diacríticos para Combinar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="953"/>
         <source>[0370-03FF] Greek and Coptic</source>
         <translation>[0370-03FF] Griego y Copto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="958"/>
         <source>[0400-04FF] Cyrillic</source>
         <translation>[0400-04FF] Cirílico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="963"/>
         <source>[0500-052F] Cyrillic Supplementary</source>
         <translation>[0500-052F] Cirílico Suplementario</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="968"/>
         <source>[0530-058F] Armenian</source>
         <translation>[0530-058F] Armenio</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="973"/>
         <source>[0590-05FF] Hebrew</source>
         <translation>[0590-05FF] Hebreo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="978"/>
         <source>[0600-06FF] Arabic</source>
         <translation>[0600-06FF] Árabe</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="983"/>
         <source>[0700-074F] Syriac</source>
         <translation>[0700-074F] Siriaco</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="988"/>
         <source>[0780-07BF] Thaana</source>
         <translation>[0780-07BF] Thaana</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="993"/>
         <source>[0900-097F] Devanagari</source>
         <translation>[0900-097F] Devanagari</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="998"/>
         <source>[0980-09FF] Bengali</source>
         <translation>[0980-09FF] Bengali</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1003"/>
         <source>[0A00-0A7F] Gurmukhi</source>
         <translation>[0A00-0A7F] Gurmukhi</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1008"/>
         <source>[0A80-0AFF] Gujarati</source>
         <translation>[0A80-0AFF] Gujarati</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1013"/>
         <source>[0B00-0B7F] Oriya</source>
         <translation>[0B00-0B7F] Oriya</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1018"/>
         <source>[0B80-0BFF] Tamil</source>
         <translation>[0B80-0BFF] Tamil</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1023"/>
         <source>[0C00-0C7F] Telugu</source>
         <translation>[0C00-0C7F] Telugu</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1028"/>
         <source>[0C80-0CFF] Kannada</source>
         <translation>[0C80-0CFF] Kannada (canarés)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1033"/>
         <source>[0D00-0D7F] Malayalam</source>
         <translation>[0D00-0D7F] Malayalam (malabar)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1038"/>
         <source>[0D80-0DFF] Sinhala</source>
         <translation>[0D80-0DFF] Sinhala (singalés)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1043"/>
         <source>[0E00-0E7F] Thai</source>
         <translation>[0E00-0E7F] Tailandés</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1048"/>
         <source>[0E80-0EFF] Lao</source>
         <translation>[0E80-0EFF] Lao (laosiano)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1053"/>
         <source>[0F00-0FFF] Tibetan</source>
         <translation>[0F00-0FFF] Tibetano</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1058"/>
         <source>[1000-109F] Myanmar</source>
         <translation>[1000-109F] Myanmar (birmano)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1063"/>
         <source>[10A0-10FF] Georgian</source>
         <translation>[10A0-10FF] Georgiano</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1068"/>
         <source>[1100-11FF] Hangul Jamo</source>
         <translation>[1100-11FF] Hangul Jamo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1073"/>
         <source>[1200-137F] Ethiopic</source>
         <translation>[1200-137F] Etíope</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1078"/>
         <source>[13A0-13FF] Cherokee</source>
         <translation>[13A0-13FF] Cheroqui</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1083"/>
         <source>[1400-167F] Unified Canadian Aboriginal Syllabic</source>
         <translation>[1400-167F] Silabarios Indígenas Canadienses Unificados</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1088"/>
         <source>[1680-169F] Ogham</source>
         <translation>[1680-169F] Ogham</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1093"/>
         <source>[16A0-16FF] Runic</source>
         <translation>[16A0-16FF] Rúnico</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1098"/>
         <source>[1700-171F] Tagalog</source>
         <translation>[1700-171F] Tagalo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1103"/>
         <source>[1720-173F] Hanunoo</source>
         <translation>[1720-173F] Hanuno&apos;o</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1108"/>
         <source>[1740-175F] Buhid</source>
         <translation>[1740-175F] Buhid</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1113"/>
         <source>[1760-177F] Tagbanwa</source>
         <translation>[1760-177F] Tagbanwa</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1118"/>
         <source>[1780-17FF] Khmer</source>
         <translation>[1780-17FF] Khmer (camboyano)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1123"/>
         <source>[1800-18AF] Mongolian</source>
         <translation>[1800-18AF] Mongol</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1128"/>
         <source>[1E00-1EFF] Latin Extended Additional</source>
         <translation>[1E00-1EFF] Latín Extendido Adicional</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1133"/>
         <source>[1F00-1FFF] Greek Extended</source>
         <translation>[1F00-1FFF] Griego Extendido</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1138"/>
         <source>[2000-206F] General Punctuation</source>
         <translation>[2000-206F] Puntuación General</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1143"/>
         <source>[2070-209F] Superscripts and Subscripts</source>
         <translation>[2070-209F] Superíndices y Subíndices</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1148"/>
         <source>[20A0-20CF] Currency Symbols</source>
         <translation>[20A0-20CF] Símbolos Monetarios</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1153"/>
         <source>[20D0-20FF] Combining Marks for Symbols</source>
         <translation>[20D0-20FF] Signos diacríticos combinados para símbolos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1158"/>
         <source>[2100-214F] Letterlike Symbols</source>
         <translation>[2100-214F] Letterlike Symbols</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1163"/>
         <source>[2150-218F] Number Forms</source>
         <translation>[2150-218F] Number Forms</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1168"/>
         <source>[2190-21FF] Arrows</source>
         <translation>[2190-21FF] Arrows</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1173"/>
         <source>[2200-22FF] Mathematical Operators</source>
         <translation>[2200-22FF] Mathematical Operators</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1178"/>
         <source>[2300-23FF] Miscellaneous Technical</source>
         <translation>[2300-23FF] Miscellaneous Technical</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1183"/>
         <source>[2400-243F] Control Pictures</source>
         <translation>[2400-243F] Control Pictures</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1188"/>
         <source>[2440-245F] Optical Character Recognition</source>
         <translation>[2440-245F] Optical Character Recognition</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1193"/>
         <source>[2460-24FF] Enclosed Alphanumerics</source>
         <translation>[2460-24FF] Enclosed Alphanumerics</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1198"/>
         <source>[2500-257F] Box Drawing</source>
         <translation>[2500-257F] Box Drawing</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1203"/>
         <source>[2580-259F] Block Elements</source>
         <translation>[2580-259F] Block Elements</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1208"/>
         <source>[25A0-25FF] Geometric Shapes</source>
         <translation>[25A0-25FF] Geometric Shapes</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1213"/>
         <source>[2600-26FF] Miscellaneous Symbols</source>
         <translation>[2600-26FF] Miscellaneous Symbols</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1218"/>
         <source>[2700-27BF] Dingbats</source>
         <translation>[2700-27BF] Dingbats</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1223"/>
         <source>[27C0-27EF] Miscellaneous Mathematical Symbols-A</source>
         <translation>[27C0-27EF] Miscellaneous Mathematical Symbols-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1228"/>
         <source>[27F0-27FF] Supplemental Arrows-A</source>
         <translation>[27F0-27FF] Supplemental Arrows-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1233"/>
         <source>[2800-28FF] Braille Patterns</source>
         <translation>[2800-28FF] Braille Patterns</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1238"/>
         <source>[2900-297F] Supplemental Arrows-B</source>
         <translation>[2900-297F] Supplemental Arrows-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1243"/>
         <source>[2980-29FF] Miscellaneous Mathematical Symbols-B</source>
         <translation>[2980-29FF] Miscellaneous Mathematical Symbols-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1248"/>
         <source>[2A00-2AFF] Supplemental Mathematical Operators</source>
         <translation>[2A00-2AFF] Supplemental Mathematical Operators</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1253"/>
         <source>[2E80-2EFF] CJK Radicals Supplement</source>
         <translation>[2E80-2EFF] CJK Radicals Supplement</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1258"/>
         <source>[2F00-2FDF] Kangxi Radicals</source>
         <translation>[2F00-2FDF] Kangxi Radicals</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1263"/>
         <source>[2FF0-2FFF] Ideographic Description Characters</source>
         <translation>[2FF0-2FFF] Ideographic Description Characters</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1268"/>
         <source>[3000-303F] CJK Symbols and Punctuation</source>
         <translation>[3000-303F] CJK Symbols and Punctuation</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1273"/>
         <source>[3040-309F] Hiragana</source>
         <translation>[3040-309F] Hiragana</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1278"/>
         <source>[30A0-30FF] Katakana</source>
         <translation>[30A0-30FF] Katakana</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1283"/>
         <source>[3100-312F] Bopomofo</source>
         <translation>[3100-312F] Bopomofo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1288"/>
         <source>[3130-318F] Hangul Compatibility Jamo</source>
         <translation>[3130-318F] Hangul Compatibility Jamo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1293"/>
         <source>[3190-319F] Kanbun</source>
         <translation>[3190-319F] Kanbun</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1298"/>
         <source>[31A0-31BF] Bopomofo Extended</source>
         <translation>[31A0-31BF] Bopomofo Extended</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1303"/>
         <source>[3200-32FF] Enclosed CJK Letters and Months</source>
         <translation>[3200-32FF] Enclosed CJK Letters and Months</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1308"/>
         <source>[3300-33FF] CJK Compatibility</source>
         <translation>[3300-33FF] CJK Compatibility</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1313"/>
         <source>[3400-4DBF] CJK Unified Ideographs Extension A</source>
         <translation>[3400-4DBF] CJK Unified Ideographs Extension A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1318"/>
         <source>[4E00-9FAF] CJK Unified Ideographs</source>
         <translation>[4E00-9FAF] CJK Unified Ideographs</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1323"/>
         <source>[A000-A48F] Yi Syllables</source>
         <translation>[A000-A48F] Yi Syllables</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1328"/>
         <source>[A490-A4CF] Yi Radicals</source>
         <translation>[A490-A4CF] Yi Radicals</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1333"/>
         <source>[AC00-D7AF] Hangul Syllables</source>
         <translation>[AC00-D7AF] Hangul Syllables</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1338"/>
         <source>[D800-DBFF] High Surrogates</source>
         <translation>[D800-DBFF] High Surrogates</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1343"/>
         <source>[DC00-DFFF] Low Surrogate Area</source>
         <translation>[DC00-DFFF] Low Surrogate Area</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1348"/>
         <source>[E000-F8FF] Private Use Area</source>
         <translation>[E000-F8FF] Private Use Area</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1353"/>
         <source>[F900-FAFF] CJK Compatibility Ideographs</source>
         <translation>[F900-FAFF] CJK Compatibility Ideographs</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1358"/>
         <source>[FB00-FB4F] Alphabetic Presentation Forms</source>
         <translation>[FB00-FB4F] Alphabetic Presentation Forms</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1363"/>
         <source>[FB50-FDFF] Arabic Presentation Forms-A</source>
         <translation>[FB50-FDFF] Arabic Presentation Forms-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1368"/>
         <source>[FE00-FE0F] Variation Selectors</source>
         <translation>[FE00-FE0F] Variation Selectors</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1373"/>
         <source>[FE20-FE2F] Combining Half Marks</source>
         <translation>[FE20-FE2F] Combining Half Marks</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1378"/>
         <source>[FE30-FE4F] CJK Compatibility Forms</source>
         <translation>[FE30-FE4F] CJK Compatibility Forms</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1383"/>
         <source>[FE50-FE6F] Small Form Variants</source>
         <translation>[FE50-FE6F] Small Form Variants</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1388"/>
         <source>[FE70-FEFF] Arabic Presentation Forms-B</source>
         <translation>[FE70-FEFF] Arabic Presentation Forms-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1393"/>
         <source>[FF00-FFEF] Halfwidth and Fullwidth Forms</source>
         <translation>[FF00-FFEF] Halfwidth and Fullwidth Forms</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1398"/>
         <source>[FFF0-FFFF] Specials</source>
         <translation>[FFF0-FFFF] Specials</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1403"/>
         <source>[10300-1032F] Old Italic</source>
         <translation>[10300-1032F] Old Italic</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1408"/>
         <source>[10330-1034F] Gothic</source>
         <translation>[10330-1034F] Gothic</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1413"/>
         <source>[10400-1044F] Deseret</source>
         <translation>[10400-1044F] Deseret</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1418"/>
         <source>[1D000-1D0FF] Byzantine Musical Symbols</source>
         <translation>[1D000-1D0FF] Símbolos musicales bizantinos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1423"/>
         <source>[1D100-1D1FF] Musical Symbols</source>
         <translation>[1D100-1D1FF] Símbolos musicales</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1428"/>
         <source>[1D400-1D7FF] Mathematical Alphanumeric Symbols</source>
         <translation>[1D400-1D7FF] Símbolos matemáticos alfanuméricos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1433"/>
         <source>[20000-2A6DF] CJK Unified Ideographs Extension B</source>
         <translation>[20000-2A6DF] Ideografías unificadas CJK Estensión B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1438"/>
         <source>[2F800-2FA1F] CJK Compatibility Ideographs Supplement</source>
         <translation>[2F800-2FA1F] Suplemento de ideografías compatibles con CJK</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1443"/>
         <source>[E0000-E007F] Tags</source>
         <translation>[E0000-E007F] Indicadores comunes</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1448"/>
         <source>[F0000-FFFFD] Supplementary Private Use Area-A</source>
         <translation>[F0000-FFFFD] Área de uso privativo suplementaria-A</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="1453"/>
         <source>[100000-10FFFD] Supplementary Private Use Area-B</source>
         <translation>[F0000-FFFFD] Área de uso privativo suplementaria-B</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="224"/>
         <source>&amp;Height:</source>
         <translation>&amp;Altura:</translation>
     </message>
@@ -7817,46 +9301,59 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Alt+D</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="169"/>
         <source>Layer:</source>
         <translation>Capa:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="202"/>
         <source>Font settings</source>
         <translation>Configuración de fuente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="237"/>
         <source>Angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="286"/>
         <source>Oblique:</source>
         <translation>Oblícuo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="296"/>
         <source>Width factor:</source>
         <translation>Factor de anchura:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="303"/>
         <source>Font:</source>
         <translation>Fuente:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="530"/>
         <source>Baseline Left</source>
         <translation>Línea base a la izquierda</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="533"/>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="591"/>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="614"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="588"/>
         <source>Baseline Right</source>
         <translation>Línea base a la derecha</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="611"/>
         <source>Baseline Center</source>
         <translation>Línea base al centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="739"/>
         <source>Fit</source>
         <translation>Ajustar</translation>
     </message>
@@ -7868,15 +9365,18 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <source>Middle</source>
         <translation type="obsolete">Medio</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="803"/>
         <source>Diameter (⌀)</source>
         <translation>Diámetro (⌀)</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="749"/>
         <source>A&amp;ligned</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgtext.ui" line="759"/>
         <source>&amp;Middle</source>
         <translation type="unfinished">Al &amp;Medio</translation>
     </message>
@@ -7900,6 +9400,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">No se ingresó texto.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_exitdialog.ui" line="26"/>
         <source>QCad</source>
         <translation>LibreCAD</translation>
     </message>
@@ -7916,10 +9417,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Alt+L</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_exitdialog.ui" line="44"/>
         <source>again Still No Text supplied.</source>
         <translation>No se ha añadido texto.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_exitdialog.cpp" line="75"/>
         <source>Save As...</source>
         <translation>Guardar como...</translation>
     </message>
@@ -7927,6 +9430,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_FileDialog</name>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="87"/>
         <source>Drawing Exchange DXF 2000 %1</source>
         <translation>Dibujo de intercambio DXF 2000 %1</translation>
     </message>
@@ -7935,26 +9439,32 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Nuevo DXF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="89"/>
         <source>Drawing Exchange DXF R12 %1</source>
         <translation>Dibujo de intercambio DXF R12 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="92"/>
         <source>LFF Font %1</source>
         <translation>Fuente LFF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="96"/>
         <source>QCad Font %1</source>
         <translation>Fuente QCad %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="97"/>
         <source>Jww Drawing %1</source>
         <translation>Dibujo Jww %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="90"/>
         <source>Drawing Exchange %1</source>
         <translation>DXF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="98"/>
         <source>QCad 1.x file %1</source>
         <translation>Archivo QCad 1.x %1</translation>
     </message>
@@ -7967,40 +9477,49 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Guardar Dibujo Como</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="85"/>
         <source>Drawing Exchange DXF 2007 %1</source>
         <translation>Dibujo de intercambio DXF 2007 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="86"/>
         <source>Drawing Exchange DXF 2004 %1</source>
         <translation>Dibujo de intercambio DXF 2004 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="88"/>
         <source>Drawing Exchange DXF R14 %1</source>
         <translation>Dibujo de intercambio DXF R14 %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="101"/>
         <source>Block</source>
         <comment>block file</comment>
         <translation>Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="104"/>
         <source>Drawing</source>
         <comment>drawing file</comment>
         <translation>Dibujando</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="147"/>
         <source>Open %1</source>
         <translation>Abrir %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="230"/>
         <source>Save %1 As</source>
         <translation>Guardar %1 como</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="94"/>
         <source>dwg Drawing %1</source>
         <translation>Dibujo dwg %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="219"/>
         <source>Untitled</source>
         <translation>Sin título</translation>
     </message>
@@ -8039,10 +9558,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_ImageOptionsDialog</name>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="14"/>
         <source>Image Export Options</source>
         <translation>Opciones de Exportación de Imagen</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="23"/>
         <source>Bitmap Size</source>
         <translation>Tamaño de imagen</translation>
     </message>
@@ -8055,18 +9576,22 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">480</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="144"/>
         <source>Width:</source>
         <translation>Anchura:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="154"/>
         <source>Height:</source>
         <translation>Altura:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="203"/>
         <source>Background</source>
         <translation>Fondo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="209"/>
         <source>White</source>
         <translation>Blanco</translation>
     </message>
@@ -8091,10 +9616,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="29"/>
         <source>Resolution:</source>
         <translation>Resolución:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="43"/>
         <source>auto</source>
         <translation>auto</translation>
     </message>
@@ -8163,34 +9690,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">1200</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="258"/>
         <source>Colouring</source>
         <translation>Coloración</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="264"/>
         <source>Black / White</source>
         <translation>Blanco / Negro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="274"/>
         <source>Coloured</source>
         <translation>Coloreado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="310"/>
         <source>Borders</source>
         <translation>Bordes</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="326"/>
         <source>Top / Bottom - Border:</source>
         <translation>Superior / Inferior - Borde:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="333"/>
         <source>Left / Right - Border:</source>
         <translation>Izquierda / Derecha - Borde:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="353"/>
         <source>set same size</source>
         <translation>definir el mismo tamaño</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dlgimageoptions.ui" line="219"/>
         <source>B&amp;lack</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8245,6 +9780,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_LayerBox</name>
     <message>
+        <location filename="../ui/qg_layerbox.cpp" line="71"/>
         <source>- Unchanged -</source>
         <translation>- Sin alterar -</translation>
     </message>
@@ -8252,10 +9788,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
 <context>
     <name>QG_LayerDialog</name>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="20"/>
         <source>Layer Settings</source>
         <translation>Parámetros de la Capa</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="46"/>
         <source>Layer Name:</source>
         <translation>Nombre de capa:</translation>
     </message>
@@ -8264,6 +9802,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.cpp" line="65"/>
         <source>Default Pen</source>
         <translation>Trazador por defecto</translation>
     </message>
@@ -8280,12 +9819,14 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <translation type="obsolete">Esc</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="29"/>
         <source>A Construction Layer has entities of infinite straight lines intended to be used for geometric construction.
 The contents of a Construction Layer should not appear in printout.</source>
         <translation>Una Capa de Construción tiene entidades de líneas rectas infinitas destinadas a ser usadas para la construción geométrica.
 Los contenidos de una Capa de Construción no deberán aparecer en la impresión.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.ui" line="33"/>
         <source>Construction Layer</source>
         <translation>Capa de construción</translation>
     </message>
@@ -8293,42 +9834,52 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
 <context>
     <name>QG_LayerWidget</name>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="204"/>
         <source>Show all layers</source>
         <translation>Mostrar todas las capas</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="212"/>
         <source>Hide all layers</source>
         <translation>Ocultar todas las capas</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="220"/>
         <source>Add a layer</source>
         <translation>Añadir una capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="228"/>
         <source>Remove the current layer</source>
         <translation>Eliminar capa actual</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="236"/>
         <source>Modify layer attributes / rename</source>
         <translation>Modificar atributos de capa / renombrar</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="418"/>
         <source>Layer Menu</source>
         <translation>Menú Capas</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="424"/>
         <source>&amp;Defreeze all Layers</source>
         <translation>&amp;Mostrar todas las Capas</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="426"/>
         <source>&amp;Freeze all Layers</source>
         <translation>&amp;Ocultar todas las Capas</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="429"/>
         <source>&amp;Add Layer</source>
         <translation>&amp;Añadir</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="431"/>
         <source>&amp;Remove Layer</source>
         <translation>E&amp;liminar</translation>
     </message>
@@ -8341,22 +9892,27 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
         <translation type="obsolete">&amp;Alternar visibilidad</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="245"/>
         <source>Looking for matching layer names</source>
         <translation>Buscando coincidencias en nombres de capas</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="433"/>
         <source>Edit Layer &amp;Attributes</source>
         <translation>Editar &amp;Atributos de capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="435"/>
         <source>Toggle Layer &amp;Visibility</source>
         <translation>Alternar &amp;visibilidad de capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="437"/>
         <source>Toggle Layer &amp;Printing</source>
         <translation>Alternar im&amp;presión de capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_layerwidget.cpp" line="439"/>
         <source>Toggle &amp;Construction Layer</source>
         <translation>Alternar construcción de capa</translation>
     </message>
@@ -8391,10 +9947,12 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
         <translation type="obsolete">Visor de Biblioteca</translation>
     </message>
     <message>
+        <location filename="../ui/qg_librarywidget.cpp" line="93"/>
         <source>Directories</source>
         <translation>Directorios</translation>
     </message>
     <message>
+        <location filename="../ui/qg_librarywidget.cpp" line="74"/>
         <source>Insert</source>
         <translation>Insertar</translation>
     </message>
@@ -8586,118 +10144,148 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
 <context>
     <name>QG_LineTypeBox</name>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="79"/>
+        <location filename="../ui/qg_linetypebox.cpp" line="189"/>
         <source>By Layer</source>
         <translation>Por Capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="80"/>
         <source>By Block</source>
         <translation>Por Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="82"/>
         <source>No Pen</source>
         <translation>Sin trazador</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="83"/>
         <source>Continuous</source>
         <translation>Continua</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="84"/>
         <source>Dot</source>
         <translation>Puntos</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="86"/>
         <source>Dot (small)</source>
         <translation>Puntos (juntos)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="87"/>
         <source>Dot (large)</source>
         <translation>Puntos (separados)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="88"/>
         <source>Dash</source>
         <translation>Raya</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="90"/>
         <source>Dash (small)</source>
         <translation>Raya (pequeña)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="91"/>
         <source>Dash (large)</source>
         <translation>Raya (grande)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="92"/>
         <source>Dash Dot</source>
         <translation>Punto raya</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="94"/>
         <source>Dash Dot (small)</source>
         <translation>Punto raya (pequeña)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="95"/>
         <source>Dash Dot (large)</source>
         <translation>Punto raya (grande)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="96"/>
         <source>Divide</source>
         <translation>Raya 2 puntos</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="98"/>
         <source>Divide (small)</source>
         <translation>Raya 2 puntos (pequeña)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="99"/>
         <source>Divide (large)</source>
         <translation>Raya 2 puntos (grande)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="100"/>
         <source>Center</source>
         <translation>Rayas larga corta</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="102"/>
         <source>Center (small)</source>
         <translation>Rayas larga corta (pequeño)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="103"/>
         <source>Center (large)</source>
         <translation>Rayas larga corta (grande)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="104"/>
         <source>Border</source>
         <translation>2 rayas 1 punto</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="106"/>
         <source>Border (small)</source>
         <translation>2 rayas 1 punto (pequeño)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="107"/>
         <source>Border (large)</source>
         <translation>2 rayas 1 punto (grande)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="75"/>
         <source>- Unchanged -</source>
         <translation>- Sin alterar -</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="85"/>
         <source>Dot (tiny)</source>
         <translation>Puntos (diminutos)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="89"/>
         <source>Dash (tiny)</source>
         <translation>A trazos (diminutos)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="93"/>
         <source>Dash Dot (tiny)</source>
         <translation>A trazos y puntos (diminutos)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="97"/>
         <source>Divide (tiny)</source>
         <translation>División (pequeña)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="101"/>
         <source>Center (tiny)</source>
         <translation>Centro (pequeño)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_linetypebox.cpp" line="105"/>
         <source>Border (tiny)</source>
         <translation>Perímetro (pequeño)</translation>
     </message>
@@ -8718,6 +10306,42 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
     </message>
 </context>
 <context>
+    <name>QG_ModifyHealGapsOptions</name>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="29"/>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="81"/>
+        <source>Tolerance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="36"/>
+        <source>Maximum gap distance to heal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="38"/>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="82"/>
+        <source>Close contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="40"/>
+        <source>Also close the gap between start and end of contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="42"/>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="83"/>
+        <source>Apply</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_modifyhealgapsoptions.cpp" line="45"/>
+        <source>Heal gaps now (or press Enter)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>QG_ModifyOffsetOptions</name>
     <message>
         <source>Modify Offset Options</source>
@@ -8735,14 +10359,17 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
 <context>
     <name>QG_MouseWidget</name>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="32"/>
         <source>Mouse</source>
         <translation>Ratón</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="71"/>
         <source>Right</source>
         <translation>Derecho</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="108"/>
         <source>Left</source>
         <translation>Izquierdo</translation>
     </message>
@@ -8751,6 +10378,7 @@ Los contenidos de una Capa de Construción no deberán aparecer en la impresión
         <translation type="obsolete">...</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mousewidget.ui" line="130"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -8773,16 +10401,19 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_PenToolBar</name>
     <message>
+        <location filename="../ui/qg_pentoolbar.cpp" line="44"/>
         <source>Line color</source>
-        <translation type="obsolete">Color de línea</translation>
+        <translation type="unfinished">Color de línea</translation>
     </message>
     <message>
+        <location filename="../ui/qg_pentoolbar.cpp" line="48"/>
         <source>Line width</source>
-        <translation type="obsolete">Grosor de línea</translation>
+        <translation type="unfinished">Grosor de línea</translation>
     </message>
     <message>
+        <location filename="../ui/qg_pentoolbar.cpp" line="52"/>
         <source>Line type</source>
-        <translation type="obsolete">Tipo de línea</translation>
+        <translation type="unfinished">Tipo de línea</translation>
     </message>
 </context>
 <context>
@@ -8855,6 +10486,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Sentido Antihorario</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.cpp" line="103"/>
         <source>wrong action type</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8889,6 +10521,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_RecentFiles</name>
     <message>
+        <location filename="../ui/qg_recentfiles.cpp" line="148"/>
         <source>&amp;%1 %2</source>
         <translation>&amp;%1 %2</translation>
     </message>
@@ -8919,6 +10552,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_SelectionWidget</name>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="32"/>
         <source>Selection</source>
         <translation>Selección</translation>
     </message>
@@ -8931,14 +10565,17 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">0</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="74"/>
         <source>Selected</source>
         <translation>Seleccionados</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="102"/>
         <source>Total Length</source>
         <translation>Longitud total</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="121"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -8951,6 +10588,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Número de entidades seleccionados&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_selectionwidget.ui" line="153"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -8992,114 +10630,142 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_SnapToolBar</name>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="26"/>
         <source>Snap</source>
         <translation>Forzar cursor</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="47"/>
         <source>Snap to Endpoints</source>
         <translation>Forzar a extremos</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="64"/>
         <source>Snap to equidistant points of entity</source>
         <translation>Forzar a puntos equidistantes de la entidad</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="81"/>
         <source>Snap to center points</source>
         <translation>Forzar a centros</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="98"/>
         <source>Snap to intersections automatically</source>
         <translation>Forzar a intersección automáticamente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="115"/>
         <source>Snap to closest point on entity</source>
         <translation>Forzar al punto más cercano</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="132"/>
         <source>Snap to point with given distance to endpoint</source>
         <translation>Forzar a una distancia desde el extremo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="149"/>
         <source>Snap to intersections manually</source>
         <translation>Forzar a intersección manualmente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="166"/>
         <source>Snap to grid</source>
         <translation>Forzar a rejilla</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="183"/>
         <source>Restrict Horizontally</source>
         <translation>Restringir verticalmente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="200"/>
         <source>Restrict Vertically</source>
         <translation>Restringir verticalmente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="217"/>
         <source>Move relative Zero</source>
         <translation>Desplazar origen relativo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.ui" line="234"/>
         <source>Lock relative Zero</source>
         <translation>Bloquear origen relativo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="51"/>
         <source>Free Snap</source>
         <translation>Sin forzar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="56"/>
         <source>Snap on grid</source>
         <translation>Cuadrícula</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="61"/>
         <source>Snap on Endpoints</source>
         <translation>Fin</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="66"/>
         <source>Snap on Entity</source>
         <translation>En entidad</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="71"/>
         <source>Snap Center</source>
         <translation>Centro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="76"/>
         <source>Snap Middle</source>
         <translation>Punto medio</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="81"/>
         <source>Snap Distance</source>
         <translation>Distancia</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="86"/>
         <source>Snap Intersection</source>
         <translation>Intersección</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="95"/>
         <source>Restrict Horizontal</source>
         <translation>Restringir horizontalmente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="101"/>
         <source>Restrict Vertical</source>
         <translation>Restringir verticalmente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="108"/>
         <source>Restrict Orthogonal</source>
         <translation>Restringir ortogonalmente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="116"/>
         <source>Restrict Nothing</source>
         <translation>Sin restricciones</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="123"/>
         <source>Set relative zero position</source>
         <translation>Definir cero relativo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="129"/>
         <source>Lock relative zero position</source>
         <translation>Bloquear posición cero relativo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snaptoolbar.cpp" line="43"/>
         <source>Exclusive Snap Mode</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9180,18 +10846,23 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_WidgetPen</name>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="26"/>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="38"/>
         <source>Pen</source>
         <translation>Trazador</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="66"/>
         <source>Line type:</source>
         <translation>Tipo de línea:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="98"/>
         <source>Width:</source>
         <translation>Ancho:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_widgetpen.ui" line="120"/>
         <source>Color:</source>
         <translation>Color:</translation>
     </message>
@@ -9199,114 +10870,143 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QG_WidthBox</name>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="78"/>
+        <location filename="../ui/qg_widthbox.cpp" line="286"/>
         <source>By Layer</source>
         <translation>Por Capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="79"/>
         <source>By Block</source>
         <translation>Por Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="81"/>
         <source>Default</source>
         <translation>Por Defecto</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="82"/>
         <source>0.00mm</source>
         <translation>0.00mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="83"/>
         <source>0.05mm</source>
         <translation>0.05mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="84"/>
         <source>0.09mm</source>
         <translation>0.09mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="85"/>
         <source>0.13mm (ISO)</source>
         <translation>0.13mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="86"/>
         <source>0.15mm</source>
         <translation>0.15mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="87"/>
         <source>0.18mm (ISO)</source>
         <translation>0.18mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="88"/>
         <source>0.20mm</source>
         <translation>0.20mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="89"/>
         <source>0.25mm (ISO)</source>
         <translation>0.25mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="90"/>
         <source>0.30mm</source>
         <translation>0.30mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="91"/>
         <source>0.35mm (ISO)</source>
         <translation>0.35mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="92"/>
         <source>0.40mm</source>
         <translation>0.40mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="93"/>
         <source>0.50mm (ISO)</source>
         <translation>0.50mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="94"/>
         <source>0.53mm</source>
         <translation>0.53mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="95"/>
         <source>0.60mm</source>
         <translation>0.60mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="96"/>
         <source>0.70mm (ISO)</source>
         <translation>0.70mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="97"/>
         <source>0.80mm</source>
         <translation>0.80mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="98"/>
         <source>0.90mm</source>
         <translation>0.90mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="99"/>
         <source>1.00mm (ISO)</source>
         <translation>1.00mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="100"/>
         <source>1.06mm</source>
         <translation>1.06mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="101"/>
         <source>1.20mm</source>
         <translation>1.20mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="102"/>
         <source>1.40mm (ISO)</source>
         <translation>1.40mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="103"/>
         <source>1.58mm</source>
         <translation>1.58mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="104"/>
         <source>2.00mm (ISO)</source>
         <translation>2.00mm (ISO)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="105"/>
         <source>2.11mm</source>
         <translation>2.11mm</translation>
     </message>
     <message>
+        <location filename="../ui/qg_widthbox.cpp" line="75"/>
         <source>- Unchanged -</source>
         <translation>- Sin alterar -</translation>
     </message>
@@ -9314,10 +11014,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QMessageBox</name>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1300"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1454"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1609"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1651"/>
+        <location filename="../ui/qg_dialogfactory.cpp" line="171"/>
         <source>Warning</source>
         <translation>Advertencia</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="250"/>
+        <location filename="../ui/qg_dialogfactory.cpp" line="262"/>
         <source>Remove Layer</source>
         <translation>Eliminar Capa</translation>
     </message>
@@ -9326,30 +11033,37 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">La capa &quot;%1&quot; y todas sus entidades serán eliminadas.</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="263"/>
         <source>Layer &quot;%1&quot; can never be removed.</source>
         <translation>La capa &quot;%1&quot; no podrá ser eliminada.</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="308"/>
         <source>Layer Dialog</source>
         <translation>Diálogo de capa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="423"/>
         <source>Remove Block</source>
         <translation>Eliminar Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="424"/>
         <source>Block &quot;%1&quot; and all its entities will be removed.</source>
         <translation>El bloque &quot;%1&quot; y todas sus entidades serán eliminadas.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.cpp" line="85"/>
         <source>Layer Properties</source>
         <translation>Propiedades de capa</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_layerdialog.cpp" line="86"/>
         <source>Layer with a name &quot;%1&quot; already exists. Please specify a different name.</source>
         <translation>Ya existe una capa &quot;%1&quot;. Por favor especifique otro nombre.</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="251"/>
         <source>Layer &quot;%1&quot; and all entities on it will be removed.
 This action can NOT be undone.</source>
         <translation type="unfinished"></translation>
@@ -9358,10 +11072,13 @@ This action can NOT be undone.</source>
 <context>
     <name>QObject</name>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="310"/>
+        <location filename="../ui/qg_filedialog.cpp" line="363"/>
         <source>Save Drawing As</source>
         <translation>Guardar Dibujo como</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="364"/>
         <source>%1 already exists.
 Do you want to replace it?</source>
         <translation>%1 ya existe.
@@ -9380,70 +11097,87 @@ Do you want to replace it?</source>
         <translation type="obsolete">Cancelar</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="462"/>
         <source>Open Drawing</source>
         <translation>Abrir Dibujo</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="478"/>
         <source>Open Image</source>
         <translation>Abrir Imagen</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1871"/>
         <source>Windows Bitmap</source>
         <translation>BMP</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1873"/>
         <source>Joint Photographic Experts Group</source>
         <translation>JPEG</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1877"/>
         <source>Multiple-image Network Graphics</source>
         <translation>MNG</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1879"/>
         <source>Portable Bit Map</source>
         <translation>PBM</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1881"/>
         <source>Portable Grey Map</source>
         <translation>PGM</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1883"/>
         <source>Portable Network Graphic</source>
         <translation>PNG</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1885"/>
         <source>Portable Pixel Map</source>
         <translation>PPM</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1887"/>
         <source>X Bitmap Format</source>
         <translation>XBM</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1889"/>
         <source>X Pixel Map</source>
         <translation>XPM</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="471"/>
         <source>All Image Files (%1)</source>
         <translation>Todos los archivos (%1)</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1875"/>
         <source>Graphics Interchange Format</source>
         <translation>GIF</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="430"/>
         <source>Drawing Exchange %1</source>
         <translation>DXF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="435"/>
         <source>QCad 1.x file %1</source>
         <translation>Archivo QCad 1.x %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="437"/>
         <source>Font %1</source>
         <translation>Fuente %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="473"/>
         <source>All Files (*.*)</source>
         <translation>Todos los Archivos (*.*)</translation>
     </message>
@@ -9452,82 +11186,122 @@ Do you want to replace it?</source>
         <translation type="obsolete">Ninguno</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="189"/>
+        <location filename="../lib/engine/rs_units.cpp" line="245"/>
         <source>Meter</source>
         <translation>Metros</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="187"/>
+        <location filename="../lib/engine/rs_units.cpp" line="243"/>
         <source>Centimeter</source>
         <translation>Centímetros</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="185"/>
+        <location filename="../lib/engine/rs_units.cpp" line="241"/>
         <source>Millimeter</source>
         <translation>Milímetros</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="191"/>
+        <location filename="../lib/engine/rs_units.cpp" line="247"/>
         <source>Kilometer</source>
         <translation>Kilómetros</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="179"/>
+        <location filename="../lib/engine/rs_units.cpp" line="235"/>
         <source>Inch</source>
         <translation>Pulgadas</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="181"/>
+        <location filename="../lib/engine/rs_units.cpp" line="237"/>
         <source>Foot</source>
         <translation>Pies</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="183"/>
+        <location filename="../lib/engine/rs_units.cpp" line="239"/>
         <source>Mile</source>
         <translation>Millas</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="193"/>
+        <location filename="../lib/engine/rs_units.cpp" line="249"/>
         <source>Microinch</source>
         <translation>Micropulgadas</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="195"/>
+        <location filename="../lib/engine/rs_units.cpp" line="251"/>
         <source>Mil</source>
         <translation>Mil</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="197"/>
+        <location filename="../lib/engine/rs_units.cpp" line="253"/>
         <source>Yard</source>
         <translation>Yarda</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="199"/>
+        <location filename="../lib/engine/rs_units.cpp" line="255"/>
         <source>Angstrom</source>
         <translation>Angstrom</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="201"/>
+        <location filename="../lib/engine/rs_units.cpp" line="257"/>
         <source>Nanometer</source>
         <translation>Nanómetro</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="203"/>
+        <location filename="../lib/engine/rs_units.cpp" line="259"/>
         <source>Micron</source>
         <translation>Micrón</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="205"/>
+        <location filename="../lib/engine/rs_units.cpp" line="261"/>
         <source>Decimeter</source>
         <translation>Decímetro</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="207"/>
+        <location filename="../lib/engine/rs_units.cpp" line="263"/>
         <source>Decameter</source>
         <translation>Decámetro</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="209"/>
+        <location filename="../lib/engine/rs_units.cpp" line="265"/>
         <source>Hectometer</source>
         <translation>Hectómetro</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="211"/>
+        <location filename="../lib/engine/rs_units.cpp" line="267"/>
         <source>Gigameter</source>
         <translation>Gigametro</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="213"/>
+        <location filename="../lib/engine/rs_units.cpp" line="269"/>
         <source>Astro</source>
         <translation>Astro</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="215"/>
+        <location filename="../lib/engine/rs_units.cpp" line="271"/>
         <source>Lightyear</source>
         <translation>Años luz</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="217"/>
+        <location filename="../lib/engine/rs_units.cpp" line="273"/>
         <source>Parsec</source>
         <translation>Parsec</translation>
     </message>
@@ -9537,41 +11311,81 @@ Do you want to replace it?</source>
     </message>
     <message>
         <source>Loading..</source>
-        <translation>Cargando..</translation>
+        <translation type="vanished">Cargando..</translation>
     </message>
     <message>
         <source>Loading Library Paths..</source>
         <translation type="obsolete">Carcando bibliotecas..</translation>
     </message>
     <message>
+        <location filename="../main/main.cpp" line="345"/>
+        <source>Инициализация системных путей и настроек...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="350"/>
+        <source>Загрузка шрифтов (LFF)...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="355"/>
+        <source>Загрузка штриховок...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="362"/>
+        <source>Создание рабочего пространства и панелей...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="407"/>
+        <source>Загрузка документов и плагинов...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="413"/>
         <source>Loading File %1..</source>
         <translation>Cargando Archivo %1..</translation>
     </message>
     <message>
+        <location filename="../main/main.cpp" line="439"/>
+        <source>Готово</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/main.cpp" line="396"/>
         <source>Loading...</source>
         <translation>Cargando...</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1360"/>
         <source>enter an integer number</source>
         <translation>introduzca un entero</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1364"/>
+        <location filename="../main/doc_plugin_interface.cpp" line="1386"/>
+        <location filename="../main/doc_plugin_interface.cpp" line="1403"/>
         <source>LibreCAD query</source>
         <translation>Pregunta de LibreCAD</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1382"/>
         <source>enter a number</source>
         <translation>introduzca un numero</translation>
     </message>
     <message>
+        <location filename="../main/doc_plugin_interface.cpp" line="1399"/>
         <source>enter text</source>
         <translation>Introduzca un texto</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="436"/>
         <source>LFF Font %1</source>
         <translation>Fuente LFF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="438"/>
         <source>Jww %1</source>
         <translation>Jww %1</translation>
     </message>
@@ -9588,1437 +11402,1789 @@ Do you want to replace it?</source>
         <translation type="obsolete">Nuevo lector DXF %1</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1891"/>
         <source>Scalable Vector Graphics</source>
         <translation>Graficos vectoriales escalables SVG</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1893"/>
         <source>SGI Black &amp; White</source>
         <translation>SGI Blanco y negro</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1895"/>
         <source>Encapsulated PostScript</source>
         <translation>PostScript encapsulado</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1897"/>
         <source>Encapsulated PostScript Format</source>
         <translation>Formato PostScript encapsulado</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1899"/>
         <source>Encapsulated PostScript Interchange</source>
         <translation>PostScript encapsulado de intercambio</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1901"/>
         <source>Windows Icon</source>
         <translation>Icono de Windows</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1903"/>
         <source>JPEG 2000</source>
         <translation>JPEG 2000</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1905"/>
         <source>ZSoft Paintbrush</source>
         <translation>Paintbrush de ZSoft</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1907"/>
         <source>PC Paint</source>
         <translation>PC Paint</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1909"/>
         <source>SGI-Bilddatei</source>
         <translation>Fichero de imagen SGI</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1911"/>
         <source>Targa Image File</source>
         <translation>Fichero de imagen Targa</translation>
     </message>
     <message>
+        <location filename="../ui/qg_dialogfactory.cpp" line="1913"/>
         <source>Tagged Image File Format</source>
         <translation>Formato de Fichero de Imagen Etiquetado</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="429"/>
         <source>Old Drawing Exchange %1</source>
         <translation>Antiguo Dibujo de Intercambio %1</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="137"/>
         <source>Opened dwg file version %1.</source>
         <translation>Abierto el fichero dwg versión %1.</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3945"/>
         <source>unknown error opening dwg file</source>
         <translation>Error desconocido abriendo el fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3949"/>
         <source>can&apos;t open this dwg file</source>
         <translation>No se puede abrir este fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3953"/>
         <source>unsupported dwg version</source>
         <translation>Versión dwg no soportada</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3961"/>
         <source>error reading file header in dwg file</source>
         <translation>Error leyendo la cabecera del fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3965"/>
         <source>error reading header vars in dwg file</source>
         <translation>Errores leyendo variables en la cabecera del fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3969"/>
         <source>error reading classes in dwg file</source>
         <translation>Error leyendo las clases del fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3973"/>
         <source>error reading offsets in dwg file</source>
         <translation>Error leyendo los desplazamientos del fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3977"/>
         <source>error reading tables in dwg file</source>
         <translation>Error leyendo las tablas del fichero dwg</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3985"/>
         <source>error reading entities in dwg file</source>
         <translation>Error leyendo las entidades del fichero dvg</translation>
     </message>
     <message>
+        <location filename="../ui/qg_filedialog.cpp" line="433"/>
         <source>dwg Drawing %1</source>
         <translation>Dibujo dwg %1</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_graphic.cpp" line="338"/>
         <source>File on disk modified. Please save to another file to avoid data loss! File modified: %1</source>
         <translation>Archivo modificado en disco. Por favor, guarde en otro archivo para prevenir pérdida de datos! Archivo modificado: %1</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_entitycontainer.cpp" line="1569"/>
         <source>Hatch failed due to a gap=%1 between (%2, %3) and (%4, %5)</source>
         <translation>Falló el rayado debido al espaciado=%1 entre (%2, %3) y (%4, %5)</translation>
     </message>
     <message>
+        <location filename="../lib/fileio/rs_fileio.cpp" line="69"/>
         <source>Warning</source>
         <translation>Advertencia</translation>
     </message>
     <message>
+        <location filename="../lib/fileio/rs_fileio.cpp" line="70"/>
         <source>experimental, save your work first.
 Continue?</source>
         <translation>Experimental, guarde su trabajo primero.
 Continuar?</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3981"/>
         <source>error reading blocks in dwg file</source>
         <translation>error leyendo bloques en archivo DWG</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3989"/>
         <source>error reading objects in dwg file</source>
         <translation>error leyendo objetos en archivo DWG</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="51"/>
         <source>: duplicated command: %1 is already taken by %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="84"/>
         <source>point</source>
         <comment>draw point</comment>
         <translation type="unfinished">punto</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="87"/>
         <source>po</source>
         <comment>draw point</comment>
         <translation type="unfinished">pt</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="94"/>
         <source>line</source>
         <comment>draw line</comment>
         <translation type="unfinished">línea</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="95"/>
         <source>li</source>
         <comment>draw line</comment>
         <translation type="unfinished">li</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="96"/>
         <source>l</source>
         <comment>draw line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="101"/>
         <source>polyline</source>
         <comment>draw polyline</comment>
         <translation type="unfinished">polilínea</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="102"/>
         <source>pl</source>
         <comment>draw polyline</comment>
         <translation type="unfinished">pl</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="107"/>
         <source>free</source>
         <comment>draw freehand line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="108"/>
         <source>fhl</source>
         <comment>draw freehand line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="113"/>
         <source>spline</source>
         <comment>draw spline</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="114"/>
         <source>spl</source>
         <comment>draw spline</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="119"/>
         <source>spline2</source>
         <comment>spline through points</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="120"/>
         <source>stp</source>
         <comment>spline through points</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="125"/>
         <source>offset</source>
         <comment>create offset</comment>
         <translation type="unfinished">equidistancia</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="126"/>
         <source>parallel</source>
         <comment>create offset</comment>
         <translation type="unfinished">paralelo</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="127"/>
         <source>o</source>
         <comment>create offset</comment>
         <translation type="unfinished">e</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="128"/>
         <source>pa</source>
         <comment>create offset</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="133"/>
         <source>ptp</source>
         <comment>parallel through point</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="134"/>
         <source>pp</source>
         <comment>parallel through point</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="139"/>
         <source>bisect</source>
         <comment>angle bisector</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="140"/>
         <source>bi</source>
         <comment>angle bisector</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="145"/>
         <source>tangentpc</source>
         <comment>tangent point and circle</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="146"/>
         <source>tanpc</source>
         <comment>tangent point and circle</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="151"/>
         <source>perp</source>
         <comment>perpendicular line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="152"/>
         <source>ortho</source>
         <comment>perpendicular line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="157"/>
         <source>vertical</source>
         <comment>vertical line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="158"/>
         <source>ver</source>
         <comment>vertical line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="163"/>
         <source>horizontal</source>
         <comment>horizontal line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="164"/>
         <source>hor</source>
         <comment>horizontal line</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="169"/>
         <source>rectangle</source>
         <comment>draw rectangle</comment>
         <translation type="unfinished">rectángulo</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="170"/>
         <source>rectang</source>
         <comment>draw rectangle</comment>
         <translation type="unfinished">rectang</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="171"/>
         <source>rect</source>
         <comment>draw rectangle</comment>
         <translation type="unfinished">rect</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="172"/>
         <source>rec</source>
         <comment>draw rectangle</comment>
         <translation type="unfinished">rec</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="177"/>
         <source>polygon2v</source>
         <comment>polygon by 2 vertices</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="178"/>
         <source>poly2</source>
         <comment>polygon by 2 vertices</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="183"/>
         <source>arc</source>
         <comment>draw arc</comment>
         <translation type="unfinished">arco</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="185"/>
         <source>a</source>
         <comment>draw arc</comment>
         <translation type="unfinished">a</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="190"/>
         <source>circle</source>
         <comment>draw circle</comment>
         <translation type="unfinished">círculo</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="191"/>
         <source>ci</source>
         <comment>draw circle</comment>
         <translation type="unfinished">ci</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="196"/>
         <source>circle2</source>
         <comment>circle 2 points</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="197"/>
         <source>c2</source>
         <comment>circle 2 points</comment>
         <translation type="unfinished">c2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="202"/>
         <source>circle3</source>
         <comment>circle 3 points</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="203"/>
         <source>c3</source>
         <comment>circle 3 points</comment>
         <translation type="unfinished">c3</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="208"/>
         <source>circlecr</source>
         <comment>circle with center and radius</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="209"/>
         <source>cc</source>
         <comment>circle with center and radius</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="214"/>
         <source>tan3</source>
         <comment>circle tangent to 3</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="215"/>
         <source>ct3</source>
         <comment>circle tangent to 3</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="220"/>
         <source>ellipseinscribed</source>
         <comment>inscribed ellipse</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="221"/>
         <source>ei</source>
         <comment>inscribed ellipse</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="222"/>
         <source>ie</source>
         <comment>inscribed ellipse</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="227"/>
         <source>hatch</source>
         <comment>draw hatch</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="228"/>
         <source>ha</source>
         <comment>draw hatch</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="233"/>
         <source>mtext</source>
         <comment>draw mtext</comment>
         <translation type="unfinished">multitexto</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="234"/>
         <source>mtxt</source>
         <comment>draw mtext</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="239"/>
         <source>text</source>
         <comment>draw text</comment>
         <translation type="unfinished">texto</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="240"/>
         <source>txt</source>
         <comment>draw text</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="245"/>
         <source>regen</source>
         <comment>zoom - redraw</comment>
         <translation type="unfinished">regenerar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="246"/>
         <source>redraw</source>
         <comment>zoom - redraw</comment>
         <translation type="unfinished">redibujar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="247"/>
         <source>rg</source>
         <comment>zoom - redraw</comment>
         <translation type="unfinished">rd</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="248"/>
         <source>zr</source>
         <comment>zoom - redraw</comment>
         <translation type="unfinished">zr</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="253"/>
         <source>zoomwindow</source>
         <comment>zoom - window</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="254"/>
         <source>zw</source>
         <comment>zoom - window</comment>
         <translation type="unfinished">zv</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="259"/>
         <source>zoomauto</source>
         <comment>zoom - auto</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="260"/>
         <source>za</source>
         <comment>zoom - auto</comment>
         <translation type="unfinished">za</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="265"/>
         <source>zoompan</source>
         <comment>zoom - pan</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="266"/>
         <source>zp</source>
         <comment>zoom - pan</comment>
         <translation type="unfinished">ze</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="271"/>
         <source>zoomprevious</source>
         <comment>zoom - previous</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="272"/>
         <source>zv</source>
         <comment>zoom - previous</comment>
         <translation type="unfinished">zp</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="277"/>
         <source>kill</source>
         <comment>kill all actions</comment>
         <translation type="unfinished">matar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="278"/>
         <source>k</source>
         <comment>kill all actions</comment>
         <translation type="unfinished">mm</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="283"/>
         <source>undo</source>
         <comment>undo cycle</comment>
         <translation type="unfinished">deshacer</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="284"/>
         <source>u</source>
         <comment>undo cycle</comment>
         <translation type="unfinished">d</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="289"/>
         <source>redo</source>
         <comment>redo cycle</comment>
         <translation type="unfinished">rehacer</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="290"/>
         <source>r</source>
         <comment>redo cycle</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="295"/>
         <source>dimaligned</source>
         <comment>dimension - aligned</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="296"/>
         <source>da</source>
         <comment>dimension - aligned</comment>
         <translation type="unfinished">ca</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="301"/>
         <source>dimhorizontal</source>
         <comment>dimension - horizontal</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="302"/>
         <source>dh</source>
         <comment>dimension - horizontal</comment>
         <translation type="unfinished">ch</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="307"/>
         <source>dimvertical</source>
         <comment>dimension - vertical</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="308"/>
         <source>dv</source>
         <comment>dimension - vertical</comment>
         <translation type="unfinished">cv</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="313"/>
         <source>dimlinear</source>
         <comment>dimension - linear</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="314"/>
         <source>dl</source>
         <comment>dimension - linear</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="315"/>
         <source>dr</source>
         <comment>dimension - linear</comment>
         <translation type="unfinished">cl</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="320"/>
         <source>dimangular</source>
         <comment>dimension - angular</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="321"/>
         <source>dan</source>
         <comment>dimension - angular</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="326"/>
         <source>dimradial</source>
         <comment>dimension - radial</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="327"/>
         <source>dimradius</source>
         <comment>dimension - radius</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="332"/>
         <source>dimdiametric</source>
         <comment>dimension - diametric</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="333"/>
         <source>dimdiameter</source>
         <comment>dimension - diametric</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="334"/>
         <source>dd</source>
         <comment>dimension - diametric</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="339"/>
         <source>dimleader</source>
         <comment>dimension - leader</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="340"/>
         <source>ld</source>
         <comment>dimension - leader</comment>
         <translation type="unfinished">cd</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="345"/>
         <source>dimregen</source>
         <comment>dimension - regenerate</comment>
         <translation type="unfinished">cotaregen</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="351"/>
         <source>restrictnothing</source>
         <comment>restrict - nothing</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="352"/>
         <source>rn</source>
         <comment>restrict - nothing</comment>
         <translation type="unfinished">sr</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="357"/>
         <source>restrictorthogonal</source>
         <comment>restrict - orthogonal</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="358"/>
         <source>rr</source>
         <comment>restrict - orthogonal</comment>
         <translation type="unfinished">ro</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="363"/>
         <source>restricthorizontal</source>
         <comment>restrict - horizontal</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="364"/>
         <source>rh</source>
         <comment>restrict - horizontal</comment>
         <translation type="unfinished">rh</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="369"/>
         <source>restrictvertical</source>
         <comment>restrict - vertical</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="370"/>
         <source>rv</source>
         <comment>restrict - vertical</comment>
         <translation type="unfinished">rv</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="375"/>
         <source>move</source>
         <comment>modify - move (copy)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="376"/>
         <source>mv</source>
         <comment>modify - move (copy)</comment>
         <translation type="unfinished">mm</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="381"/>
         <source>bevel</source>
         <comment>modify - bevel</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="382"/>
         <source>bev</source>
         <comment>modify - bevel</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="383"/>
         <source>ch</source>
         <comment>modify - bevel</comment>
         <translation type="unfinished">ch</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="388"/>
         <source>fillet</source>
         <comment>modify - fillet</comment>
         <translation type="unfinished">chaflan</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="389"/>
         <source>fi</source>
         <comment>modify - fillet</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="394"/>
         <source>divide</source>
         <comment>modify - divide (cut)</comment>
         <translation type="unfinished">partir</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="395"/>
         <source>cut</source>
         <comment>modify - divide (cut)</comment>
         <translation type="unfinished">p</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="396"/>
         <source>div</source>
         <comment>modify - divide (cut)</comment>
         <translation type="unfinished">part</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="402"/>
         <source>mirror</source>
         <comment>modify -  mirror</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="403"/>
         <source>mi</source>
         <comment>modify -  mirror</comment>
         <translation type="unfinished">ms</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="408"/>
         <source>revert</source>
         <comment>modify -  revert direction</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="409"/>
         <source>rev</source>
         <comment>modify -  revert direction</comment>
         <translation type="unfinished">inv</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="414"/>
+        <source>sortc</source>
+        <comment>sort -  sort contour</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="415"/>
+        <source>sort</source>
+        <comment>sort -  sort contour</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="420"/>
+        <source>heal</source>
+        <comment>heal - heal gaps</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="421"/>
+        <source>healgaps</source>
+        <comment>heal - heal gaps</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../cmd/rs_commands.cpp" line="426"/>
         <source>rotate</source>
         <comment>modify - rotate</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="427"/>
         <source>ro</source>
         <comment>modify - rotate</comment>
         <translation type="unfinished">mg</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="432"/>
         <source>scale</source>
         <comment>modify - scale</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="433"/>
         <source>sz</source>
         <comment>modify - scale</comment>
         <translation type="unfinished">me</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="438"/>
         <source>trim</source>
         <comment>modify - trim (extend)</comment>
         <translation type="unfinished">recortar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="439"/>
         <source>tm</source>
         <comment>modify - trim (extend)</comment>
         <translation type="unfinished">mr</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="444"/>
         <source>trim2</source>
         <comment>modify - multi trim (extend)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="445"/>
         <source>tm2</source>
         <comment>modify - multi trim (extend)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="451"/>
         <source>lengthen</source>
         <comment>modify - lengthen</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="452"/>
         <source>le</source>
         <comment>modify - lengthen</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="457"/>
         <source>stretch</source>
         <comment>modify - stretch</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="458"/>
         <source>ss</source>
         <comment>modify - stretch</comment>
         <translation type="unfinished">ms</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="463"/>
         <source>delete</source>
         <comment>modify - delete (erase)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="464"/>
         <source>er</source>
         <comment>modify - delete (erase)</comment>
         <translation type="unfinished">mb</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="465"/>
         <source>del</source>
         <comment>modify - delete (erase)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="470"/>
         <source>explode</source>
         <comment>explode block/polyline into entities</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="471"/>
         <source>xp</source>
         <comment>explode block/polyline into entities</comment>
         <translation type="unfinished">mx</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="476"/>
         <source>snapfree</source>
         <comment>snap - free</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="477"/>
         <source>os</source>
         <comment>snap - free</comment>
         <translation type="unfinished">nf</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="478"/>
         <source>sf</source>
         <comment>snap - free</comment>
         <translation type="unfinished">fl</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="483"/>
         <source>snapcenter</source>
         <comment>snap - center</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="484"/>
         <source>sc</source>
         <comment>snap - center</comment>
         <translation type="unfinished">fc</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="489"/>
         <source>snapdist</source>
         <comment>snap - distance to endpoints</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="490"/>
         <source>sd</source>
         <comment>snap - distance to endpoints</comment>
         <translation type="unfinished">fd</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="495"/>
         <source>snapend</source>
         <comment>snap - end points</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="496"/>
         <source>se</source>
         <comment>snap - end points</comment>
         <translation type="unfinished">ff</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="501"/>
         <source>snapgrid</source>
         <comment>snap - grid</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="502"/>
         <source>sg</source>
         <comment>snap - grid</comment>
         <translation type="unfinished">fr</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="507"/>
         <source>snapintersection</source>
         <comment>snap - intersection</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="508"/>
         <source>si</source>
         <comment>snap - intersection</comment>
         <translation type="unfinished">fi</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="513"/>
         <source>snapmiddle</source>
         <comment>snap - middle points</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="514"/>
         <source>sm</source>
         <comment>snap - middle points</comment>
         <translation type="unfinished">fm</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="519"/>
         <source>snaponentity</source>
         <comment>snap - on entity</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="520"/>
         <source>sn</source>
         <comment>snap - on entity</comment>
         <translation type="unfinished">fc</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="521"/>
         <source>np</source>
         <comment>snap - on entity</comment>
         <translation type="unfinished">fp</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="526"/>
         <source>setrelativezero</source>
         <comment>set relative zero position</comment>
         <translation type="unfinished">defineorigenrelativo</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="527"/>
         <source>rz</source>
         <comment>set relative zero position</comment>
         <translation type="unfinished">do</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="532"/>
         <source>selectall</source>
         <comment>Select all entities</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="533"/>
         <source>sa</source>
         <comment>Select all entities</comment>
         <translation type="unfinished">st</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="538"/>
         <source>deselectall</source>
         <comment>deselect all entities</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="539"/>
         <source>tn</source>
         <comment>deselect all entities</comment>
         <translation type="unfinished">tn</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="544"/>
         <source>modifyattr</source>
         <comment>modify attribute</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="545"/>
         <source>attr</source>
         <comment>modify attribute</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="546"/>
         <source>ma</source>
         <comment>modify attribute</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="551"/>
         <source>properties</source>
         <comment>modify properties</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="552"/>
         <source>prop</source>
         <comment>modify properties</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="558"/>
         <source>distance</source>
         <comment>distance point to point</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="559"/>
         <source>dist</source>
         <comment>distance point to point</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="560"/>
         <source>dpp</source>
         <comment>distance point to point</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="565"/>
         <source>angle</source>
         <comment>measure angle</comment>
         <translation type="unfinished">ángulo</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="566"/>
         <source>ang</source>
         <comment>measure angle</comment>
         <translation type="unfinished">ang</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="571"/>
         <source>area</source>
         <comment>measure area</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="572"/>
         <source>ar</source>
         <comment>measure area</comment>
         <translation type="unfinished">ar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="597"/>
+        <location filename="../cmd/rs_commands.cpp" line="617"/>
         <source>angle</source>
         <translation type="unfinished">ángulo</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="598"/>
         <source>dpi</source>
         <translation type="unfinished">ppp</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="599"/>
+        <location filename="../cmd/rs_commands.cpp" line="629"/>
         <source>close</source>
         <translation type="unfinished">cerrar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="600"/>
+        <location filename="../cmd/rs_commands.cpp" line="625"/>
         <source>chord length</source>
         <translation type="unfinished">longitud de cuerda</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="601"/>
+        <location filename="../cmd/rs_commands.cpp" line="632"/>
         <source>columns</source>
         <translation type="unfinished">columnas</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="602"/>
         <source>columnspacing</source>
         <translation type="unfinished">espacio entre columnas</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="603"/>
+        <location filename="../cmd/rs_commands.cpp" line="640"/>
         <source>factor</source>
         <translation type="unfinished">factor</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="604"/>
         <source>length</source>
         <translation type="unfinished">longitud</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="605"/>
         <source>length1</source>
         <comment>bevel/fillet lenght1</comment>
         <translation type="unfinished">longitud1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="606"/>
         <source>length2</source>
         <comment>bevel/fillet lenght2</comment>
         <translation type="unfinished">longitud2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="607"/>
         <source>number</source>
         <translation type="unfinished">número</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="608"/>
+        <location filename="../cmd/rs_commands.cpp" line="663"/>
         <source>radius</source>
         <translation type="unfinished">radio</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="609"/>
         <source>rows</source>
         <translation type="unfinished">filas</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="610"/>
         <source>rowspacing</source>
         <translation type="unfinished">espacio entre filas</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="611"/>
+        <location filename="../cmd/rs_commands.cpp" line="678"/>
         <source>through</source>
         <translation type="unfinished">atravesar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="612"/>
         <source>trim</source>
         <translation type="unfinished">recortar</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="618"/>
         <source>ang</source>
         <comment>angle</comment>
         <translation type="unfinished">ang</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="619"/>
         <source>an</source>
         <comment>angle</comment>
         <translation type="unfinished">an</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="621"/>
         <source>center</source>
         <translation type="unfinished">centro</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="622"/>
         <source>cen</source>
         <comment>center</comment>
         <translation type="unfinished">cen</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="623"/>
         <source>ce</source>
         <comment>center</comment>
         <translation type="unfinished">ce</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="627"/>
         <source>cl</source>
         <comment>chord length</comment>
         <translation type="unfinished">lc</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="630"/>
         <source>c</source>
         <comment>close</comment>
         <translation type="unfinished">c</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="633"/>
         <source>cols</source>
         <comment>columns</comment>
         <translation type="unfinished">cols</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="634"/>
         <source>co</source>
         <comment>columns</comment>
         <translation type="unfinished">co</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="636"/>
         <source>columnspacing</source>
         <comment>columnspacing for inserts</comment>
         <translation type="unfinished">espacio entre columnas</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="637"/>
         <source>colspacing</source>
         <comment>columnspacing for inserts</comment>
         <translation type="unfinished">espaciocols</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="638"/>
         <source>cs</source>
         <comment>columnspacing for inserts</comment>
         <translation type="unfinished">ec</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="641"/>
         <source>fact</source>
         <comment>factor</comment>
         <translation type="unfinished">fact</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="642"/>
         <source>f</source>
         <comment>factor</comment>
         <translation type="unfinished">f</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="644"/>
         <source>help</source>
         <translation type="unfinished">ayuda</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="645"/>
         <source>?</source>
         <comment>help</comment>
         <translation type="unfinished">?</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="647"/>
         <source>length</source>
         <comment>length</comment>
         <translation type="unfinished">longitud</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="648"/>
         <source>len</source>
         <comment>length</comment>
         <translation type="unfinished">long</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="649"/>
         <source>l</source>
         <comment>length</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="651"/>
         <source>length1</source>
         <comment>length1</comment>
         <translation type="unfinished">longitud1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="652"/>
         <source>len1</source>
         <comment>length1</comment>
         <translation type="unfinished">long1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="653"/>
         <source>l1</source>
         <comment>length1</comment>
         <translation type="unfinished">l1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="655"/>
         <source>length2</source>
         <comment>length2</comment>
         <translation type="unfinished">longitud2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="656"/>
         <source>len2</source>
         <comment>length2</comment>
         <translation type="unfinished">long2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="657"/>
         <source>l2</source>
         <comment>length2</comment>
         <translation type="unfinished">l2</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="659"/>
         <source>number</source>
         <comment>number</comment>
         <translation type="unfinished">número</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="660"/>
         <source>num</source>
         <comment>number</comment>
         <translation type="unfinished">num</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="661"/>
         <source>n</source>
         <comment>number</comment>
         <translation type="unfinished">n</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="664"/>
         <source>ra</source>
         <comment>radius</comment>
         <translation type="unfinished">ra</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="666"/>
         <source>reversed</source>
         <comment>reversed</comment>
         <translation type="unfinished">invertido</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="667"/>
+        <location filename="../cmd/rs_commands.cpp" line="668"/>
         <source>rev</source>
         <comment>reversed</comment>
         <translation type="unfinished">inv</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="670"/>
         <source>row</source>
         <comment>row</comment>
         <translation type="unfinished">fila</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="672"/>
         <source>rowspacing</source>
         <comment>rowspacing for inserts</comment>
         <translation type="unfinished">espacio entre filas</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="673"/>
         <source>rs</source>
         <comment>rowspacing for inserts</comment>
         <translation type="unfinished">ef</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="675"/>
         <source>text</source>
         <translation type="unfinished">texto</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="676"/>
         <source>t</source>
         <comment>text</comment>
         <translation type="unfinished">t</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="679"/>
         <source>t</source>
         <comment>through</comment>
         <translation type="unfinished">t</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="681"/>
         <source>undo</source>
         <translation type="unfinished">deshacer</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="682"/>
         <source>u</source>
         <comment>undo</comment>
         <translation type="unfinished">d</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="684"/>
         <source>redo</source>
         <translation type="unfinished">rehacer</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="685"/>
         <source>r</source>
         <comment>redo</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="687"/>
         <source>back</source>
         <translation type="unfinished">atrás</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="688"/>
         <source>b</source>
         <comment>back</comment>
         <translation type="unfinished">b</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="693"/>
         <source>paperoffset</source>
         <translation type="unfinished">desplazahoja</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="694"/>
         <source>graphoffset</source>
         <translation type="unfinished">desplazagraf</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="824"/>
         <source>Command: %1 (%2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="831"/>
         <source>RS_Commands:: command not found: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="866"/>
+        <location filename="../cmd/rs_commands.cpp" line="885"/>
         <source>Command not found: %1</source>
         <translation type="unfinished">Comando no encontrado: %1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="871"/>
         <source>Accepted keycode: %1</source>
         <translation type="unfinished">Código clave aceptado: %1</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="924"/>
         <source>Available commands:</source>
         <translation type="unfinished">Comandos disponibles:</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="938"/>
         <source>cal</source>
         <comment>command to trigger cli calculator</comment>
         <translation type="unfinished">cal</translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="939"/>
         <source>calculate</source>
         <comment>command to trigger cli calculator</comment>
         <translation type="unfinished">calcular</translation>
     </message>
     <message>
+        <location filename="../lib/engine/rs_units.cpp" line="177"/>
         <source>None</source>
         <comment>unknown length unit</comment>
         <translation type="unfinished">Ninguno</translation>
     </message>
     <message>
+        <location filename="../lib/filters/rs_filterdxfrw.cpp" line="3957"/>
         <source>error reading file metadata in dwg file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../lib/gui/rs_eventhandler.cpp" line="240"/>
         <source>Calculator error for input: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="690"/>
         <source>bw</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="691"/>
         <source>blackwhite</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="692"/>
         <source>color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="397"/>
         <source>di</source>
         <comment>modify - divide (cut)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="446"/>
         <source>t2</source>
         <comment>modify - multi trim (extend)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../cmd/rs_commands.cpp" line="553"/>
         <source>mp</source>
         <comment>modify properties</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="64"/>
+        <source>Arc</source>
+        <translation type="unfinished">Arco</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="65"/>
         <source>Block</source>
         <translation type="unfinished">Bloque</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="66"/>
         <source>Circle</source>
         <translation type="unfinished">Círculo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="67"/>
         <source>Curve</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="68"/>
         <source>Edit</source>
         <translation type="unfinished">Edición</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="69"/>
         <source>Ellipse</source>
         <translation type="unfinished">Elipse</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="70"/>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="90"/>
         <source>File</source>
         <translation type="unfinished">Archivo</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="71"/>
         <source>Dimension</source>
         <translation type="unfinished">Cota</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="72"/>
         <source>Info</source>
         <translation type="unfinished">Información</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="73"/>
         <source>Layer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="74"/>
         <source>Line</source>
         <translation type="unfinished">Línea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="75"/>
         <source>Modify</source>
         <translation type="unfinished">Modificar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="76"/>
         <source>Options</source>
         <translation type="unfinished">Opciones</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="77"/>
         <source>Other</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="78"/>
+        <source>Point</source>
+        <translation type="unfinished">Punto</translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="79"/>
         <source>Polyline</source>
         <translation type="unfinished">Polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="80"/>
         <source>Restriction</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="81"/>
         <source>Select</source>
         <translation type="unfinished">Seleccionar</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="82"/>
         <source>Snap</source>
         <translation type="unfinished">Forzar cursor</translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="83"/>
         <source>Snap Extras</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="84"/>
         <source>View</source>
         <translation type="unfinished">Vista</translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2741"/>
+        <location filename="../ui/lc_actiongroupmanager.cpp" line="85"/>
         <source>Widgets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="430"/>
         <source>Creators</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2737"/>
         <source>Wiki</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2738"/>
         <source>User&apos;s Manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2739"/>
         <source>Commands</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
         <source>Style Sheets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Custom Widgets</source>
+        <location filename="../main/qc_applicationwindow.cpp" line="2743"/>
+        <source>Release Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2742"/>
         <source>Forum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.cpp" line="57"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="168"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="222"/>
         <source>All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="1491"/>
         <source>Invalid objects removed:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11060,10 +13226,12 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Crear bloque</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblockscreate.cpp" line="149"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblockscreate.cpp" line="150"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -11144,38 +13312,52 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Insertar Bloque</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="200"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="213"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="226"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="239"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="252"/>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="265"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="364"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="365"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="368"/>
         <source>Enter angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="372"/>
         <source>Enter factor:</source>
         <translation>Factor:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="376"/>
         <source>Enter columns:</source>
         <translation>Columnas:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="380"/>
         <source>Enter rows:</source>
         <translation>Filas:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="384"/>
         <source>Enter column spacing:</source>
         <translation>Espacio entre columnas:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblocksinsert.cpp" line="388"/>
         <source>Enter row spacing:</source>
         <translation>Espacio entre filas:</translation>
     </message>
@@ -11202,6 +13384,7 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Guardar Bloque</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionblockssave.cpp" line="94"/>
         <source>No block activated to save</source>
         <translation>Ningun bloque activado para guardar</translation>
     </message>
@@ -11229,10 +13412,12 @@ Continuar?</translation>
 <context>
     <name>RS_ActionDefault</name>
     <message>
+        <location filename="../actions/rs_actiondefault.cpp" line="364"/>
         <source>Choose second edge</source>
         <translation>Elija segundo borde</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondefault.cpp" line="365"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -11252,26 +13437,33 @@ Continuar?</translation>
         <translation type="obsolete">cota alineada</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="252"/>
         <source>Specify first extension line origin</source>
         <translation>Especifique origen de la primera linea de extensión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="253"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="257"/>
         <source>Specify second extension line origin</source>
         <translation>Especifique origen de la segunda linea de extensión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="258"/>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="263"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="262"/>
         <source>Specify dimension line location</source>
         <translation>Especifique localización de la línea de cota</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimaligned.cpp" line="266"/>
         <source>Enter dimension text:</source>
         <translation>Texto de cota:</translation>
     </message>
@@ -11291,22 +13483,29 @@ Continuar?</translation>
         <translation type="obsolete">Cota angular</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="279"/>
         <source>Select first line</source>
         <translation>Seleccione primera línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="280"/>
+        <location filename="../actions/rs_actiondimangular.cpp" line="284"/>
+        <location filename="../actions/rs_actiondimangular.cpp" line="288"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="283"/>
         <source>Select second line</source>
         <translation>Seleccione segunda línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="288"/>
         <source>Specify dimension arc line location</source>
         <translation>Especifique localización de la línea de cota angular</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimangular.cpp" line="291"/>
         <source>Enter dimension text:</source>
         <translation>Texto de cota:</translation>
     </message>
@@ -11326,26 +13525,33 @@ Continuar?</translation>
         <translation type="obsolete">cota diametral</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="180"/>
         <source>Not a circle or arc entity</source>
         <translation>No es una entidad circulo o arco</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="258"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="286"/>
         <source>Select arc or circle entity</source>
         <translation>Seleccione un arco o circulo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="287"/>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="291"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="291"/>
         <source>Specify dimension line location</source>
         <translation>Especifique localización de la línea de cota</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimdiametric.cpp" line="294"/>
         <source>Enter dimension text:</source>
         <translation>Texto de cota:</translation>
     </message>
@@ -11365,18 +13571,22 @@ Continuar?</translation>
         <translation type="obsolete">Cota guia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="223"/>
         <source>Specify target point</source>
         <translation>Especifique punto de destino</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="224"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="227"/>
         <source>Specify next point</source>
         <translation>Especifique punto siguiente</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimleader.cpp" line="228"/>
         <source>Finish</source>
         <translation>Finalizar</translation>
     </message>
@@ -11420,34 +13630,43 @@ Continuar?</translation>
         <translation type="obsolete">Cota vertical</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="240"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="288"/>
         <source>Specify first extension line origin</source>
         <translation>Especifique origen de la primera linea de extensión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="289"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="293"/>
         <source>Specify second extension line origin</source>
         <translation>Especifique origen de la segunda linea de extensión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="294"/>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="299"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="298"/>
         <source>Specify dimension line location</source>
         <translation>Especifique localización de la línea de cota</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="302"/>
         <source>Enter dimension text:</source>
         <translation>Texto de cota:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimlinear.cpp" line="306"/>
         <source>Enter dimension line angle:</source>
         <translation>Ángulo en línea de cota:</translation>
     </message>
@@ -11467,26 +13686,33 @@ Continuar?</translation>
         <translation type="obsolete">Cota radial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="174"/>
         <source>Not a circle or arc entity</source>
         <translation>No es un círculo o un arco</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="252"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="280"/>
         <source>Select arc or circle entity</source>
         <translation>Seleccione un arco o circulo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="281"/>
+        <location filename="../actions/rs_actiondimradial.cpp" line="286"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="285"/>
         <source>Specify dimension line position or enter angle:</source>
         <translation>Especifique posición de la línea de cota o meta ángulo:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondimradial.cpp" line="289"/>
         <source>Enter dimension text:</source>
         <translation>Texto de cota:</translation>
     </message>
@@ -11506,30 +13732,45 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar arcos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="267"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="279"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="296"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="309"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="324"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="321"/>
         <source>Not a valid chord length</source>
         <translation>Longitud de cuerda no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="345"/>
         <source>Specify center</source>
         <translation>Especifique centro</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="345"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="348"/>
         <source>Specify radius</source>
         <translation>Especifique radio</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="348"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="352"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="357"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="361"/>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="365"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="352"/>
         <source>Specify start angle:</source>
         <translation>Especifique ángulo inicial:</translation>
     </message>
@@ -11538,14 +13779,17 @@ Continuar?</translation>
         <translation type="obsolete">Especificar ángulo final o [Angulo / Longitud de cuerda]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="360"/>
         <source>Specify included angle:</source>
         <translation>Especifique ángulo incluido:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="364"/>
         <source>Specify chord length:</source>
         <translation>Especifique longitud de cuerda:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc.cpp" line="356"/>
         <source>Specify end angle or [angle/chord length]</source>
         <translation>Especifique ángulo final o [ángulo / longitud de cuerda]</translation>
     </message>
@@ -11565,6 +13809,7 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja arcos con 3 puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="110"/>
         <source>Invalid arc data.</source>
         <translation>Datos de arco inválidos.</translation>
     </message>
@@ -11573,22 +13818,28 @@ Continuar?</translation>
         <translation type="obsolete">Especificar punto inicial o [centro]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="239"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="243"/>
         <source>Specify second point</source>
         <translation>Especifique segundo punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="243"/>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="247"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="247"/>
         <source>Specify endpoint</source>
         <translation>Especifique punto final</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarc3p.cpp" line="238"/>
         <source>Specify startpoint or [center]</source>
         <translation>Especifique punto inicial o [centro]</translation>
     </message>
@@ -11608,22 +13859,28 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar Arco tangente sobre objeto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="253"/>
         <source>Specify base entity</source>
         <translation>Especifique entidad base</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="254"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="259"/>
         <source>Specify end angle</source>
         <translation>Especifique ángulo final</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="259"/>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="262"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawarctangential.cpp" line="262"/>
         <source>Specify end point</source>
         <translation>Especifique punto final</translation>
     </message>
@@ -11647,22 +13904,27 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja circunferencias con centro y un punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="181"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="201"/>
         <source>Specify center</source>
         <translation>Especifique centro</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="201"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="204"/>
         <source>Specify radius</source>
         <translation>Especifique radio</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle.cpp" line="204"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -11682,22 +13944,27 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja circunferencia con 2 puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="103"/>
         <source>Invalid Circle data.</source>
         <translation>Datos de circunferencia inválido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="208"/>
         <source>Specify first point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="208"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="212"/>
         <source>Specify second point</source>
         <translation>Especifique segundo punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle2p.cpp" line="212"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -11717,26 +13984,33 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja circunferencia con 3 puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="97"/>
         <source>Invalid circle data.</source>
         <translation>Dato de circunferencia inválido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="208"/>
         <source>Specify first point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="209"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="212"/>
         <source>Specify second point</source>
         <translation>Especifique segundo punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="213"/>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="217"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircle3p.cpp" line="216"/>
         <source>Specify third point</source>
         <translation>Especifique tercer punto</translation>
     </message>
@@ -11756,26 +14030,32 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja circunferencias con centro y radio</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="188"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="218"/>
         <source>Specify circle center</source>
         <translation>Especifique centro de la circunferencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="219"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="222"/>
         <source>Specify circle radius</source>
         <translation>Especifique radio de la circunferencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="223"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcirclecr.cpp" line="107"/>
         <source>radius=%1 is invalid</source>
         <translation>radio=%1 no es válido</translation>
     </message>
@@ -11787,22 +14067,28 @@ Continuar?</translation>
         <translation type="obsolete">Circulo &amp;Inscrito</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="277"/>
         <source>Specify the first line</source>
         <translation>Indique la primera línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="278"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="282"/>
         <source>Specify the second line</source>
         <translation>Indique la segunda línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="283"/>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="288"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircleinscribe.cpp" line="287"/>
         <source>Specify the third line</source>
         <translation>Indique la tercera línea</translation>
     </message>
@@ -11810,26 +14096,34 @@ Continuar?</translation>
 <context>
     <name>RS_ActionDrawCircleTan1_2P</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="435"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="439"/>
         <source>Specify the first point on the tangent circle</source>
         <translation>Especifique el primer punto en el círculo tangencial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="440"/>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="445"/>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="449"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="444"/>
         <source>Specify the second point on the tangent circle</source>
         <translation>Especifique el segundo punto en el círculo tangencial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="448"/>
         <source>Select the center of the tangent circle</source>
         <translation>Seleccione el centro del círculo tangencial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan1_2p.cpp" line="434"/>
         <source>Specify a line/arc/circle</source>
         <translation>Indique una línea/arco/círculo</translation>
     </message>
@@ -11841,22 +14135,28 @@ Continuar?</translation>
 <context>
     <name>RS_ActionDrawCircleTan2</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="309"/>
         <source>Specify the first line/arc/circle</source>
         <translation>Indique la primera línea/arco/círculo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="310"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="314"/>
         <source>Specify the second line/arc/circle</source>
         <translation>Indique la segunda línea/arco/círculo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="315"/>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="320"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2.cpp" line="319"/>
         <source>Select the center of the tangent circle</source>
         <translation>Seleccione el centro del círculo tangencial</translation>
     </message>
@@ -11869,26 +14169,34 @@ Continuar?</translation>
 <context>
     <name>RS_ActionDrawCircleTan2_1P</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="327"/>
         <source>Specify a line/arc/circle</source>
         <translation>Indique una línea/arco/círculo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="328"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="332"/>
         <source>Specify the another arc/circle</source>
         <translation>Indique el otro arco/círculo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="333"/>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="338"/>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="342"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="337"/>
         <source>Specify a point on the tangent circle</source>
         <translation>Especifique un punto en el círculo tangencial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan2_1p.cpp" line="341"/>
         <source>Select the center of the tangent circle</source>
         <translation>Seleccione el centro del círculo tangencial</translation>
     </message>
@@ -11900,26 +14208,34 @@ Continuar?</translation>
 <context>
     <name>RS_ActionDrawCircleTan3</name>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="454"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="459"/>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="463"/>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="468"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="467"/>
         <source>Select the center of the tangent circle</source>
         <translation>Seleccione el centro del círculo tangencial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="453"/>
         <source>Specify the first line/arc/circle</source>
         <translation>Indique la primera línea/arco/círculo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="458"/>
         <source>Specify the second line/arc/circle</source>
         <translation>Indique la segunda línea/arco/círculo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawcircletan3.cpp" line="462"/>
         <source>Specify the third line/arc/circle</source>
         <translation>Indique la tercera línea/arco/círculo</translation>
     </message>
@@ -11935,30 +14251,39 @@ Continuar?</translation>
         <translation type="obsolete">Elipse &amp;4 Puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="288"/>
         <source>Specify the first point on ellipse</source>
         <translation>Especifique el primer punto en la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="289"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="293"/>
         <source>Specify the second point on ellipse</source>
         <translation>Especifique el segundo punto de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="294"/>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="299"/>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="304"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="298"/>
         <source>Specify the third point on ellipse</source>
         <translation>Especifique el tercer punto en la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="303"/>
         <source>Specify the fourth point on ellipse</source>
         <translation>Especifique el cuarto punto de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipse4points.cpp" line="160"/>
         <source>Can not determine uniquely an ellipse</source>
         <translation>No se puede determinar una única elipse</translation>
     </message>
@@ -11990,34 +14315,47 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja elipses</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="311"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="323"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="335"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="356"/>
         <source>Specify ellipse center</source>
         <translation>Especifique centro de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="357"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="361"/>
         <source>Specify endpoint of major axis</source>
         <translation>Especifique punto final del eje mayor</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="362"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="368"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="373"/>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="378"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="367"/>
         <source>Specify endpoint or length of minor axis:</source>
         <translation>Especifique punto final o longitud del eje menor:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="372"/>
         <source>Specify start angle</source>
         <translation>Especifique ángulo inicial</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseaxis.cpp" line="377"/>
         <source>Specify end angle</source>
         <translation>Especifique ángulo final</translation>
     </message>
@@ -12033,26 +14371,34 @@ Continuar?</translation>
         <translation type="obsolete">Centro de elipse y &amp;3 puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="282"/>
         <source>Specify the center of ellipse</source>
         <translation>Indicar el centro de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="283"/>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="288"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="287"/>
         <source>Specify the first point on ellipse</source>
         <translation>Indicar el primer punto de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="291"/>
         <source>Specify the second point on ellipse</source>
         <translation>Indicar el segundo punto de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="292"/>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="297"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsecenter3points.cpp" line="296"/>
         <source>Specify the third point on ellipse</source>
         <translation>Indicar el tercer punto de la elipse</translation>
     </message>
@@ -12064,34 +14410,43 @@ Continuar?</translation>
         <translation type="obsolete">Elipse y punto de &amp;Foco</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="220"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="236"/>
         <source>Specify first focus of ellipse</source>
         <translation>Indicar primer foco de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="237"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="241"/>
         <source>Specify second focus of ellipse</source>
         <translation>Indicar segundo foco de la elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="242"/>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="248"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="247"/>
         <source>Specify a point on ellipse or total distance to foci</source>
         <translation>Indicar un punto en la elipse o distancia total a los focos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="204"/>
         <source>specify a point on ellipse, or total distance to foci</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipsefocipoint.cpp" line="218"/>
         <source>Total distance %1 is smaller than distance between foci</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12103,30 +14458,39 @@ Continuar?</translation>
         <translation type="obsolete">Elipse &amp;Inscrita</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="277"/>
         <source>Specify the first line</source>
         <translation>Indicar la primera línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="278"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="282"/>
         <source>Specify the second line</source>
         <translation>Indicar la segunda línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="283"/>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="288"/>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="293"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="287"/>
         <source>Specify the third line</source>
         <translation>Indicar la tercera línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="292"/>
         <source>Specify the fourth line</source>
         <translation>Indicar la cuarta línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawellipseinscribe.cpp" line="154"/>
         <source>Can not determine uniquely an ellipse</source>
         <translation>No se puede determinar una única elipse</translation>
     </message>
@@ -12146,34 +14510,42 @@ Continuar?</translation>
         <translation type="obsolete">Sombreado rayado y rellenos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="181"/>
         <source>Invalid hatch area. Please check that the entities chosen form one or more closed contours.</source>
         <translation>Área de sombreado no válida. Verifique que las entidades seleccionadas forman uno o más contornos cerrados.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="152"/>
         <source>Hatch created successfully.</source>
         <translation>Sombreado realizado.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="155"/>
         <source>Hatch Error: Invalid contour found!</source>
         <translation>Error en rayado: El contorno encontrado no es válido!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="159"/>
         <source>Hatch Error: Pattern not found!</source>
         <translation>Error en rayado: No se encontró el patrón!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="162"/>
         <source>Hatch Error: Contour or pattern too small!</source>
         <translation>Error en rayado: Contorno o patrón demasiado pequeño!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="165"/>
         <source>Hatch Error: Contour too big!</source>
         <translation>Error en rayado: Contorno demasiado grande!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="168"/>
         <source>Hatch Error: Undefined Error!</source>
         <translation>Error en rayado: Error indefinido!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawhatch.cpp" line="173"/>
         <source>Total hatch area = %1</source>
         <translation>Área total de rayado = %1</translation>
     </message>
@@ -12193,22 +14565,29 @@ Continuar?</translation>
         <translation type="obsolete">Insertar imagen (mapa de bits)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="196"/>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="209"/>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="223"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="307"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="308"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="311"/>
         <source>Enter angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="315"/>
         <source>Enter factor:</source>
         <translation>Factor:</translation>
     </message>
@@ -12221,6 +14600,7 @@ Continuar?</translation>
         <translation type="obsolete">Insertar &amp;Imagen</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawimage.cpp" line="319"/>
         <source>Enter dpi:</source>
         <translation>Introducir ppp:</translation>
     </message>
@@ -12240,22 +14620,28 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar líneas</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="270"/>
         <source>Specify first point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="271"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="290"/>
         <source>Specify next point or [%1]</source>
         <translation>Especifique siguiente punto o [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="291"/>
+        <location filename="../actions/rs_actiondrawline.cpp" line="295"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="294"/>
         <source>Specify next point</source>
         <translation>Especifique punto siguiente</translation>
     </message>
@@ -12264,14 +14650,17 @@ Continuar?</translation>
         <translation type="obsolete">No se puede cerrar la secuencia de líneas: No hay suficientes objetos definidos.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="355"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>No se puede deshacer: No hay suficientes entidades definidas.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="333"/>
         <source>Cannot close sequence of lines: Not enough entities defined yet, or already closed.</source>
         <translation>No se puede cerrar la secuencia de lineas. No hay suficientes entidades definidas o ya está cerrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawline.cpp" line="376"/>
         <source>Cannot redo: Not previous line segment defined.</source>
         <translation>No se puede rehacer: No hay segmentos de línea definidos previamente.</translation>
     </message>
@@ -12291,26 +14680,34 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar líneas con un ángulo dado</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="219"/>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="233"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="300"/>
         <source>Specify position</source>
         <translation>Especifique posición</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="301"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="305"/>
         <source>Enter angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="305"/>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="309"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineangle.cpp" line="309"/>
         <source>Enter length:</source>
         <translation>Introduzca longitud:</translation>
     </message>
@@ -12358,34 +14755,45 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar bisectrices</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="292"/>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="309"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="343"/>
         <source>Select first line</source>
         <translation>Seleccione primera línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="344"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="347"/>
         <source>Select second line</source>
         <translation>Seleccione segunda línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="348"/>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="352"/>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="356"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="351"/>
         <source>Enter bisector length:</source>
         <translation>Longitud de la bisectriz:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="355"/>
         <source>Enter number of bisectors:</source>
         <translation>Número de bisectrices:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinebisector.cpp" line="307"/>
         <source>Number sector lines not in range: </source>
         <comment>number of bisector to create must be in [1, 200]</comment>
         <translation>La cantidad de bisectrices no está en el rango: </translation>
@@ -12406,10 +14814,12 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar líneas a mano alzada</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinefree.cpp" line="140"/>
         <source>Click and drag to draw a line</source>
         <translation>Pulsar y arrastrar para dibujar una línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinefree.cpp" line="140"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -12429,18 +14839,22 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar líneas horizontales/verticales</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="157"/>
         <source>Specify first point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="158"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="161"/>
         <source>Specify second point</source>
         <translation>Especifique segundo punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinehorvert.cpp" line="162"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -12456,18 +14870,22 @@ Continuar?</translation>
         <translation type="obsolete">Tangente &amp;Ortogonal</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="185"/>
         <source>Select a line</source>
         <translation>Seleccionar una línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="186"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="189"/>
         <source>Select circle, arc or ellipse</source>
         <translation>Seleccionar circunferencia, arco o elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineorthtan.cpp" line="190"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -12487,22 +14905,28 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja paralelas a lineas, arcos, circunferencias existentes</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="125"/>
         <source>Specify Distance &lt;%1&gt; or select entity or [%2]</source>
         <translation>Especifique distancia &lt;%1&gt; o seleccione entidad o [%2]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="127"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="131"/>
         <source>Enter number:</source>
         <translation>Número:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="179"/>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="198"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallel.cpp" line="195"/>
         <source>Not a valid number. Try 1..99</source>
         <translation>Número no valido. Pruebe 1..99</translation>
     </message>
@@ -12534,30 +14958,38 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja paralelas a través de un punto dado</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="176"/>
         <source>Select entity</source>
         <translation>Seleccione entidad</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="176"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="180"/>
         <source>Specify through point</source>
         <translation>Especifique punto a atravesar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="181"/>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="185"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="185"/>
         <source>Number:</source>
         <translation>Número:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="241"/>
         <source>Not a valid number. Try 1..99</source>
         <translation>Número no válido. Pruebe 1..99</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlineparallelthrough.cpp" line="245"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
@@ -12651,22 +15083,27 @@ Continuar?</translation>
         <translation type="obsolete">Pol&amp;igono (Cen, Esq)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="138"/>
         <source>Specify center</source>
         <translation>Especifique centro</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="143"/>
         <source>Specify a corner</source>
         <translation>Especifique esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="147"/>
         <source>Enter number:</source>
         <translation>Número:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="197"/>
         <source>Not a valid number. Try 1..9999</source>
         <translation>Número no válido. Intente 1..9999</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon.cpp" line="200"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
@@ -12678,30 +15115,38 @@ Continuar?</translation>
         <translation type="obsolete">Polígo&amp;no (Esq, Esq)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="144"/>
         <source>Specify first corner</source>
         <translation>Indicar primera esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="145"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="149"/>
         <source>Specify second corner</source>
         <translation>Indicar segunda esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="150"/>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="154"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="154"/>
         <source>Number:</source>
         <translation>Número:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="208"/>
         <source>Not a valid number. Try 1..9999</source>
         <translation>Número no válido. Intente 1..9999</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinepolygon2.cpp" line="211"/>
         <source>Not a valid expression.</source>
         <translation>Expresión no válida.</translation>
     </message>
@@ -12764,18 +15209,22 @@ Continuar?</translation>
         <translation type="obsolete">Dibuja rectangulos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="155"/>
         <source>Specify first corner</source>
         <translation>Especifique primera esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="156"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="159"/>
         <source>Specify second corner</source>
         <translation>Especifique segunda esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerectangle.cpp" line="160"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -12795,22 +15244,28 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar líneas con ángulo relativo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="254"/>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="266"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="301"/>
         <source>Select base entity</source>
         <translation>Seleccione entidad base</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="302"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="305"/>
         <source>Specify position</source>
         <translation>Especifique posición</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinerelangle.cpp" line="306"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -12842,18 +15297,22 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar tangente (punto, circunferencia)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="187"/>
         <source>Specify point</source>
         <translation>Especifique punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="188"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="191"/>
         <source>Select circle, arc or ellipse</source>
         <translation>Seleccione circunferencia, arco o elipse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent1.cpp" line="192"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -12877,6 +15336,7 @@ Continuar?</translation>
         <translation type="obsolete">Seleccione primer arco o circunferencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="161"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -12885,14 +15345,17 @@ Continuar?</translation>
         <translation type="obsolete">Seleccione segundo arco o circunferencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="165"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="160"/>
         <source>Select first circle or ellipse</source>
         <translation>Seleccionar primer circulo o elípse</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawlinetangent2.cpp" line="164"/>
         <source>Select second circle or ellipse</source>
         <translation>Seleccionar segundo circulo o elipse</translation>
     </message>
@@ -12904,18 +15367,22 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Multitexto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="256"/>
         <source>Specify insertion point</source>
         <translation>Especifique punto de inserción</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="257"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="261"/>
         <source>Enter text:</source>
         <translation>Introduzca el texto:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawmtext.cpp" line="262"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -12935,10 +15402,12 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpoint.cpp" line="117"/>
         <source>Specify location</source>
         <translation>Especifique localización</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpoint.cpp" line="117"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -12958,30 +15427,38 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar polilíneas</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="432"/>
         <source>Specify first point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="433"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="448"/>
         <source>Specify next point or [%1]</source>
         <translation>Especifique siguiente punto o [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="499"/>
         <source>Cannot close sequence of lines: Not enough entities defined yet.</source>
         <translation>No se puede cerrar la secuencia de líneas: No hay suficientes entidades definidas.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="526"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>No se puede deshacer: No hay suficientes entidades definidas.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="449"/>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="453"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawpolyline.cpp" line="452"/>
         <source>Specify next point</source>
         <translation>Especifique punto siguiente</translation>
     </message>
@@ -13005,26 +15482,33 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar Curvas</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="274"/>
         <source>Specify first control point</source>
         <translation>Especifique primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="275"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="287"/>
         <source>Specify next control point or [%1]</source>
         <translation>Especifique próximo punto o [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="288"/>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="292"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="291"/>
         <source>Specify next control point</source>
         <translation>Especifique siguiente punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawspline.cpp" line="363"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>No se puede deshacer: No hay suficientes entidades definidas.</translation>
     </message>
@@ -13044,22 +15528,28 @@ Continuar?</translation>
         <translation type="obsolete">Dibujar objetos de texto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="281"/>
         <source>Specify insertion point</source>
         <translation>Especifique punto de inserción</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="282"/>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="286"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="290"/>
         <source>Enter text:</source>
         <translation>Texto:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="291"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiondrawtext.cpp" line="285"/>
         <source>Specify second point</source>
         <translation>Especifique segundo punto</translation>
     </message>
@@ -13091,10 +15581,12 @@ Continuar?</translation>
         <translation type="obsolete">Cortar objeto al  portapapeles</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditcopy.cpp" line="104"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditcopy.cpp" line="105"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -13114,10 +15606,12 @@ Continuar?</translation>
         <translation type="obsolete">Pegar desde el portapapeles</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditpaste.cpp" line="123"/>
         <source>Set reference point</source>
         <translation>Punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditpaste.cpp" line="124"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -13149,10 +15643,12 @@ Continuar?</translation>
         <translation type="obsolete">Rehacer la última acción</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditundo.cpp" line="58"/>
         <source>Nothing to undo!</source>
         <translation>¡Nada que deshacer!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioneditundo.cpp" line="61"/>
         <source>Nothing to redo!</source>
         <translation>¡Nada que rehacer!</translation>
     </message>
@@ -13247,22 +15743,27 @@ Continuar?</translation>
         <translation type="obsolete">Ángulo: %1%2</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="96"/>
         <source>Lines are parallel</source>
         <translation>Las lineas son paralelas</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="138"/>
         <source>Specify first line</source>
         <translation>Especifique la primera línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="139"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="143"/>
         <source>Specify second line</source>
         <translation>Especifique la segunda línea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="144"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -13271,6 +15772,7 @@ Continuar?</translation>
         <translation type="obsolete">Án&amp;gulo entre dos lineas</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoangle.cpp" line="93"/>
         <source>Angle: %1</source>
         <translation>Ángulo: %1</translation>
     </message>
@@ -13298,22 +15800,28 @@ Continuar?</translation>
         <translation type="obsolete">Área: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="91"/>
         <source>Circumference: %1</source>
         <translation>Circunferencia: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="144"/>
         <source>Point: %1/%2</source>
         <translation>Punto: %1/%2</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="164"/>
         <source>Specify first point of polygon</source>
         <translation>Especifique primer punto del polígono</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="165"/>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="170"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="169"/>
         <source>Specify next point of polygon</source>
         <translation>Especifique siguiente punto del polígono</translation>
     </message>
@@ -13326,10 +15834,12 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Area poligonal</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="136"/>
         <source>Closing Point: %1/%2</source>
         <translation>Punto de Cierre: %1/%2</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoarea.cpp" line="92"/>
         <source>Area: %1 %2^2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13353,18 +15863,22 @@ Continuar?</translation>
         <translation type="obsolete">Distancia: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="167"/>
         <source>Specify first point of distance</source>
         <translation>Especifique primer punto de distancia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="168"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="172"/>
         <source>Specify second point of distance</source>
         <translation>Especifique segundo punto de distancia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="173"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -13373,6 +15887,7 @@ Continuar?</translation>
         <translation type="obsolete">Distancia: %1 Coord. cartesianas: (%2 , %3), Coord. polares: (%4&lt;%5 </translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist.cpp" line="78"/>
         <source>Distance: %1 Cartesian: (%2 , %3), Polar: (%4&lt;%5)</source>
         <translation type="unfinished">Distancia: %1 Coord. cartesianas: (%2 , %3), Coord. polares: (%4&lt;%5  {1 ?} {2 ?} {3)?} {4&lt;?} {5)?}</translation>
     </message>
@@ -13392,22 +15907,27 @@ Continuar?</translation>
         <translation type="obsolete">Medir la distancia entre una objeto y un punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="71"/>
         <source>Distance: %1</source>
         <translation>Distancia: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="153"/>
         <source>Specify entity</source>
         <translation>Especifique entidad</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="154"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="158"/>
         <source>Specify point</source>
         <translation>Especifique punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfodist2.cpp" line="159"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -13427,18 +15947,22 @@ Continuar?</translation>
         <translation type="obsolete">Comprobar si un punto dado esta dentro del contorno seleccionado</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="55"/>
         <source>Point is inside selected contour.</source>
         <translation>El punto está dentro del contorno seleccionado.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="57"/>
         <source>Point is outside selected contour.</source>
         <translation>El punto está fuera del contorno seleccionado.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="83"/>
         <source>Specify point</source>
         <translation>Especifique punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfoinside.cpp" line="84"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -13458,10 +15982,12 @@ Continuar?</translation>
         <translation type="obsolete">Medir la longitud total de selección</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfototallength.cpp" line="58"/>
         <source>Total Length of selected entities: %1</source>
         <translation>Longitud total de selección: %1</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actioninfototallength.cpp" line="60"/>
         <source>At least one of the selected entities cannot be measured.</source>
         <translation>Al menos una de las entidades seleccionadas no puede ser medida.</translation>
     </message>
@@ -13582,6 +16108,7 @@ Continuar?</translation>
 <context>
     <name>RS_ActionLibraryInsert</name>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="59"/>
         <source>Insert Library Object</source>
         <translation>Insertar Objeto desde la biblioteca</translation>
     </message>
@@ -13594,22 +16121,28 @@ Continuar?</translation>
         <translation type="obsolete">Inserta un objeto desde una libreria.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="185"/>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="198"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="247"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="248"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="251"/>
         <source>Enter angle:</source>
         <translation>Ángulo:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="255"/>
         <source>Enter factor:</source>
         <translation>Factor:</translation>
     </message>
@@ -13618,6 +16151,7 @@ Continuar?</translation>
         <translation></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlibraryinsert.cpp" line="77"/>
         <source>Cannot open file &apos;%1&apos;</source>
         <translation>No se puede abrir el archivo &apos;%1&apos;</translation>
     </message>
@@ -13629,6 +16163,7 @@ Continuar?</translation>
         <translation type="obsolete">Habilitar el cero relativo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionlockrelativezero.cpp" line="43"/>
         <source>(Un-)&amp;Lock Relative Zero</source>
         <translation>(Des-)&amp;Bloquear origen relativo</translation>
     </message>
@@ -13667,30 +16202,40 @@ Continuar?</translation>
         <translation type="obsolete">Objetos del chafán</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="176"/>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="189"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="255"/>
         <source>Select first entity</source>
         <translation>Seleccione primera entidad</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="256"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="259"/>
         <source>Select second entity</source>
         <translation>Seleccione segunda entidad</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="260"/>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="264"/>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="268"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="263"/>
         <source>Enter length 1:</source>
         <translation>Longitud 1:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifybevel.cpp" line="267"/>
         <source>Enter length 2:</source>
         <translation>Longitud 2:</translation>
     </message>
@@ -13710,6 +16255,8 @@ Continuar?</translation>
         <translation type="obsolete">Cortar objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="102"/>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="115"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
@@ -13718,26 +16265,32 @@ Continuar?</translation>
         <translation type="obsolete">El Objeto debe ser una linea, arco o circunferencia.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="117"/>
         <source>Cutting point is invalid.</source>
         <translation>El punto de corte no es válido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="120"/>
         <source>Cutting point is not on entity.</source>
         <translation>El punto de corte no esta en la entidad.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="144"/>
         <source>Specify entity to cut</source>
         <translation>Especifique entidad a cortar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="145"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="148"/>
         <source>Specify cutting point</source>
         <translation>Especifique punto de corte</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="149"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -13750,6 +16303,7 @@ Continuar?</translation>
         <translation type="obsolete">El objeto debe ser una linea, arco, circulo o elipse.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifycut.cpp" line="109"/>
         <source>Entity must be a line, arc, circle, ellipse or interpolation spline.</source>
         <translation>La entidad debe ser una línea, arco, círculo, elipse o spline interpolada.</translation>
     </message>
@@ -13780,26 +16334,32 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Borrar línea a mano alzada</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="166"/>
         <source>Specify first break point on a polyline</source>
         <translation>Especifique primer punto de ruptura en una polilínea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="167"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="170"/>
         <source>Specify second break point on the same polyline</source>
         <translation>Especifique segundo punto de ruptura en la misma polilínea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="172"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="101"/>
         <source>Entities not in the same polyline.</source>
         <translation>Las entidades no están en la misma polilínea.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="104"/>
         <source>Parent of second entity is not a polyline</source>
         <translation>El resultado de la segunda entidad no es una polilínea</translation>
     </message>
@@ -13812,6 +16372,7 @@ Continuar?</translation>
         <translation type="obsolete">Una de las entidades no es válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="133"/>
         <source>Parent of first entity is not a polyline</source>
         <translation>El resultado de la primera entidad no es una polilínea</translation>
     </message>
@@ -13828,22 +16389,27 @@ Continuar?</translation>
         <translation type="obsolete">La segunda entidad no es válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="107"/>
         <source>Parent of second entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="110"/>
         <source>One of the chosen entities is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="137"/>
         <source>Parent of first entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="141"/>
         <source>First entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletefree.cpp" line="153"/>
         <source>Second entity is nullptr</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13863,10 +16429,12 @@ Continuar?</translation>
         <translation type="obsolete">Borrar objetos seleccionados</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletequick.cpp" line="92"/>
         <source>Pick entity to delete</source>
         <translation>Seleccione entidad a borrar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifydeletequick.cpp" line="93"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -13902,6 +16470,39 @@ Continuar?</translation>
     </message>
 </context>
 <context>
+    <name>RS_ActionModifyHealGaps</name>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="140"/>
+        <source>Heal gaps: select at least two connected entities (line, arc or spline).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="337"/>
+        <source>Heal gaps: %1 gap(s) healed (tol=%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="338"/>
+        <source>, contour closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="339"/>
+        <source>, %1 not connected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="347"/>
+        <source>Set tolerance and click Apply (or enter tolerance in command line)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="348"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Cancelar</translation>
+    </message>
+</context>
+<context>
     <name>RS_ActionModifyMirror</name>
     <message>
         <source>Mirror</source>
@@ -13916,18 +16517,22 @@ Continuar?</translation>
         <translation type="obsolete">Objetos simétricos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="157"/>
         <source>Specify first point of mirror line</source>
         <translation>Especifique primer punto del eje de simetría</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="158"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="162"/>
         <source>Specify second point of mirror line</source>
         <translation>Especifique segundo punto de la línea de simetría</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymirror.cpp" line="163"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -13947,18 +16552,22 @@ Continuar?</translation>
         <translation type="obsolete">Mover objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="153"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="154"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="157"/>
         <source>Specify target point</source>
         <translation>Especifique punto de destino</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="158"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -13975,6 +16584,7 @@ Continuar?</translation>
         <translation type="obsolete">Mueve  o copia entidades una o múltiples veces</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymove.cpp" line="133"/>
         <source>Invalid number of copies, use %1 </source>
         <translation>Número de copias inválido, use %1 </translation>
     </message>
@@ -13994,26 +16604,33 @@ Continuar?</translation>
         <translation type="obsolete">Mueve y rota objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="177"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="235"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="236"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="239"/>
         <source>Specify target point</source>
         <translation>Especifique punto de destino</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="240"/>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="244"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifymoverotate.cpp" line="243"/>
         <source>Enter rotation angle:</source>
         <translation>Ángulo de rotación:</translation>
     </message>
@@ -14025,10 +16642,12 @@ Continuar?</translation>
         <translation type="obsolete">Des&amp;fase</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyoffset.cpp" line="101"/>
         <source>Specify direction of offset</source>
         <translation>Especifique la dirección del desfase</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyoffset.cpp" line="101"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -14059,18 +16678,24 @@ Continuar?</translation>
         <translation type="obsolete">Rotar objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="149"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="145"/>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="150"/>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="154"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="144"/>
         <source>Specify rotation center</source>
         <translation>Indicar centro de rotación</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate.cpp" line="153"/>
         <source>Specify target point to rotate to</source>
         <translation>Indicar el punto de destino para girar a</translation>
     </message>
@@ -14090,18 +16715,22 @@ Continuar?</translation>
         <translation type="obsolete">Rotar objetos alrededor de dos centros</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="148"/>
         <source>Specify absolute reference point</source>
         <translation>Especifique punto de referencia absoluto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="149"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="152"/>
         <source>Specify relative reference point</source>
         <translation>Especifique punto de referencia relativo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyrotate2.cpp" line="153"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -14121,26 +16750,33 @@ Continuar?</translation>
         <translation type="obsolete">Girar entidades</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="231"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="308"/>
         <source>Specify first entity</source>
         <translation>Especifique primera entidad</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="309"/>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="313"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="312"/>
         <source>Specify second entity</source>
         <translation>Especifique segunda entidad</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="316"/>
         <source>Enter radius:</source>
         <translation>Radio:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyround.cpp" line="317"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14164,12 +16800,32 @@ Continuar?</translation>
         <translation type="obsolete">Escala objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyscale.cpp" line="128"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifyscale.cpp" line="129"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
+    </message>
+</context>
+<context>
+    <name>RS_ActionModifySortContour</name>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="48"/>
+        <source>Sort contour: select at least two connected entities (line, arc or spline).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="51"/>
+        <source>Sort contour: %1 entities chained, %2 not connected (gap?)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="55"/>
+        <source>Sort contour: %1 entities chained.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14187,26 +16843,34 @@ Continuar?</translation>
         <translation type="obsolete">Estirar objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="176"/>
         <source>Specify first corner</source>
         <translation>Especifique primera esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="177"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="180"/>
         <source>Specify second corner</source>
         <translation>Especifique segunda esquina</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="181"/>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="185"/>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="189"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="184"/>
         <source>Specify reference point</source>
         <translation>Especifique punto de referencia</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifystretch.cpp" line="188"/>
         <source>Specify target point</source>
         <translation>Especifique punto de destino</translation>
     </message>
@@ -14226,26 +16890,34 @@ Continuar?</translation>
         <translation type="obsolete">Recortar objetos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="181"/>
         <source>Select first trim entity</source>
         <translation>Seleccione primera entidad a recortar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="182"/>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="191"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="184"/>
         <source>Select limiting entity</source>
         <translation>Seleccione entidad límite</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="185"/>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="194"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="190"/>
         <source>Select second trim entity</source>
         <translation>Seleccione segunda entidad a recortar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrim.cpp" line="193"/>
         <source>Select entity to trim</source>
         <translation>Seleccione entidad a recortar</translation>
     </message>
@@ -14277,26 +16949,32 @@ Continuar?</translation>
         <translation type="obsolete">Alargar una cantidad dada</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="101"/>
         <source>No entity found. </source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="104"/>
         <source>The chosen Entity is in a block. Please edit the block.</source>
         <translation>La entidad elegida está dentro de un bloque. Por favor, edite el bloque.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="108"/>
         <source>The chosen Entity is not an atomic entity or cannot be trimmed.</source>
         <translation>La entidad elegida no es una entidad simple o no puede ser recortada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="139"/>
         <source>Not a valid expression</source>
         <translation>Expresión no válida</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="186"/>
         <source>Select entity to trim or enter distance:</source>
         <translation>Seleccione entidad a recortar o distancia:</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionmodifytrimamount.cpp" line="187"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -14347,14 +17025,17 @@ Continuar?</translation>
         <translation type="obsolete">Poner arriba</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionorder.cpp" line="124"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionorder.cpp" line="150"/>
         <source>Choose entity for order</source>
         <translation>Seleccione la entidad a ordenar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionorder.cpp" line="151"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14362,6 +17043,7 @@ Continuar?</translation>
 <context>
     <name>RS_ActionPolylineAdd</name>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="165"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14374,30 +17056,38 @@ Continuar?</translation>
         <translation type="obsolete">Añadir nodo en Polilínea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="108"/>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="126"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="112"/>
         <source>Entity must be a polyline.</source>
         <translation>La entidad debe ser una polilínea.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="128"/>
         <source>Adding point is invalid.</source>
         <translation>Añadir punto no válido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="136"/>
         <source>Adding point is not on entity.</source>
         <translation>Añadir punto no está en la entidad.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="164"/>
         <source>Specify polyline to add nodes</source>
         <translation>Seleccione polilínea para añadir puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="168"/>
         <source>Specify adding node&apos;s point</source>
         <translation>Especifique los puntos a añadir</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineadd.cpp" line="169"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -14405,6 +17095,7 @@ Continuar?</translation>
 <context>
     <name>RS_ActionPolylineAppend</name>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="225"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14417,38 +17108,48 @@ Continuar?</translation>
         <translation type="obsolete">Añadir punto a polilínea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="124"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="128"/>
         <source>Entity must be a polyline.</source>
         <translation>La entidad debe ser una polilínea.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="152"/>
         <source>Click somewhere near the beginning or end of existing polyline.</source>
         <translation>Pulse cerca del principio o del final de una polilínea existente.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="224"/>
         <source>Specify the polyline somewhere near the beginning or end point</source>
         <translation>Especifique algún lugar cerca del principio o del final de la polilínea existente</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="240"/>
         <source>Specify next point or [%1]</source>
         <translation>Especifique siguiente punto o [%1]</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="241"/>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="245"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="244"/>
         <source>Specify next point</source>
         <translation>Especifique punto siguiente</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="132"/>
         <source>Can not append nodes in a closed polyline.</source>
         <translation>No se puede añadir nodos a una polilínea cerrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineappend.cpp" line="263"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
         <translation>No se puede deshacer: No hay suficientes entidades definidas.</translation>
     </message>
@@ -14456,6 +17157,7 @@ Continuar?</translation>
 <context>
     <name>RS_ActionPolylineDel</name>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="159"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14468,10 +17170,13 @@ Continuar?</translation>
         <translation type="obsolete">Borrar punto en polilínea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="108"/>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="127"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="112"/>
         <source>Entity must be a polyline.</source>
         <translation>La entidad debe ser una polilínea.</translation>
     </message>
@@ -14484,22 +17189,27 @@ Continuar?</translation>
         <translation type="obsolete">Añadir punto no está en el objeto.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="158"/>
         <source>Specify polyline to delete node</source>
         <translation>Especifique polilínea para borrar nodo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="162"/>
         <source>Specify deleting node&apos;s point</source>
         <translation>Especifique nodos a borrar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="163"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="129"/>
         <source>Deleting point is invalid.</source>
         <translation>El punto a borrar no es válido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedel.cpp" line="132"/>
         <source>Deleting point is not on entity.</source>
         <translation>El punto a borrar no está en la entidad.</translation>
     </message>
@@ -14507,6 +17217,7 @@ Continuar?</translation>
 <context>
     <name>RS_ActionPolylineDelBetween</name>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="190"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14519,10 +17230,14 @@ Continuar?</translation>
         <translation type="obsolete">Borrar entre dos puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="119"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="144"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="157"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="123"/>
         <source>Entity must be a polyline.</source>
         <translation>La entidad debe ser una polilínea.</translation>
     </message>
@@ -14531,6 +17246,8 @@ Continuar?</translation>
         <translation type="obsolete">El punto a borrar no es válido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="149"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="162"/>
         <source>Deleting point is not on entity.</source>
         <translation>El punto a borrar no está en la entidad.</translation>
     </message>
@@ -14539,22 +17256,29 @@ Continuar?</translation>
         <translation type="obsolete">El punto a borrar no está en la entidad.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="189"/>
         <source>Specify polyline to delete between two nodes</source>
         <translation>Especifique polilínea a borrar entre dos puntos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="193"/>
         <source>Specify first node</source>
         <translation>Especifique el primer punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="194"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="198"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="197"/>
         <source>Specify second node</source>
         <translation>Especifique el segundo punto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="146"/>
+        <location filename="../actions/rs_actionpolylinedelbetween.cpp" line="159"/>
         <source>Deleting point is invalid.</source>
         <translation>El punto a borrar no es válido.</translation>
     </message>
@@ -14570,18 +17294,22 @@ Continuar?</translation>
         <translation type="obsolete">Crear Polilínea equidistante</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="308"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="312"/>
         <source>Entity must be a polyline.</source>
         <translation>La entidad debe ser una polilínea.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="372"/>
         <source>Choose the original polyline</source>
         <translation>Seleccione la polilínea origen</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylineequidistant.cpp" line="373"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14597,6 +17325,7 @@ Continuar?</translation>
         <translation type="obsolete">Crear Polilínea desde segmentos existentes</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="285"/>
         <source>No Entity found.</source>
         <translation>Entidad no encontrada.</translation>
     </message>
@@ -14605,10 +17334,12 @@ Continuar?</translation>
         <translation type="obsolete">El objeto debe ser una linea o un arco.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="329"/>
         <source>Choose one of the segments on the original polyline</source>
         <translation>Seleccione uno de los segmentos de la polilínea origen</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="330"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14617,10 +17348,12 @@ Continuar?</translation>
         <translation type="obsolete">La entidad debe ser una línea, arco o polilínea.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="288"/>
         <source>Entity can not be a closed polyline.</source>
         <translation>La entidad no puede ser una polilínea cerrada.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinesegment.cpp" line="66"/>
         <source>Polyline created</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14628,6 +17361,7 @@ Continuar?</translation>
 <context>
     <name>RS_ActionPolylineTrim</name>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="182"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -14640,34 +17374,47 @@ Continuar?</translation>
         <translation type="obsolete">Recortar segmentos de polilínea</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="107"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="124"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="143"/>
         <source>No Entity found.</source>
         <translation>No se encontró ninguna entidad.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="110"/>
         <source>Entity must be a polyline.</source>
         <translation>La entidad debe ser una Polilínea.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="126"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="145"/>
         <source>Specifying point is invalid.</source>
         <translation>Seleccionando punto no válido.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="129"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="148"/>
         <source>No Segment found on entity.</source>
         <translation>No hay segmentos en la entidad.</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="181"/>
         <source>Specify polyline to trim</source>
         <translation>Seleccione la polilínea a recortar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="185"/>
         <source>Specify first segment</source>
         <translation>Seleccione el primer segmento</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="186"/>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="190"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionpolylinetrim.cpp" line="189"/>
         <source>Specify second segment</source>
         <translation>Seleccione el segundo segmento</translation>
     </message>
@@ -14687,42 +17434,52 @@ Continuar?</translation>
         <translation type="obsolete">Previsualizar impresión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="259"/>
         <source>RS_ActionPrintPreview::fit(): Invalid paper size</source>
         <translation>RS_ActionPrintPreview::fit(): Tamaño de papel invalido</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="124"/>
         <source>Printout offset in paper coordinates by (%1, %2)</source>
         <translation>Desplazamiento de la impresión en papel por coordenadas (%1, %2)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="127"/>
         <source>Printout offset in graph coordinates by (%1, %2)</source>
         <translation>Desplazamiento de la impresión en gráfico por coordenadas (%1, %2)</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="154"/>
         <source>Printout offset in graph coordinates</source>
         <translation>Coordenadas de desplazamiento de la impresión en el gráfico</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="159"/>
         <source>Printout offset in paper coordinates</source>
         <translation>Coordenadas de desplazamiento de la impresión en el papel</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="164"/>
         <source>: select printout offset coordinates</source>
         <translation>: seleccione coordenadas de desplazamiento de impresión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="165"/>
         <source>type in offset from command line to offset printout</source>
         <translation>introduzca desplazamiento desde la línea de comandos para el desplazamiento de impresión</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="173"/>
         <source>Printout offset ignores relative zero. Ignoring &apos;@&apos;</source>
         <translation>Desplazamiento de impresión ignora el origen relativo. Ignorando &apos;@&apos;</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="144"/>
         <source>Printout in Black/White</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionprintpreview.cpp" line="149"/>
         <source>Printout in color</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14730,78 +17487,125 @@ Continuar?</translation>
 <context>
     <name>RS_ActionSelect</name>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="87"/>
         <source>Select to modify attributes</source>
         <translation>Seleccione para modificar atributos</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="87"/>
+        <location filename="../actions/rs_actionselect.cpp" line="90"/>
+        <location filename="../actions/rs_actionselect.cpp" line="93"/>
+        <location filename="../actions/rs_actionselect.cpp" line="96"/>
+        <location filename="../actions/rs_actionselect.cpp" line="99"/>
+        <location filename="../actions/rs_actionselect.cpp" line="102"/>
+        <location filename="../actions/rs_actionselect.cpp" line="105"/>
+        <location filename="../actions/rs_actionselect.cpp" line="108"/>
+        <location filename="../actions/rs_actionselect.cpp" line="111"/>
+        <location filename="../actions/rs_actionselect.cpp" line="114"/>
+        <location filename="../actions/rs_actionselect.cpp" line="117"/>
+        <location filename="../actions/rs_actionselect.cpp" line="120"/>
+        <location filename="../actions/rs_actionselect.cpp" line="123"/>
+        <location filename="../actions/rs_actionselect.cpp" line="126"/>
+        <location filename="../actions/rs_actionselect.cpp" line="129"/>
+        <location filename="../actions/rs_actionselect.cpp" line="132"/>
+        <location filename="../actions/rs_actionselect.cpp" line="135"/>
+        <location filename="../actions/rs_actionselect.cpp" line="138"/>
+        <location filename="../actions/rs_actionselect.cpp" line="141"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="93"/>
         <source>Select to delete</source>
         <translation>Seleccionar para borrar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="96"/>
         <source>Select to delete immediately</source>
         <translation>Seleccionar para borrar inmediatamente</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="99"/>
         <source>Select to move</source>
         <translation>Seleccionar para mover</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="111"/>
+        <source>Select to sort contour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionselect.cpp" line="114"/>
+        <source>Select contour to heal gaps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionselect.cpp" line="117"/>
         <source>Select to rotate</source>
         <translation>Seleccionar para girar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="120"/>
         <source>Select to scale</source>
         <translation>Seleccionar para escalar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="123"/>
         <source>Select to mirror</source>
         <translation>Seleccionar para simetria</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="126"/>
         <source>Select to move and rotate</source>
         <translation>Seleccionar para mover y girar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="132"/>
         <source>Select for two axis rotation</source>
         <translation>Seleccionar para girar con dos ejes</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="135"/>
         <source>Select to explode text</source>
         <translation>Seleccionar para descomponer texto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="141"/>
         <source>Select to create block</source>
         <translation>Seleccionar para crear bloque</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="102"/>
         <source>Select to copy</source>
         <translation>Seleccionar para copiar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="105"/>
         <source>Select to cut</source>
         <translation>Seleccionar para cortar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="79"/>
         <source>No entity selected!</source>
         <translation>No se ha seleccionado ninguna entidad!</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="129"/>
         <source>Select to create offset</source>
         <translation>Seleccione para crear un desfase</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="90"/>
         <source>Select entities to order</source>
         <translation>Seleccione entidades a ordenar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="138"/>
         <source>Select to explode block</source>
         <translation>Seleccione el bloque a explotar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselect.cpp" line="108"/>
         <source>Select to revert direction</source>
         <translation>Seleccione para cambiar la dirección</translation>
     </message>
@@ -14852,6 +17656,7 @@ Continuar?</translation>
         <translation type="obsolete">Deseleccionar objetos conectados</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectcontour.cpp" line="57"/>
         <source>Entity must be an Atomic Entity.</source>
         <translation>La entidad debe ser una entidad simple.</translation>
     </message>
@@ -14883,18 +17688,22 @@ Continuar?</translation>
         <translation type="obsolete">Seleccionar intersecciones</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="139"/>
         <source>Choose first point of intersection line</source>
         <translation>Elija primer punto de la línea de intersección</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="139"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="142"/>
         <source>Choose second point of intersection line</source>
         <translation>Elija el segundo punto de la línea de intersección</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectintersected.cpp" line="142"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -14971,18 +17780,22 @@ Continuar?</translation>
         <translation type="obsolete">Elija el primer borde</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="167"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="170"/>
         <source>Choose second edge</source>
         <translation>Elija segundo borde</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="170"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionselectwindow.cpp" line="167"/>
         <source>Click and drag for the selection window</source>
         <translation>Haga click y arrastre para crear ventana de selección.</translation>
     </message>
@@ -15002,14 +17815,17 @@ Continuar?</translation>
         <translation type="obsolete">Colocar la posición del punto cero relativo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsetrelativezero.cpp" line="98"/>
         <source>Set relative Zero</source>
         <translation>Situar Origen Relativo</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsetrelativezero.cpp" line="98"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsetrelativezero.cpp" line="49"/>
         <source>Set &amp;Relative Zero</source>
         <translation>Establecer Cero &amp;Relativo</translation>
     </message>
@@ -15021,6 +17837,7 @@ Continuar?</translation>
         <translation type="obsolete">Intersección manual</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="57"/>
         <source>I&amp;ntersection Manually</source>
         <translation>I&amp;ntersección manual</translation>
     </message>
@@ -15029,14 +17846,18 @@ Continuar?</translation>
         <translation type="obsolete">Seleccionar intersección</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="181"/>
         <source>Select first entity</source>
         <translation>Seleccionar primer objeto</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="182"/>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="186"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionsnapintersectionmanual.cpp" line="185"/>
         <source>Select second entity</source>
         <translation>Seleccionar segundo objeto</translation>
     </message>
@@ -15056,10 +17877,12 @@ Continuar?</translation>
         <translation type="obsolete">Regenerar todos los objetos de cota</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiontoolregeneratedimensions.cpp" line="70"/>
         <source>Regenerated %1 dimension entities</source>
         <translation>Regenerados %1 objetos de cota</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actiontoolregeneratedimensions.cpp" line="72"/>
         <source>No dimension entities found</source>
         <translation>Dimensiones no encontradas</translation>
     </message>
@@ -15125,14 +17948,18 @@ Continuar?</translation>
         <translation type="obsolete">&amp;Encuadre</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoompan.cpp" line="109"/>
         <source>Click and drag to pan zoom</source>
         <translation>Haga clic y arrastre para encuadrar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoompan.cpp" line="110"/>
+        <location filename="../actions/rs_actionzoompan.cpp" line="114"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoompan.cpp" line="113"/>
         <source>Zoom panning</source>
         <translation>Encuadre</translation>
     </message>
@@ -15182,18 +18009,22 @@ Continuar?</translation>
         <translation type="obsolete">Hacercar en ventana</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="153"/>
         <source>Specify first edge</source>
         <translation>Especifique primer borde</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="153"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="156"/>
         <source>Specify second edge</source>
         <translation>Especifique segundo borde</translation>
     </message>
     <message>
+        <location filename="../actions/rs_actionzoomwindow.cpp" line="156"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
@@ -16264,14 +19095,17 @@ Continuar?</translation>
 <context>
     <name>Ui_ArcOptions</name>
     <message>
+        <location filename="../ui/forms/qg_arcoptions.ui" line="26"/>
         <source>Arc Options</source>
         <translation type="unfinished">Opciones de arco</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arcoptions.ui" line="77"/>
         <source>Counterclockwise</source>
         <translation type="unfinished">Sentido antihorario</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arcoptions.ui" line="122"/>
         <source>Clockwise</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16279,23 +19113,28 @@ Continuar?</translation>
 <context>
     <name>Ui_ArcTangentialOptions</name>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="26"/>
         <source>Tangential Arc Options</source>
         <translation type="unfinished">Opciones de arco tangente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="66"/>
         <source>Radius of the tangential arc</source>
         <translation type="unfinished">Radio del arco tangente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="85"/>
         <source>Total subtending angle of the tangential arc</source>
         <translation type="unfinished">Ángulo total subtendiendo el arco tangente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="98"/>
         <source>Radius</source>
         <extracomment>Draw Tangential Arc by the given radius</extracomment>
         <translation type="unfinished">Radio</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_arctangentialoptions.ui" line="120"/>
         <source>Angle</source>
         <extracomment>Draw Tangential Arc by the given radius</extracomment>
         <translation type="unfinished"></translation>
@@ -16304,22 +19143,27 @@ Continuar?</translation>
 <context>
     <name>Ui_BevelOptions</name>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="32"/>
         <source>Bevel Options</source>
         <translation type="unfinished">Opciones de chaflán</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="53"/>
         <source>Check to trim both entities to the bevel</source>
         <translation type="unfinished">Marque para recortar ambas entidades a biselar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="56"/>
         <source>Trim</source>
         <translation type="unfinished">Recortar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="79"/>
         <source>Length 1:</source>
         <translation type="unfinished">Longitud 1:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_beveloptions.ui" line="92"/>
         <source>Length 2:</source>
         <translation type="unfinished">Longitud 2:</translation>
     </message>
@@ -16327,10 +19171,12 @@ Continuar?</translation>
 <context>
     <name>Ui_CircleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_circleoptions.ui" line="32"/>
         <source>Circle Options</source>
         <translation type="unfinished">Opciones de círculo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circleoptions.ui" line="50"/>
         <source>Radius:</source>
         <translation type="unfinished">Radio:</translation>
     </message>
@@ -16338,18 +19184,22 @@ Continuar?</translation>
 <context>
     <name>Ui_CircleTan2Options</name>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="32"/>
         <source>Circle Tangential2 Options</source>
         <translation type="unfinished">Opciones de círculo tangencial2</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Radius of the tangential circle to draw&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Radio del círculo tangencial a dibujar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="59"/>
         <source>Radius:</source>
         <translation type="unfinished">Radio:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_circletan2options.ui" line="69"/>
         <source>Radius of tangential circle</source>
         <translation type="unfinished">Radio del círculo tangencial</translation>
     </message>
@@ -16357,10 +19207,12 @@ Continuar?</translation>
 <context>
     <name>Ui_DimLinearOptions</name>
     <message>
+        <location filename="../ui/forms/qg_dimlinearoptions.ui" line="32"/>
         <source>Linear Dimension Options</source>
         <translation type="unfinished">Opciones de cota lineal</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimlinearoptions.ui" line="68"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
@@ -16368,38 +19220,48 @@ Continuar?</translation>
 <context>
     <name>Ui_DimOptions</name>
     <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="32"/>
         <source>Dimension Options</source>
         <translation type="unfinished">Opciones de acotación</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="62"/>
         <source>Label:</source>
         <translation type="unfinished">Etiqueta:</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="109"/>
         <source>⌀</source>
         <translation type="unfinished">⌀</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="114"/>
         <source>°</source>
         <translation type="unfinished">°</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="119"/>
         <source>±</source>
         <translation type="unfinished">±</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="124"/>
         <source>π</source>
         <translation type="unfinished">π</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="129"/>
         <source>×</source>
         <translation type="unfinished">×</translation>
     </message>
-    <message utf8="true">
+    <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="134"/>
         <source>÷</source>
         <translation type="unfinished">÷</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="142"/>
+        <location filename="../ui/forms/qg_dimoptions.ui" line="163"/>
         <source>...</source>
         <translation type="unfinished">...</translation>
     </message>
@@ -16407,30 +19269,37 @@ Continuar?</translation>
 <context>
     <name>Ui_ImageOptions</name>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="32"/>
         <source>Insert Options</source>
         <translation type="unfinished">Opciones de Inserción</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="53"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="63"/>
         <source>Rotation Angle</source>
         <translation type="unfinished">Ángulo de giro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="70"/>
         <source>Factor:</source>
         <translation type="unfinished">Factor:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="86"/>
         <source>Scale Factor</source>
         <translation type="unfinished">Factor de escala</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="93"/>
         <source>DPI</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_imageoptions.ui" line="100"/>
         <source>DPI of Image</source>
         <translation type="unfinished">PPP de la imagen</translation>
     </message>
@@ -16438,46 +19307,57 @@ Continuar?</translation>
 <context>
     <name>Ui_InsertOptions</name>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="32"/>
         <source>Insert Options</source>
         <translation type="unfinished">Opciones de Inserción</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="65"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="87"/>
         <source>Rotation Angle</source>
         <translation type="unfinished">Ángulo de giro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="106"/>
         <source>Factor:</source>
         <translation type="unfinished">Factor:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="128"/>
         <source>Scale Factor</source>
         <translation type="unfinished">Factor de escala</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="163"/>
         <source>Array:</source>
         <translation type="unfinished">Matriz:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="185"/>
         <source>Number of Columns</source>
         <translation type="unfinished">Número de columnas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="210"/>
         <source>Number of Rows</source>
         <translation type="unfinished">Número de filas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="235"/>
         <source>Spacing:</source>
         <translation type="unfinished">Espaciado:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="257"/>
         <source>Column Spacing</source>
         <translation type="unfinished">Entre columnas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_insertoptions.ui" line="276"/>
         <source>Row Spacing</source>
         <translation type="unfinished">Entre filas</translation>
     </message>
@@ -16485,22 +19365,27 @@ Continuar?</translation>
 <context>
     <name>Ui_LibraryInsertOptions</name>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="32"/>
         <source>Library Insert Options</source>
         <translation type="unfinished">Opciones de Inserción de Biblioteca</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="53"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="63"/>
         <source>Rotation Angle</source>
         <translation type="unfinished">Ángulo de giro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="70"/>
         <source>Factor:</source>
         <translation type="unfinished">Factor:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_libraryinsertoptions.ui" line="80"/>
         <source>Scale Factor</source>
         <translation type="unfinished">Factor de escala</translation>
     </message>
@@ -16508,38 +19393,47 @@ Continuar?</translation>
 <context>
     <name>Ui_LineAngleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="32"/>
         <source>Line Angle Options</source>
         <translation type="unfinished">Opciones de ángulo de la línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="65"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="90"/>
         <source>Line angle</source>
         <translation type="unfinished">Ángulo de la línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="109"/>
         <source>Length:</source>
         <translation type="unfinished">Longitud:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="134"/>
         <source>Length of line</source>
         <translation type="unfinished">Longitud de la línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="141"/>
         <source>Snap Point:</source>
         <translation type="unfinished">Forzar al punto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="158"/>
         <source>Start</source>
         <translation type="unfinished">Inicio</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="163"/>
         <source>Middle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineangleoptions.ui" line="168"/>
         <source>End</source>
         <translation type="unfinished">Final</translation>
     </message>
@@ -16547,53 +19441,75 @@ Continuar?</translation>
 <context>
     <name>Ui_LineBisectorOptions</name>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="32"/>
         <source>Line Bisector Options</source>
         <translation type="unfinished">Opciones Línea Bisector</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="56"/>
         <source>Length:</source>
         <translation type="unfinished">Longitud:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="66"/>
         <source>Length of bisector</source>
         <translation type="unfinished">Longitud de los bisectores</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="73"/>
         <source>Number:</source>
         <translation type="unfinished">Número:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="83"/>
         <source>Number of bisectors to create</source>
         <translation type="unfinished">Número de bisectores a crear</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="93"/>
+        <source>Draw bisector between midpoints of start and end points of two lines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="96"/>
+        <source>Between lines</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>Ui_LineOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="32"/>
         <source>Line Options</source>
         <translation type="unfinished">Opciones de Línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="53"/>
         <source>Form a closed contour from lines drawn</source>
         <translation type="unfinished">Formar un contorno cerrado con la lineas dibujadas</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="56"/>
         <source>Close</source>
         <translation type="unfinished">Cerrar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="72"/>
         <source>Undo the last line drawing</source>
         <translation type="unfinished">Deshacer la última linea dibujada</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="75"/>
         <source>Undo</source>
         <translation type="unfinished">Deshacer</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="82"/>
         <source>Redo the last line drawing</source>
         <translation type="unfinished">Rehacer la ultima linea dibujada</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineoptions.ui" line="85"/>
         <source>Redo</source>
         <translation type="unfinished">Rehacer</translation>
     </message>
@@ -16601,22 +19517,27 @@ Continuar?</translation>
 <context>
     <name>Ui_LineParallelOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="32"/>
         <source>Line Parallel Options</source>
         <translation type="unfinished">Opciones de Línea paralela</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="56"/>
         <source>Distance:</source>
         <translation type="unfinished">Distancia:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="72"/>
         <source>Distance to original entity</source>
         <translation type="unfinished">Distancia a entidad original</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="85"/>
         <source>Number:</source>
         <translation type="unfinished">Número:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparalleloptions.ui" line="95"/>
         <source>Number of parallels to create</source>
         <translation type="unfinished">Número de paralelas a crear</translation>
     </message>
@@ -16624,14 +19545,17 @@ Continuar?</translation>
 <context>
     <name>Ui_LineParallelThroughOptions</name>
     <message>
+        <location filename="../ui/forms/qg_lineparallelthroughoptions.ui" line="32"/>
         <source>Line Parallel Through Options</source>
         <translation type="unfinished">Opciones de Línea paralela</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparallelthroughoptions.ui" line="56"/>
         <source>Number:</source>
         <translation type="unfinished">Número:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_lineparallelthroughoptions.ui" line="66"/>
         <source>Number of parallels to create</source>
         <translation type="unfinished">Número de paralelas a crear</translation>
     </message>
@@ -16639,14 +19563,17 @@ Continuar?</translation>
 <context>
     <name>Ui_LinePolygon2Options</name>
     <message>
+        <location filename="../ui/forms/qg_linepolygon2options.ui" line="32"/>
         <source>Polygon Options</source>
         <translation type="unfinished">Opciones de Polígono</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygon2options.ui" line="56"/>
         <source>Number:</source>
         <translation type="unfinished">Número:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygon2options.ui" line="66"/>
         <source>Number of edges</source>
         <translation type="unfinished">Número de lados</translation>
     </message>
@@ -16654,14 +19581,17 @@ Continuar?</translation>
 <context>
     <name>Ui_LinePolygonOptions</name>
     <message>
+        <location filename="../ui/forms/qg_linepolygonoptions.ui" line="32"/>
         <source>Polygon Options</source>
         <translation type="unfinished">Opciones de Polígono</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygonoptions.ui" line="56"/>
         <source>Number:</source>
         <translation type="unfinished">Número:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linepolygonoptions.ui" line="66"/>
         <source>Number of edges</source>
         <translation type="unfinished">Número de lados</translation>
     </message>
@@ -16669,22 +19599,27 @@ Continuar?</translation>
 <context>
     <name>Ui_LineRelAngleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="32"/>
         <source>Line Relative Angle Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="56"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="72"/>
         <source>Line angle</source>
         <translation type="unfinished">Ángulo de la línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="85"/>
         <source>Length:</source>
         <translation type="unfinished">Longitud:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_linerelangleoptions.ui" line="101"/>
         <source>Length of line</source>
         <translation type="unfinished">Longitud de la línea</translation>
     </message>
@@ -16692,14 +19627,17 @@ Continuar?</translation>
 <context>
     <name>Ui_MTextOptions</name>
     <message>
+        <location filename="../ui/forms/qg_mtextoptions.ui" line="32"/>
         <source>Text Options</source>
         <translation type="unfinished">Opciones de Texto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mtextoptions.ui" line="53"/>
         <source>Text:</source>
         <translation type="unfinished">Texto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_mtextoptions.ui" line="91"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
@@ -16707,14 +19645,17 @@ Continuar?</translation>
 <context>
     <name>Ui_ModifyOffsetOptions</name>
     <message>
+        <location filename="../ui/forms/qg_modifyoffsetoptions.ui" line="32"/>
         <source>Modify Offset Options</source>
         <translation type="unfinished">Modificar las opciones de desfase</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_modifyoffsetoptions.ui" line="56"/>
         <source>Distance:</source>
         <translation type="unfinished">Distancia:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_modifyoffsetoptions.ui" line="72"/>
         <source>Offset from original entity</source>
         <translation type="unfinished">Desfase desde la entidad original</translation>
     </message>
@@ -16722,10 +19663,12 @@ Continuar?</translation>
 <context>
     <name>Ui_MoveRotateOptions</name>
     <message>
+        <location filename="../ui/forms/qg_moverotateoptions.ui" line="32"/>
         <source>Move Rotate Options</source>
         <translation type="unfinished">Opciones de Giro Desplazamiento</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_moverotateoptions.ui" line="50"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
@@ -16733,46 +19676,57 @@ Continuar?</translation>
 <context>
     <name>Ui_PolylineOptions</name>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="32"/>
         <source>Polyline Options</source>
         <translation type="unfinished">Opciones de Polilínea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="53"/>
         <source>Close</source>
         <translation type="unfinished">Cerrar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="60"/>
         <source>Undo</source>
         <translation type="unfinished">Deshacer</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="80"/>
         <source>Line</source>
         <translation type="unfinished">Línea</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="85"/>
         <source>Tangential</source>
         <translation type="unfinished">Tangente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="90"/>
         <source>Tan Radius</source>
         <translation type="unfinished">Radio Tangente</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="95"/>
         <source>Angle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="103"/>
         <source>Radius:</source>
         <translation type="unfinished">Radio:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="126"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="181"/>
         <source>Counter Clockwise</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_polylineoptions.ui" line="204"/>
         <source>Clockwise</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16780,26 +19734,32 @@ Continuar?</translation>
 <context>
     <name>Ui_PrintPreviewOptions</name>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="20"/>
         <source>Print Preview Options</source>
         <translation type="unfinished">Opciones de Previsualización de Impresión</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Print Scale is locked to the current value&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;La escala de impresión está bloqueada en el valor actual&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="87"/>
         <source>fixed</source>
         <translation type="unfinished">Fijado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="113"/>
         <source>Toggle Black / White mode</source>
         <translation type="unfinished">Alternar modo Blanco / Negro</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="142"/>
         <source>Center to page</source>
         <translation type="unfinished">Centrar en página</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_printpreviewoptions.ui" line="168"/>
         <source>Fit to page</source>
         <translation type="unfinished">Ajustar a página</translation>
     </message>
@@ -16807,18 +19767,22 @@ Continuar?</translation>
 <context>
     <name>Ui_RoundOptions</name>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="32"/>
         <source>Round Options</source>
         <translation type="unfinished">Opciones de Redondeo</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="53"/>
         <source>Check to trim both edges to the rounding</source>
         <translation type="unfinished">Pulsar para recortar ambas entidades a redondear</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="56"/>
         <source>Trim</source>
         <translation type="unfinished">Recortar</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_roundoptions.ui" line="79"/>
         <source>Radius:</source>
         <translation type="unfinished">Radio:</translation>
     </message>
@@ -16826,10 +19790,12 @@ Continuar?</translation>
 <context>
     <name>Ui_SnapDistOptions</name>
     <message>
+        <location filename="../ui/forms/qg_snapdistoptions.ui" line="32"/>
         <source>Snap Distance Options</source>
         <translation type="unfinished">Opciones Forzar Distancia</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snapdistoptions.ui" line="50"/>
         <source>Distance:</source>
         <translation type="unfinished">Distancia:</translation>
     </message>
@@ -16837,14 +19803,17 @@ Continuar?</translation>
 <context>
     <name>Ui_SnapMiddleOptions</name>
     <message>
+        <location filename="../ui/forms/qg_snapmiddleoptions.ui" line="35"/>
         <source>Snap Distance Options</source>
         <translation type="unfinished">Opciones Forzar Distancia</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snapmiddleoptions.ui" line="47"/>
         <source>Middle Points:</source>
         <translation type="unfinished">Puntos Medios:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_snapmiddleoptions.ui" line="63"/>
         <source>Number of equidistant division points</source>
         <translation type="unfinished">Número de puntos de división equidistantes</translation>
     </message>
@@ -16852,18 +19821,22 @@ Continuar?</translation>
 <context>
     <name>Ui_SplineOptions</name>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="32"/>
         <source>Spline Options</source>
         <translation type="unfinished">Opciones de Spline</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="56"/>
         <source>Degree:</source>
         <translation type="unfinished">Grados:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="91"/>
         <source>Closed</source>
         <translation type="unfinished">Cerrado</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_splineoptions.ui" line="104"/>
         <source>Undo</source>
         <translation type="unfinished">Deshacer</translation>
     </message>
@@ -16871,14 +19844,17 @@ Continuar?</translation>
 <context>
     <name>Ui_TextOptions</name>
     <message>
+        <location filename="../ui/forms/qg_textoptions.ui" line="32"/>
         <source>Text Options</source>
         <translation type="unfinished">Opciones de Texto</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_textoptions.ui" line="53"/>
         <source>Text:</source>
         <translation type="unfinished">Texto:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_textoptions.ui" line="91"/>
         <source>Angle:</source>
         <translation type="unfinished">Ángulo:</translation>
     </message>
@@ -16886,22 +19862,27 @@ Continuar?</translation>
 <context>
     <name>Ui_TrimAmountOptions</name>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="20"/>
         <source>Trim Amount Options</source>
         <translation type="unfinished">Opciones cantidad de recorte</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="23"/>
         <source>Distance. Negative values for trimming, positive values for extending.</source>
         <translation type="unfinished">Distancia. Negativa para recortar, positiva para alargar.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="56"/>
         <source>Length:</source>
         <translation type="unfinished">Longitud:</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="78"/>
         <source>Distance. Negative values for trimming, positive values for extending. Negative sign is ignored when trimming to final total length.</source>
         <translation type="unfinished">Distancia. Valores negativos para recortar, positivos para alargar. Signo negativo se ignora al recortar de la longitud total final.</translation>
     </message>
     <message>
+        <location filename="../ui/forms/qg_trimamountoptions.ui" line="94"/>
         <source>The input length is used as total length after trimming, instead of length increase</source>
         <translation type="unfinished">La longitud introducida se usa como longitud total después de recortar, en lugar de aumentar la longitud</translation>
     </message>
@@ -16909,35 +19890,323 @@ Continuar?</translation>
 <context>
     <name>WidgetCreator</name>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="14"/>
         <source>Frame</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="96"/>
         <source>&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="115"/>
         <source>&lt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="155"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="196"/>
         <source>Create</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="209"/>
         <source>Destroy</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="216"/>
         <source>Assign</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/generic/widgetcreator.ui" line="223"/>
         <source>Update</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>dibPunto</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="230"/>
+        <source>Export ascii points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="230"/>
+        <source>Read ascii points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="236"/>
+        <source>File...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="243"/>
+        <source>Format:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Space Separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Tab Separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Comma Separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>Space in Columns</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="245"/>
+        <source>*.odb for Psion 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="247"/>
+        <source>Connect points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="248"/>
+        <source>Selected entities only</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="269"/>
+        <source>2D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="269"/>
+        <source>Export 2D Point (filter by layer if checked)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="269"/>
+        <source>Draw 2D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="270"/>
+        <source>3D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="270"/>
+        <source>Export 3D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="270"/>
+        <source>Draw 3D Point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="271"/>
+        <source>Point Number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="271"/>
+        <source>Export point number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="271"/>
+        <source>Draw point number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="272"/>
+        <source>Point Elevation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="272"/>
+        <source>Export point elevation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="272"/>
+        <source>Draw point elevation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="273"/>
+        <source>Point Code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="273"/>
+        <source>Export point code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="273"/>
+        <source>Draw point code</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="287"/>
+        <source>Accept</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="292"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="314"/>
+        <source>File name is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="332"/>
+        <source>Export ASCII file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="333"/>
+        <source>Text files (*.txt *.csv *.asc);;All files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="335"/>
+        <source>Select file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="365"/>
+        <source>Point 2D layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="368"/>
+        <source>Point 3D layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="371"/>
+        <source>Point elevation layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="372"/>
+        <source>Point elevation height is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="373"/>
+        <source>Point elevation separation is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="376"/>
+        <source>Point number layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="377"/>
+        <source>Point number height is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="378"/>
+        <source>Point number separation is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="381"/>
+        <source>Point code layer is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="382"/>
+        <source>Point code height is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="383"/>
+        <source>Point code separation is empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="411"/>
+        <source>The file %1 not exist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="416"/>
+        <source>Can&apos;t open the file %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="460"/>
+        <source>Select points to export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="463"/>
+        <source>No entities found for export.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="513"/>
+        <source>No POINT entities found   matching criteria.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="518"/>
+        <source>Can&apos;t create file    %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="589"/>
+        <source>Exported %1 points to:
+%2</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>pointBox</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="176"/>
+        <source>Layer:</source>
+        <translation type="unfinished">Capa:</translation>
+    </message>
+</context>
+<context>
+    <name>textBox</name>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="208"/>
+        <source>Style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="209"/>
+        <source>Height:</source>
+        <translation type="unfinished">Altura:</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_dlgasciifile.cpp" line="210"/>
+        <source>Separation</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
