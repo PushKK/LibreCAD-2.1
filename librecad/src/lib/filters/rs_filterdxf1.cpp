@@ -7,7 +7,7 @@
 **
 **
 ** This file may be distributed and/or modified under the terms of the
-** GNU General Public License version 2 as published by the Free Software 
+** GNU General Public License version 2 as published by the Free Software
 ** Foundation and appearing in the file gpl-2.0.txt included in the
 ** packaging of this file.
 **
@@ -15,12 +15,12 @@
 ** but WITHOUT ANY WARRANTY; without even the implied warranty of
 ** MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 ** GNU General Public License for more details.
-** 
+**
 ** You should have received a copy of the GNU General Public License
 ** along with this program; if not, write to the Free Software
 ** Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
 **
-** This copyright notice MUST APPEAR in all copies of the script!  
+** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
 
@@ -82,7 +82,7 @@ bool RS_FilterDXF1::fileImport(RS_Graphic& g, const QString& file, RS2::FormatTy
         separateBuf();
         return readFromBuffer();
     }
-	
+
     return false;
 }
 
@@ -931,8 +931,8 @@ bool RS_FilterDXF1::readFromBuffer() {
                                     pen.setLineType(RS_FilterDXFRW::nameToLineType(dxfLine));
                                     break;
 
-                                case  7:  
-								    // Text style (normal_ro#50.0, 
+                                case  7:
+								    // Text style (normal_ro#50.0,
 									//    cursive_ri#20.0, normal_st)
                                     qstrncpy(vtextStyle, getBufLine().toLatin1().data(), 249);
 
@@ -954,7 +954,7 @@ bool RS_FilterDXF1::readFromBuffer() {
                                                                else
                                                                    vfl=vfl|E_STRAIGHT;
                                     */
-									
+
 
                                     /*if(strstr(vtextStyle, "_fix")) {
                                         vfl=vfl|E_FIXEDWIDTH;
@@ -1179,7 +1179,7 @@ bool RS_FilterDXF1::readFromBuffer() {
                             }
                         }
                     } while(dxfCode.size() && code!=0);
-					
+
                     //double dist;
 
                     // Remove Bit values:
@@ -1396,7 +1396,7 @@ bool RS_FilterDXF1::readFromBuffer() {
                             graphic->addEntity(d);
 							*/
 							RS_LeaderData data(true);
-							RS_Leader* d = 
+							RS_Leader* d =
 								new RS_Leader(graphic, data);
 							d->addVertex(RS_Vector(v14, v24));
 							d->addVertex(RS_Vector(v10, v20));
@@ -1646,7 +1646,7 @@ QString RS_FilterDXF1::getBufLine() {
     QString str;
 
     if (fBufP >= (int)fSize)
-        return QString::null;
+        return QString();
 
     ret = &fBuf[fBufP];
 
@@ -1655,7 +1655,7 @@ QString RS_FilterDXF1::getBufLine() {
         while (++fBufP < (int)fSize && fBuf[fBufP] == '\0')
             ;
         if (fBufP >= (int)fSize)
-            return QString::null;
+            return QString();
         ret = &fBuf[fBufP];
 }*/
 
@@ -1978,14 +1978,3 @@ int RS_FilterDXF1::widthToNumber(RS2::LineWidth width) {
 
 
 // EOF
-
-
-
-
-
-
-
-
-
-
-
