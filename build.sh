@@ -14,11 +14,17 @@ BIN_PATH="$PROJECT_DIR/unix/librecad"
 DO_CLEAN=0
 # Запустить после сборки
 DO_RUN=0
+# Запустить как в первый раз
+DO_FIRST=0
+# Показать справку
+DO_HELP=0
 
 for arg in "$@"; do
     case "$arg" in
         clean) DO_CLEAN=1 ;;
         run)   DO_RUN=1 ;;
+        first) DO_FIRST=1 ;;
+        help) DO_HELP=1 ;;
     esac
 done
 
@@ -34,6 +40,16 @@ notify() {
 trap 'notify "LibreCAD" "Ошибка при сборке!"' ERR
 
 cd "$PROJECT_DIR"
+
+if [ "$DO_HELP" -eq 1 ]; then
+    echo "Помощь по командам:
+clean - Очистить после сборки
+run   - Запустить после сборки
+first - Запустить, как в первый раз
+help  - Показать справку
+"
+    exit
+fi
 
 if [ "$DO_CLEAN" -eq 1 ]; then
     echo "--- Полная очистка предыдущей сборки ---"
@@ -75,6 +91,20 @@ if [ -d "$PROJECT_DIR/plugins/list" ]; then
 fi
 
 notify "LibreCAD" "Сборка закончена."
+
+if [ "$DO_FIRST" -eq 1 ]; then
+    echo "--- Удаление папки настроек "$HOME/.config/LibreCAD" ---"
+
+    if [ -d "$HOME/.config/LibreCAD" ]; then
+        rm -rf "$HOME/.config/LibreCAD"
+        echo "Каталог настроек найден и удалён"
+    else
+        echo "Каталог настроек не найден"
+    fi
+
+fi
+
+notify "LibreCAD" "Попытка запуска."
 
 if [ "$DO_RUN" -eq 1 ]; then
     if [ -x "$BIN_PATH" ]; then
