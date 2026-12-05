@@ -7,7 +7,7 @@
 **
 **
 ** This file may be distributed and/or modified under the terms of the
-** GNU General Public License version 2 as published by the Free Software 
+** GNU General Public License version 2 as published by the Free Software
 ** Foundation and appearing in the file gpl-2.0.txt included in the
 ** packaging of this file.
 **
@@ -15,12 +15,12 @@
 ** but WITHOUT ANY WARRANTY; without even the implied warranty of
 ** MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 ** GNU General Public License for more details.
-** 
+**
 ** You should have received a copy of the GNU General Public License
 ** along with this program; if not, write to the Free Software
 ** Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
 **
-** This copyright notice MUST APPEAR in all copies of the script!  
+** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
 
@@ -55,10 +55,14 @@ void RS_Settings::init(const QString& companyKey,
                        const QString& appKey) {
 
     group = "";
-	
+
     this->companyKey = companyKey;
     this->appKey = appKey;
 
+    if (!qsettings) {
+        qsettings = new QSettings(companyKey, appKey);
+        qsettings->setIniCodec("UTF-8");
+    }
     //insertSearchPath(QSettings::Windows, companyKey + appKey);
     //insertSearchPath(QSettings::Unix, "/usr/share/");
     initialized = true;
@@ -69,9 +73,8 @@ void RS_Settings::init(const QString& companyKey,
  * Destructor
  */
 RS_Settings::~RS_Settings() {
+    delete qsettings;
 }
-
-
 
 void RS_Settings::beginGroup(const QString& group) {
     this->group = group;
@@ -94,31 +97,30 @@ bool RS_Settings::writeEntry(const QString& key, double value) {
 }
 
 bool RS_Settings::writeEntry(const QString& key, const QVariant& value) {
-	QSettings s(companyKey, appKey);
-    // RVT_PORT not supported anymore s.insertSearchPath(QSettings::Windows, companyKey);
-
-    s.setValue(QString("%1%2").arg(group).arg(key), value);
-	cache[key]=value;
-
+//	QSettings s(companyKey, appKey);
+//    s.setValue(QString("%1%2").arg(group).arg(key), value);
+    qsettings->setValue(QString("%1%2").arg(group).arg(key), value);
+    cache[key] = value;
     return true;
 }
 
 QString RS_Settings::readEntry(const QString& key,
                                  const QString& def,
                                  bool* ok) {
-	
+
     // lookup:
     QVariant ret = readEntryCache(key);
     if (!ret.isValid()) {
-				
+
         QSettings s(companyKey, appKey);
-    	// RVT_PORT not supported anymore s.insertSearchPath(QSettings::Windows, companyKey);
-		
+
 		if (ok) {
-			*ok=s.contains(QString("%1%2").arg(group).arg(key));
+//			*ok=s.contains(QString("%1%2").arg(group).arg(key));
+            *ok = qsettings->contains(QString("%1%2").arg(group).arg(key));
 		}
-		
-        ret = s.value(QString("%1%2").arg(group).arg(key), QVariant(def));
+
+//        ret = s.value(QString("%1%2").arg(group).arg(key), QVariant(def));
+        ret = qsettings->value(QString("%1%2").arg(group).arg(key), QVariant(def));
 		cache[key]=ret;
     }
 
@@ -133,7 +135,6 @@ QByteArray RS_Settings::readByteArrayEntry(const QString& key,
     if (!ret.isValid()) {
 
         QSettings s(companyKey, appKey);
-        // RVT_PORT not supported anymore s.insertSearchPath(QSettings::Windows, companyKey);
 
                 if (ok) {
                         *ok=s.contains(QString("%1%2").arg(group).arg(key));

@@ -7,7 +7,7 @@
 **
 **
 ** This file may be distributed and/or modified under the terms of the
-** GNU General Public License version 2 as published by the Free Software 
+** GNU General Public License version 2 as published by the Free Software
 ** Foundation and appearing in the file gpl-2.0.txt included in the
 ** packaging of this file.
 **
@@ -15,12 +15,12 @@
 ** but WITHOUT ANY WARRANTY; without even the implied warranty of
 ** MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 ** GNU General Public License for more details.
-** 
+**
 ** You should have received a copy of the GNU General Public License
 ** along with this program; if not, write to the Free Software
 ** Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
 **
-** This copyright notice MUST APPEAR in all copies of the script!  
+** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
 
@@ -28,6 +28,7 @@
 #ifndef RS_SETTINGS_H
 #define RS_SETTINGS_H
 
+#include <QSettings>
 #include <QString>
 #include <map>
 
@@ -39,6 +40,7 @@ class QVariant;
 
 namespace Colors
 {
+// Проверить
     const QString snap_indicator   = "#FFC200";
     const QString background       = "Black";
     const QString grid             = "Gray";
@@ -55,12 +57,12 @@ namespace Colors
 #define RS_SETTINGS RS_Settings::instance()
 
 /**
- * This class can store and reload settings from a 
+ * This class can store and reload settings from a
  * configuration file or the windoze registry.
  * Please note that the Qt default implementation doesn't
  * work as one would expect. That's why this class overwrites
  * most of the default behaviour.
- * 
+ *
  */
 class RS_Settings {
 
@@ -87,10 +89,10 @@ public:
     bool writeEntry(const QString& key, const QVariant& value);
     bool writeEntry(const QString& key, const QString& value);
     QString readEntry(const QString& key,
-                        const QString& def = QString::null,
+                        const QString& def = QString(),
                         bool* ok = 0);
     QByteArray readByteArrayEntry(const QString& key,
-                        const QString& def = QString::null,
+                        const QString& def = QString(),
                         bool* ok = 0);
 	int readNumEntry(const QString& key, int def=0);
     void clear_all();
@@ -106,7 +108,8 @@ private:
 
 protected:
     static RS_Settings* uniqueInstance;
-
+// Проверить
+    QSettings* qsettings = nullptr;   // Для использования Unicode везде
 	std::map<QString, QVariant> cache;
     QString companyKey;
     QString appKey;
@@ -115,4 +118,3 @@ protected:
 };
 
 #endif
-
