@@ -855,8 +855,8 @@ QByteArray RS_System::localeToISO(const QByteArray& locale) {
         loc_map["ro"]="ISO8859-2";
         loc_map["ro_RO"]="ISO8859-2";
         loc_map["rumanian"]="ISO8859-2";
-        loc_map["ru"] = "ISO8859-5";
-        loc_map["ru_RU"] = "ISO8859-5";
+//        loc_map["ru"] = "ISO8859-5";
+//        loc_map["ru_RU"] = "ISO8859-5";
         loc_map["serbocroatian"]="ISO8859-2";
         loc_map["sh"]="ISO8859-2";
         loc_map["sh_SP"]="ISO8859-2";
@@ -938,8 +938,8 @@ QByteArray RS_System::localeToISO(const QByteArray& locale) {
         loc_map["sv_FI"]="ISO8859-15";
         loc_map["wa_BE"]="ISO8859-15";
 
-        loc_map["ru"] = "KOI8-R";
-        loc_map["ru_RU"] = "KOI8-R";
+//        loc_map["ru"] = "KOI8-R";
+//        loc_map["ru_RU"] = "KOI8-R";
         loc_map["uk"]="KOI8-U";
         loc_map["uk_UA"]="KOI8-U";
         loc_map["ru_UA"]="KOI8-U";
@@ -955,6 +955,8 @@ QByteArray RS_System::localeToISO(const QByteArray& locale) {
         loc_map["ky_KG"]="KOI8-R";
         loc_map["kk"]="KOI8-R";
         loc_map["kk_KZ"]="KOI8-R";
+        loc_map["ru"] = "CP1251";
+        loc_map["ru_RU"] = "CP1251";
     }
     QByteArray l = loc_map[locale];
     if (l.isEmpty())
