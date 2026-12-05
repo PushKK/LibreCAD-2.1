@@ -10,7 +10,23 @@ DISABLE_POSTSCRIPT = false
 DEFINES += DWGSUPPORT
 DEFINES -= JWW_WRITE_SUPPORT
 
-LC_VERSION="2.1.4"
+# About LibreCAD version
+LC_VERSION=
+LC_BUILD=
+LC_PRERELEASE = TRUE
+
+exists(../../.git) {
+    LC_VERSION = $$system(git describe --always 2>/dev/null)
+    LC_BUILD = $$system(git rev-parse --short HEAD)
+}
+isEmpty(LC_BUILD) {
+    LC_BUILD = $${LC_VERSION}
+}
+
+message(LibreCAD version \"$${LC_VERSION}\")
+message(LibreCAD build: \"$${LC_BUILD}\")
+message(LibreCAD prerelease: \"$${LC_PRERELEASE}\")
+
 
 # Store intermedia stuff somewhere else
 GENERATED_DIR = ../../generated/librecad
@@ -42,8 +58,6 @@ DESTDIR = $${INSTALLDIR}
 
 # Make translations at the end of the process
 unix {
-    LC_VERSION=$$system([ "$(which git)x" != "x" -a -d ../../.git ] && echo "$(git describe --tags)" || echo "$${LC_VERSION}")
-
     CONFIG += link_pkgconfig
     PKGCONFIG += freetype2
 
@@ -64,6 +78,7 @@ unix {
         }
     }
 }
+
 win32 {
     TARGET = LibreCAD
     DEFINES += QC_APPDIR="\"LibreCAD\""
