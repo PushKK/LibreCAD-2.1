@@ -137,6 +137,8 @@ INCLUDEPATH += \
     ../res
 
 RESOURCES += ../res/extui/extui.qrc
+# Файлы лицензий
+RESOURCES += ../res/licenses/license.qrc
 
 # ################################################################################
 # Library

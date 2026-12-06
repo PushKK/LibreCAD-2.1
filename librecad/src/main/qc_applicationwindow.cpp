@@ -2447,19 +2447,37 @@ void QC_ApplicationWindow::showAboutWindow()
 
     connect(copy_button, SIGNAL(released()), &dlg, SLOT(accept()));
 
+    // Лицензии
     QString links
     (
         QString("<a href=\"https://github.com/LibreCAD/LibreCAD/graphs/contributors\">%1</a>").arg(tr("Contributors"))
         + "<br/>" +
-        QString("<a href=\"https://github.com/LibreCAD/LibreCAD/blob/master/LICENSE\">%1</a>").arg(tr("License"))
+        QString("<a href=\"license\">%1</a>").arg(tr("QCad License"))
         + "<br/>" +
         QString("<a href=\"https://github.com/LibreCAD/LibreCAD/tree/%1\">%2</a>").arg(XSTR(LC_VERSION)).arg("The Code")
     );
 
     auto links_label = new QLabel(links);
-    links_label->setOpenExternalLinks(true);
-    links_label->setTextInteractionFlags(Qt::LinksAccessibleByMouse);
+    links_label->setOpenExternalLinks(false);
+    links_label->setTextInteractionFlags(Qt::LinksAccessibleByMouse | Qt::LinksAccessibleByKeyboard);
     f_layout->addWidget(links_label);
+
+    connect(links_label, &QLabel::linkActivated, [](const QString& link){
+        if (link == "license") {
+            // извлекаем лицензию из ресурсов во временный файл
+            QFile resFile(":/license/QC_LICENSE");
+            resFile.open(QIODevice::ReadOnly);
+            QString tmpPath = QDir::temp().filePath("QC_LICENSE.txt");
+            {
+                QFile tmp(tmpPath);
+                tmp.open(QIODevice::WriteOnly);
+                tmp.write(resFile.readAll());
+            } // файл закрыт здесь — просмотрщик получит полностью записанный документ
+            QDesktopServices::openUrl(QUrl::fromLocalFile(tmpPath));
+        } else {
+            QDesktopServices::openUrl(QUrl(link));     // остальные ссылки — как раньше
+        }
+    });
 
     if (dlg.exec())
     {
