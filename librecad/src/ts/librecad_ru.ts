@@ -54,7 +54,7 @@
     <message>
         <location filename="../ui/generic/customtoolbarcreator.ui" line="14"/>
         <source>Frame</source>
-        <translation type="unfinished">Рамка</translation>
+        <translation>Рамка</translation>
     </message>
     <message>
         <location filename="../ui/generic/customtoolbarcreator.ui" line="86"/>
@@ -79,12 +79,12 @@
     <message>
         <location filename="../ui/generic/customtoolbarcreator.ui" line="156"/>
         <source>input a name and then press +</source>
-        <translation type="unfinished"></translation>
+        <translation>ведите имя и нажмите +</translation>
     </message>
     <message>
         <location filename="../ui/generic/customtoolbarcreator.ui" line="193"/>
         <source>Save</source>
-        <translation type="unfinished">Сохранить</translation>
+        <translation>Сохранить</translation>
     </message>
 </context>
 <context>
@@ -92,7 +92,7 @@
     <message>
         <location filename="../ui/generic/customwidgetcreator.ui" line="14"/>
         <source>Frame</source>
-        <translation type="unfinished">Рамка</translation>
+        <translation>Рамка</translation>
     </message>
     <message>
         <location filename="../ui/generic/customwidgetcreator.ui" line="65"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../ui/generic/customwidgetcreator.ui" line="115"/>
         <source>Save</source>
-        <translation type="unfinished">Сохранить</translation>
+        <translation>Сохранить</translation>
     </message>
 </context>
 <context>
@@ -159,8 +159,8 @@
         <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="189"/>
         <source>radius=%1 is too small for points selected
 distance between points=%2 is larger than diameter=%3</source>
-        <translation>радиус %1 слишком мал для выбранных точек
-расстояние между точками %2 больше диаметра %3</translation>
+        <translation>радиус=%1 слишком мал для выбранных точек
+расстояние между точками=%2 больше, чем диаметр=%3</translation>
     </message>
     <message>
         <location filename="../actions/lc_actiondrawcircle2pr.cpp" line="199"/>
@@ -230,12 +230,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="334"/>
         <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="359"/>
         <source>Cannot undo: Not enough entities defined yet.</source>
-        <translation>Отмена невозможна: определено недостаточно элементов.</translation>
+        <translation>Отмена невозможна: Определено недостаточно элементов.</translation>
     </message>
     <message>
         <location filename="../actions/lc_actiondrawsplinepoints.cpp" line="380"/>
         <source>Cannot undo: Nothing could be redone.</source>
-        <translation>Отмена невозможна: восстанавливать нечего.</translation>
+        <translation>Отмена невозможна: Нечего отменять.</translation>
     </message>
 </context>
 <context>
@@ -1287,7 +1287,7 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../actions/lc_actionfileexportmakercam.cpp" line="58"/>
         <source>Export as</source>
-        <translation>Экспорт</translation>
+        <translation>Экспорт как</translation>
     </message>
 </context>
 <context>
@@ -1325,7 +1325,7 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="235"/>
         <source>Import Font (TTF to LFF)</source>
-        <translation type="unfinished"></translation>
+        <translation>Импорт файла шрифта (TTF в LFF)</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="244"/>
@@ -1346,7 +1346,7 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="258"/>
         <source>Auto-detected from TTF</source>
-        <translation type="unfinished"></translation>
+        <translation>Автоопределение из TTF</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="259"/>
@@ -1356,27 +1356,27 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="263"/>
         <source>Nodes per spline:</source>
-        <translation type="unfinished"></translation>
+        <translation>Вершин на сплайн:</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="268"/>
         <source>Decimal precision:</source>
-        <translation type="unfinished"></translation>
+        <translation>Десятичная точность:</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="273"/>
         <source>Letter spacing:</source>
-        <translation type="unfinished"></translation>
+        <translation>Интервал между буквами:</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="278"/>
         <source>Word spacing:</source>
-        <translation type="unfinished"></translation>
+        <translation>Интервал между словами:</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="284"/>
         <source>Line spacing factor:</source>
-        <translation type="unfinished"></translation>
+        <translation>Коэффициент между строчного интервала:</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="287"/>
@@ -1401,22 +1401,22 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="311"/>
         <source>Select TrueType Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите шрифт TTF</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="312"/>
         <source>TrueType Fonts (*.ttf *.TTF);;All Files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Шрифты TrueType (*.ttf *.TTF);;Все файлы (*)</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="359"/>
         <source>Save LibreCAD Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Сохранить шрифт LibreCAD</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="360"/>
         <source>LibreCAD Fonts (*.lff)</source>
-        <translation type="unfinished"></translation>
+        <translation>Шрифты LibreCAD (*.lff)</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="373"/>
@@ -1425,35 +1425,38 @@ distance between points=%2 is larger than diameter=%3</source>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="401"/>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="435"/>
         <source>Import Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Экспорт шрифта</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="373"/>
         <source>Please specify both TTF and LFF file paths.</source>
-        <translation type="unfinished"></translation>
+        <translation>Пожалуйста, укажите пути для файлов TTF и LFF.</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="379"/>
         <source>Failed to initialize FreeType library.</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно инициализировать библиотеку FreeType.</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="385"/>
         <source>Cannot open TTF file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно открыть TTF файл:
+%1</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="401"/>
         <source>Cannot create LFF file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно создать LFF файл:
+%1</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgttf2lff.cpp" line="436"/>
         <source>Font &apos;%1&apos; successfully imported to:
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Шрифт &apos;%1&apos; успешно импортирован в:
+%2</translation>
     </message>
 </context>
 <context>
@@ -1472,11 +1475,6 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>LC_StartWidget</name>
     <message>
-        <location filename="../ui/forms/lc_startwidget.cpp" line="23"/>
-        <source>Начало</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="60"/>
         <source>New File</source>
         <translation>Новый файл</translation>
@@ -1486,6 +1484,11 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">Новый чертёж</translation>
     </message>
     <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="23"/>
+        <source>Start</source>
+        <translation>Начало</translation>
+    </message>
+    <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="69"/>
         <source>New Drawing</source>
         <translation>Новый чертёж</translation>
@@ -1493,17 +1496,17 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="70"/>
         <source>Create new empty 2D drawing (DXF)</source>
-        <translation type="unfinished"></translation>
+        <translation>Создать новый пустой 2D чертёж (DXF)</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="80"/>
         <source>New Drawing from Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Новый чертёж из шаблона</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="81"/>
         <source>Create new empty 2D drawing (DXF) from Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Создать новый пустой 2D чертёж (DXF) из шаблона</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="91"/>
@@ -1513,52 +1516,52 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="92"/>
         <source>Open present file of draw (DXF, DWG) or template</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть имеющийся файл чертежа (DXF, DWG) или шаблон</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="102"/>
         <source>Import Points ASCII</source>
-        <translation type="unfinished"></translation>
+        <translation>Импорт Точек ASCII</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="103"/>
         <source>Import points coordinates from text file</source>
-        <translation type="unfinished"></translation>
+        <translation>Импортировать координаты точек из текстового файла</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="114"/>
         <source>Manual (PDF)</source>
-        <translation type="unfinished"></translation>
+        <translation>Руководство пользователя (в PDF)</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="115"/>
         <source>Open operator manual for LibreCAD-2.1</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть Руководство оператора для LibreCAD-2.1</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="125"/>
         <source>Recent files</source>
-        <translation type="unfinished"></translation>
+        <translation>Недавние файлы</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="145"/>
         <source>Parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Параметры</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="153"/>
         <source>Not show start page (start without Welcome page)</source>
-        <translation type="unfinished"></translation>
+        <translation>Не показывать стартовую страницу (начинать без страницы Добро пожаловать)</translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
+        <source>File not found</source>
+        <translation>Файл не найден</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
         <source>Recent files list is empty...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
-        <source>Файл не найден</source>
-        <translation type="unfinished"></translation>
+        <translation>Список последних открытых файлов пуст...</translation>
     </message>
 </context>
 <context>
@@ -1745,28 +1748,29 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>В&amp;ыбор</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="711"/>
         <source>&amp;Point</source>
         <translation>&amp;Точка</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="456"/>
         <source>Point</source>
         <translation>Точка</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="470"/>
         <source>Arc</source>
         <translation>Дуга</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="718"/>
         <source>&amp;Line</source>
         <translation>&amp;Линия</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="725"/>
         <source>&amp;Arc</source>
         <translation>&amp;Дуга</translation>
@@ -1792,7 +1796,7 @@ distance between points=%2 is larger than diameter=%3</source>
     <message>
         <location filename="../ui/lc_widgetfactory.cpp" line="787"/>
         <source>&amp;Modify</source>
-        <translation>Из&amp;мененить</translation>
+        <translation>Из&amp;менить</translation>
     </message>
     <message>
         <source>&amp;Snap</source>
@@ -1843,47 +1847,52 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">От&amp;ладка</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
         <source>&amp;Cascade</source>
         <translation>&amp;Стопкой</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="811"/>
         <source>&amp;Tile</source>
         <translation>&amp;Мозаика</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="815"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
         <source>Tile &amp;Horizontally</source>
         <translation>Мозаика по &amp;горизонтали</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1072"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1070"/>
         <source>Creating new file...</source>
         <translation>Создание нового файла...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1125"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
         <source>unnamed document %1</source>
         <translation>безымянный документ %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2793"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2477"/>
+        <source>QCad License</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2832"/>
         <source>Opening recent file...</source>
         <translation>Открытие последнего файла...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1523"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1521"/>
         <source>Loaded document: </source>
         <translation>Документ загружен: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1529"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1527"/>
         <source>Opening aborted</source>
         <translation>Открытие прервано</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1930"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1928"/>
         <source>Printing...</source>
         <translation>Печать...</translation>
     </message>
@@ -1960,48 +1969,48 @@ Date: %1</source>
         <translation>Предварительный просмотр %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1180"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1178"/>
         <source>New Drawing created.</source>
         <translation>Был создан новый чертёж.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1543"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1541"/>
         <source>Saving drawing...</source>
         <translation>Сохранение чертежа...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1555"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1618"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1553"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1616"/>
         <source>Saved drawing: %1</source>
         <translation>Чертёж сохранён: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1586"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1584"/>
         <source>Saving drawing under new filename...</source>
         <translation>Сохранение чертежа под новым именем...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1670"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1668"/>
         <source>Exporting drawing...</source>
         <translation>Экспорт чертежа...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1760"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1758"/>
         <source>Exported: %1</source>
         <translation>Экспортирован: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1800"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1798"/>
         <source>Exporting...</source>
         <translation>Экспорт...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1874"/>
         <source>Export complete</source>
         <translation>Экспорт завершен</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1878"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
         <source>Export failed!</source>
         <translation>Ошибка экспорта!</translation>
     </message>
@@ -2011,34 +2020,40 @@ Date: %1</source>
         <translation>Печать завершена</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2852"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2441"/>
+        <source>Build: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2445"/>
+        <source>PreRelease</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2891"/>
         <source>Help manual file (LibreCAD_%1_%2.pdf) not found in resources/docs.</source>
         <translation>Файл Руководства пользователя (LibreCAD_%1_%2.pdf) не найден в папке &apos;resources/docs&apos;.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2859"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2898"/>
         <source>Failed to open PDF viewer for:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно открыть просмотрщик PDF файлов для:
+%1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2878"/>
-        <source>Начало</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3005"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3044"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="334"/>
         <source>Command line</source>
         <translation>Командная строка</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1121"/>
         <source>Block &apos;%1&apos;</source>
         <translation>Блок &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1297"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1295"/>
         <source>Cannot open the file
 %1
 Please check the permissions.</source>
@@ -2047,7 +2062,7 @@ Please check the permissions.</source>
 Пожалуйста, проверьте, права доступа.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1610"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1608"/>
         <source>Cannot save the file
 %1
 Please check the permissions.</source>
@@ -2060,8 +2075,8 @@ Please check the permissions.</source>
         <translation type="obsolete">Запуск он-лайн руководства</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2851"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2858"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2890"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2897"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="847"/>
         <source>Manual</source>
         <translation>Руководство пользователя</translation>
@@ -2138,17 +2153,17 @@ You can save your work now.</source>
         <translation type="obsolete">Вставить изображение</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1639"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1637"/>
         <source>Auto-saving drawing...</source>
         <translation>Автосохранение чертежа...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1647"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1645"/>
         <source>Auto-saved drawing</source>
         <translation>Чертёж автоматически сохранен</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1652"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1650"/>
         <source>Cannot auto-save the file
 %1
 Please check the permissions.
@@ -2177,7 +2192,7 @@ Auto-save disabled.</source>
         <translation>&amp;Панели</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2435"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2456"/>
         <source>Compiled on: %1</source>
         <translation>Собран: %1</translation>
     </message>
@@ -2194,7 +2209,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">Официальный сайт: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2427"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2438"/>
         <source>Version: %1</source>
         <translation>Версия: %1</translation>
     </message>
@@ -2211,17 +2226,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1413"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1411"/>
         <source>Warning: File already opened : </source>
         <translation>Предупреждение: файл уже открыт: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1556"/>
         <source>Cannot save the file </source>
         <translation>Невозможно сохранить файл </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1560"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
         <source> , please check the filename and permissions.</source>
         <translation> , проверьте правильность имени файла и права доступа.</translation>
     </message>
@@ -2230,17 +2245,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Пожалуйста, рассмотрите возможность сделать пожертвование на поддержку исходного кода и сайта.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="806"/>
         <source>Su&amp;b-Window mode</source>
         <translation>Режим &amp;окон</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="814"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
         <source>Tile &amp;Vertically</source>
         <translation>Мозаика по &amp;вертикали</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
         <source>Ta&amp;b mode</source>
         <translation>Режим в&amp;кладок</translation>
     </message>
@@ -2249,17 +2264,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Поря&amp;док отрисовки</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1233"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1231"/>
         <source>New document from template: </source>
         <translation>Новый документ из шаблона: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1281"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1279"/>
         <source>Select Template aborted</source>
         <translation>Выбор шаблона прерван</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1657"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1655"/>
         <source>Auto-saving failed</source>
         <translation>Ошибка при автосохранении</translation>
     </message>
@@ -2277,17 +2292,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">Инструменты CAD</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1707"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1705"/>
         <source>Export as</source>
         <translation>Экспортировать</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2429"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2449"/>
         <source>Compiler: Clang %1.%2.%3</source>
         <translation>Компилятор: Clang %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2431"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2451"/>
         <source>Compiler: GNU GCC %1.%2.%3</source>
         <translation>Компилятор: GNU GCC %1.%2.%3</translation>
     </message>
@@ -2296,7 +2311,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">Компилятор: Microsoft Visual C++&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2436"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2457"/>
         <source>Qt Version: %1</source>
         <translation>Версия Qt: %1</translation>
     </message>
@@ -2309,11 +2324,11 @@ Auto-save disabled.</source>
         <translation type="obsolete">&amp;Кривая</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1132"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1507"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1598"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1130"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1505"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1596"/>
         <location filename="../main/qc_applicationwindow.cpp" line="2245"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2701"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
         <source>Draft Mode</source>
         <translation>Режим черновика</translation>
     </message>
@@ -2332,7 +2347,7 @@ Auto-save disabled.</source>
         <translation>Экспорт</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1450"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1448"/>
         <source>Cannot open the file
 %1
 Please check its existence and permissions.</source>
@@ -2341,7 +2356,7 @@ Please check its existence and permissions.</source>
 Проверьте его наличие и права доступа.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1528"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1526"/>
         <source>File &apos;%1&apos; does not exist. Opening aborted</source>
         <translation>Файл «%1» не существует. Операция прервана</translation>
     </message>
@@ -2375,7 +2390,6 @@ Please check its existence and permissions.</source>
         <translation>Выбрать</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="463"/>
         <source>Line</source>
         <translation>Линия</translation>
@@ -2457,27 +2471,27 @@ Please check its existence and permissions.</source>
         <translation>Стыкуемые области</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="174"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="173"/>
         <source>Grid Status</source>
         <translation>Сетка</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2761"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2800"/>
         <source>Toolbars</source>
         <translation>Панели</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2766"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2805"/>
         <source>Dockwidgets</source>
         <translation>Стыкуемые интерфейсы</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3047"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3086"/>
         <source>Device Options</source>
         <translation>Параметры устройства</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3050"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3089"/>
         <source>Device</source>
         <translation>Устройство</translation>
     </message>
@@ -2502,52 +2516,56 @@ Please check its existence and permissions.</source>
         <translation>&amp;Стыкуемый интерфейс</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="328"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="327"/>
         <source>Recent Files</source>
         <translation>Недавние файлы</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2433"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2453"/>
         <source>Compiler: Microsoft Visual C++</source>
         <translation>Компилятор: Microsoft Visual C++</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2437"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2458"/>
         <source>Boost Version: %1.%2.%3</source>
         <translation>Версия Boost: %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2444"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2466"/>
         <source>Copy</source>
         <translation>Копировать</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2452"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2475"/>
         <source>Contributors</source>
         <translation>Участники</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2454"/>
         <source>License</source>
-        <translation>Лицензия</translation>
+        <translation type="vanished">Лицензия</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2468"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2459"/>
         <source>System</source>
         <translation>Система</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3080"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2917"/>
+        <source>Start</source>
+        <translation>Начало</translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3119"/>
         <source>Toolbar Creator</source>
         <translation>Создать панель</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3146"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3185"/>
         <source>Menu Creator</source>
         <translation>Создать меню</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3171"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3210"/>
         <source>Menu Assigner</source>
         <translation>Назначить меню</translation>
     </message>
@@ -2562,7 +2580,7 @@ Please check its existence and permissions.</source>
         <translation>&amp;Чертежи</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2734"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2773"/>
         <source>Help Links</source>
         <translation>Ссылки справки</translation>
     </message>
@@ -5945,7 +5963,8 @@ You can changes these settings later in the Options Dialog of QCad.</source>
     <message>
         <location filename="../ui/forms/qg_dlginitial.ui" line="88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:large; font-weight:600;&quot;&gt;Welcome to LibreCAD&lt;/span&gt;&lt;span style=&quot; font-size:large;&quot;/&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language.&lt;br/&gt;(You can changes these settings later.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:large; font-weight:600;&quot;&gt;Добро пожаловать в LibreCAD&lt;/span&gt;&lt;span style=&quot; font-size:large;&quot;/&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Выберите единицы измерения для новых чертежей и предпочитаемый язык.&lt;br/&gt;(Позже вы сможете изменить эти настройки.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translatorcomment>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:large; font-weight:600;&quot;&gt;Добро пожаловать в LibreCAD&lt;/span&gt;&lt;span style=&quot; font-size:large;&quot;/&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Выберите единицы измерения для новых чертежей и предпочитаемый язык.&lt;br/&gt;(Позже вы сможете изменить эти настройки.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlginitial.ui" line="151"/>
@@ -6400,7 +6419,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
     <message>
         <location filename="../ui/forms/qg_dlgmtext.ui" line="858"/>
         <source>[0780-07BF] Thaana</source>
-        <translation type="unfinished">[0780-07BF] Тана (Мальдивский)</translation>
+        <translation>[0780-07BF] Тана (Мальдивский)</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgmtext.ui" line="863"/>
@@ -7585,7 +7604,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
     <message>
         <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1120"/>
         <source>Length to enlarge over dimension line</source>
-        <translation>Длина увеличения размерной линии.</translation>
+        <translation>Длина увеличения размерной линии</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsdrawing.ui" line="1145"/>
@@ -7944,7 +7963,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
     <message>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1055"/>
         <source>Automatically create new drawing on startup</source>
-        <translation type="unfinished"></translation>
+        <translation>Автоматически создавать новый чертёж при старте</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="1064"/>
@@ -8239,7 +8258,7 @@ Please choose the unit you want to use for new drawings and your preferred langu
     <message>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="182"/>
         <source>Select Fonts Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите папку Шрифтов</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="394"/>
@@ -8255,12 +8274,12 @@ Please choose the unit you want to use for new drawings and your preferred langu
         <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="400"/>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="407"/>
         <source>You must restart LibreCAD to see the changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Вы должны перезапустить LibreCAD, чтобы увидеть изменения.</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.cpp" line="412"/>
         <source>Select Fonts Directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите папку Шрифтов</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsgeneral.ui" line="913"/>
@@ -8336,42 +8355,42 @@ Please choose the unit you want to use for new drawings and your preferred langu
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="17"/>
         <source>Drawing Variables</source>
-        <translation type="unfinished"></translation>
+        <translation>Переменные чертежа</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="54"/>
         <source>Variable</source>
-        <translation type="unfinished"></translation>
+        <translation>Переменная</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="59"/>
         <source>Code</source>
-        <translation type="unfinished"></translation>
+        <translation>Код</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="64"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Значение</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="96"/>
         <source>&amp;OK</source>
-        <translation type="unfinished">&amp;OK</translation>
+        <translation>&amp;OK</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="99"/>
         <source>Alt+O</source>
-        <translation type="unfinished">Alt+O</translation>
+        <translation>Alt+O</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="112"/>
         <source>Cancel</source>
-        <translation type="unfinished">Отмена</translation>
+        <translation>Отмена</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgoptionsvariables.ui" line="115"/>
         <source>Esc</source>
-        <translation type="unfinished">Esc</translation>
+        <translation>Esc</translation>
     </message>
 </context>
 <context>
@@ -9543,17 +9562,17 @@ Please choose the unit you want to use for new drawings and your preferred langu
     <message>
         <location filename="../ui/forms/qg_dlgtext.ui" line="803"/>
         <source>Diameter (⌀)</source>
-        <translation>⌀ (диаметр)</translation>
+        <translation>Диаметр (⌀)</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgtext.ui" line="749"/>
         <source>A&amp;ligned</source>
-        <translation type="unfinished"></translation>
+        <translation>Выр&amp;овнено</translation>
     </message>
     <message>
         <location filename="../ui/forms/qg_dlgtext.ui" line="759"/>
         <source>&amp;Middle</source>
-        <translation type="unfinished">&amp;Середина</translation>
+        <translation>По&amp;средине</translation>
     </message>
 </context>
 <context>
@@ -11199,10 +11218,10 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1300"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1454"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1609"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1651"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1298"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1452"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1607"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1649"/>
         <location filename="../ui/qg_dialogfactory.cpp" line="171"/>
         <source>Warning</source>
         <translation>Предупреждение</translation>
@@ -11504,42 +11523,42 @@ Do you want to replace it?</source>
         <translation type="obsolete">Загрузка библиотечных элементов..</translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="345"/>
+        <location filename="../main/main.cpp" line="340"/>
         <source>Инициализация системных путей и настроек...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="350"/>
+        <location filename="../main/main.cpp" line="345"/>
         <source>Загрузка шрифтов (LFF)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="355"/>
+        <location filename="../main/main.cpp" line="350"/>
         <source>Загрузка штриховок...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="362"/>
+        <location filename="../main/main.cpp" line="357"/>
         <source>Создание рабочего пространства и панелей...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="407"/>
+        <location filename="../main/main.cpp" line="402"/>
         <source>Загрузка документов и плагинов...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="413"/>
+        <location filename="../main/main.cpp" line="408"/>
         <source>Loading File %1..</source>
         <translation>Загрузка файла %1..</translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="439"/>
+        <location filename="../main/main.cpp" line="434"/>
         <source>Готово</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="396"/>
+        <location filename="../main/main.cpp" line="391"/>
         <source>Loading...</source>
         <translation>Загрузка...</translation>
     </message>
@@ -13332,7 +13351,7 @@ Continue?</source>
         <translation>Вид</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2741"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2780"/>
         <location filename="../ui/lc_actiongroupmanager.cpp" line="85"/>
         <source>Widgets</source>
         <translation type="unfinished"></translation>
@@ -13343,44 +13362,44 @@ Continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2737"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2776"/>
         <source>Wiki</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2738"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2777"/>
         <source>User&apos;s Manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2739"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2778"/>
         <source>Commands</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2779"/>
         <source>Style Sheets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2743"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2782"/>
         <source>Release Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2742"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2781"/>
         <source>Forum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../ui/generic/widgetcreator.cpp" line="57"/>
-        <location filename="../ui/generic/widgetcreator.cpp" line="168"/>
-        <location filename="../ui/generic/widgetcreator.cpp" line="222"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="167"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="221"/>
         <source>All</source>
         <translation type="unfinished">Всё</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1491"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1489"/>
         <source>Invalid objects removed:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16528,7 +16547,7 @@ Continue?</source>
     <message>
         <location filename="../actions/rs_actionmodifydeletefree.cpp" line="104"/>
         <source>Parent of second entity is not a polyline</source>
-        <translation>Второй родительский объект не является ломаной.</translation>
+        <translation>Второй родительский объект не является ломаной</translation>
     </message>
     <message>
         <source>Parent of second entity is NULL</source>
@@ -16558,27 +16577,27 @@ Continue?</source>
     <message>
         <location filename="../actions/rs_actionmodifydeletefree.cpp" line="107"/>
         <source>Parent of second entity is nullptr</source>
-        <translation type="unfinished"></translation>
+        <translation>Родитель второго объекта - NullPtr</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifydeletefree.cpp" line="110"/>
         <source>One of the chosen entities is nullptr</source>
-        <translation type="unfinished"></translation>
+        <translation>Один из выбраных объектов - NullPtr</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifydeletefree.cpp" line="137"/>
         <source>Parent of first entity is nullptr</source>
-        <translation type="unfinished"></translation>
+        <translation>Родитель первого объекта - NullPtr</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifydeletefree.cpp" line="141"/>
         <source>First entity is nullptr</source>
-        <translation type="unfinished"></translation>
+        <translation>Первый объект - NullPtr</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifydeletefree.cpp" line="153"/>
         <source>Second entity is nullptr</source>
-        <translation type="unfinished"></translation>
+        <translation>Второй объект - NullPtr</translation>
     </message>
 </context>
 <context>
@@ -16641,32 +16660,32 @@ Continue?</source>
     <message>
         <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="140"/>
         <source>Heal gaps: select at least two connected entities (line, arc or spline).</source>
-        <translation type="unfinished"></translation>
+        <translation>Сшивка разрывов: выберите, как минимум, два элемента (линию, дугу или сплайн).</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="337"/>
         <source>Heal gaps: %1 gap(s) healed (tol=%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Сшивка разрывов: сшито разрывов %1 (с допуском=%2)</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="338"/>
         <source>, contour closed</source>
-        <translation type="unfinished"></translation>
+        <translation>, контуров замкнуто</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="339"/>
         <source>, %1 not connected</source>
-        <translation type="unfinished"></translation>
+        <translation>, %1 не соединено</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="347"/>
         <source>Set tolerance and click Apply (or enter tolerance in command line)</source>
-        <translation type="unfinished"></translation>
+        <translation>Укажите допуск и нажмите Применить (или введите допуск в командной строке)</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionmodifyhealgaps.cpp" line="348"/>
         <source>Cancel</source>
-        <translation type="unfinished">Отмена</translation>
+        <translation>Отмена</translation>
     </message>
 </context>
 <context>
@@ -16982,17 +17001,21 @@ Continue?</source>
     <message>
         <location filename="../actions/rs_actionmodifysortcontour.cpp" line="48"/>
         <source>Sort contour: select at least two connected entities (line, arc or spline).</source>
+        <translation>Сортировка контуров: выберите, как минимум, два соединённых элемента (линию, дугу или сплайн).</translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="50"/>
+        <source>Sort contour: %1 entities chained, %2 not connected (gap?).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="51"/>
         <source>Sort contour: %1 entities chained, %2 not connected (gap?)</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Сортировка контуров: элементов изменено %1, не соединено %2 (нужна сшивка?)</translation>
     </message>
     <message>
-        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="55"/>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="53"/>
         <source>Sort contour: %1 entities chained.</source>
-        <translation type="unfinished"></translation>
+        <translation>Сортировка контуров: элементов изменено %1.</translation>
     </message>
 </context>
 <context>
@@ -17691,12 +17714,12 @@ Continue?</source>
     <message>
         <location filename="../actions/rs_actionselect.cpp" line="111"/>
         <source>Select to sort contour</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите контур для сортировки</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionselect.cpp" line="114"/>
         <source>Select contour to heal gaps</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите контур для сшивки</translation>
     </message>
     <message>
         <location filename="../actions/rs_actionselect.cpp" line="117"/>
@@ -19263,34 +19286,39 @@ Continue?</source>
         <translation>Параметры биссектрисы</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="56"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="62"/>
         <source>Length:</source>
         <translation>Длина:</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="66"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="72"/>
         <source>Length of bisector</source>
         <translation>Длина биссектрисы</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="73"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="85"/>
+        <source>Number of bisectors</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="88"/>
         <source>Number:</source>
         <translation>Количество:</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="83"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="104"/>
         <source>Number of bisectors to create</source>
         <translation>Количество создаваемых биссектрис</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="93"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="120"/>
         <source>Draw bisector between midpoints of start and end points of two lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="96"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="123"/>
         <source>Between lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Между линиями</translation>
     </message>
 </context>
 <context>
@@ -19762,7 +19790,7 @@ Continue?</source>
     <message>
         <location filename="../ui/forms/lc_dlgasciifile.cpp" line="236"/>
         <source>File...</source>
-        <translation type="unfinished"></translation>
+        <translation>Файл...</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_dlgasciifile.cpp" line="243"/>
@@ -20006,7 +20034,7 @@ Continue?</source>
     <message>
         <location filename="../ui/forms/lc_dlgasciifile.cpp" line="176"/>
         <source>Layer:</source>
-        <translation type="unfinished">Слой:</translation>
+        <translation>Слой:</translation>
     </message>
 </context>
 <context>

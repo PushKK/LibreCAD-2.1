@@ -2893,7 +2893,7 @@ void QC_ApplicationWindow::slotShowStartPage() {
     auto* startWidget = new LC_StartWidget(this, mdiAreaCAD);
     QMdiSubWindow* subWin = mdiAreaCAD->addSubWindow(startWidget);
     subWin->setAttribute(Qt::WA_DeleteOnClose);
-    subWin->setWindowTitle(tr("Начало"));
+    subWin->setWindowTitle(tr("Start"));
     subWin->setWindowIcon(QIcon(":/main/librecad.png"));
 
     // Разворачиваем на всю рабочую область (как вкладку во FreeCAD)

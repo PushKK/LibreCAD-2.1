@@ -20,7 +20,7 @@ LC_StartWidget::LC_StartWidget(QC_ApplicationWindow* mainWin, QWidget* parent)
     : QWidget(parent)
     , appWin(mainWin)
 {
-    setWindowTitle(tr("Начало"));
+    setWindowTitle(tr("Start"));
     setWindowIcon(QIcon(":/main/librecad.png"));
 
     auto* rootLayout = new QVBoxLayout(this);
@@ -220,7 +220,7 @@ QWidget* LC_StartWidget::createRecentCard(const QString& filePath) {
         else if (bytes < 1024 * 1024) sizeStr = QString("%1 KB").arg(bytes / 1024.0, 0, 'f', 1);
         else sizeStr = QString("%1 MB").arg(bytes / (1024.0 * 1024.0), 0, 'f', 2);
     } else {
-        sizeStr = tr("Файл не найден");
+        sizeStr = tr("File not found");
     }
 
     auto* btn = new QPushButton(this);

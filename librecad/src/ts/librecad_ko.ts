@@ -1298,8 +1298,8 @@ distance between points=%2 is larger than diameter=%3</source>
     <name>LC_StartWidget</name>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="23"/>
-        <source>Начало</source>
-        <translation type="unfinished"></translation>
+        <source>Start</source>
+        <translation type="unfinished">시작</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="60"/>
@@ -1372,13 +1372,13 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
-        <source>Recent files list is empty...</source>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
+        <source>File not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
-        <source>Файл не найден</source>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
+        <source>Recent files list is empty...</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -1558,16 +1558,19 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>선택(&amp;S)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="718"/>
         <source>&amp;Line</source>
         <translation>선(&amp;L)</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="711"/>
         <source>&amp;Point</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="725"/>
         <source>&amp;Arc</source>
         <translation type="unfinished">호(&amp;A)</translation>
@@ -1632,47 +1635,47 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="obsolete">디버깅(&amp;b)</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
         <source>&amp;Cascade</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="811"/>
         <source>&amp;Tile</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="815"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
         <source>Tile &amp;Horizontally</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1072"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1070"/>
         <source>Creating new file...</source>
         <translation>새 파일 만들기...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1125"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
         <source>unnamed document %1</source>
         <translation>이름없는 문서%1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2793"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2832"/>
         <source>Opening recent file...</source>
         <translation>최근 파일 열기...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1523"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1521"/>
         <source>Loaded document: </source>
         <translation>읽은 문서:</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1529"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1527"/>
         <source>Opening aborted</source>
         <translation>열기 취소</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1930"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1928"/>
         <source>Printing...</source>
         <translation>인쇄하기...</translation>
     </message>
@@ -1706,48 +1709,48 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>%1 인쇄 미리보기</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1180"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1178"/>
         <source>New Drawing created.</source>
         <translation>새 도면 작성.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1543"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1541"/>
         <source>Saving drawing...</source>
         <translation>도면 저장하기...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1555"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1618"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1553"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1616"/>
         <source>Saved drawing: %1</source>
         <translation>저장 도면 : %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1586"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1584"/>
         <source>Saving drawing under new filename...</source>
         <translation>새 이름으로 도면 저장하기...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1670"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1668"/>
         <source>Exporting drawing...</source>
         <translation>도면 내보내기...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1760"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1758"/>
         <source>Exported: %1</source>
         <translation>내보냄: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1800"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1798"/>
         <source>Exporting...</source>
         <translation>내보내는 중...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1874"/>
         <source>Export complete</source>
         <translation>내보내기 완료</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1878"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
         <source>Export failed!</source>
         <translation>내보내기 실패!</translation>
     </message>
@@ -1757,41 +1760,51 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>인쇄 완료</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2851"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2858"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2441"/>
+        <source>Build: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2445"/>
+        <source>PreRelease</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2459"/>
+        <source>System</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2890"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2897"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="847"/>
         <source>Manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2852"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2891"/>
         <source>Help manual file (LibreCAD_%1_%2.pdf) not found in resources/docs.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2859"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2898"/>
         <source>Failed to open PDF viewer for:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2878"/>
-        <source>Начало</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3005"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3044"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="334"/>
         <source>Command line</source>
         <translation>명령행</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1121"/>
         <source>Block &apos;%1&apos;</source>
         <translation>블록 &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1297"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1295"/>
         <source>Cannot open the file
 %1
 Please check the permissions.</source>
@@ -1800,7 +1813,7 @@ Please check the permissions.</source>
 권한을 점검해 보십시오.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1610"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1608"/>
         <source>Cannot save the file
 %1
 Please check the permissions.</source>
@@ -1842,17 +1855,17 @@ Please check the permissions.</source>
         <translation type="obsolete">그림 삽입</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1639"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1637"/>
         <source>Auto-saving drawing...</source>
         <translation>도면 자동 저장...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1647"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1645"/>
         <source>Auto-saved drawing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1652"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1650"/>
         <source>Cannot auto-save the file
 %1
 Please check the permissions.
@@ -1881,7 +1894,7 @@ Auto-save disabled.</source>
         <translation>도구막대(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2435"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2456"/>
         <source>Compiled on: %1</source>
         <translation>컴파일: %1</translation>
     </message>
@@ -1898,7 +1911,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">주요 웹사이트:</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2427"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2438"/>
         <source>Version: %1</source>
         <translation>버전:%1</translation>
     </message>
@@ -1907,17 +1920,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">SCM 개정: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1413"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1411"/>
         <source>Warning: File already opened : </source>
         <translation>경고:파일이 이미 열려있음:</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1556"/>
         <source>Cannot save the file </source>
         <translation>파일을 저장할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1560"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
         <source> , please check the filename and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1926,17 +1939,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">소스 코드와 웹사이트의 유지보수에 도움을 주는 LibreCAD에 기부를 고려해 주시기 바랍니다.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="806"/>
         <source>Su&amp;b-Window mode</source>
         <translation>부속(&amp;b)-창 모드</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="814"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
         <source>Tile &amp;Vertically</source>
         <translation>수직(&amp;V) 바둑판식 배열</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
         <source>Ta&amp;b mode</source>
         <translation>탭(&amp;b) 모드</translation>
     </message>
@@ -1945,17 +1958,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">그리기 정렬(&amp;O)</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1233"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1231"/>
         <source>New document from template: </source>
         <translation>템플리트에서 새 문서:</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1281"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1279"/>
         <source>Select Template aborted</source>
         <translation>선택한 템플리트 취소</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1657"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1655"/>
         <source>Auto-saving failed</source>
         <translation>자동 저장 실패</translation>
     </message>
@@ -1993,17 +2006,17 @@ Auto-save disabled.</source>
         <translation type="obsolete">CAD 도구</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1707"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1705"/>
         <source>Export as</source>
         <translation>다른이름으로 내보내기</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2429"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2449"/>
         <source>Compiler: Clang %1.%2.%3</source>
         <translation>컴파일러: Clang %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2431"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2451"/>
         <source>Compiler: GNU GCC %1.%2.%3</source>
         <translation>컴파일러: GNU GCC %1 %2 %3</translation>
     </message>
@@ -2012,7 +2025,7 @@ Auto-save disabled.</source>
         <translation type="obsolete">컴파일러: Microsoft Visual C++&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2436"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2457"/>
         <source>Qt Version: %1</source>
         <translation>QT 버전:%1</translation>
     </message>
@@ -2025,11 +2038,11 @@ Auto-save disabled.</source>
         <translation type="obsolete">자유곡선(&amp;S)</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1132"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1507"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1598"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1130"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1505"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1596"/>
         <location filename="../main/qc_applicationwindow.cpp" line="2245"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2701"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
         <source>Draft Mode</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2044,14 +2057,14 @@ Auto-save disabled.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1450"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1448"/>
         <source>Cannot open the file
 %1
 Please check its existence and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1528"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1526"/>
         <source>File &apos;%1&apos; does not exist. Opening aborted</source>
         <translation>파일 &apos;%1&apos;이 존재하지 않습니다. 파일열기가 취소되었습니다.</translation>
     </message>
@@ -2077,7 +2090,6 @@ Please check its existence and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="463"/>
         <source>Line</source>
         <translation type="unfinished">선</translation>
@@ -2100,13 +2112,11 @@ Please check its existence and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="456"/>
         <source>Point</source>
         <translation type="unfinished">점</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="470"/>
         <source>Arc</source>
         <translation type="unfinished">호</translation>
@@ -2152,27 +2162,27 @@ Please check its existence and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="174"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="173"/>
         <source>Grid Status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2761"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2800"/>
         <source>Toolbars</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2766"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2805"/>
         <source>Dockwidgets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3047"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3086"/>
         <source>Device Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3050"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3089"/>
         <source>Device</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2197,52 +2207,52 @@ Please check its existence and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="328"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="327"/>
         <source>Recent Files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2433"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2453"/>
         <source>Compiler: Microsoft Visual C++</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2437"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2458"/>
         <source>Boost Version: %1.%2.%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2444"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2466"/>
         <source>Copy</source>
         <translation type="unfinished">복사하기</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2452"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2475"/>
         <source>Contributors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2454"/>
-        <source>License</source>
+        <location filename="../main/qc_applicationwindow.cpp" line="2477"/>
+        <source>QCad License</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2468"/>
-        <source>System</source>
-        <translation type="unfinished"></translation>
+        <location filename="../main/qc_applicationwindow.cpp" line="2917"/>
+        <source>Start</source>
+        <translation type="unfinished">시작</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3080"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3119"/>
         <source>Toolbar Creator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3146"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3185"/>
         <source>Menu Creator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3171"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3210"/>
         <source>Menu Assigner</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2257,7 +2267,7 @@ Please check its existence and permissions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2734"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2773"/>
         <source>Help Links</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7933,10 +7943,10 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1300"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1454"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1609"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1651"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1298"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1452"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1607"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1649"/>
         <location filename="../ui/qg_dialogfactory.cpp" line="171"/>
         <source>Warning</source>
         <translation type="unfinished">경고</translation>
@@ -8208,42 +8218,42 @@ Do you want to replace it?</source>
         <translation type="vanished">불러오기..</translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="345"/>
+        <location filename="../main/main.cpp" line="340"/>
         <source>Инициализация системных путей и настроек...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="350"/>
+        <location filename="../main/main.cpp" line="345"/>
         <source>Загрузка шрифтов (LFF)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="355"/>
+        <location filename="../main/main.cpp" line="350"/>
         <source>Загрузка штриховок...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="362"/>
+        <location filename="../main/main.cpp" line="357"/>
         <source>Создание рабочего пространства и панелей...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="407"/>
+        <location filename="../main/main.cpp" line="402"/>
         <source>Загрузка документов и плагинов...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="413"/>
+        <location filename="../main/main.cpp" line="408"/>
         <source>Loading File %1..</source>
         <translation>파일 %1 불러오기..</translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="439"/>
+        <location filename="../main/main.cpp" line="434"/>
         <source>Готово</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="396"/>
+        <location filename="../main/main.cpp" line="391"/>
         <source>Loading...</source>
         <translation>불러오기...</translation>
     </message>
@@ -10019,7 +10029,7 @@ Continue?</source>
         <translation type="unfinished">보기</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2741"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2780"/>
         <location filename="../ui/lc_actiongroupmanager.cpp" line="85"/>
         <source>Widgets</source>
         <translation type="unfinished"></translation>
@@ -10030,44 +10040,44 @@ Continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2737"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2776"/>
         <source>Wiki</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2738"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2777"/>
         <source>User&apos;s Manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2739"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2778"/>
         <source>Commands</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2779"/>
         <source>Style Sheets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2743"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2782"/>
         <source>Release Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2742"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2781"/>
         <source>Forum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../ui/generic/widgetcreator.cpp" line="57"/>
-        <location filename="../ui/generic/widgetcreator.cpp" line="168"/>
-        <location filename="../ui/generic/widgetcreator.cpp" line="222"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="167"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="221"/>
         <source>All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1491"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1489"/>
         <source>Invalid objects removed:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12313,12 +12323,12 @@ Continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="51"/>
-        <source>Sort contour: %1 entities chained, %2 not connected (gap?)</source>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="50"/>
+        <source>Sort contour: %1 entities chained, %2 not connected (gap?).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="55"/>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="53"/>
         <source>Sort contour: %1 entities chained.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13427,32 +13437,37 @@ Continue?</source>
         <translation type="unfinished">이등분선 옵션</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="56"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="62"/>
         <source>Length:</source>
         <translation type="unfinished">길이:</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="66"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="72"/>
         <source>Length of bisector</source>
         <translation type="unfinished">이등분의 길이</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="73"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="85"/>
+        <source>Number of bisectors</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="88"/>
         <source>Number:</source>
         <translation type="unfinished">개수:</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="83"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="104"/>
         <source>Number of bisectors to create</source>
         <translation type="unfinished">만들 이등분의 수</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="93"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="120"/>
         <source>Draw bisector between midpoints of start and end points of two lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="96"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="123"/>
         <source>Between lines</source>
         <translation type="unfinished"></translation>
     </message>

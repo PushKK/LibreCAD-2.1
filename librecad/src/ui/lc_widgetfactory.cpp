@@ -207,19 +207,19 @@ void LC_WidgetFactory::createLeftSidebar(int columns, int icon_size)
 // Панель "Точки"
     LC_DockWidget* dock_point = new LC_DockWidget(main_window);
     dock_point->setObjectName("dock_point");
-    dock_point->setWindowTitle(QC_ApplicationWindow::tr("Point"));
+    dock_point->setWindowTitle(QC_ApplicationWindow::tr("&Point"));
     dock_point->add_actions(point_actions, columns, icon_size);
 
 // Панель "Линии"
     LC_DockWidget* dock_line = new LC_DockWidget(main_window);
     dock_line->setObjectName("dock_line");
-    dock_line->setWindowTitle(QC_ApplicationWindow::tr("Line"));
+    dock_line->setWindowTitle(QC_ApplicationWindow::tr("&Line"));
     dock_line->add_actions(line_actions, columns, icon_size);
 
 // Панель "Дуги"
     LC_DockWidget* dock_arc = new LC_DockWidget(main_window);
     dock_arc->setObjectName("dock_arc");
-    dock_arc->setWindowTitle(QC_ApplicationWindow::tr("Arc"));
+    dock_arc->setWindowTitle(QC_ApplicationWindow::tr("&Arc"));
     dock_arc->add_actions(arc_actions, columns, icon_size);
 
 // Панель "Окружности"

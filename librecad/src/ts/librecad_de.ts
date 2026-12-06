@@ -1477,8 +1477,8 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
     <name>LC_StartWidget</name>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="23"/>
-        <source>Начало</source>
-        <translation type="unfinished"></translation>
+        <source>Start</source>
+        <translation type="unfinished">Start</translation>
     </message>
     <message>
         <location filename="../ui/forms/lc_startwidget.cpp" line="60"/>
@@ -1551,13 +1551,13 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
-        <source>Recent files list is empty...</source>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
+        <source>File not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/lc_startwidget.cpp" line="223"/>
-        <source>Файл не найден</source>
+        <location filename="../ui/forms/lc_startwidget.cpp" line="276"/>
+        <source>Recent files list is empty...</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -1745,28 +1745,29 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
         <translation>Aus&amp;wahl</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="711"/>
         <source>&amp;Point</source>
         <translation type="unfinished">&amp;Punkt</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="210"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="456"/>
         <source>Point</source>
         <translation type="unfinished">Punkt</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="470"/>
         <source>Arc</source>
         <translation type="unfinished">Kreisbogen</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="718"/>
         <source>&amp;Line</source>
         <translation>&amp;Linie</translation>
     </message>
     <message>
+        <location filename="../ui/lc_widgetfactory.cpp" line="222"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="725"/>
         <source>&amp;Arc</source>
         <translation type="unfinished">Kreis&amp;bogen</translation>
@@ -1853,42 +1854,47 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
         <translation type="obsolete">Bereit.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
         <source>&amp;Cascade</source>
         <translation>&amp;Kaskadieren</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="811"/>
         <source>&amp;Tile</source>
         <translation>&amp;Anordnen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="815"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="813"/>
         <source>Tile &amp;Horizontally</source>
         <translation>&amp;horizontal anordnen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1072"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1070"/>
         <source>Creating new file...</source>
         <translation>Erstelle neue Datei...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1125"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
         <source>unnamed document %1</source>
         <translation>Unbenanntes Dokument %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2793"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2477"/>
+        <source>QCad License</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2832"/>
         <source>Opening recent file...</source>
         <translation>Kürzlich benutzte Dateien...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1523"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1521"/>
         <source>Loaded document: </source>
         <translation>Geladenes Dokument: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1529"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1527"/>
         <source>Opening aborted</source>
         <translation>Öffnen abgebrochen</translation>
     </message>
@@ -1901,7 +1907,7 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
         <translation type="obsolete">Speichern unter neuem Namen...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1930"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1928"/>
         <source>Printing...</source>
         <translation>Drucken...</translation>
     </message>
@@ -1992,48 +1998,48 @@ Datum: %1</translation>
         <translation>Druckvorschau für %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1180"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1178"/>
         <source>New Drawing created.</source>
         <translation>Neue Zeichnung erstellt.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1543"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1541"/>
         <source>Saving drawing...</source>
         <translation>Speichere Zeichnung...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1555"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1618"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1553"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1616"/>
         <source>Saved drawing: %1</source>
         <translation>Gespeicherte Zeichnung: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1586"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1584"/>
         <source>Saving drawing under new filename...</source>
         <translation>Speichere Zeichnung unter neuem Namen...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1670"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1668"/>
         <source>Exporting drawing...</source>
         <translation>Exportiere Zeichnung...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1760"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1758"/>
         <source>Exported: %1</source>
         <translation>Exportiert: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1800"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1798"/>
         <source>Exporting...</source>
         <translation>Exportiere...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1874"/>
         <source>Export complete</source>
         <translation>Export abgeschlossen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1878"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1876"/>
         <source>Export failed!</source>
         <translation>Export fehlgeschlagen!</translation>
     </message>
@@ -2043,34 +2049,39 @@ Datum: %1</translation>
         <translation>Drucken abgeschlossen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2852"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2441"/>
+        <source>Build: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2445"/>
+        <source>PreRelease</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2891"/>
         <source>Help manual file (LibreCAD_%1_%2.pdf) not found in resources/docs.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2859"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2898"/>
         <source>Failed to open PDF viewer for:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2878"/>
-        <source>Начало</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3005"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3044"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="334"/>
         <source>Command line</source>
         <translation>Kommandozeile</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1123"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1121"/>
         <source>Block &apos;%1&apos;</source>
         <translation>Block &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1297"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1295"/>
         <source>Cannot open the file
 %1
 Please check the permissions.</source>
@@ -2079,7 +2090,7 @@ Please check the permissions.</source>
 nicht &#xa0;öffnen, bitte Berechtigungen prüfen.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1610"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1608"/>
         <source>Cannot save the file
 %1
 Please check the permissions.</source>
@@ -2096,8 +2107,8 @@ nicht speichern, bitte Berechtigung prüfen.</translation>
         <translation type="obsolete">Online Manual anzeigen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2851"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2858"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2890"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2897"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="847"/>
         <source>Manual</source>
         <translation type="unfinished">Handbuch</translation>
@@ -2188,17 +2199,17 @@ Sie können Ihre Arbeit jetzt speichern.</translation>
         <translation type="obsolete">Bild einfügen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1639"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1637"/>
         <source>Auto-saving drawing...</source>
         <translation>automatisches Speichern der Zeichnung...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1647"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1645"/>
         <source>Auto-saved drawing</source>
         <translation>Zeichnung automatisch gespeichert</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1652"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1650"/>
         <source>Cannot auto-save the file
 %1
 Please check the permissions.
@@ -2223,7 +2234,7 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation>&amp;Werkzeugleisten</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2435"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2456"/>
         <source>Compiled on: %1</source>
         <translation>Erstellt am: %1</translation>
     </message>
@@ -2240,7 +2251,7 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">Offizielle Internetseite: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2427"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2438"/>
         <source>Version: %1</source>
         <translation>Version: %1</translation>
     </message>
@@ -2253,17 +2264,17 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1413"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1411"/>
         <source>Warning: File already opened : </source>
         <translation>Warnung - Datei ist bereits geöffnet: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1556"/>
         <source>Cannot save the file </source>
         <translation>Datei kann nicht gespeichert werden </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1560"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1558"/>
         <source> , please check the filename and permissions.</source>
         <translation>, bitte Dateinamen und Zugriffsrechte prüfen. </translation>
     </message>
@@ -2272,17 +2283,17 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">Bitte unterstützen Sie LibreCAD mit einer Spende und helfen Sie damit den Quellcode und die Internetseite weiter zu pflegen.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="806"/>
         <source>Su&amp;b-Window mode</source>
         <translation>&amp;Mehrfach-Fenster-Modus</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="814"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="812"/>
         <source>Tile &amp;Vertically</source>
         <translation>&amp;Vertikal</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="810"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="808"/>
         <source>Ta&amp;b mode</source>
         <translation>Ta&amp;b-Modus</translation>
     </message>
@@ -2291,17 +2302,17 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">&amp;Anordnen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1233"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1231"/>
         <source>New document from template: </source>
         <translation>Neues Dokument von Vorlage: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1281"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1279"/>
         <source>Select Template aborted</source>
         <translation>Vorlagenauswahl abgebrochen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1657"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1655"/>
         <source>Auto-saving failed</source>
         <translation>Automatisches Speichern fehlgeschlagen</translation>
     </message>
@@ -2319,17 +2330,17 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">CAD Werkzeuge</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1707"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1705"/>
         <source>Export as</source>
         <translation>Exportieren als</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2429"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2449"/>
         <source>Compiler: Clang %1.%2.%3</source>
         <translation>Compiler: Clang %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2431"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2451"/>
         <source>Compiler: GNU GCC %1.%2.%3</source>
         <translation>Compiler: GNU GCC %1.%2.%3</translation>
     </message>
@@ -2338,7 +2349,7 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">Compiler: Microsoft Visual C++&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2436"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2457"/>
         <source>Qt Version: %1</source>
         <translation>Qt Version: %1</translation>
     </message>
@@ -2347,11 +2358,11 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation type="obsolete">Hilfedateien nicht gefunden</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1132"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1507"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1598"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1130"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1505"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1596"/>
         <location filename="../main/qc_applicationwindow.cpp" line="2245"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2701"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
         <source>Draft Mode</source>
         <translation>Entwurfsmodus</translation>
     </message>
@@ -2370,7 +2381,7 @@ Automatisches speichern wurde deaktiviert.</translation>
         <translation>Exportieren</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1450"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1448"/>
         <source>Cannot open the file
 %1
 Please check its existence and permissions.</source>
@@ -2379,7 +2390,7 @@ Please check its existence and permissions.</source>
 Bitte Existenz und Zugriffsrechte prüfen.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1528"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1526"/>
         <source>File &apos;%1&apos; does not exist. Opening aborted</source>
         <translation>Datei &apos;%1&apos; existiert nicht. Öffnen abgebrochen</translation>
     </message>
@@ -2405,7 +2416,6 @@ Bitte Existenz und Zugriffsrechte prüfen.</translation>
         <translation>Auswählen</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="216"/>
         <location filename="../ui/lc_widgetfactory.cpp" line="463"/>
         <source>Line</source>
         <translation>Linie</translation>
@@ -2475,27 +2485,27 @@ Bitte Existenz und Zugriffsrechte prüfen.</translation>
         <translation>Andockflächen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="174"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="173"/>
         <source>Grid Status</source>
         <translation>Rasterstatus</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2761"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2800"/>
         <source>Toolbars</source>
         <translation>Werkzeugleisten</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2766"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2805"/>
         <source>Dockwidgets</source>
         <translation>Andockwidgets</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3047"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3086"/>
         <source>Device Options</source>
         <translation>Geräteoptionen</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3050"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3089"/>
         <source>Device</source>
         <translation>Gerät</translation>
     </message>
@@ -2523,52 +2533,56 @@ Bitte Existenz und Zugriffsrechte prüfen.</translation>
         <translation>Andockwid&amp;gets</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="328"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="327"/>
         <source>Recent Files</source>
         <translation>zuletzt verwendete Dateien</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2433"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2453"/>
         <source>Compiler: Microsoft Visual C++</source>
         <translation>Kompiler: Microsoft Visual C++</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2437"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2458"/>
         <source>Boost Version: %1.%2.%3</source>
         <translation>Boost Version: %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2444"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2466"/>
         <source>Copy</source>
         <translation>Kopieren</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2452"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2475"/>
         <source>Contributors</source>
         <translation>Entwickler</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2454"/>
         <source>License</source>
-        <translation>Lizenz</translation>
+        <translation type="vanished">Lizenz</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2468"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2459"/>
         <source>System</source>
         <translation>System</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3080"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2917"/>
+        <source>Start</source>
+        <translation type="unfinished">Start</translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3119"/>
         <source>Toolbar Creator</source>
         <translation>Werkzeugleiste erstellen...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3146"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3185"/>
         <source>Menu Creator</source>
         <translation>Menü erstellen...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3171"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3210"/>
         <source>Menu Assigner</source>
         <translation>Menü zuweisen...</translation>
     </message>
@@ -2583,7 +2597,7 @@ Bitte Existenz und Zugriffsrechte prüfen.</translation>
         <translation>&amp;Fenster</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2734"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2773"/>
         <source>Help Links</source>
         <translation>Hilfe Links</translation>
     </message>
@@ -11613,10 +11627,10 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1300"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1454"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1609"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1651"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1298"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1452"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1607"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1649"/>
         <location filename="../ui/qg_dialogfactory.cpp" line="171"/>
         <source>Warning</source>
         <translation>Warnung</translation>
@@ -11918,42 +11932,42 @@ Wollen Sie die Datei überschreiben?</translation>
         <translation type="obsolete">Lade Bibliothek Pfade..</translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="345"/>
+        <location filename="../main/main.cpp" line="340"/>
         <source>Инициализация системных путей и настроек...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="350"/>
+        <location filename="../main/main.cpp" line="345"/>
         <source>Загрузка шрифтов (LFF)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="355"/>
+        <location filename="../main/main.cpp" line="350"/>
         <source>Загрузка штриховок...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="362"/>
+        <location filename="../main/main.cpp" line="357"/>
         <source>Создание рабочего пространства и панелей...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="407"/>
+        <location filename="../main/main.cpp" line="402"/>
         <source>Загрузка документов и плагинов...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="413"/>
+        <location filename="../main/main.cpp" line="408"/>
         <source>Loading File %1..</source>
         <translation>Lade Datei %1..</translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="439"/>
+        <location filename="../main/main.cpp" line="434"/>
         <source>Готово</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/main.cpp" line="396"/>
+        <location filename="../main/main.cpp" line="391"/>
         <source>Loading...</source>
         <translation>Lade...</translation>
     </message>
@@ -13732,7 +13746,7 @@ Fortfahren?</translation>
         <translation>Ansicht</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2741"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2780"/>
         <location filename="../ui/lc_actiongroupmanager.cpp" line="85"/>
         <source>Widgets</source>
         <translation>Widgets</translation>
@@ -13743,27 +13757,27 @@ Fortfahren?</translation>
         <translation>Editoren</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2737"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2776"/>
         <source>Wiki</source>
         <translation>Wiki</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2738"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2777"/>
         <source>User&apos;s Manual</source>
         <translation>Benutzerhandbuch</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2739"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2778"/>
         <source>Commands</source>
         <translation>Kommandos</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2740"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2779"/>
         <source>Style Sheets</source>
         <translation>Stylesheets</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2743"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2782"/>
         <source>Release Information</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13772,19 +13786,19 @@ Fortfahren?</translation>
         <translation type="vanished">Benutzerdefinierte Widgets</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2742"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2781"/>
         <source>Forum</source>
         <translation>Forum</translation>
     </message>
     <message>
         <location filename="../ui/generic/widgetcreator.cpp" line="57"/>
-        <location filename="../ui/generic/widgetcreator.cpp" line="168"/>
-        <location filename="../ui/generic/widgetcreator.cpp" line="222"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="167"/>
+        <location filename="../ui/generic/widgetcreator.cpp" line="221"/>
         <source>All</source>
         <translation>Alle</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1491"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1489"/>
         <source>Invalid objects removed:</source>
         <translation>Ungültige Objekte entfernt:</translation>
     </message>
@@ -17590,12 +17604,12 @@ Fortfahren?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="51"/>
-        <source>Sort contour: %1 entities chained, %2 not connected (gap?)</source>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="50"/>
+        <source>Sort contour: %1 entities chained, %2 not connected (gap?).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="55"/>
+        <location filename="../actions/rs_actionmodifysortcontour.cpp" line="53"/>
         <source>Sort contour: %1 entities chained.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -20269,32 +20283,37 @@ Fortfahren?</translation>
         <translation>Optionen für Winkelhalbierende</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="56"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="62"/>
         <source>Length:</source>
         <translation>Länge:</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="66"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="72"/>
         <source>Length of bisector</source>
         <translation>Länge der Winkelhalbierenden</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="73"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="85"/>
+        <source>Number of bisectors</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="88"/>
         <source>Number:</source>
         <translation>Anzahl:</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="83"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="104"/>
         <source>Number of bisectors to create</source>
         <translation>Anzahl Winkelhalbierende</translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="93"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="120"/>
         <source>Draw bisector between midpoints of start and end points of two lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="96"/>
+        <location filename="../ui/forms/qg_linebisectoroptions.ui" line="123"/>
         <source>Between lines</source>
         <translation type="unfinished"></translation>
     </message>

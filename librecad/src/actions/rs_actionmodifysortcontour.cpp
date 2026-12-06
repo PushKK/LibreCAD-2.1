@@ -45,11 +45,9 @@ void RS_ActionModifySortContour::trigger() {
     int chained = container->sortContour(1.0e-4, &unchained);
 
     if (chained == -2) {
-        RS_DIALOGFACTORY->commandMessage(tr("Sort contour: select at least "
-            "two connected entities (line, arc or spline)."));
+        RS_DIALOGFACTORY->commandMessage(tr("Sort contour: select at least two connected entities (line, arc or spline)."));
     } else if (unchained > 0) {
-        RS_DIALOGFACTORY->commandMessage(tr("Sort contour: %1 entities chained, "
-            "%2 not connected (gap?)")
+        RS_DIALOGFACTORY->commandMessage(tr("Sort contour: %1 entities chained, %2 not connected (gap?).")
             .arg(chained).arg(unchained));
     } else {
         RS_DIALOGFACTORY->commandMessage(tr("Sort contour: %1 entities chained.")
