@@ -15,12 +15,12 @@
 ** but WITHOUT ANY WARRANTY; without even the implied warranty of
 ** MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 ** GNU General Public License for more details.
-** 
+**
 ** You should have received a copy of the GNU General Public License
 ** along with this program; if not, write to the Free Software
 ** Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
 **
-** This copyright notice MUST APPEAR in all copies of the script!  
+** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
 
@@ -41,18 +41,18 @@ class RS_FilterLFF : public RS_FilterInterface {
 public:
     RS_FilterLFF();
     ~RS_FilterLFF() {}
-	
+
 /**
 * @return RS2::FormatLFF.
 */
 RS2::FormatType rtti() const{
         return RS2::FormatLFF;
 }
-	
+
     virtual bool canImport(const QString& /*fileName*/, RS2::FormatType t) const {
         return (t==RS2::FormatLFF);
     }
-	
+
     virtual bool canExport(const QString& /*fileName*/, RS2::FormatType t) const {
         return (t==RS2::FormatLFF);
     }

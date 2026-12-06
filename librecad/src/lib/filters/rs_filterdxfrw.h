@@ -61,7 +61,7 @@ class RS_FilterDXFRW : public RS_FilterInterface, DRW_Interface {
 public:
     RS_FilterDXFRW();
     ~RS_FilterDXFRW();
-        
+
     virtual bool canImport(const QString &/*fileName*/, RS2::FormatType t) const {
 #ifdef DWGSUPPORT
         return (t==RS2::FormatDXFRW || t==RS2::FormatDWG);
@@ -69,7 +69,7 @@ public:
         return (t==RS2::FormatDXFRW);
 #endif
         }
-        
+
     virtual bool canExport(const QString &/*fileName*/, RS2::FormatType t) const {
         return (t==RS2::FormatDXFRW || t==RS2::FormatDXFRW2004 || t==RS2::FormatDXFRW2000
                 || t==RS2::FormatDXFRW14 || t==RS2::FormatDXFRW12);
@@ -156,9 +156,9 @@ public:
 
 /*	void writeEntityContainer(DL_WriterA& dw, RS_EntityContainer* con,
                 const DRW_Entity& attrib);
-	void writeAtomicEntities(DL_WriterA& dw, RS_EntityContainer* c, 
+	void writeAtomicEntities(DL_WriterA& dw, RS_EntityContainer* c,
                 const DRW_Entity& attrib, RS2::ResolveLevel level);*/
-	
+
 
     void setEntityAttributes(RS_Entity* entity, const DRW_Entity* attrib);
     void getEntityAttributes(DRW_Entity* ent, const RS_Entity* entity);
@@ -184,7 +184,7 @@ public:
 
 	static RS2::Unit numberToUnit(int num);
 	static int unitToNumber(RS2::Unit unit);
-	
+
         static bool isVariableTwoDimensional(const QString& var);
 
     static RS_FilterInterface* createFilter(){return new RS_FilterDXFRW();}

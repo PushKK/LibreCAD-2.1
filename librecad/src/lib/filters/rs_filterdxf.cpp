@@ -683,7 +683,7 @@ RS_DimensionData RS_FilterDXF::convDimensionData(
 
     // middlepoint of text can be 0/0 which is considered to be invalid (!):
     //  0/0 because older QCad versions save the middle of the text as 0/0
-    //  althought they didn't suport saving of the middle of the text.
+    //  althought they didn't support saving of the middle of the text.
     if (fabs(data.mpx)<1.0e-6 && fabs(data.mpy)<1.0e-6) {
         midP = RS_Vector(false);
     }
@@ -1849,8 +1849,7 @@ void RS_FilterDXF::writeSplinePoints(DL_WriterA& dw,
 	{
 		if(numCtrl > 1)
 		{
-			dxf.writeLine(dw, cp.at(0).x, cp.at(0).y, 0.0,
-				cp.at(1).x, cp.at(1).y, 0.0), attrib);
+			dxf.writeLine(dw, cp.at(0).x, cp.at(0).y, 0.0, cp.at(1).x, cp.at(1).y, 0.0, attrib);
 		}
 		return;
 	}
@@ -1868,7 +1867,7 @@ void RS_FilterDXF::writeSplinePoints(DL_WriterA& dw,
 	// write spline knots:
 	int k = 3;
 	DL_KnotData kd;
-	for(int i = 1; i <= numKnots; i++) 
+	for(int i = 1; i <= numKnots; i++)
 	{
 		if(i <= 3) kd = DL_KnotData(0.0);
 		else if(i <= numCtrl)
@@ -3369,4 +3368,3 @@ bool RS_FilterDXF::isVariableTwoDimensional(const QString& var) {
 }
 
 // EOF
-

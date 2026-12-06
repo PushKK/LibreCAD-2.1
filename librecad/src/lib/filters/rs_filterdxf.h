@@ -7,7 +7,7 @@
 **
 **
 ** This file may be distributed and/or modified under the terms of the
-** GNU General Public License version 2 as published by the Free Software 
+** GNU General Public License version 2 as published by the Free Software
 ** Foundation and appearing in the file gpl-2.0.txt included in the
 ** packaging of this file.
 **
@@ -15,12 +15,12 @@
 ** but WITHOUT ANY WARRANTY; without even the implied warranty of
 ** MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 ** GNU General Public License for more details.
-** 
+**
 ** You should have received a copy of the GNU General Public License
 ** along with this program; if not, write to the Free Software
 ** Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
 **
-** This copyright notice MUST APPEAR in all copies of the script!  
+** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
 
@@ -56,14 +56,15 @@ class DL_WriterA;
  * @author Andrew Mustun
  */
 class RS_FilterDXF : public RS_FilterInterface, DL_CreationInterface {
+    Q_OBJECT
 public:
     RS_FilterDXF();
     ~RS_FilterDXF();
-	
+
     virtual bool canImport(const QString &/*fileName*/, RS2::FormatType t) const {
         return (t==RS2::FormatDXFOLD);
 	}
-	
+
 	virtual bool canExport(const QString &fileName, RS2::FormatType t) const {
         return (t==RS2::FormatDXFOLD || t==RS2::FormatDXFOLD12);
     }
@@ -137,9 +138,9 @@ public:
     void writeEntity(DL_WriterA& dw, RS_Entity* e, const DL_Attributes& attrib);
 	void writePoint(DL_WriterA& dw, RS_Point* p, const DL_Attributes& attrib);
 	void writeLine(DL_WriterA& dw, RS_Line* l, const DL_Attributes& attrib);
-	void writePolyline(DL_WriterA& dw, 
+	void writePolyline(DL_WriterA& dw,
 		RS_Polyline* l, const DL_Attributes& attrib);
-	void writeSpline(DL_WriterA& dw, 
+	void writeSpline(DL_WriterA& dw,
 		RS_Spline* s, const DL_Attributes& attrib);
 	void writeSplinePoints(DL_WriterA& dw,
         LC_SplinePoints* s, const DL_Attributes& attrib);
@@ -148,17 +149,17 @@ public:
 	void writeEllipse(DL_WriterA& dw, RS_Ellipse* s, const DL_Attributes& attrib);
 	void writeInsert(DL_WriterA& dw, RS_Insert* i, const DL_Attributes& attrib);
 	void writeText(DL_WriterA& dw, RS_Text* t, const DL_Attributes& attrib);
-	void writeDimension(DL_WriterA& dw, RS_Dimension* d, 
+	void writeDimension(DL_WriterA& dw, RS_Dimension* d,
 		const DL_Attributes& attrib);
 	void writeLeader(DL_WriterA& dw, RS_Leader* l, const DL_Attributes& attrib);
 	void writeHatch(DL_WriterA& dw, RS_Hatch* h, const DL_Attributes& attrib);
 	void writeSolid(DL_WriterA& dw, RS_Solid* s, const DL_Attributes& attrib);
 	void writeImage(DL_WriterA& dw, RS_Image* i, const DL_Attributes& attrib);
-	void writeEntityContainer(DL_WriterA& dw, RS_EntityContainer* con, 
+	void writeEntityContainer(DL_WriterA& dw, RS_EntityContainer* con,
 		const DL_Attributes& attrib);
-	void writeAtomicEntities(DL_WriterA& dw, RS_EntityContainer* c, 
+	void writeAtomicEntities(DL_WriterA& dw, RS_EntityContainer* c,
 		const DL_Attributes& attrib, RS2::ResolveLevel level);
-	
+
     void writeImageDef(DL_WriterA& dw, RS_Image* i);
 
     void setEntityAttributes(RS_Entity* entity, const DL_Attributes& attrib);
@@ -186,7 +187,7 @@ public:
 
 	static RS2::Unit numberToUnit(int num);
 	static int unitToNumber(RS2::Unit unit);
-	
+
         static bool isVariableTwoDimensional(const QString& var);
 
     static RS_FilterInterface* createFilter(){return new RS_FilterDXF();}

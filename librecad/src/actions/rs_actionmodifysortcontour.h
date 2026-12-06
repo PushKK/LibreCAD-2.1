@@ -33,6 +33,7 @@
  * Sorts the selected entities into a continuous contour.
  */
 class RS_ActionModifySortContour : public RS_ActionInterface {
+    Q_OBJECT
 public:
     RS_ActionModifySortContour(RS_EntityContainer& container,
                                RS_GraphicView& graphicView);

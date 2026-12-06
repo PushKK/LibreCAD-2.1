@@ -1073,7 +1073,7 @@ QC_MDIWindow* QC_ApplicationWindow::slotFileNew(RS_Document* doc) {
 
     RS_DEBUG->print("  creating MDI window");
 
-    QC_MDIWindow* w = new QC_MDIWindow(doc, mdiAreaCAD, 0);
+    QC_MDIWindow* w = new QC_MDIWindow(doc, mdiAreaCAD, Qt::WindowFlags());
 
     window_list << w;
 
@@ -1940,12 +1940,14 @@ void QC_ApplicationWindow::slotFilePrint(bool printPDF) {
     }else
         printer.setPaperSize(paperSize);
 //    qDebug()<<"paper size=("<<printer.paperSize(QPrinter::Millimeter).width()<<", "<<printer.paperSize(QPrinter::Millimeter).height()<<")";
-    if (landscape) {
-        printer.setOrientation(QPrinter::Landscape);
-    } else {
-        printer.setOrientation(QPrinter::Portrait);
-    }
-    QString     strDefaultFile("");
+//    if (landscape) {
+//        printer.setPageOrientation(QPageLayout::Landscape);
+//    } else {
+//        printer.setPageOrientation(QPageLayout::Portrait);
+//    }
+    printer.setPageOrientation(landscape ? QPageLayout::Landscape
+                                     : QPageLayout::Portrait);
+    QString strDefaultFile("");
     RS_SETTINGS->beginGroup("/Print");
     strDefaultFile = RS_SETTINGS->readEntry("/FileName", "");
     printer.setOutputFileName(strDefaultFile);
@@ -2127,7 +2129,7 @@ void QC_ApplicationWindow::slotFilePrintPreview(bool on)
                 //generate a new print preview
                 RS_DEBUG->print("QC_ApplicationWindow::slotFilePrintPreview(): create");
 
-                QC_MDIWindow* w = new QC_MDIWindow(parent->getDocument(), mdiAreaCAD, 0);
+                QC_MDIWindow* w = new QC_MDIWindow(parent->getDocument(), mdiAreaCAD, Qt::WindowFlags());
                 QMdiSubWindow* subWindow=mdiAreaCAD->addSubWindow(w);
                 subWindow->showMaximized();
                 parent->addChildWindow(w);
@@ -2624,6 +2626,7 @@ void QC_ApplicationWindow::keyPressEvent(QKeyEvent* e)
 
         case Qt::Key_Escape:
             slotBack();
+            [[fallthrough]];
 
         case Qt::Key_Return:
         case Qt::Key_Enter:
@@ -3343,7 +3346,7 @@ void QC_ApplicationWindow::destroyMenu(const QString& menu_name)
     settings.endGroup();
 }
 
-void QC_ApplicationWindow::changeEvent(QEvent* event)
+void QC_ApplicationWindow::changeEvent(QEvent* /*event*/)
 {
     // author: ravas
 
