@@ -93,14 +93,14 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineHorizontal");
     a_map["DrawLineHorizontal"] = action;
 
-    action = new QAction(tr("Vertical"), agm->line);
+    action = new QAction(tr("&Vertical"), agm->line);
     action->setIcon(QIcon(":/icons/line_vertical.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineVertical()));
     action->setObjectName("DrawLineVertical");
     a_map["DrawLineVertical"] = action;
 
-//    action = new QAction(tr("Vertical"), agm->line);
+//    action = new QAction(tr("&Vertical"), agm->line);
 //    connect(action, SIGNAL(triggered()),
 //    action_handler, SLOT(slotDrawLineHorVert()));
 //    action->setObjectName("DrawLineHorVert");
@@ -1053,15 +1053,15 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawImage");
     a_map["DrawImage"] = action;
 
-// Import Block
-    action = new QAction(tr("Import &Block"), agm->file);
+// Import file as Block
+    action = new QAction(tr("Import file as &Block"), agm->file);
     action->setIcon(QIcon(":/icons/import_block.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportBlock()));
     action->setObjectName("BlocksImport");
     a_map["BlocksImport"] = action;
 
 // Import Font
-    action = new QAction(tr("Import Font (TTF)..."), agm->file);
+    action = new QAction(tr("Import Font (TTF)"), agm->file);
     action->setIcon(QIcon(":/icons/import_font.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportFont()));
     action->setObjectName("FontImport");
