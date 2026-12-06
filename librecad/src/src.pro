@@ -10,23 +10,33 @@ DISABLE_POSTSCRIPT = false
 DEFINES += DWGSUPPORT
 DEFINES -= JWW_WRITE_SUPPORT
 
-# About LibreCAD version
+# LibreCAD version and build
 LC_VERSION=
 LC_BUILD=
-LC_PRERELEASE = TRUE
+LC_PRERELEASE = false
 
 exists(../../.git) {
     LC_VERSION = $$system(git describe --always 2>/dev/null)
+    LC_VERSION = $$replace(LC_VERSION, "-.*$", "")   # убираем build
     LC_BUILD = $$system(git rev-parse --short HEAD)
 }
-isEmpty(LC_BUILD) {
-    LC_BUILD = $${LC_VERSION}
-}
+
+#isEmpty(LC_BUILD) {
+#    LC_BUILD = $${LC_VERSION}
+#}
+
+DEFINES += LC_VERSION_STR=\"\\\"$${LC_VERSION}\\\"\"
+DEFINES += LC_BUILD_STR=\"\\\"$${LC_BUILD}\\\"\"
 
 message(LibreCAD version \"$${LC_VERSION}\")
 message(LibreCAD build: \"$${LC_BUILD}\")
-message(LibreCAD prerelease: \"$${LC_PRERELEASE}\")
 
+contains(LC_PRERELEASE, true) {
+    DEFINES += LC_PRERELEASE=1
+    message(LibreCAD prerelease: \"$${LC_PRERELEASE}\")
+} else {
+    DEFINES += LC_PRERELEASE=0
+}
 
 # Store intermedia stuff somewhere else
 GENERATED_DIR = ../../generated/librecad
@@ -85,9 +95,9 @@ win32 {
     RC_FILE = ../res/main/librecad.rc
 
     # add MSYSGIT_DIR = PathToGitBinFolder (without quotes) in custom.pro file, for commit hash in about dialog
-    !isEmpty( MSYSGIT_DIR ) {
-        LC_VERSION = $$system( \"$$MSYSGIT_DIR/git.exe\" describe --tags || echo "$${LC_VERSION}")
-    }
+#    !isEmpty( MSYSGIT_DIR ) {
+#        LC_VERSION = $$system( \"$$MSYSGIT_DIR/git.exe\" describe --tags || echo "$${LC_VERSION}")
+#    }
 
     contains(DISABLE_POSTSCRIPT, false) {
         QMAKE_POST_LINK = "$$_PRO_FILE_PWD_/../../scripts/postprocess-win.bat" $$LC_VERSION
@@ -104,16 +114,16 @@ win32 {
 #    }
 }
 
-DEFINES += LC_VERSION=\"$$LC_VERSION\"
-
 # Additional libraries to load
 LIBS += -L../../generated/lib  \
     -ldxfrw \
     -ljwwlib
 
 INCLUDEPATH += \
-    ../../libraries/libdxfrw/src \
     ../../libraries/jwwlib/src \
+    ../../libraries/libdxfrw/src \
+    ../res \
+    actions \
     cmd \
     lib/actions \
     lib/creation \
@@ -127,14 +137,12 @@ INCLUDEPATH += \
     lib/math \
     lib/modification \
     lib/printing \
-    actions \
     main \
-    test \
     plugins \
+    test \
     ui \
     ui/forms \
-    ui/generic \
-    ../res
+    ui/generic
 
 RESOURCES += ../res/extui/extui.qrc
 # Файлы лицензий

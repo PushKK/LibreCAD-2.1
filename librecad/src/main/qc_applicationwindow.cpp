@@ -154,7 +154,6 @@ QC_ApplicationWindow::QC_ApplicationWindow()
 //    connect(this, SIGNAL(printPreviewChanged(bool)), ag_manager, SLOT(toggleTools(bool)));
 
     QSettings settings;
-
     options->device = settings.value("Hardware/Device", "Mouse").toString();
 
     RS_DEBUG->print("QC_ApplicationWindow::QC_ApplicationWindow: setting icon");
@@ -342,12 +341,12 @@ QC_ApplicationWindow::QC_ApplicationWindow()
         autosaveTimer->start(ms);
     }
 
-    // Disable menu and toolbar items
-    emit windowsChanged(false);
-
     RS_COMMANDS->updateAlias();
     //plugin load
     loadPlugins();
+
+    // Disable menu and toolbar items
+    emit windowsChanged(false);
 
     statusBar()->showMessage(qApp->applicationName() + " Ready", 2000);
 }
@@ -586,7 +585,6 @@ void QC_ApplicationWindow::initSettings()
     RS_DEBUG->print("QC_ApplicationWindow::initSettings()");
 
     QSettings settings;
-
     settings.beginGroup("Geometry");
     restoreState(settings.value("StateOfWidgets", "").toByteArray());
     dock_areas.left->setChecked(settings.value("LeftDockArea", 0).toBool());
@@ -2404,7 +2402,7 @@ void QC_ApplicationWindow::slotImportFont() {
     dlg.exec();
 }
 
-
+// Окно "О программе"
 void QC_ApplicationWindow::showAboutWindow()
 {
     // author: ravas
@@ -2412,37 +2410,59 @@ void QC_ApplicationWindow::showAboutWindow()
     QDialog dlg;
     dlg.setWindowTitle(tr("About"));
 
-    auto layout = new QVBoxLayout;
-    dlg.setLayout(layout);
+    auto main_layout = new QHBoxLayout;
+    main_layout->setContentsMargins(12, 12, 12, 12);
+    dlg.setLayout(main_layout);
 
+    // Логотип слева
+    auto logo_label = new QLabel;
+    logo_label->setPixmap(QPixmap(":/main/intro_librecad.png"));
+    main_layout->addWidget(logo_label, 0, Qt::AlignTop);
+
+    // Текст справа
     auto frame = new QGroupBox(qApp->applicationName());
-    layout->addWidget(frame);
+    main_layout->addWidget(frame);
 
     auto f_layout = new QVBoxLayout;
     frame->setLayout(f_layout);
 
-    // Compiler macro list in Qt source tree
-    // Src/qtbase/src/corelib/global/qcompilerdetection.h
+    QString info;
 
-    QString info
-    (
-        tr("Version: %1").arg(XSTR(LC_VERSION)) + "\n" +
-        #if defined(Q_CC_CLANG)
-            tr("Compiler: Clang %1.%2.%3").arg(__clang_major__).arg(__clang_minor__).arg(__clang_patchlevel__) + "\n" +
-        #elif defined(Q_CC_GNU)
-            tr("Compiler: GNU GCC %1.%2.%3").arg(__GNUC__).arg(__GNUC_MINOR__).arg(__GNUC_PATCHLEVEL__) + "\n" +
-        #elif defined(Q_CC_MSVC)
-            tr("Compiler: Microsoft Visual C++") + "\n" +
-        #endif
-        tr("Compiled on: %1").arg(__DATE__) + "\n" +
-        tr("Qt Version: %1").arg(qVersion()) + "\n" +
-        tr("Boost Version: %1.%2.%3").arg(BOOST_VERSION / 100000).arg(BOOST_VERSION / 100 % 1000).arg(BOOST_VERSION % 100)
-    );
+    #ifdef LC_VERSION_STR
+        QString version = QString::fromLatin1(LC_VERSION_STR);
+    #else
+    // Если не определено при сборке
+        QString version = "2.1.4";
+    #endif
+
+    info += tr("Version: %1").arg(version) + "\n";
+
+    #ifdef LC_BUILD_STR
+        info += tr("Build: %1").arg(QString::fromLatin1(LC_BUILD_STR)) + "\n";
+    #endif
+
+    #if defined(LC_PRERELEASE) && LC_PRERELEASE
+        info += tr("PreRelease") + "\n";
+    #endif
+
+    #if defined(Q_CC_CLANG)
+        info += tr("Compiler: Clang %1.%2.%3").arg(__clang_major__).arg(__clang_minor__).arg(__clang_patchlevel__) + "\n";
+    #elif defined(Q_CC_GNU)
+        info += tr("Compiler: GNU GCC %1.%2.%3").arg(__GNUC__).arg(__GNUC_MINOR__).arg(__GNUC_PATCHLEVEL__) + "\n";
+    #elif defined(Q_CC_MSVC)
+        info += tr("Compiler: Microsoft Visual C++") + "\n";
+    #endif
+
+    info += tr("Compiled on: %1").arg(__DATE__) + "\n";
+    info += tr("Qt Version: %1").arg(qVersion()) + "\n";
+    info += tr("Boost Version: %1.%2.%3").arg(BOOST_VERSION / 100000).arg(BOOST_VERSION / 100 % 1000).arg(BOOST_VERSION % 100) + "\n";
+    info += tr("System") + ": " + QSysInfo::prettyProductName();
 
     auto app_info = new QLabel(info);
     app_info->setTextInteractionFlags(Qt::TextSelectableByMouse);
     f_layout->addWidget(app_info);
 
+    // Кнопка "Копировать" по центру
     auto copy_button = new QPushButton(tr("Copy"));
     // copy_button->setSizePolicy(QSizePolicy::Maximum, QSizePolicy::Maximum);
     f_layout->addWidget(copy_button);
@@ -2484,9 +2504,7 @@ void QC_ApplicationWindow::showAboutWindow()
     if (dlg.exec())
     {
         QClipboard* clipboard = QApplication::clipboard();
-        #if QT_VERSION >= 0x050400
-           info += "\n" + tr("System") + ": " + QSysInfo::prettyProductName();
-        #endif
+//        info += "\n" + tr("System") + ": " + QSysInfo::prettyProductName();
         clipboard->setText(info);
     }
 }
@@ -3271,7 +3289,6 @@ void QC_ApplicationWindow::assignMenu(const QString& activator, const QString& m
     // author: ravas
 
     QSettings settings;
-
     settings.beginGroup("Activators");
     settings.setValue(activator, menu_name);
     settings.endGroup();
