@@ -29,11 +29,14 @@
 
 #include <algorithm>
 #include <QApplication>
+#include <QCoreApplication>
 #include <QDebug>
 #include <QElapsedTimer>
+#include <QFile>
 #include <QLinearGradient>
 #include <QLocale>
 #include <QPainter>
+#include <QObject>
 #include <QPointer>
 #include <QSettings>
 #include <QSplashScreen>
@@ -52,6 +55,12 @@
 /**
  * Main. Creates Application window.
  */
+
+static bool isPortableVersion()
+{
+    return QFile::exists(QCoreApplication::applicationDirPath() + "/qt.conf");
+}
+
 int main(int argc, char** argv)
 {
     RS_DEBUG->setLevel(RS_Debug::D_WARNING);
@@ -195,7 +204,6 @@ int main(int argc, char** argv)
     QString unit = settings.value("Defaults/Unit", "Invalid").toString();
 
 
-
     RS_DEBUG->print("main: loading translation..");
 
     settings.beginGroup("Appearance");
@@ -216,6 +224,7 @@ int main(int argc, char** argv)
         } else {
             lang = "en";
         }
+
 // Сохраняем настройки языка интерфейса
         settings.setValue("Language", lang);
     }
@@ -230,10 +239,6 @@ int main(int argc, char** argv)
 
     RS_SYSTEM->loadTranslation(lang, langCmd);
     RS_DEBUG->print("main: loading translation: OK");
-
-
-
-
 
     // При первом запуске показываем окно и делаем настройки:
     // show initial config dialog:
@@ -252,11 +257,6 @@ int main(int argc, char** argv)
         RS_DEBUG->print("main: show initial config dialog: OK");
     }
 
-// Проверить
-//    auto splash = new QSplashScreen;
-//    bool show_splash = settings.value("Startup/ShowSplash", 1).toBool();
-
-//    QSplashScreen *splash = new QSplashScreen;
     QPointer<QSplashScreen> splash = new QSplashScreen;
     bool show_splash = (settings.value("Startup/ShowSplash", 1).toInt() != 0);
 
@@ -312,7 +312,7 @@ int main(int argc, char** argv)
             p.setPen(QColor(180, 200, 220));
             p.drawText(textRect,
                        Qt::AlignVCenter | Qt::AlignRight,
-                       QString("LibreCAD 2.1 Custom"));
+                       QString(app.applicationName() + " Custom"));
 
             splash->setPixmap(basePix);
         } else {
@@ -342,27 +342,35 @@ int main(int argc, char** argv)
             QThread::msleep(15);
         }
 
-        updateSplash(QObject::tr("Инициализация системных путей и настроек..."), 10);
+        updateSplash(QObject::tr("Init system paths and settings..."), 10);
         RS_DEBUG->print("main: splashscreen: OK");
     }
 
     RS_DEBUG->print("main: init fontlist..");
-    updateSplash(QObject::tr("Загрузка шрифтов (LFF)..."), 25);
+    updateSplash(QObject::tr("Loading Fonts (LFF)..."), 25);
     RS_FONTLIST->init();
     RS_DEBUG->print("main: init fontlist: OK");
 
     RS_DEBUG->print("main: init patternlist..");
-    updateSplash(QObject::tr("Загрузка штриховок..."), 45);
+    updateSplash(QObject::tr("Loading Patterns..."), 45);
     RS_PATTERNLIST->init();
     RS_DEBUG->print("main: init patternlist: OK");
 
 
 
     RS_DEBUG->print("main: creating main window..");
-    updateSplash(QObject::tr("Создание рабочего пространства и панелей..."), 65);
+    updateSplash(QObject::tr("Creating workspace and panels..."), 65);
     QC_ApplicationWindow appWin;
     RS_DEBUG->print("main: setting caption");
-    appWin.setWindowTitle(app.applicationName());
+//    appWin.setWindowTitle(app.applicationName());
+
+
+// Проверяем - портативная ли версия
+    QString mainTitle = app.applicationName();
+    if (isPortableVersion()) {
+        mainTitle += " [" + QObject::tr("Portable version") + "]";
+    }
+    appWin.setWindowTitle(mainTitle);
 
     RS_DEBUG->print("main: show main window");
 

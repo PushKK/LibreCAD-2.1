@@ -392,6 +392,9 @@ private:
 
     // --- Strings ---
     QString style_sheet_path;
+
+    bool isPortableVersion() const;
+
 };
 
 

@@ -31,6 +31,7 @@
 #include <QDesktopServices>
 #include <QDir>
 #include <QDockWidget>
+#include <QFile>
 #include <QFileDialog>
 #include <QFileInfo>
 #include <QImageWriter>
@@ -1358,6 +1359,11 @@ void QC_ApplicationWindow::slotFileOpen() {
  *	Returns:			void
  *	*/
 
+bool QC_ApplicationWindow::isPortableVersion() const
+{
+    return QFile::exists(QCoreApplication::applicationDirPath() + "/qt.conf");
+}
+
 QString QC_ApplicationWindow::
     format_filename_caption(const QString &qstring_in)
 {
@@ -1500,6 +1506,13 @@ void QC_ApplicationWindow::
                 /*	Format and set caption.
                  *	----------------------- */
         w->setWindowTitle(format_filename_caption(fileName));
+
+       // Портативная версия
+        if (isPortableVersion()) {
+            QString draft_string = " ["+tr("Portable version")+"]";
+        }
+
+        // Draft mode
         if (settings.value("Appearance/DraftMode", 0).toBool())
         {
             QString draft_string = " ["+tr("Draft Mode")+"]";
@@ -2420,7 +2433,11 @@ void QC_ApplicationWindow::showAboutWindow()
     main_layout->addWidget(logo_label, 0, Qt::AlignTop);
 
     // Текст справа
-    auto frame = new QGroupBox(qApp->applicationName());
+    auto frame = new QGroupBox(qApp->applicationName() + " Custom");
+    // «Портативная версия» после lupdate/lrelease
+    if (isPortableVersion()) {
+        frame -> setTitle(QString("%1 [%2]").arg(qApp->applicationName() + " Custom", tr("Portable version")));
+    }
     main_layout->addWidget(frame);
 
     auto f_layout = new QVBoxLayout;

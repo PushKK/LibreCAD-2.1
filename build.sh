@@ -9,9 +9,12 @@ set -e
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 JOBS=$(nproc)
 BIN_PATH="$PROJECT_DIR/unix/librecad"
+PORT_PATH="$PROJECT_DIR/portable/librecad"
 
 # Очистить после сборки
 DO_CLEAN=0
+# Сборка портативной версии
+DO_PORT=0
 # Запустить после сборки
 DO_RUN=0
 # Запустить как в первый раз
@@ -22,6 +25,7 @@ DO_HELP=0
 for arg in "$@"; do
     case "$arg" in
         clean) DO_CLEAN=1 ;;
+        port)  DO_PORT=1 ;;
         run)   DO_RUN=1 ;;
         first) DO_FIRST=1 ;;
         help) DO_HELP=1 ;;
@@ -44,6 +48,7 @@ cd "$PROJECT_DIR"
 if [ "$DO_HELP" -eq 1 ]; then
     echo "Помощь по командам:
 clean - Очистить после сборки
+port  - Сборка портативной версии
 run   - Запустить после сборки
 first - Запустить, как в первый раз
 help  - Показать справку
@@ -104,13 +109,22 @@ if [ "$DO_FIRST" -eq 1 ]; then
 
 fi
 
-notify "LibreCAD" "Попытка запуска."
+RUN_PATH=""
+if [ "$DO_PORT" -eq 1 ]; then
+    notify "LibreCAD" "Попытка запуска портативной версии:"
+    RUN_PATH="$PORT_PATH"
+else
+    notify "LibreCAD" "Попытка запуска обычной версии:"
+    RUN_PATH="$BIN_PATH"
+fi
+
 
 if [ "$DO_RUN" -eq 1 ]; then
-    if [ -x "$BIN_PATH" ]; then
+
+    if [ -x "$RUN_PATH" ]; then
         echo "--- Запуск LibreCAD ---"
-        nohup "$BIN_PATH" >/dev/null 2>&1 &
+        nohup "$RUN_PATH" >/dev/null 2>&1 &
     else
-        echo "Исполняемый файл не найден: $BIN_PATH"
+        echo "Исполняемый файл не найден: $RUN_PATH"
     fi
 fi
