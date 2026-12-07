@@ -2474,9 +2474,13 @@ void QC_ApplicationWindow::showAboutWindow()
     (
         QString("<a href=\"https://github.com/LibreCAD/LibreCAD/graphs/contributors\">%1</a>").arg(tr("Contributors"))
         + "<br/>" +
-        QString("<a href=\"license\">%1</a>").arg(tr("QCad License"))
+        QString("<a href=\"lc_license\">%1</a>").arg(tr("LibreCAD License"))
         + "<br/>" +
-        QString("<a href=\"https://github.com/LibreCAD/LibreCAD/tree/%1\">%2</a>").arg(XSTR(LC_VERSION)).arg("The Code")
+        QString("<a href=\"qc_license\">%1</a>").arg(tr("QCad License"))
+        + "<br/>" +
+        QString("<a href=\"https://github.com/LibreCAD/LibreCAD/tree/2.1\">%2</a>").arg("The Original Code")
+        + "<br/>" +
+        QString("<a href=\"https://github.com/PushKK/LibreCAD-2.1\">%2</a>").arg("The Custom Code")
     );
 
     auto links_label = new QLabel(links);
@@ -2485,19 +2489,25 @@ void QC_ApplicationWindow::showAboutWindow()
     f_layout->addWidget(links_label);
 
     connect(links_label, &QLabel::linkActivated, [](const QString& link){
-        if (link == "license") {
-            // извлекаем лицензию из ресурсов во временный файл
-            QFile resFile(":/license/QC_LICENSE");
-            resFile.open(QIODevice::ReadOnly);
-            QString tmpPath = QDir::temp().filePath("QC_LICENSE.txt");
+        auto openResourceLicense = [](const QString& resPath, const QString& outFileName) {
+            QFile resFile(resPath);
+            if (!resFile.open(QIODevice::ReadOnly)) return;
+            QString tmpPath = QDir::temp().filePath(outFileName);
             {
                 QFile tmp(tmpPath);
-                tmp.open(QIODevice::WriteOnly);
-                tmp.write(resFile.readAll());
-            } // файл закрыт здесь — просмотрщик получит полностью записанный документ
+                if (tmp.open(QIODevice::WriteOnly)) {
+                    tmp.write(resFile.readAll());
+                }
+            }
             QDesktopServices::openUrl(QUrl::fromLocalFile(tmpPath));
+        };
+
+        if (link == "lc_license") {
+            openResourceLicense(":/license/LC_LICENSE", "LC_LICENSE.txt");
+        } else if (link == "qc_license") {
+            openResourceLicense(":/license/QC_LICENSE", "QC_LICENSE.txt");
         } else {
-            QDesktopServices::openUrl(QUrl(link));     // остальные ссылки — как раньше
+            QDesktopServices::openUrl(QUrl(link));
         }
     });
 

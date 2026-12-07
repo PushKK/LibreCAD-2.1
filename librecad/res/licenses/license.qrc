@@ -1,5 +1,6 @@
 <RCC>
   <qresource prefix="/license">
+    <file alias="LC_LICENSE">LC_LICENSE</file>
     <file alias="QC_LICENSE">QC_LICENSE</file>
   </qresource>
 </RCC>
