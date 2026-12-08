@@ -1,21 +1,22 @@
-name: Build Portable LibreCAD
+name: Build Portable LibreCAD (Linux & Windows)
 
 on:
   push:
     branches: [ master ]
-  workflow_dispatch: # позволяет запускать сборку вручную кнопкой на сайте GitHub
+  workflow_dispatch:
 
 jobs:
   build-linux-portable:
+    name: Linux Portable (.tar.gz)
     runs-on: ubuntu-24.04
 
     steps:
-      - name: Получение исходного кода
+      - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # нужно, чтобы git rev-parse корректно считал хэш и теги
+          fetch-depth: 0
 
-      - name: Установка зависимостей Qt5 и библиотек
+      - name: Install Qt5 and build dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y \
@@ -30,18 +31,111 @@ jobs:
             libfreetype-dev \
             pkg-config
 
-      - name: Сборка проекта
+      - name: Build and package Linux Portable
         run: |
-          chmod +x build.sh
-          ./build.sh
+          chmod +x build.sh make_portable.sh
+          ./build.sh port
 
-      - name: Упаковка Portable-архива
-        run: |
-          chmod +x make_portable.sh
-          ./make_portable.sh
-
-      - name: Загрузка готового архива в Artifacts
+      - name: Upload Linux Portable artifact
         uses: actions/upload-artifact@v4
         with:
           name: LibreCAD-2.1-Portable-Linux-x86_64
           path: dist/*.tar.gz
+
+  build-windows-portable:
+    name: Windows Portable (.zip)
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Qt 5.15.2 (MinGW 64-bit)
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: '5.15.2'
+          host: 'windows'
+          target: 'desktop'
+          arch: 'win64_mingw81'
+          modules: 'qtsvg'
+
+      - name: Install Boost, muparser and FreeType via MSYS2
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: false
+          install: >-
+            mingw-w64-x86_64-boost
+            mingw-w64-x86_64-muparser
+            mingw-w64-x86_64-freetype
+
+      - name: Update icons.qrc and configure qmake
+        shell: pwsh
+        run: |
+          # Обновляем icons.qrc на Windows перед qmake
+          $icons = Get-ChildItem -Path "librecad/res/icons" -File | Where-Object { $_.Extension -in '.svg','.png','.gif','.webp' } | Sort-Object Name
+          $lines = @('<!DOCTYPE RCC><RCC version="1.0">', '    <qresource prefix="/icons">')
+          foreach ($icon in $icons) { $lines += "        <file>$($icon.Name)</file>" }
+          $lines += @('    </qresource>', '</RCC>')
+          $lines | Set-Content -Path "librecad/res/icons/icons.qrc" -Encoding UTF8
+
+          # Генерируем custom_files.pri, если он используется в src.pro
+          $customHeaders = Get-ChildItem -Path "librecad/src/actions","librecad/src/ui/forms" -File -Include "lc_dlg*.h","lc_start*.h","qg_modifyheal*.h","rs_actionmodifyheal*.h" | ForEach-Object { $_.FullName.Replace((Resolve-Path "librecad/src").Path + "\", "").Replace("\", "/") } | Sort-Object
+          $customSources = Get-ChildItem -Path "librecad/src/actions","librecad/src/ui/forms" -File -Include "lc_dlg*.cpp","lc_start*.cpp","qg_modifyheal*.cpp","rs_actionmodifyheal*.cpp" | ForEach-Object { $_.FullName.Replace((Resolve-Path "librecad/src").Path + "\", "").Replace("\", "/") } | Sort-Object
+          if ($customHeaders.Count -gt 0 -or $customSources.Count -gt 0) {
+              $pri = @("HEADERS += \") + ($customHeaders | ForEach-Object { "    $_ \" }) + @("", "SOURCES += \") + ($customSources | ForEach-Object { "    $_ \" })
+              $pri | Set-Content -Path "librecad/src/custom_files.pri" -Encoding UTF8
+          }
+
+          # Передаём пути к заголовочным файлам и библиотекам MSYS2 в qmake
+          $msys = "D:\a\_temp\msys64\mingw64"
+          qmake -r "INCLUDEPATH+=$msys/include" "INCLUDEPATH+=$msys/include/freetype2" "LIBS+=-L$msys/lib"
+
+      - name: Compile LibreCAD and plugins
+        shell: pwsh
+        run: |
+          mingw32-make -j$env:NUMBER_OF_PROCESSORS
+          lrelease librecad/src/src.pro
+
+      - name: Assemble Windows Portable folder and ZIP
+        shell: pwsh
+        run: |
+          $dist = "dist/LibreCAD-2.1-Portable-Windows-x64"
+          New-Item -ItemType Directory -Force -Path "$dist/resources/qm" | Out-Null
+
+          # Копируем исполняемый файл
+          Copy-Item "windows/LibreCAD.exe" "$dist/" -ErrorAction SilentlyContinue
+          if (!(Test-Path "$dist/LibreCAD.exe")) {
+              Get-ChildItem -Path "windows" -Filter "*.exe" | Copy-Item -Destination "$dist/"
+          }
+
+          # Копируем ресурсы и переводы
+          if (Test-Path "windows/resources") { Copy-Item "windows/resources/*" "$dist/resources/" -Recurse -Force }
+          Copy-Item "librecad/res/fonts" "$dist/resources/" -Recurse -Force -ErrorAction SilentlyContinue
+          Copy-Item "librecad/res/patterns" "$dist/resources/" -Recurse -Force -ErrorAction SilentlyContinue
+          Copy-Item "librecad/res/library" "$dist/resources/" -Recurse -Force -ErrorAction SilentlyContinue
+          Copy-Item "librecad/ts/*.qm" "$dist/resources/qm/" -Force -ErrorAction SilentlyContinue
+
+          # Создаём qt.conf (активирует isPortableVersion() в LibreCAD!)
+          @"
+          [Paths]
+          Prefix = .
+          Plugins = plugins
+          "@ | Set-Content -Path "$dist/qt.conf" -Encoding ASCII
+
+          # Подтягиваем все DLL Qt5, плагины и зависимости MinGW
+          $exe = Get-ChildItem -Path "$dist" -Filter "*.exe" | Select-Object -First 1
+          windeployqt --release --no-translations --dir "$dist" $exe.FullName
+
+          $msysBin = "D:\a\_temp\msys64\mingw64\bin"
+          Copy-Item "$msysBin\libfreetype-6.dll","$msysBin\libmuparser-2.dll","$msysBin\libgcc_s_seh-1.dll","$msysBin\libstdc++-6.dll","$msysBin\libwinpthread-1.dll","$msysBin\zlib1.dll","$msysBin\libbz2-1.dll","$msysBin\libpng16-16.dll","$msysBin\libharfbuzz-0.dll","$msysBin\libglib-2.0-0.dll","$msysBin\libintl-8.dll","$msysBin\libiconv-2.dll","$msysBin\libpcre2-8-0.dll","$msysBin\libbrotlidec.dll","$msysBin\libbrotlicommon.dll" "$dist/" -ErrorAction SilentlyContinue
+
+          Compress-Archive -Path $dist -DestinationPath "dist/LibreCAD-2.1-Portable-Windows-x64.zip" -Force
+
+      - name: Upload Windows Portable artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LibreCAD-2.1-Portable-Windows-x64
+          path: dist/LibreCAD-2.1-Portable-Windows-x64.zip
