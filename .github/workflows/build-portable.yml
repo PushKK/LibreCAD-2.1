@@ -37,7 +37,7 @@ jobs:
           ./build.sh port
 
       - name: Upload Linux Portable artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: LibreCAD-2.1-Portable-Linux-x86_64
           path: dist/*.tar.gz
