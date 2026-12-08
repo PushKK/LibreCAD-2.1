@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
@@ -37,7 +37,7 @@ jobs:
           ./build.sh port
 
       - name: Upload Linux Portable artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: LibreCAD-2.1-Portable-Linux-x86_64
           path: dist/*.tar.gz
@@ -48,12 +48,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Install Qt 5.15.2 (MinGW 64-bit)
-        uses: jurplel/install-qt-action@v4
+        uses: jurplel/install-qt-action@v5
         with:
           version: '5.15.2'
           host: 'windows'
@@ -135,7 +135,7 @@ jobs:
           Compress-Archive -Path $dist -DestinationPath "dist/LibreCAD-2.1-Portable-Windows-x64.zip" -Force
 
       - name: Upload Windows Portable artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: LibreCAD-2.1-Portable-Windows-x64
           path: dist/LibreCAD-2.1-Portable-Windows-x64.zip
