@@ -58,7 +58,8 @@ jobs:
           msystem: UCRT64
           update: false
           install: >-
-            mingw-w64-ucrt-x86_64-toolchain
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-make
             mingw-w64-ucrt-x86_64-qt5-base
             mingw-w64-ucrt-x86_64-qt5-svg
             mingw-w64-ucrt-x86_64-qt5-tools
@@ -67,6 +68,7 @@ jobs:
             mingw-w64-ucrt-x86_64-muparser
             mingw-w64-ucrt-x86_64-freetype
             mingw-w64-ucrt-x86_64-pkgconf
+            mingw-w64-ucrt-x86_64-toolchain
 
       - name: Configure and compile LibreCAD (Windows)
         shell: msys2 {0}
