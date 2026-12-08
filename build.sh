@@ -37,7 +37,7 @@ notify() {
     local text="$2"
     echo -e "\n=== $title: $text ==="
     if command -v notify-send >/dev/null 2>&1; then
-        notify-send "$title" "$text"
+        notify-send "$title" "$text" || true
     fi
 }
 
@@ -83,8 +83,6 @@ echo "--- Генерация Makefile (qmake) ---"
 qmake -r
 
 echo "--- Сборка основного проекта (в $JOBS потоков) ---"
-#make -j$(nproc)
-#make -j$(nproc) CXX="g++ -Wfatal-errors" && echo "Сборка закончена."
 make -j"$JOBS"
 
 if [ -d "$PROJECT_DIR/plugins/list" ]; then
@@ -95,7 +93,15 @@ if [ -d "$PROJECT_DIR/plugins/list" ]; then
     cd "$PROJECT_DIR"
 fi
 
-notify "LibreCAD" "Сборка закончена."
+if command -v lrelease >/dev/null 2>&1; then
+    echo "--- Компиляция файлов переводов (.qm) ---"
+    mkdir -p "$PROJECT_DIR/unix/resources/qm"
+    lrelease "$PROJECT_DIR/librecad/src/src.pro"
+fi
+
+if command -v notify-send >/dev/null 2>&1; then
+    notify "LibreCAD" "Сборка закончена." || true
+fi
 
 if [ "$DO_FIRST" -eq 1 ]; then
     echo "--- Удаление папки настроек "$HOME/.config/LibreCAD" ---"
@@ -110,19 +116,31 @@ if [ "$DO_FIRST" -eq 1 ]; then
 fi
 
 RUN_PATH=""
+RUN_TEXT=""
 if [ "$DO_PORT" -eq 1 ]; then
-    notify "LibreCAD" "Попытка запуска портативной версии:"
+
+    if [ "$DO_PORT" -eq 1 ]; then
+        echo ""
+        echo "--- Сборка портативного архива ---"
+        bash "$PROJECT_DIR/make_portable.sh"
+    fi
+
     RUN_PATH="$PORT_PATH"
+    RUN_TEXT="Попытка запуска портативной версии:"
 else
-    notify "LibreCAD" "Попытка запуска обычной версии:"
     RUN_PATH="$BIN_PATH"
+    RUN_TEXT="Попытка запуска обычной версии:"
 fi
 
 
 if [ "$DO_RUN" -eq 1 ]; then
 
+    if command -v notify-send >/dev/null 2>&1; then
+        notify "LibreCAD" "$RUN_TEXT" || true
+    fi
+
     if [ -x "$RUN_PATH" ]; then
-        echo "--- Запуск LibreCAD ---"
+        echo "--- LibreCAD найден ---"
         nohup "$RUN_PATH" >/dev/null 2>&1 &
     else
         echo "Исполняемый файл не найден: $RUN_PATH"

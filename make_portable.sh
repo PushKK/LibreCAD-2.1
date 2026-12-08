@@ -40,6 +40,8 @@ cp -a "$UNIX_DIR/resources" "$DIST_DIR/bin/resources"
 # Убираем дубль plugins внутри resources, так как они лежат в bin/plugins
 rm -rf "$DIST_DIR/bin/resources/plugins"
 
+cp -a "$UNIX_DIR/appdata" "$DIST_DIR/bin/appdata"
+
 echo "=== 3. Копирование Qt5 плагинов (platforms, imageformats, iconengines) ==="
 QT_PLUGINS_DIR=$(qmake -query QT_INSTALL_PLUGINS 2>/dev/null || echo "/usr/lib/x86_64-linux-gnu/qt5/plugins")
 for sub in platforms imageformats iconengines xcbglintegrations; do
