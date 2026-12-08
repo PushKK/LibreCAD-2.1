@@ -20,9 +20,8 @@ clean
 custom.*
 
 # Unix generated directories (except Apple)
+dist/
 portable/
-
-# Unix generated directories (except Apple)
 unix/
 
 # Win/MSVC generated files and binaries

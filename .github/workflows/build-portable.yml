@@ -1,0 +1,47 @@
+name: Build Portable LibreCAD
+
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch: # позволяет запускать сборку вручную кнопкой на сайте GitHub
+
+jobs:
+  build-linux-portable:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Получение исходного кода
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # нужно, чтобы git rev-parse корректно считал хэш и теги
+
+      - name: Установка зависимостей Qt5 и библиотек
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            build-essential \
+            qtbase5-dev \
+            qttools5-dev \
+            qttools5-dev-tools \
+            libqt5svg5-dev \
+            qt5-image-formats-plugins \
+            libboost-dev \
+            libmuparser-dev \
+            libfreetype-dev \
+            pkg-config
+
+      - name: Сборка проекта
+        run: |
+          chmod +x build.sh
+          ./build.sh
+
+      - name: Упаковка Portable-архива
+        run: |
+          chmod +x make_portable.sh
+          ./make_portable.sh
+
+      - name: Загрузка готового архива в Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: LibreCAD-2.1-Portable-Linux-x86_64
+          path: dist/*.tar.gz
