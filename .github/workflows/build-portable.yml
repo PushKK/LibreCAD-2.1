@@ -53,7 +53,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install Qt 5.15.2 (MinGW 64-bit)
-        uses: jurplel/install-qt-action@v5
+        uses: jurplel/install-qt-action@v4
         with:
           version: '5.15.2'
           host: 'windows'
