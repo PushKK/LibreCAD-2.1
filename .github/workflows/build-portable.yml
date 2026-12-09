@@ -2,7 +2,8 @@ name: Build Portable LibreCAD (Linux & Windows)
 
 on:
   push:
-    branches: [ master ]
+    tags:
+      - 'PRERELEASE*'
   workflow_dispatch:
 
 env:
