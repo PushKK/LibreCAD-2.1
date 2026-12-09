@@ -87,6 +87,7 @@ unix {
 win32 {
     TARGET = LibreCAD
     DEFINES += QC_APPDIR="\"LibreCAD\""
+    DEFINES -= UNICODE _UNICODE
     RC_FILE = ../res/main/librecad.rc
 
     # add MSYSGIT_DIR = PathToGitBinFolder (without quotes) in custom.pro file, for commit hash in about dialog

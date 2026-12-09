@@ -57,8 +57,7 @@
 */
 //#define MUP_USE_OPENMP
 
-// #if defined(_UNICODE)
-#if 0
+#if defined(_UNICODE)
   /** \brief Definition of the basic parser string type. */
   #define MUP_STRING_TYPE std::wstring
 

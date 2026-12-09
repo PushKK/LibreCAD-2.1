@@ -7,7 +7,7 @@
 QT       -= core gui
 TEMPLATE = lib
 
-CONFIG += c++11 static warn_on
+CONFIG += c++14 static warn_on
 
 DESTDIR = ../../generated/lib
 
@@ -17,8 +17,8 @@ TARGET = $$DLL_NAME
 GENERATED_DIR = ../../generated/lib/muparser
 # Use common project definitions.
 include(../../common.pri)
-QMAKE_CXXFLAGS_DEBUG += -std=c++11
-QMAKE_CXXFLAGS += -std=c++11
+QMAKE_CXXFLAGS_DEBUG += -std=c++14
+QMAKE_CXXFLAGS += -std=c++14
 
 # svg support
 QT -= svg
@@ -46,3 +46,7 @@ SOURCES += \
     src/muParserBytecode.cpp \
     src/muParserBase.cpp \
     src/muParser.cpp
+
+win32 {
+    DEFINES -= UNICODE _UNICODE
+}
