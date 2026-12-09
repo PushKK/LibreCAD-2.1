@@ -294,7 +294,23 @@ QC_ApplicationWindow::QC_ApplicationWindow()
     blockWidget = widget_factory.block_widget;
     commandWidget = widget_factory.command_widget;
 
+// Подменю Файл
     file_menu = widget_factory.file_menu;
+
+// Подменю Недавние файлы
+    recentFiles = new QG_RecentFiles(this, 9);
+    auto recent_menu = new QMenu(tr("Recent Files"), file_menu);
+    recent_menu->setIcon(a_map["FileOpen"]->icon());
+
+    QList<QAction*> file_actions = file_menu->actions();
+    int open_idx = file_actions.indexOf(a_map["FileOpen"]);
+    if (open_idx != -1 && open_idx + 1 < file_actions.size()) {
+        file_menu->insertMenu(file_actions.at(open_idx + 1), recent_menu);
+    } else {
+        file_menu->addMenu(recent_menu);
+    }
+    recentFiles->addFiles(recent_menu);
+
     windowsMenu = widget_factory.windows_menu;
 
     connect(a_map["FileClose"], SIGNAL(triggered(bool)),
@@ -323,11 +339,6 @@ QC_ApplicationWindow::QC_ApplicationWindow()
     }
     RS_DialogFactory::instance()->setFactoryObject(dialogFactory);
     RS_DEBUG->print("setting dialog factory object: OK");
-
-    recentFiles = new QG_RecentFiles(this, 9);
-    auto recent_menu = new QMenu(tr("Recent Files"), file_menu);
-    file_menu->addMenu(recent_menu);
-    recentFiles->addFiles(recent_menu);
 
     RS_DEBUG->print("QC_ApplicationWindow::QC_ApplicationWindow: init settings");
     initSettings();

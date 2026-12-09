@@ -63,6 +63,7 @@ private:
     LC_ActionGroupManager* ag_manager;
 
     QList<QAction*> file_actions;
+    QList<QAction*> recent_actions;
     QList<QAction*> point_actions;
     QList<QAction*> line_actions;
     QList<QAction*> arc_actions;
