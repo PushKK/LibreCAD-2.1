@@ -98,16 +98,16 @@ win32 {
     contains(DISABLE_POSTSCRIPT, false) {
         QMAKE_POST_LINK = "$$_PRO_FILE_PWD_/../../scripts/postprocess-win.bat" $$LC_VERSION
     }
-#    isEmpty(FREETYPE_DIR) {
-#        FREETYPE_DIR = $$(FREETYPE_DIR)
-#    }
-#    !isEmpty(FREETYPE_DIR) {
-#        INCLUDEPATH += $${FREETYPE_DIR}/include $${FREETYPE_DIR}/include/freetype2
-#        LIBS += -L$${FREETYPE_DIR}/lib -lfreetype
-#    } else {
-#        INCLUDEPATH += /mingw64/include/freetype2 /mingw32/include/freetype2
-#        LIBS += -lfreetype
-#    }
+    isEmpty(FREETYPE_DIR) {
+        FREETYPE_DIR = $$(FREETYPE_DIR)
+    }
+    !isEmpty(FREETYPE_DIR) {
+        INCLUDEPATH += $${FREETYPE_DIR}/include $${FREETYPE_DIR}/include/freetype2
+        LIBS += -L$${FREETYPE_DIR}/lib -lfreetype
+    } else {
+        INCLUDEPATH += /mingw64/include/freetype2 /mingw32/include/freetype2
+        LIBS += -lfreetype
+    }
 }
 
 # Additional libraries to load
