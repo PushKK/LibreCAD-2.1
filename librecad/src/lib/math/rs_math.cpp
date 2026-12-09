@@ -265,11 +265,7 @@ double RS_Math::eval(const QString& expr, bool* ok) {
     }
     catch (mu::Parser::exception_type &e)
     {
-        #ifdef _WIN32
-            std::cout << QString::fromStdWString(e.GetMsg()).toStdString() << std::endl;
-        #else
-            std::cout << e.GetMsg() << std::endl;
-        #endif
+        std::cout << e.GetMsg() << std::endl;
         *ok=false;
     }
     return ret;
