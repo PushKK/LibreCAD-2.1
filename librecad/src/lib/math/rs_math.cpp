@@ -31,6 +31,8 @@
 #include <algorithm>
 #include <cmath>
 #include <iostream>
+#include <string>
+
 #include <muParser.h>
 #include <QString>
 #include <QDebug>
