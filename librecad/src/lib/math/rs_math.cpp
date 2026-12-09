@@ -28,7 +28,9 @@
 #include <boost/numeric/ublas/lu.hpp>
 #include <boost/math/special_functions/ellint_2.hpp>
 
+#include <algorithm>
 #include <cmath>
+#include <iostream>
 #include <muParser.h>
 #include <QString>
 #include <QDebug>
