@@ -3,7 +3,7 @@ name: Сборка Portable версии LibreCAD (под Linux и Windows)
 on:
   push:
     tags:
-      - 'PRERELEASE*'
+      - '*PRERELEASE*'
   workflow_dispatch:
 
 env:
@@ -99,7 +99,7 @@ jobs:
 
           UCRT_INC=$(cygpath -m /ucrt64/include)
           "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2"
-          mingw32-make -j$(nproc)
+          mingw32-make -j$(nproc) "QMAKE_CXXFLAGS+=-std=gnu++14"
           "$LRELEASE_BIN" librecad/src/src.pro
 
       - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
@@ -161,7 +161,7 @@ jobs:
         with:
           path: artifacts
 
-      - name: Create Pre-release and upload archives
+      - name: Создаю Pre-release и выгружаю архивы
         uses: softprops/action-gh-release@v3
         with:
           prerelease: true

@@ -6,7 +6,6 @@ DISABLE_POSTSCRIPT = false
 
 #uncomment to enable a Debugging menu entry for basic unit testing
 #DEFINES += LC_DEBUGGING
-
 DEFINES += DWGSUPPORT
 DEFINES -= JWW_WRITE_SUPPORT
 
@@ -48,7 +47,7 @@ CONFIG += qt \
     depend_includepath
 
 QT += widgets printsupport network
-CONFIG += c++11
+CONFIG += c++14
 *-g++ {
     QMAKE_CXXFLAGS += -fext-numeric-literals
 }
@@ -615,8 +614,11 @@ SOURCES += actions/rs_actionblocksadd.cpp \
     actions/rs_actionzoomscroll.cpp \
     actions/rs_actionzoomwindow.cpp
 
+# Файлы описания ресурсов
 RESOURCES += ../res/actions/actions.qrc
 RESOURCES += ../res/icons/icons.qrc
+RESOURCES += ../res/main/main.qrc
+RESOURCES += ../res/ui/ui.qrc
 
 # ################################################################################
 # UI
@@ -901,8 +903,6 @@ FORMS = ui/forms/qg_commandwidget.ui \
     ui/generic/comboboxoption.ui \
     ui/generic/widgetcreator.ui
 
-RESOURCES += ../res/ui/ui.qrc
-
 # ################################################################################
 # Main
 HEADERS += \
@@ -935,8 +935,6 @@ contains(DEFINES, EMU_C99) {
     SOURCES += main/emu_c99.cpp
     HEADERS += main/emu_c99.h
 }
-
-RESOURCES += ../res/main/main.qrc
 
 # ################################################################################
 # Translations
