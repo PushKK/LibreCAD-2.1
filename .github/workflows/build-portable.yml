@@ -18,12 +18,12 @@ jobs:
     runs-on: ubuntu-24.04
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Проверяю репозитории
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      - name: Install Qt5 and build dependencies
+      - name: Устанавливаю Qt5 и собираю зависимости
         run: |
           sudo apt-get update
           sudo apt-get install -y \
@@ -38,13 +38,13 @@ jobs:
             libfreetype-dev \
             pkg-config
 
-      - name: Build and package Linux Portable
+      - name: Собираю и упаковываю Linux Portable
         run: |
           chmod +x build.sh make_portable.sh
           ./build.sh port
 
-      - name: Upload Linux Portable artifact
-        uses: actions/upload-artifact@v4
+      - name: Загружаю Linux Portable artifact
+        uses: actions/upload-artifact@v6
         with:
           name: LibreCAD-2.1-Portable-Linux-x86_64
           path: dist/*.tar.gz
@@ -54,12 +54,12 @@ jobs:
     runs-on: windows-latest
 
     steps:
-      - name: Checkout repository
+      - name: Проверяю репозитории
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      - name: Install Qt5, MinGW and dependencies via MSYS2
+      - name: Устанавливаю Qt5, MinGW и собираю зависимости через MSYS2
         uses: msys2/setup-msys2@v2
         with:
           msystem: UCRT64
@@ -78,7 +78,7 @@ jobs:
             mingw-w64-ucrt-x86_64-pkgconf
             mingw-w64-ucrt-x86_64-toolchain
 
-      - name: Конфигурация и компиляция LibreCAD (под Windows)
+      - name: Делаю конфигурацию и компиляцию LibreCAD (под Windows)
         shell: msys2 {0}
         run: |
           export PATH="/ucrt64/bin:$PATH"
@@ -102,34 +102,34 @@ jobs:
           mingw32-make -j$(nproc)
           "$LRELEASE_BIN" librecad/src/src.pro
 
-      - name: Сборка Portable папки под Windows and сжатие её в файл ZIP
+      - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
         shell: msys2 {0}
         run: |
           DIST="dist/LibreCAD-2.1-Portable-Windows-x64"
           rm -rf "$DIST"
           mkdir -p "$DIST/resources/qm" "$DIST/resources/plugins"
 
-          # Копируем исполняемый файл
+          # Копирую исполняемый файл
           cp windows/*.exe "$DIST/"
 
-          # Копируем плагины (если собрались)
+          # Копирую плагины (если собрались)
           cp windows/resources/plugins/*.dll "$DIST/resources/plugins/" 2>/dev/null || true
 
-          # Копируем ресурсы и переводы
+          # Копирую ресурсы и переводы
           cp -r windows/resources/* "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/fonts "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/patterns "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/library "$DIST/resources/" 2>/dev/null || true
           cp librecad/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
 
-          # Создаём qt.conf (включает isPortableVersion() в LibreCAD)
+          # Создаю qt.conf (для isPortableVersion() в LibreCAD)
           cat << 'EOF' > "$DIST/qt.conf"
           [Paths]
           Prefix = .
           Plugins = plugins
           EOF
 
-          # Собираем все DLL Qt5 и зависимости MinGW через windeployqt и ldd
+          # Собираю все DLL для Qt5 и зависимости MinGW через windeployqt и ldd
           EXE_FILE=$(ls "$DIST"/*.exe | head -n 1)
           windeployqt --release --no-translations --dir "$DIST" "$EXE_FILE"
 
@@ -138,31 +138,31 @@ jobs:
               [ -f "$dll" ] && ldd "$dll" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
           done
 
-      - name: Create ZIP archive
+      - name: Создаю архив ZIP
         shell: pwsh
         run: |
           Compress-Archive -Path "dist/LibreCAD-2.1-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1-Portable-Windows-x64.zip" -Force
 
-      - name: Upload Windows Portable artifact
-        uses: actions/upload-artifact@v4
+      - name: Загружаю Windows Portable artifact
+        uses: actions/upload-artifact@v6
         with:
           name: LibreCAD-2.1-Portable-Windows-x64
           path: dist/LibreCAD-2.1-Portable-Windows-x64.zip
 
   publish-release:
-    name: Публикация Pre-release на GitHub
+    name: Публикую Pre-release на GitHub
     needs: [ build-linux-portable, build-windows-portable ]
     runs-on: ubuntu-24.04
     if: startsWith(github.ref, 'refs/tags/PRERELEASE')
 
     steps:
-      - name: Download all built artifacts
-        uses: actions/download-artifact@v4
+      - name: Загружаю все Portable artifact
+        uses: actions/download-artifact@v7
         with:
           path: artifacts
 
       - name: Create Pre-release and upload archives
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           prerelease: true
           generate_release_notes: true
