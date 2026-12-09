@@ -99,7 +99,7 @@ jobs:
 
           UCRT_INC=$(cygpath -m /ucrt64/include)
           "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2"
-          mingw32-make -j$(nproc) "QMAKE_CXXFLAGS+=-std=gnu++14"
+          mingw32-make -j1 "QMAKE_CXXFLAGS+=-std=gnu++14"
           "$LRELEASE_BIN" librecad/src/src.pro
 
       - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
