@@ -73,6 +73,8 @@ jobs:
       - name: Configure and compile LibreCAD (Windows)
         shell: msys2 {0}
         run: |
+          export PATH="/ucrt64/bin:$PATH"
+
           echo "--- Обновление librecad/res/icons/icons.qrc ---"
           ICONS_DIR="librecad/res/icons"
           QRC_FILE="$ICONS_DIR/icons.qrc"
@@ -84,9 +86,12 @@ jobs:
               echo '</RCC>'
           } > "$QRC_FILE"
 
-          qmake -r "INCLUDEPATH+=/ucrt64/include/freetype2"
+          QMAKE_BIN=$(command -v qmake || command -v qmake-qt5)
+          LRELEASE_BIN=$(command -v lrelease || command -v lrelease-qt5)
+
+          "$QMAKE_BIN" -r "INCLUDEPATH+=/ucrt64/include/freetype2"
           mingw32-make -j$(nproc)
-          lrelease librecad/src/src.pro
+          "$LRELEASE_BIN" librecad/src/src.pro
 
       - name: Assemble Windows Portable folder and ZIP
         shell: msys2 {0}
