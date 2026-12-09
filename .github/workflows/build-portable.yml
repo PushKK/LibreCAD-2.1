@@ -1,4 +1,4 @@
-name: Build Portable LibreCAD (Linux & Windows)
+name: Сборка Portable версии LibreCAD (под Linux и Windows)
 
 on:
   push:
@@ -8,7 +8,10 @@ on:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-  
+
+permissions:
+  contents: write
+
 jobs:
   build-linux-portable:
     name: Linux Portable (.tar.gz)
@@ -75,7 +78,7 @@ jobs:
             mingw-w64-ucrt-x86_64-pkgconf
             mingw-w64-ucrt-x86_64-toolchain
 
-      - name: Configure and compile LibreCAD (Windows)
+      - name: Конфигурация и компиляция LibreCAD (под Windows)
         shell: msys2 {0}
         run: |
           export PATH="/ucrt64/bin:$PATH"
@@ -99,7 +102,7 @@ jobs:
           mingw32-make -j$(nproc)
           "$LRELEASE_BIN" librecad/src/src.pro
 
-      - name: Assemble Windows Portable folder and ZIP
+      - name: Сборка Portable папки под Windows and сжатие её в файл ZIP
         shell: msys2 {0}
         run: |
           DIST="dist/LibreCAD-2.1-Portable-Windows-x64"
@@ -145,3 +148,24 @@ jobs:
         with:
           name: LibreCAD-2.1-Portable-Windows-x64
           path: dist/LibreCAD-2.1-Portable-Windows-x64.zip
+
+  publish-release:
+    name: Публикация Pre-release на GitHub
+    needs: [ build-linux-portable, build-windows-portable ]
+    runs-on: ubuntu-24.04
+    if: startsWith(github.ref, 'refs/tags/PRERELEASE')
+
+    steps:
+      - name: Download all built artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Create Pre-release and upload archives
+        uses: softprops/action-gh-release@v2
+        with:
+          prerelease: true
+          generate_release_notes: true
+          files: |
+            artifacts/LibreCAD-2.1-Portable-Linux-x86_64/*.tar.gz
+            artifacts/LibreCAD-2.1-Portable-Windows-x64/*.zip
