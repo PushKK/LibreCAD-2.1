@@ -98,8 +98,8 @@ jobs:
           LRELEASE_BIN=$(command -v lrelease || command -v lrelease-qt5)
 
           UCRT_INC=$(cygpath -m /ucrt64/include)
-          "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2"
-          mingw32-make -j1 "QMAKE_CXXFLAGS+=-std=gnu++14"
+          "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++17 -Wno-error -Wno-deprecated-copy"
+          mingw32-make -j1
           "$LRELEASE_BIN" librecad/src/src.pro
 
       - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
