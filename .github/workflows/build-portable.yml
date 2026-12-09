@@ -1,12 +1,13 @@
 name: Build Portable LibreCAD (Linux & Windows)
 
 on:
-  env:
-    FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   push:
     branches: [ master ]
   workflow_dispatch:
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  
 jobs:
   build-linux-portable:
     name: Linux Portable (.tar.gz)
@@ -60,6 +61,7 @@ jobs:
           msystem: UCRT64
           update: false
           install: >-
+            git
             mingw-w64-ucrt-x86_64-gcc
             mingw-w64-ucrt-x86_64-make
             mingw-w64-ucrt-x86_64-qt5-base
@@ -91,7 +93,8 @@ jobs:
           QMAKE_BIN=$(command -v qmake || command -v qmake-qt5)
           LRELEASE_BIN=$(command -v lrelease || command -v lrelease-qt5)
 
-          "$QMAKE_BIN" -r "INCLUDEPATH+=/ucrt64/include/freetype2"
+          UCRT_INC=$(cygpath -m /ucrt64/include)
+          "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2"
           mingw32-make -j$(nproc)
           "$LRELEASE_BIN" librecad/src/src.pro
 
