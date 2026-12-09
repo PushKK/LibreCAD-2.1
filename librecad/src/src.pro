@@ -13,7 +13,7 @@ DEFINES -= JWW_WRITE_SUPPORT
 # LibreCAD version and build
 LC_VERSION=
 LC_BUILD=
-LC_PRERELEASE = false
+LC_PRERELEASE = 0
 
 exists(../../.git) {
     LC_VERSION = $$system(git describe --always 2>/dev/null)
@@ -27,16 +27,11 @@ exists(../../.git) {
 
 DEFINES += LC_VERSION_STR=\"\\\"$${LC_VERSION}\\\"\"
 DEFINES += LC_BUILD_STR=\"\\\"$${LC_BUILD}\\\"\"
+DEFINES += LC_PRERELEASE=$${LC_PRERELEASE}
 
 message(LibreCAD version \"$${LC_VERSION}\")
 message(LibreCAD build: \"$${LC_BUILD}\")
-
-contains(LC_PRERELEASE, true) {
-    DEFINES += LC_PRERELEASE=1
-    message(LibreCAD prerelease: \"$${LC_PRERELEASE}\")
-} else {
-    DEFINES += LC_PRERELEASE=0
-}
+message(LibreCAD prerelease: $${LC_PRERELEASE})
 
 # Store intermedia stuff somewhere else
 GENERATED_DIR = ../../generated/librecad
@@ -52,12 +47,10 @@ CONFIG += qt \
     verbose \
     depend_includepath
 
-greaterThan( QT_MAJOR_VERSION, 4 ) {
-    QT += widgets printsupport
-    CONFIG += c++11
-    *-g++ {
-        QMAKE_CXXFLAGS += -fext-numeric-literals
-    }
+QT += widgets printsupport network
+CONFIG += c++11
+*-g++ {
+    QMAKE_CXXFLAGS += -fext-numeric-literals
 }
 
 GEN_LIB_DIR = ../../generated/lib
@@ -85,8 +78,9 @@ unix {
         RC_FILE = ../res/main/librecad.icns
         contains(DISABLE_POSTSCRIPT, false) {
 # Для обычной версии
-#            QMAKE_POST_LINK = cd $$_PRO_FILE_PWD_/../.. && scripts/postprocess-unix.sh
-            QMAKE_POST_LINK = cd $$_PRO_FILE_PWD_/../.. && scripts/postprocess-unix.sh portable
+            QMAKE_POST_LINK = cd $$_PRO_FILE_PWD_/../.. && scripts/postprocess-unix.sh
+# Для портативной версии
+#            QMAKE_POST_LINK = cd $$_PRO_FILE_PWD_/../.. && scripts/postprocess-unix.sh portable
         }
     }
 }
@@ -940,37 +934,6 @@ contains(DEFINES, EMU_C99) {
     !build_pass:verbose:message(Emulating C99 math features.)
     SOURCES += main/emu_c99.cpp
     HEADERS += main/emu_c99.h
-}
-
-# If Qt 4.3 or Qt 4.4 is used, add the respective workaround
-# source files and defines.
-
-contains(QT_MAJOR_VERSION, 4)   {
-
-    contains(QT_MINOR_VERSION, 0)|contains(QT_MINOR_VERSION, 1)|contains(QT_MINOR_VERSION, 2) {
-        error("Qt version $$[QT_VERSION] is too old, should be version 4.3 or newer.")
-    }
-
-    contains(QT_MINOR_VERSION, 3) {
-        !build_pass:verbose:message(Emulating Qt version 4.4 and 4.5.)
-        SOURCES += main/emu_qt44.cpp main/emu_qt45.cpp
-        HEADERS += main/emu_qt44.h   main/emu_qt45.h
-
-        !build_pass:verbose:message(Using QAssistantClient.)
-        CONFIG += assistant
-    }
-
-    contains(QT_MINOR_VERSION, 4) {
-        !build_pass:verbose:message(Emulating Qt version 4.5.)
-        SOURCES += main/emu_qt45.cpp
-        HEADERS += main/emu_qt45.h
-    }
-
-    contains(QT_MINOR_VERSION, 5)|contains(QT_MINOR_VERSION, 6)|contains(QT_MINOR_VERSION, 7) {
-        !build_pass:verbose:message(Using Qt version $$[QT_VERSION].)
-    }
-
-# QT_MAJOR_VERSION = 4
 }
 
 RESOURCES += ../res/main/main.qrc

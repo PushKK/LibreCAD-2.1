@@ -1,6 +1,8 @@
 name: Build Portable LibreCAD (Linux & Windows)
 
 on:
+  env:
+    FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   push:
     branches: [ master ]
   workflow_dispatch:
@@ -12,7 +14,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
@@ -37,7 +39,7 @@ jobs:
           ./build.sh port
 
       - name: Upload Linux Portable artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v4
         with:
           name: LibreCAD-2.1-Portable-Linux-x86_64
           path: dist/*.tar.gz
@@ -135,7 +137,7 @@ jobs:
           Compress-Archive -Path "dist/LibreCAD-2.1-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1-Portable-Windows-x64.zip" -Force
 
       - name: Upload Windows Portable artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v4
         with:
           name: LibreCAD-2.1-Portable-Windows-x64
           path: dist/LibreCAD-2.1-Portable-Windows-x64.zip
