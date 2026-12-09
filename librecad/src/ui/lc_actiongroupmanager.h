@@ -15,28 +15,30 @@ class LC_ActionGroupManager : public QObject
 public:
     explicit LC_ActionGroupManager(QObject* parent);
 
+    QActionGroup* point;
+    QActionGroup* line;
     QActionGroup* arc;
-    QActionGroup* block;
     QActionGroup* circle;
-    QActionGroup* curve;
-    QActionGroup* edit;
     QActionGroup* ellipse;
+    QActionGroup* curve;
+    QActionGroup* polyline;
+    QActionGroup* block;
     QActionGroup* file;
+    QActionGroup* file_doc;
+    QActionGroup* edit;
+    QActionGroup* view;
     QActionGroup* dimension;
     QActionGroup* info;
     QActionGroup* layer;
-    QActionGroup* line;
     QActionGroup* modify;
     QActionGroup* options;
     QActionGroup* other;
-    QActionGroup* point;
-    QActionGroup* polyline;
     QActionGroup* restriction;
     QActionGroup* select;
     QActionGroup* snap;
     QActionGroup* snap_extras;
-    QActionGroup* view;
     QActionGroup* widgets;
+    QActionGroup* help;
 
     QList<QActionGroup*> toolGroups();
     QMap<QString, QActionGroup*> allGroups();

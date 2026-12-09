@@ -22,8 +22,9 @@
 **********************************************************************************
 */
 
-#include "qc_applicationwindow.h"
 #include "lc_widgetfactory.h"
+
+#include "qc_applicationwindow.h"
 #include "lc_actionfactory.h"
 #include "lc_dockwidget.h"
 #include "lc_actiongroupmanager.h"
@@ -623,22 +624,35 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
 
     // <[~ File ~]>
 
+// Меню Файл
     file_menu = new QMenu(QC_ApplicationWindow::tr("&File"), menu_bar);
+// Файлы...
     file_menu->setObjectName("File");
     file_menu->setTearOffEnabled(true);
     file_menu->addActions(file_actions);
+
+// Подменю Импорт
     sub_menu = file_menu->addMenu(QIcon(":/icons/import.svg"), QC_ApplicationWindow::tr("Import"));
     sub_menu->setObjectName("Import");
     sub_menu->addAction(a_map["DrawImage"]);
     sub_menu->addAction(a_map["BlocksImport"]);
     sub_menu->addAction(a_map["FontImport"]);
     sub_menu->addAction(a_map["FileImportAscii"]);
-    sub_menu = file_menu->addMenu(QIcon(":/icons/export.svg"), QC_ApplicationWindow::tr("Export"));
+
+// Подменю Экспорт
+//    sub_menu = file_menu->addMenu(QIcon(":/icons/export.svg"), QC_ApplicationWindow::tr("Export"));
+    sub_menu = file_menu->addMenu(QC_ApplicationWindow::tr("&Export"));
+    sub_menu->setIcon(QIcon(":/icons/export.svg"));
+    sub_menu->setEnabled(false);
+    QObject::connect(main_window, SIGNAL(windowsChanged(bool)),
+                     sub_menu, SLOT(setEnabled(bool)));
+
     sub_menu->setObjectName("Export");
     sub_menu->addAction(a_map["FileExportMakerCam"]);
     sub_menu->addAction(a_map["FilePrintPDF"]);
     sub_menu->addAction(a_map["FileExport"]);
     sub_menu->addAction(a_map["FileExportAscii"]);
+
     file_menu->addSeparator();
     file_menu->addAction(a_map["FilePrint"]);
     file_menu->addAction(a_map["FilePrintPreview"]);

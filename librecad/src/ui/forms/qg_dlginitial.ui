@@ -37,7 +37,7 @@
         </sizepolicy>
        </property>
        <property name="frameShape">
-        <enum>QFrame::WinPanel</enum>
+        <enum>QFrame::NoFrame</enum>
        </property>
        <property name="frameShadow">
         <enum>QFrame::Sunken</enum>
@@ -221,4 +221,7 @@
    </hints>
   </connection>
  </connections>
+ <slots>
+  <slot>ok()</slot>
+ </slots>
 </ui>

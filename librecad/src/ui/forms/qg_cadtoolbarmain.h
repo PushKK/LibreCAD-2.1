@@ -56,6 +56,10 @@ public slots:
 private slots:
     void slotDrawMText();
 	void slotDrawImage();
+// Проверить
+//	void slotImportFont();
+//	void slotImportAscii();
+
 private:
 	QAction *bMenuImage=nullptr, *bMenuPoint=nullptr, *bMenuText=nullptr, *bMenuBlock=nullptr;
 	QAction *bMenuLine=nullptr, *bMenuArc=nullptr, *bMenuCircle=nullptr, *bMenuEllipse=nullptr, *bMenuSpline=nullptr, *bMenuPolyline=nullptr, *bMenuDim=nullptr, *bMenuHatch=nullptr, *bMenuModify=nullptr, *bMenuInfo=nullptr,

@@ -61,7 +61,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
 // Точки
 // Точка
-    action = new QAction(tr("&Points1"), agm->other);
+    action = new QAction(tr("&Points"), agm->point);
     action->setIcon(QIcon(":/icons/points.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawPoint()));
@@ -72,28 +72,28 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
 // Линии
 // Линия по двум точкам
-    action = new QAction(tr("&2 Points"), agm->line);
+    action = new QAction(tr("Line (&2 Points)"), agm->line);
     action->setIcon(QIcon(":/icons/line_2p.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLine()));
     action->setObjectName("DrawLine");
     a_map["DrawLine"] = action;
 
-    action = new QAction(tr("&Angle"), agm->line);
+    action = new QAction(tr("Line (&Angle)"), agm->line);
     action->setIcon(QIcon(":/icons/line_angle.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineAngle()));
     action->setObjectName("DrawLineAngle");
     a_map["DrawLineAngle"] = action;
 
-    action = new QAction(tr("&Horizontal"), agm->line);
+    action = new QAction(tr("Line &Horizontal"), agm->line);
     action->setIcon(QIcon(":/icons/line_horizontal.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineHorizontal()));
     action->setObjectName("DrawLineHorizontal");
     a_map["DrawLineHorizontal"] = action;
 
-    action = new QAction(tr("&Vertical"), agm->line);
+    action = new QAction(tr("Line &Vertical"), agm->line);
     action->setIcon(QIcon(":/icons/line_vertical.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineVertical()));
@@ -113,14 +113,14 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineFree");
     a_map["DrawLineFree"] = action;
 
-    action = new QAction(tr("&Parallel"), agm->line);
+    action = new QAction(tr("Line &Parallel"), agm->line);
     action->setIcon(QIcon(":/icons/line_parallel.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineParallel()));
     action->setObjectName("DrawLineParallel");
     a_map["DrawLineParallel"] = action;
 
-    action = new QAction(tr("Parallel through point"), agm->line);
+    action = new QAction(tr("Line Parallel through point"), agm->line);
     action->setIcon(QIcon(":/icons/line_parallel_p.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineParallelThrough()));
@@ -134,21 +134,21 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineRectangle");
     a_map["DrawLineRectangle"] = action;
 
-    action = new QAction(tr("Bisector"), agm->line);
+    action = new QAction(tr("Line Bisector"), agm->line);
     action->setIcon(QIcon(":/icons/line_bisector.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineBisector()));
     action->setObjectName("DrawLineBisector");
     a_map["DrawLineBisector"] = action;
 
-    action = new QAction(tr("Tangent (Point-Circle)"), agm->line);
+    action = new QAction(tr("Line Tangent (Point-Circle)"), agm->line);
     action->setIcon(QIcon(":/icons/line_tangent_pc.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineTangent1()));
     action->setObjectName("DrawLineTangent1");
     a_map["DrawLineTangent1"] = action;
 
-    action = new QAction(tr("Tangent (Circle-Circle)"), agm->line);
+    action = new QAction(tr("Line Tangent (Circle-Circle)"), agm->line);
     action->setIcon(QIcon(":/icons/line_tangent_cc.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineTangent2()));
@@ -162,7 +162,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineOrthTan");
     a_map["DrawLineOrthTan"] = action;
 
-    action = new QAction(tr("Orthogonal"), agm->line);
+    action = new QAction(tr("Line Orthogonal"), agm->line);
     action->setIcon(QIcon(":/icons/line_perpendicular.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineOrthogonal()));
@@ -193,7 +193,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
     // <[~ Arc ~]>
 
-    action = new QAction(tr("Arc (&Center, Point, Angles)"), agm->curve);
+    action = new QAction(tr("Arc (&Center, Point, Angles)"), agm->arc);
     action->setIcon(QIcon(":/icons/arc_center_point_angle.svg"));
     action->setCheckable(true);
     connect(action, SIGNAL(triggered()),
@@ -201,7 +201,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawArc");
     a_map["DrawArc"] = action;
 
-    action = new QAction(tr("Arc (&3 Points)"), agm->curve);
+    action = new QAction(tr("Arc (&3 Points)"), agm->arc);
     action->setIcon(QIcon(":/icons/arc_3_points.svg"));
     action->setCheckable(true);
     connect(action, SIGNAL(triggered()),
@@ -209,7 +209,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawArc3P");
     a_map["DrawArc3P"] = action;
 
-    action = new QAction(tr("Arc &Concentric"), agm->curve);
+    action = new QAction(tr("Arc &Concentric"), agm->arc);
     action->setIcon(QIcon(":/icons/arc_concentric.svg"));
     action->setCheckable(true);
     connect(action, SIGNAL(triggered()),
@@ -217,7 +217,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawArcParallel");
     a_map["DrawArcParallel"] = action;
 
-    action = new QAction(tr("Arc &Tangential"), agm->curve);
+    action = new QAction(tr("Arc &Tangential"), agm->arc);
     action->setIcon(QIcon(":/icons/arc_continuation.svg"));
     action->setCheckable(true);
     connect(action, SIGNAL(triggered()),
@@ -720,6 +720,8 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("BlocksExplode");
     a_map["BlocksExplode"] = action;
 
+    // <[~ Edit ~]>
+
     action = new QAction(tr("&Delete selected"), agm->edit);
     action->setIcon(QIcon(":/icons/delete.svg"));
     action->setShortcuts(QList<QKeySequence>() << QKeySequence::Delete << QKeySequence(Qt::Key_Backspace));
@@ -728,13 +730,13 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("ModifyDeleteQuick");
     a_map["ModifyDeleteQuick"] = action;
 
-    action = new QAction(QIcon(":/icons/delete.svg"), tr("&Delete"), agm->modify);
+    action = new QAction(QIcon(":/icons/delete.svg"), tr("&Delete"), agm->edit);
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotModifyDelete()));
     action->setObjectName("ModifyDelete");
     a_map["ModifyDelete"] = action;
 
-    action = new QAction(tr("Delete Freehand"), agm->modify);
+    action = new QAction(tr("Delete Freehand"), agm->edit);
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotModifyDeleteFree()));
     action->setObjectName("ModifyDeleteFree");
@@ -996,6 +998,8 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 
     // <[~ Options ~]>
 
+// Будет неактивным без открытого файла
+//    action = new QAction(tr("&Application Preferences"), agm->options);
     action = new QAction(tr("&Application Preferences"), agm->options);
     action->setIcon(QIcon(":/icons/settings.svg"));
     connect(action, SIGNAL(triggered()),
@@ -1036,17 +1040,10 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     // <[~ Main Window Actions ~]>
     // ===========================
 
-    action = new QAction(tr("&Close"), agm->file);
-    action->setIcon(QIcon(":/icons/close.svg"));
-    action->setShortcut(QKeySequence::Close);
-    action->setShortcutContext(Qt::WidgetShortcut);
-    action->setObjectName("FileClose");
-    a_map["FileClose"] = action;
+    // <[~ Import ~]>
 
-
-//Import
 // Import Image
-    action = new QAction(tr("Import &Image"), agm->other);
+    action = new QAction(tr("Import &Image"), agm->file);
     action->setIcon(QIcon(":/icons/import_image.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawImage()));
@@ -1073,30 +1070,31 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("FileImportAscii");
     a_map["FileImportAscii"] = action;
 
-// Export
+    // <[~ Export ~]>
+
 // Export as SVG
-    action = new QAction(tr("Export as &MakerCAM SVG..."), agm->file);
+    action = new QAction(tr("Export as &MakerCAM SVG..."), agm->file_doc);
     connect(action, SIGNAL(triggered()), action_handler, SLOT(slotFileExportMakerCam()));
     action->setObjectName("FileExportMakerCam");
     a_map["FileExportMakerCam"] = action;
 
 // Export as PDF
-    action = new QAction(tr("Export as PDF"), agm->file);
+    action = new QAction(tr("Export as PDF"), agm->file_doc);
     action->setIcon(QIcon(":/icons/export_pdf.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotFilePrintPDF()));
     action->setObjectName("FilePrintPDF");
     a_map["FilePrintPDF"] = action;
 
 // Export as Image
-    action = new QAction(tr("&Export as image"), agm->file);
+    action = new QAction(tr("&Export as image"), agm->file_doc);
     action->setIcon(QIcon(":/icons/export.svg"));
     connect(action, SIGNAL( triggered()), main_window, SLOT(slotFileExport()));
     action->setObjectName("FileExport");
     a_map["FileExport"] = action;
 
 // Export Points
-    action = new QAction(tr("Export Points"), agm->file);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotExportAscii()));
+    action = new QAction(tr("Export Points"), agm->file_doc);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileExportAscii()));
     action->setObjectName("FileExportAscii");
     a_map["FileExportAscii"] = action;
 
@@ -1239,6 +1237,96 @@ void LC_ActionFactory::commonActions(QMap<QString, QAction*>& a_map, LC_ActionGr
 {
     QAction* action;
 
+    // <[~ File ~]>
+
+    action = new QAction(tr("&New"), agm->file);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-new", QIcon(":/icons/new.svg")));
+    else
+        action->setIcon(QIcon(":/icons/new.svg"));
+    action->setShortcut(QKeySequence::New);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileNewNew()));
+    action->setObjectName("FileNew");
+    a_map["FileNew"] = action;
+
+    action = new QAction(tr("New From &Template"), agm->file);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-new", QIcon(":/icons/new_from_template.svg")));
+    else
+        action->setIcon(QIcon(":/icons/new_from_template.svg"));
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileNewTemplate()));
+    action->setObjectName("FileNewTemplate");
+    a_map["FileNewTemplate"] = action;
+
+    action = new QAction(tr("&Open..."), agm->file);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-open", QIcon(":/icons/open.svg")));
+    else
+        action->setIcon(QIcon(":/icons/open.svg"));
+    action->setShortcut(QKeySequence::Open);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileOpen()));
+    action->setObjectName("FileOpen");
+    a_map["FileOpen"] = action;
+
+    action = new QAction(tr("&Save"), agm->file_doc);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-save", QIcon(":/icons/save.svg")));
+    else
+        action->setIcon(QIcon(":/icons/save.svg"));
+    action->setShortcut(QKeySequence::Save);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileSave()));
+    action->setObjectName("FileSave");
+    a_map["FileSave"] = action;
+
+    action = new QAction(tr("Save &as..."), agm->file_doc);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-save-as", QIcon(":/icons/save_as.svg")));
+    else
+        action->setIcon(QIcon(":/icons/save_as.svg"));
+    action->setShortcut(QKeySequence::SaveAs);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileSaveAs()));
+    action->setObjectName("FileSaveAs");
+    a_map["FileSaveAs"] = action;
+
+    action = new QAction(tr("&Print..."), agm->file_doc);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-print", QIcon(":/icons/print.svg")));
+    else
+        action->setIcon(QIcon(":/icons/print.svg"));
+    action->setShortcut(QKeySequence::Print);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFilePrint()));
+    connect(main_window, SIGNAL(printPreviewChanged(bool)), action, SLOT(setChecked(bool)));
+    action->setObjectName("FilePrint");
+    a_map["FilePrint"] = action;
+
+    action = new QAction(tr("Print Pre&view"), agm->file_doc);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("document-print-preview", QIcon(":/icons/print_preview.svg")));
+    else
+        action->setIcon(QIcon(":/icons/print_preview.svg"));
+    action->setCheckable(true);
+    connect(action, SIGNAL(triggered(bool)), main_window, SLOT(slotFilePrintPreview(bool)));
+    connect(main_window, SIGNAL(printPreviewChanged(bool)), action, SLOT(setChecked(bool)));
+    action->setObjectName("FilePrintPreview");
+    a_map["FilePrintPreview"] = action;
+
+    action = new QAction(tr("&Close"), agm->file_doc);
+    action->setIcon(QIcon(":/icons/close.svg"));
+    action->setShortcut(QKeySequence::Close);
+    action->setShortcutContext(Qt::WidgetShortcut);
+    action->setObjectName("FileClose");
+    a_map["FileClose"] = action;
+
+    action = new QAction(tr("&Quit"), agm->file);
+    if (using_theme)
+        action->setIcon(QIcon::fromTheme("application-exit", QIcon(":/icons/quit.svg")));
+    else
+        action->setIcon(QIcon(":/icons/quit.svg"));
+    action->setShortcut(QKeySequence::Quit);
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileQuit()));
+    action->setObjectName("FileQuit");
+    a_map["FileQuit"] = action;
+
     // <[~ Edit ~]>
 
     action = new QAction(tr("&Selection pointer"), agm->edit);
@@ -1306,7 +1394,7 @@ void LC_ActionFactory::commonActions(QMap<QString, QAction*>& a_map, LC_ActionGr
     action->setObjectName("EditPaste");
     a_map["EditPaste"] = action;
 
-    // <[~ Zoom ~]>
+    // <[~ View ~]>
 
     action = new QAction(tr("Zoom &In"), agm->view);
     if (using_theme)
@@ -1359,6 +1447,8 @@ void LC_ActionFactory::commonActions(QMap<QString, QAction*>& a_map, LC_ActionGr
     action->setObjectName("ZoomRedraw");
     a_map["ZoomRedraw"] = action;
 
+    // <[~ Other ~]>
+
     action = new QAction(tr("&Window Zoom"), agm->other);
     action->setCheckable(true);
     if (using_theme)
@@ -1369,93 +1459,13 @@ void LC_ActionFactory::commonActions(QMap<QString, QAction*>& a_map, LC_ActionGr
     action->setObjectName("ZoomWindow");
     a_map["ZoomWindow"] = action;
 
-    // <[~ File ~]>
-
-    action = new QAction(tr("&New"), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-new", QIcon(":/icons/new.svg")));
-    else
-        action->setIcon(QIcon(":/icons/new.svg"));
-    action->setShortcut(QKeySequence::New);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileNewNew()));
-    action->setObjectName("FileNew");
-    a_map["FileNew"] = action;
-
-    action = new QAction(tr("New From &Template"), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-new", QIcon(":/icons/new_from_template.svg")));
-    else
-        action->setIcon(QIcon(":/icons/new_from_template.svg"));
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileNewTemplate()));
-    action->setObjectName("FileNewTemplate");
-    a_map["FileNewTemplate"] = action;
-
-    action = new QAction(tr("&Open..."), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-open", QIcon(":/icons/open.svg")));
-    else
-        action->setIcon(QIcon(":/icons/open.svg"));
-    action->setShortcut(QKeySequence::Open);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileOpen()));
-    action->setObjectName("FileOpen");
-    a_map["FileOpen"] = action;
-
-    action = new QAction(tr("&Save"), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-save", QIcon(":/icons/save.svg")));
-    else
-        action->setIcon(QIcon(":/icons/save.svg"));
-    action->setShortcut(QKeySequence::Save);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileSave()));
-    action->setObjectName("FileSave");
-    a_map["FileSave"] = action;
-
-    action = new QAction(tr("Save &as..."), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-save-as", QIcon(":/icons/save_as.svg")));
-    else
-        action->setIcon(QIcon(":/icons/save_as.svg"));
-    action->setShortcut(QKeySequence::SaveAs);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileSaveAs()));
-    action->setObjectName("FileSaveAs");
-    a_map["FileSaveAs"] = action;
-
-    action = new QAction(tr("&Print..."), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-print", QIcon(":/icons/print.svg")));
-    else
-        action->setIcon(QIcon(":/icons/print.svg"));
-    action->setShortcut(QKeySequence::Print);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFilePrint()));
-    connect(main_window, SIGNAL(printPreviewChanged(bool)), action, SLOT(setChecked(bool)));
-    action->setObjectName("FilePrint");
-    a_map["FilePrint"] = action;
-
-    action = new QAction(tr("Print Pre&view"), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("document-print-preview", QIcon(":/icons/print_preview.svg")));
-    else
-        action->setIcon(QIcon(":/icons/print_preview.svg"));
-    action->setCheckable(true);
-    connect(action, SIGNAL(triggered(bool)), main_window, SLOT(slotFilePrintPreview(bool)));
-    connect(main_window, SIGNAL(printPreviewChanged(bool)), action, SLOT(setChecked(bool)));
-    action->setObjectName("FilePrintPreview");
-    a_map["FilePrintPreview"] = action;
-
-    action = new QAction(tr("&Quit"), agm->file);
-    if (using_theme)
-        action->setIcon(QIcon::fromTheme("application-exit", QIcon(":/icons/quit.svg")));
-    else
-        action->setIcon(QIcon(":/icons/quit.svg"));
-    action->setShortcut(QKeySequence::Quit);
-    connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileQuit()));
-    action->setObjectName("FileQuit");
-    a_map["FileQuit"] = action;
+    // <[~ Help ~]>
 
 // Команда "User Manual"
-    action = new QAction(tr("User &Manual"), agm->file);
+    action = new QAction(tr("User &Manual"), agm->help);
     action->setShortcut(QKeySequence::HelpContents); // стандартная клавиша F1
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotHelpManual()));
     action->setObjectName("HelpManual");
     a_map["HelpManual"] = action;
+
 }

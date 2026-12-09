@@ -155,7 +155,7 @@ public slots:
     bool slotFileExport(const QString& name, const QString& format,
                 QSize size, QSize borders, bool black, bool bw=true);
 // Экспорт точек
-    void slotExportAscii();
+    void slotFileExportAscii();
     /** closing the current file */
     void slotFileClosing(QC_MDIWindow*);
     /** prints the current file */

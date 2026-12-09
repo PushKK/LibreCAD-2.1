@@ -70,6 +70,7 @@ void RS_ActionSelect::mouseReleaseEvent(QMouseEvent* e) {
     case RS2::ActionModifyHealGapsNoSelect:
         action_handler->slotModifyHealGaps();
         break;
+    default: break;
         }
 }
 

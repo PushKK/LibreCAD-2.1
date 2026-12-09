@@ -1136,7 +1136,6 @@ QC_MDIWindow* QC_ApplicationWindow::slotFileNew(RS_Document* doc) {
     }
 
     //check for draft mode
-
     if (settings.value("Appearance/DraftMode", 0).toBool())
     {
         QString draft_string = " ["+tr("Draft Mode")+"]";
@@ -1381,7 +1380,6 @@ QString QC_ApplicationWindow::
         /*	Calculate Window Title Bar Available Space.
          *	*/
     int	wtb_as = WTB_MAX_SIZE - ((int) strlen("LibreCAD") + WTB_EXTRA_SIZE);
-
 
         /*	- If string to display to window title bar is too long, truncate
          *	  it from the left.
@@ -3437,7 +3435,7 @@ void QC_ApplicationWindow::slotImportAscii() {
     }
 }
 
-void QC_ApplicationWindow::slotExportAscii() {
+void QC_ApplicationWindow::slotFileExportAscii() {
     RS_GraphicView* view = getGraphicView();
     RS_Document* doc = getDocument();
     if (!view || !doc) return;
