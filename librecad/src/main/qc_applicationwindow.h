@@ -123,7 +123,7 @@ public slots:
     void slotEnableActions(bool enable);
     void slotHelpManual();
     void slotShowStartPage();
-
+    void updateDimensions();
     /** generates a new document for a graphic. */
 	QC_MDIWindow* slotFileNew(RS_Document* doc=nullptr);
     /** generates a new document based in predefined template */

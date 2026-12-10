@@ -24,13 +24,19 @@
 **
 **********************************************************************/
 
-#include<iostream>
 #include "rs_dimdiametric.h"
-#include "rs_mtext.h"
-#include "rs_solid.h"
-#include "rs_graphic.h"
-#include "rs_units.h"
+
+#include<iostream>
+#include <cmath>
+
 #include "rs_debug.h"
+#include "rs_graphic.h"
+#include "rs_line.h"
+#include "rs_math.h"
+#include "rs_mtext.h"
+#include "rs_settings.h"
+#include "rs_solid.h"
+#include "rs_units.h"
 
 RS_DimDiametricData::RS_DimDiametricData():
 	definitionPoint(false),
@@ -137,13 +143,172 @@ void RS_DimDiametric::updateDim(bool autoText) {
                 return;
         }
 
-    // dimension line:
-	updateCreateDimensionLine(data.definitionPoint, edata.definitionPoint,
-        true, true, autoText);
+
+
+    // В RS_DimDiametric две противоположные точки на окружности:
+    // data.definitionPoint и edata.definitionPoint
+    RS_Vector p1 = data.definitionPoint;
+    RS_Vector p2 = edata.definitionPoint;
+    double diameter = p1.distanceTo(p2);
+
+    if (diameter < 1.0e-6) {
+        return;
+    }
+
+    RS_Vector center = (p1 + p2) * 0.5;
+    double radius = diameter * 0.5;
+    double arrowSize = getArrowSize();
+    double textHeight = getTextHeight();
+    double dimGap = getDimensionLineGap();
+
+    RS_Vector textPos = data.middleOfText;
+    bool useLeader = false;
+
+    if (!autoText && textPos.valid) {
+        if (center.distanceTo(textPos) > radius + arrowSize * 0.5) {
+            useLeader = true;
+        }
+    }
+
+// Размерная надпись
+    RS_SETTINGS->beginGroup("/Defaults");
+    QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", QString(QChar(0x2205)));
+    RS_SETTINGS->endGroup();
+
+    QString label = getLabel();
+    if (!diamPrefix.isEmpty() && !label.startsWith(diamPrefix) && !label.startsWith("%%c", Qt::CaseInsensitive)) {
+        label = diamPrefix + label;
+    }
+
+    if (useLeader) {
+        // Выбираем ту сторону диаметра (farPt -> nearPt), которая ближе к курсору textPos
+        RS_Vector farPt = p1;
+        RS_Vector nearPt = p2;
+        if (textPos.distanceTo(p1) < textPos.distanceTo(p2)) {
+            farPt = p2;
+            nearPt = p1;
+        }
+
+        double angle = farPt.angleTo(nearPt);
+
+        // Точка излома выноски за пределами окружности
+        double leaderDist = center.distanceTo(textPos);
+        if (leaderDist < radius + arrowSize * 1.5) {
+            leaderDist = radius + arrowSize * 1.5;
+        }
+        RS_Vector elbowPoint = center + RS_Vector::polar(leaderDist, angle);
+
+        // Направление горизонтальной полки (вправо или влево от излома)
+        bool dirRight = (elbowPoint.x >= center.x);
+        double dirSign = dirRight ? 1.0 : -1.0;
+
+        // 1. Размерная линия от дальней точки диаметра через ближнюю до излома
+        RS_Line* dimLine = new RS_Line(this, farPt, elbowPoint);
+        dimLine->setPen(RS_Pen(RS2::FlagInvalid));
+        dimLine->setLayer(nullptr);
+        addEntity(dimLine);
+
+        // 2. Две стрелки на концах диаметра (упираются в дугу изнутри по ГОСТ)
+        RS_SolidData sd;
+        RS_Solid* arrowNear = new RS_Solid(this, sd);
+        arrowNear->shapeArrow(nearPt, angle, arrowSize);
+        arrowNear->setPen(RS_Pen(RS2::FlagInvalid));
+        arrowNear->setLayer(nullptr);
+        addEntity(arrowNear);
+
+        RS_Solid* arrowFar = new RS_Solid(this, sd);
+        arrowFar->shapeArrow(farPt, angle + M_PI, arrowSize);
+        arrowFar->setPen(RS_Pen(RS2::FlagInvalid));
+        arrowFar->setLayer(nullptr);
+        addEntity(arrowFar);
+
+        // 3. Строго горизонтальный текст (angle = 0.0) над полкой
+        RS_MTextData textData(
+            elbowPoint,
+            textHeight,
+            0.0,
+            RS_MTextData::VABottom,
+            RS_MTextData::HACenter,
+            RS_MTextData::LeftToRight,
+            RS_MTextData::Exact,
+            1.0,
+            label,
+            getTextStyle(),
+            0.0
+        );
+
+        RS_MText* text = new RS_MText(this, textData);
+        double textWidth = text->getSize().x;
+        double shelfLength = textWidth + dimGap * 2.0;
+
+        RS_Vector shelfEnd = elbowPoint + RS_Vector(dirSign * shelfLength, 0.0);
+        RS_Vector finalTextPos = elbowPoint + RS_Vector(dirSign * (shelfLength * 0.5), dimGap);
+
+        text->move(finalTextPos - elbowPoint);
+        text->update();
+        text->setPen(RS_Pen(RS2::FlagInvalid));
+        text->setLayer(nullptr);
+        addEntity(text);
+
+        // 4. Горизонтальная полка выноски
+        RS_Line* shelfLine = new RS_Line(this, elbowPoint, shelfEnd);
+        shelfLine->setPen(RS_Pen(RS2::FlagInvalid));
+        shelfLine->setLayer(nullptr);
+        addEntity(shelfLine);
+    } else {
+        // --- Стандартное поведение LibreCAD (текст внутри окружности) ---
+        double angle = p1.angleTo(p2);
+
+        RS_Line* dimLine = new RS_Line(this, p1, p2);
+        dimLine->setPen(RS_Pen(RS2::FlagInvalid));
+        dimLine->setLayer(nullptr);
+        addEntity(dimLine);
+
+        RS_SolidData sd;
+        RS_Solid* arrow1 = new RS_Solid(this, sd);
+        arrow1->shapeArrow(p2, angle, arrowSize);
+        arrow1->setPen(RS_Pen(RS2::FlagInvalid));
+        arrow1->setLayer(nullptr);
+        addEntity(arrow1);
+
+        RS_Solid* arrow2 = new RS_Solid(this, sd);
+        arrow2->shapeArrow(p1, angle + M_PI, arrowSize);
+        arrow2->setPen(RS_Pen(RS2::FlagInvalid));
+        arrow2->setLayer(nullptr);
+        addEntity(arrow2);
+
+        double textAngle = RS_Math::makeAngleReadable(angle);
+        RS_Vector distV = RS_Vector::polar(dimGap, textAngle + M_PI_2);
+        RS_Vector tPos = autoText ? center + distV : textPos;
+
+        if (autoText) {
+            data.middleOfText = tPos;
+        }
+
+        RS_MTextData textData(
+            tPos,
+            textHeight,
+            0.0,
+            RS_MTextData::VABottom,
+            RS_MTextData::HACenter,
+            RS_MTextData::LeftToRight,
+            RS_MTextData::Exact,
+            1.0,
+            label,
+            getTextStyle(),
+            textAngle
+        );
+
+
+        // Сдвигаем текст от elbowPoint в finalTextPos и обновляем его геометрию
+        RS_MText* text = new RS_MText(this, textData);
+        text->setPen(RS_Pen(RS2::FlagInvalid));
+        text->setLayer(nullptr);
+        addEntity(text);
+    }
 
     calculateBorders();
 }
-
 
 
 void RS_DimDiametric::move(const RS_Vector& offset) {
@@ -152,7 +317,6 @@ void RS_DimDiametric::move(const RS_Vector& offset) {
     edata.definitionPoint.move(offset);
     update();
 }
-
 
 
 void RS_DimDiametric::rotate(const RS_Vector& center, const double& angle) {
@@ -223,4 +387,3 @@ std::ostream& operator << (std::ostream& os, const RS_DimDiametric& d) {
     os << " DimDiametric: " << d.getData() << "\n" << d.getEData() << "\n";
     return os;
 }
-

@@ -201,11 +201,22 @@ void QG_DlgOptionsGeneral::init()
     RS_SETTINGS->beginGroup("/Defaults");
 //    cbUnit->setCurrentIndex( cbUnit->findText(QObject::tr( RS_SETTINGS->readEntry("/Unit", def_unit) )) );
     cbUnit->setCurrentIndex( cbUnit->findText(QObject::tr( RS_SETTINGS->readEntry("/Unit", def_unit).toUtf8().data() )) );
+
+    // Символы
+    QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", QString(QChar(0x2205)));
+    QString radPrefix = RS_SETTINGS->readEntry("/RadiusPrefix", "R");
+
     // Auto save timer
     cbAutoSaveTime->setValue(RS_SETTINGS->readNumEntry("/AutoSaveTime", 5));
     cbAutoBackup->setChecked(RS_SETTINGS->readNumEntry("/AutoBackupDocument", 1));
     cbAutoCreateNew->setChecked(RS_SETTINGS->readNumEntry("/AutoCreateNewDrawing", 0) != 0);
     RS_SETTINGS->endGroup();
+
+
+// Проверить
+    leDiamPrefix->setText(diamPrefix);
+    leRadPrefix->setText(radPrefix);
+
 
 	//update entities to selected entities to the current active layer
 	RS_SETTINGS->beginGroup("/Modify");
@@ -292,6 +303,12 @@ void QG_DlgOptionsGeneral::ok()
         RS_SETTINGS->beginGroup("/Defaults");
         RS_SETTINGS->writeEntry("/Unit",
             RS_Units::unitToString( RS_Units::stringToUnit( cbUnit->currentText() ), false/*untr.*/) );
+
+        // Символы
+        RS_SETTINGS->writeEntry("/DiameterPrefix", leDiamPrefix->text());
+        RS_SETTINGS->writeEntry("/RadiusPrefix", leRadPrefix->text());
+
+
         RS_SETTINGS->writeEntry("/AutoSaveTime", cbAutoSaveTime->value() );
         RS_SETTINGS->writeEntry("/AutoBackupDocument", cbAutoBackup->isChecked()?1:0);
         RS_SETTINGS->writeEntry("/AutoCreateNewDrawing", cbAutoCreateNew->isChecked() ? 1 : 0);

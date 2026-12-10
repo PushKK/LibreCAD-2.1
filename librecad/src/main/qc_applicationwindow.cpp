@@ -106,6 +106,8 @@
 #include "widgetcreator.h"
 #include "lc_actiongroupmanager.h"
 #include "linklist.h"
+#include "rs_dimension.h"
+#include "rs_block.h"
 
 #include <boost/version.hpp>
 
@@ -2344,6 +2346,50 @@ void QC_ApplicationWindow::slotViewStatusBar(bool toggle) {
     statusBar()->setVisible(toggle);
 }
 
+
+namespace {
+void refreshContainerDimensions(RS_EntityContainer* container) {
+    if (!container) return;
+
+    for (RS_Entity* e : *container) {
+        if (!e || e->isUndone()) continue;
+
+        if (e->rtti() == RS2::EntityDimDiametric || e->rtti() == RS2::EntityDimRadial) {
+            static_cast<RS_Dimension*>(e)->updateDim(false);
+        } else if (e->isContainer()) {
+            refreshContainerDimensions(static_cast<RS_EntityContainer*>(e));
+        }
+    }
+}
+} // namespace
+
+void QC_ApplicationWindow::updateDimensions() {
+    // Обходим все открытые окна чертежей (MDI-вкладки)
+    for (QC_MDIWindow* win : window_list) {
+        if (!win) continue;
+
+        RS_Graphic* graphic = win->getGraphic();
+        if (!graphic) continue;
+
+        // 1. Обновляем размеры в основном пространстве модели
+        refreshContainerDimensions(graphic);
+
+        // 2. Обновляем размеры внутри определений блоков
+        RS_BlockList* blockList = graphic->getBlockList();
+        if (blockList) {
+            for (int i = 0; i < blockList->count(); ++i) {
+                refreshContainerDimensions(blockList->at(i));
+            }
+        }
+
+        // 3. Перерисовываем видовой экран
+        if (win->getGraphicView()) {
+            win->getGraphicView()->redraw(RS2::RedrawDrawing);
+        }
+    }
+}
+
+
 /**
  * Shows the dialog for general application preferences.
  */
@@ -2369,6 +2415,20 @@ void QC_ApplicationWindow::slotOptionsGeneral() {
     for (int i = 0; i < windows.size(); ++i) {
         QC_MDIWindow* m = qobject_cast<QC_MDIWindow*>(windows.at(i));
         if (m) {
+            // 1. Обновляем размеры диаметра и радиуса в чертеже и его блоках
+            RS_Graphic* graphic = m->getGraphic();
+            if (graphic) {
+                refreshContainerDimensions(graphic);
+
+                RS_BlockList* blockList = graphic->getBlockList();
+                if (blockList) {
+                    for (int b = 0; b < blockList->count(); ++b) {
+                        refreshContainerDimensions(blockList->at(b));
+                    }
+                }
+            }
+
+            // 2. Обновляем настройки вида и перерисовываем всё (сетку и чертеж)
             QG_GraphicView* gv = m->getGraphicView();
             if (gv) {
                 gv->setBackground(background);
@@ -2380,7 +2440,7 @@ void QC_ApplicationWindow::slotOptionsGeneral() {
                 gv->setHandleColor(handleColor);
                 gv->setEndHandleColor(endHandleColor);
                 gv->setAntialiasing(antialiasing?true:false);
-                gv->redraw(RS2::RedrawGrid);
+                gv->redraw(RS2::RedrawAll);
             }
         }
     }

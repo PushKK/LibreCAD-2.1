@@ -24,14 +24,19 @@
 **
 **********************************************************************/
 
+#include "rs_dimradial.h"
+
 #include <iostream>
 #include <cmath>
-#include "rs_dimradial.h"
-#include "rs_line.h"
-#include "rs_mtext.h"
-#include "rs_solid.h"
-#include "rs_graphic.h"
+
 #include "rs_debug.h"
+#include "rs_graphic.h"
+#include "rs_line.h"
+#include "rs_math.h"
+#include "rs_mtext.h"
+#include "rs_settings.h"
+#include "rs_solid.h"
+#include "rs_units.h"
 
 RS_DimRadialData::RS_DimRadialData():
 	definitionPoint(false),
@@ -134,118 +139,151 @@ void RS_DimRadial::updateDim(bool autoText) {
         return;
     }
 
-    // general scale (DIMSCALE)
-    double dimscale = getGeneralScale();
+    // Вектор от центра (data.definitionPoint) к точке на окружности (edata.definitionPoint)
+    RS_Vector center = data.definitionPoint;
+    RS_Vector rimPoint = edata.definitionPoint;
+    double radius = center.distanceTo(rimPoint);
 
-	RS_Vector p1 = data.definitionPoint;
-    RS_Vector p2 = edata.definitionPoint;
-    double angle = p1.angleTo(p2);
+    if (radius < 1.0e-6) {
+        return;
+    }
 
-    // text height (DIMTXT)
-    double dimtxt = getTextHeight()*dimscale;
+    double angle = center.angleTo(rimPoint);
+    double arrowSize = getArrowSize();
+    double textHeight = getTextHeight();
+    double dimGap = getDimensionLineGap();
 
-    RS_Pen pen(getDimensionLineColor(),
-           getDimensionLineWidth(),
-           RS2::LineByBlock);
+    // Определяем, вынесен ли текст за пределы окружности
+    // Если autoText == true или расстояние от центра до middleOfText больше радиуса + стрелка,
+    // строим выноску с горизонтальной полкой по ГОСТ.
+    bool useLeader = false;
+    RS_Vector textPos = data.middleOfText;
 
+    if (!autoText && textPos.valid) {
+        if (center.distanceTo(textPos) > radius + arrowSize * 0.5) {
+            useLeader = true;
+        }
+    }
+
+    // Создаём текст заранее, чтобы узнать его ширину (длину полки)
     RS_MTextData textData;
+    RS_SETTINGS->beginGroup("/Defaults");
+    QString radPrefix = RS_SETTINGS->readEntry("/RadiusPrefix", "R");
+    RS_SETTINGS->endGroup();
 
-    textData = RS_MTextData(RS_Vector(0.0,0.0),
-                           dimtxt, 30.0,
-                           RS_MTextData::VAMiddle,
-                           RS_MTextData::HACenter,
-                           RS_MTextData::LeftToRight,
-                           RS_MTextData::Exact,
-                           1.0,
-                           getLabel(),
-                           getTextStyle(),
-                           0.0);
+    QString label = getLabel();
+    if (!radPrefix.isEmpty() && !label.startsWith(radPrefix, Qt::CaseInsensitive)) {
+        label = radPrefix + label;
+    }
 
-    RS_MText* text = new RS_MText(this, textData);
-    double textWidth = text->getSize().x;
-
-    double tick_size = getTickSize()*dimscale;
-    double arrow_size = getArrowSize()*dimscale;
-    double length = p1.distanceTo(p2); // line length
-
-    bool outsideArrow = false;
-
-    if (tick_size == 0 && arrow_size != 0)
-    {
-        // do we have to put the arrow / text outside of the arc?
-        outsideArrow = (length < arrow_size*2+textWidth);
-        double arrowAngle;
-
-        if (outsideArrow) {
-            length += arrow_size*2 + textWidth;
-            arrowAngle = angle+M_PI;
-        } else {
-            arrowAngle = angle;
+    if (useLeader) {
+        // 1. Точка излома выноски: проецируем или задаём по направлению луча
+        // Вычисляем длину радиальной линии так, чтобы Y-координата излома совпала с уровнем полки,
+        // либо выносим излом на расстояние от центра до textPos по лучу angle:
+        double leaderDist = center.distanceTo(textPos);
+        // Минимальный вынос за пределы дуги, чтобы поместилась стрелка снаружи или изнутри
+        if (leaderDist < radius + arrowSize * 1.5) {
+            leaderDist = radius + arrowSize * 1.5;
         }
 
-        // create arrow:
-        RS_SolidData sd;
-        RS_Solid* arrow;
+        RS_Vector elbowPoint = center + RS_Vector::polar(leaderDist, angle);
 
-        arrow = new RS_Solid(this, sd);
-        arrow->shapeArrow(p2, arrowAngle, arrow_size);
-        arrow->setPen(pen);
+        // 2. Определяем направление полки (вправо или влево от излома)
+        bool dirRight = (elbowPoint.x >= center.x);
+        double dirSign = dirRight ? 1.0 : -1.0;
+
+        // 3. Рисуем размерную линию от центра до точки излома
+        RS_Line* dimLine = new RS_Line(this, center, elbowPoint);
+        dimLine->setPen(RS_Pen(RS2::FlagInvalid));
+        dimLine->setLayer(nullptr);
+        addEntity(dimLine);
+
+        // 4. Стрелка у точки на окружности (rimPoint)
+        // Если вынос длинный — ставим стрелку изнутри (от центра к краю) или снаружи.
+        // По ГОСТ стрелка всегда упирается в дугу изнутри (направлена по angle):
+        RS_SolidData sd;
+        RS_Solid* arrow = new RS_Solid(this, sd);
+        arrow->shapeArrow(rimPoint, angle, arrowSize);
+        arrow->setPen(RS_Pen(RS2::FlagInvalid));
         arrow->setLayer(nullptr);
         addEntity(arrow);
-    }
 
-	RS_Vector p3 = RS_Vector::polar(length, angle);
-    p3 += p1;
+        // 5. Создаём горизонтальный текст (angle = 0.0) чтобы замерить его ширину
+        textData = RS_MTextData(
+            elbowPoint,
+            textHeight,
+            0.0,
+            RS_MTextData::VABottom,
+            RS_MTextData::HACenter,
+            RS_MTextData::LeftToRight,
+            RS_MTextData::Exact,
+            1.0,
+            label,
+            getTextStyle(),
+            0.0 // Строго горизонтально по ГОСТ
+        );
 
-    // Create dimension line:
-	RS_Line* dimensionLine = new RS_Line{this, p1, p3};
-    dimensionLine->setPen(pen);
-	dimensionLine->setLayer(nullptr);
-    addEntity(dimensionLine);
+        RS_MText* text = new RS_MText(this, textData);
+        double textWidth = text->getSize().x;
+        double shelfLength = textWidth + dimGap * 2.0;
 
-    RS_Vector distV;
-    double textAngle;
+        // 6. Конечная точка горизонтальной полки и точная центровка текста над полкой
+        RS_Vector shelfEnd = elbowPoint + RS_Vector(dirSign * shelfLength, 0.0);
+        RS_Vector finalTextPos = elbowPoint + RS_Vector(dirSign * (shelfLength * 0.5), dimGap);
 
-    // text distance to line (DIMGAP)
-    double dimgap = getDimensionLineGap()*dimscale;
+        // 7. Сдвигаем текст от elbowPoint в finalTextPos и обновляем его геометрию
+        text->move(finalTextPos - elbowPoint);
+        text->update();
+        text->setPen(RS_Pen(RS2::FlagInvalid));
+        text->setLayer(nullptr);
+        addEntity(text);
 
-    // rotate text so it's readable from the bottom or right (ISO)
-    // quadrant 1 & 4
-    if (angle > M_PI_2*3.0+0.001 || angle < M_PI_2+0.001)
-    {
-		distV.setPolar(dimgap + dimtxt/2.0, angle+M_PI_2);
-        textAngle = angle;
-    }
-    // quadrant 2 & 3
-    else
-    {
-		distV.setPolar(dimgap + dimtxt/2.0, angle-M_PI_2);
-        textAngle = angle+M_PI;
-    }
-
-    // move text label:
-    RS_Vector textPos;
-
-    if (data.middleOfText.valid && !autoText) {
-        textPos = data.middleOfText;
+        // 8. Рисуем саму горизонтальную полку
+        RS_Line* shelfLine = new RS_Line(this, elbowPoint, shelfEnd);
+        shelfLine->setPen(RS_Pen(RS2::FlagInvalid));
+        shelfLine->setLayer(nullptr);
+        addEntity(shelfLine);
     } else {
-        if (outsideArrow) {
-            textPos.setPolar(length-textWidth/2.0-arrow_size, angle);
-        } else {
-            textPos.setPolar(length/2.0, angle);
+        // --- Стандартное поведение LibreCAD (когда текст внутри окружности) ---
+        RS_Line* dimLine = new RS_Line(this, center, rimPoint);
+        dimLine->setPen(RS_Pen(RS2::FlagInvalid));
+        dimLine->setLayer(nullptr);
+        addEntity(dimLine);
+
+        RS_SolidData sd;
+        RS_Solid* arrow = new RS_Solid(this, sd);
+        arrow->shapeArrow(rimPoint, angle, arrowSize);
+        arrow->setPen(RS_Pen(RS2::FlagInvalid));
+        arrow->setLayer(nullptr);
+        addEntity(arrow);
+
+        double textAngle = RS_Math::makeAngleReadable(angle);
+        RS_Vector distV = RS_Vector::polar(dimGap, textAngle + M_PI_2);
+        RS_Vector tPos = autoText ? (center + rimPoint) * 0.5 + distV : textPos;
+
+        if (autoText) {
+            data.middleOfText = tPos;
         }
-        textPos += p1;
-        // move text away from dimension line:
-        textPos += distV;
-        data.middleOfText = textPos;
+
+        textData = RS_MTextData(
+            tPos,
+            textHeight,
+            0.0,
+            RS_MTextData::VABottom,
+            RS_MTextData::HACenter,
+            RS_MTextData::LeftToRight,
+            RS_MTextData::Exact,
+            1.0,
+            label,
+            getTextStyle(),
+            textAngle
+        );
+
+        RS_MText* text = new RS_MText(this, textData);
+        text->setPen(RS_Pen(RS2::FlagInvalid));
+        text->setLayer(nullptr);
+        addEntity(text);
     }
-
-	text->rotate({0., 0.}, textAngle);
-    text->move(textPos);
-
-    text->setPen(RS_Pen(getTextColor(), RS2::WidthByBlock, RS2::SolidLine));
-	text->setLayer(nullptr);
-    addEntity(text);
 
     calculateBorders();
 }
@@ -316,5 +354,3 @@ std::ostream& operator << (std::ostream& os, const RS_DimRadial& d) {
     os << " DimRadial: " << d.getData() << "\n" << d.getEData() << "\n";
     return os;
 }
-
-
