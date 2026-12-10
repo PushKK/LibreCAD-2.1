@@ -64,10 +64,11 @@ public:
 	void updateRecentFilesMenu();
 
 private:
+    void save();
 	int const number;
+    bool isLoading = false;
 	QStringList files;
 	QList<QAction*> recentFilesAction;
 };
 
 #endif
-

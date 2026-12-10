@@ -111,6 +111,7 @@
 
 #include <boost/version.hpp>
 
+
 QC_ApplicationWindow* QC_ApplicationWindow::appWindow = nullptr;
 
 #ifndef QC_APP_ICON
@@ -312,6 +313,7 @@ QC_ApplicationWindow::QC_ApplicationWindow()
         file_menu->addMenu(recent_menu);
     }
     recentFiles->addFiles(recent_menu);
+    recentFiles->updateRecentFilesMenu();
 
     windowsMenu = widget_factory.windows_menu;
 
@@ -2395,6 +2397,9 @@ void QC_ApplicationWindow::updateDimensions() {
  */
 void QC_ApplicationWindow::slotOptionsGeneral() {
     RS_DIALOGFACTORY->requestOptionsGeneralDialog();
+
+    // Мгновенно обновляем иконки на панелях и в меню
+//    updateThemeIcons();
 
     RS_SETTINGS->beginGroup("Colors");
     QColor background(RS_SETTINGS->readEntry("/background", Colors::background));

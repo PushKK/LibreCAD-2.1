@@ -39,15 +39,26 @@
 QG_RecentFiles::QG_RecentFiles(QObject* parent, int number)
     : QObject(parent)
     , number(number)
-{}
+{
+    isLoading = true;
+    RS_SETTINGS->beginGroup("/RecentFiles");
+    for (int i = 0; i < number; ++i) {
+        QString filename = RS_SETTINGS->readEntry(QString("/File") + QString::number(i));
+        if (!filename.isEmpty()) {
+            add(filename);
+        }
+    }
+    RS_SETTINGS->endGroup();
+    isLoading = false;
+}
 
+
+/**
+ * Destructor
+ */
 QG_RecentFiles::~QG_RecentFiles()
 {
-	RS_SETTINGS->beginGroup("/RecentFiles");
-	for (int i=0; i<count(); ++i) {
-		RS_SETTINGS->writeEntry(QString("/File") + QString::number(i+1), get(i));
-	}
-	RS_SETTINGS->endGroup();
+    save();
 }
 
 /**
@@ -77,6 +88,22 @@ void QG_RecentFiles::add(const QString& filename) {
 	if(files.size() > number)
 		files.erase(files.begin(), files.begin() + files.size() - number);
 	RS_DEBUG->print("QG_RecentFiles::add: OK");
+
+    if (!isLoading) {
+        save();
+    }
+
+}
+
+
+void QG_RecentFiles::save() {
+
+// Запись списка недавних файлов
+    RS_SETTINGS->beginGroup("/RecentFiles");
+    for (int i = 0; i < count(); ++i) {
+        RS_SETTINGS->writeEntry(QString("/File") + QString::number(i), get(i));
+    }
+    RS_SETTINGS->endGroup();
 }
 
 
@@ -87,6 +114,7 @@ QString QG_RecentFiles::get(int i) const{
 		return QString("");
 	}
 }
+
 
 int QG_RecentFiles::count() const {
 	return files.count();
@@ -156,5 +184,3 @@ void QG_RecentFiles::updateRecentFilesMenu() {
 		recentFilesAction[j]->setVisible(false);
 	RS_DEBUG->print("QG_RecentFiles::updateRecentFilesMenu(): ok\n");
 }
-
-
