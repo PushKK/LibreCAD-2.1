@@ -9,5 +9,5 @@ unix {
 
 win32 {
     INSTALLDIR = ../../windows
+    DEFINES -= UNICODE _UNICODE
 }
-

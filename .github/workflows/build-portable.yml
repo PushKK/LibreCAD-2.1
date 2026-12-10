@@ -83,6 +83,11 @@ jobs:
         run: |
           export PATH="/ucrt64/bin:$PATH"
 
+          # Создаём алиас lrelease.exe для postprocess-win.bat, если утилита называется lrelease-qt5.exe
+          if [ ! -f /ucrt64/bin/lrelease.exe ] && [ -f /ucrt64/bin/lrelease-qt5.exe ]; then
+              cp /ucrt64/bin/lrelease-qt5.exe /ucrt64/bin/lrelease.exe
+          fi
+
           echo "--- Обновление librecad/res/icons/icons.qrc ---"
           ICONS_DIR="librecad/res/icons"
           QRC_FILE="$ICONS_DIR/icons.qrc"
@@ -95,12 +100,12 @@ jobs:
           } > "$QRC_FILE"
 
           QMAKE_BIN=$(command -v qmake || command -v qmake-qt5)
-          LRELEASE_BIN=$(command -v lrelease || command -v lrelease-qt5)
-
           UCRT_INC=$(cygpath -m /ucrt64/include)
+          UCRT_LIB=$(cygpath -m /ucrt64/lib)
+
           "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++17 -Wno-error -Wno-deprecated-copy"
           mingw32-make -j1
-          "$LRELEASE_BIN" librecad/src/src.pro
+          lrelease librecad/src/src.pro
 
       - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
         shell: msys2 {0}
