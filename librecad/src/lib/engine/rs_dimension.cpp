@@ -24,13 +24,16 @@
 **
 **********************************************************************/
 #include<iostream>
+
+#include "rs_dimension.h"
+
+#include "rs_filterdxfrw.h" //for int <-> rs_color conversion
 #include "rs_information.h"
 #include "rs_line.h"
-#include "rs_dimension.h"
+#include "rs_math.h"
+#include "rs_settings.h"
 #include "rs_solid.h"
 #include "rs_units.h"
-#include "rs_math.h"
-#include "rs_filterdxfrw.h" //for int <-> rs_color conversion
 
 RS_DimensionData::RS_DimensionData():
 	definitionPoint(false),
@@ -215,51 +218,52 @@ void RS_Dimension::updateCreateDimensionLine(const RS_Vector& p1,
         dimensionLine->setStartpoint(p1 + dir);
         dimensionLine->setEndpoint(p2 - dir);
     }
-double dimtsz=getTickSize()*dimscale;
-if(dimtsz < 0.01) {
+
+    double dimtsz=getTickSize()*dimscale;
+    if(dimtsz < 0.01) {
     //display arrow
     // Arrows:
-    RS_SolidData sd;
-    RS_Solid* arrow;
+        RS_SolidData sd;
+        RS_Solid* arrow;
 
-    if (arrow1) {
+        if (arrow1) {
         // arrow 1
-        arrow = new RS_Solid(this, sd);
-        arrow->shapeArrow(p1,
+            arrow = new RS_Solid(this, sd);
+            arrow->shapeArrow(p1,
                           arrowAngle1,
                           arrowSize);
 //        arrow->setPen(RS_Pen(RS2::FlagInvalid));
-        arrow->setPen(pen);
-		arrow->setLayer(nullptr);
-        addEntity(arrow);
-    }
+            arrow->setPen(pen);
+    		arrow->setLayer(nullptr);
+            addEntity(arrow);
+        }
 
-    if (arrow2) {
+        if (arrow2) {
         // arrow 2:
-        arrow = new RS_Solid(this, sd);
-        arrow->shapeArrow(p2,
+            arrow = new RS_Solid(this, sd);
+            arrow->shapeArrow(p2,
                           arrowAngle2,
                           arrowSize);
 //        arrow->setPen(RS_Pen(RS2::FlagInvalid));
-        arrow->setPen(pen);
-		arrow->setLayer(nullptr);
-        addEntity(arrow);
-    }
-}else{
+            arrow->setPen(pen);
+    		arrow->setLayer(nullptr);
+            addEntity(arrow);
+        }
+    }else{
     //display ticks
     // Arrows:
 
-    RS_Line* tick;
-	RS_Vector tickVector = RS_Vector::polar(dimtsz,arrowAngle1 + M_PI*0.25); //tick is 45 degree away
+        RS_Line* tick;
+    	RS_Vector tickVector = RS_Vector::polar(dimtsz,arrowAngle1 + M_PI*0.25); //tick is 45 degree away
 
-    if (arrow1) {
+        if (arrow1) {
         // tick 1
-        tick = new RS_Line(this, p1-tickVector, p1+tickVector);
-        tick->setPen(pen);
+            tick = new RS_Line(this, p1-tickVector, p1+tickVector);
+            tick->setPen(pen);
 //        tick->setPen(RS_Pen(RS2::FlagInvalid));
-		tick->setLayer(nullptr);
-        addEntity(tick);
-    }
+    		tick->setLayer(nullptr);
+            addEntity(tick);
+        }
 
     if (arrow2) {
         // tick 2:

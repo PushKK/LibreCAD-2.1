@@ -164,7 +164,12 @@ void RS_DimDiametric::updateDim(bool autoText) {
     RS_Vector textPos = data.middleOfText;
     bool useLeader = false;
 
-    if (!autoText && textPos.valid) {
+    // Читаем настройки
+    RS_SETTINGS->beginGroup("/Dimensions");
+    bool isGost = (RS_SETTINGS->readEntry("/Standard", "GOST") == "GOST");
+    RS_SETTINGS->endGroup();
+
+    if (isGost && !autoText && textPos.valid) {
         if (center.distanceTo(textPos) > radius + arrowSize * 0.5) {
             useLeader = true;
         }

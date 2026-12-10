@@ -24,19 +24,21 @@
 **
 **********************************************************************/
 
+#include "rs_dimangular.h"
+
 #include<iostream>
 #include<cmath>
-#include "rs_dimangular.h"
-#include "rs_math.h"
 
-#include "rs_constructionline.h"
 #include "rs_arc.h"
-#include "rs_line.h"
+#include "rs_constructionline.h"
+#include "rs_debug.h"
 #include "rs_graphic.h"
 #include "rs_information.h"
-#include "rs_solid.h"
+#include "rs_line.h"
+#include "rs_math.h"
 #include "rs_mtext.h"
-#include "rs_debug.h"
+#include "rs_settings.h"
+#include "rs_solid.h"
 
 RS_DimAngularData::RS_DimAngularData():
 	definitionPoint1(false),
@@ -426,7 +428,6 @@ void RS_DimAngular::updateDim(bool /*autoText*/) {
 
 
     // text label:
-    RS_MTextData textData;
     RS_Vector textPos = arc->getMiddlePoint();
 
     RS_Vector distV;
@@ -450,6 +451,16 @@ void RS_DimAngular::updateDim(bool /*autoText*/) {
     // move text away from dimension line:
     textPos+=distV;
 
+
+// Проверить позицию в коде
+    // Читаем настройки
+    RS_SETTINGS->beginGroup("/Dimensions");
+    bool isGost = (RS_SETTINGS->readEntry("/Standard", "GOST") == "GOST");
+    RS_SETTINGS->endGroup();
+
+    double finalTextAngle = isGost ? 0.0 : textAngle;
+
+    RS_MTextData textData;
     textData = RS_MTextData(textPos,
                            dimtxt, 30.0,
                            RS_MTextData::VABottom,
@@ -460,7 +471,7 @@ void RS_DimAngular::updateDim(bool /*autoText*/) {
                            getLabel(),
                            getTextStyle(),
 //                           "standard",
-                           textAngle);
+                           finalTextAngle);
 
     RS_MText* text = new RS_MText(this, textData);
 
@@ -531,4 +542,3 @@ std::ostream& operator << (std::ostream& os, const RS_DimAngular& d) {
     os << " DimAngular: " << d.getData() << "\n" << d.getEData() << "\n";
     return os;
 }
-

@@ -2356,8 +2356,8 @@ void refreshContainerDimensions(RS_EntityContainer* container) {
     for (RS_Entity* e : *container) {
         if (!e || e->isUndone()) continue;
 
-        if (e->rtti() == RS2::EntityDimDiametric || e->rtti() == RS2::EntityDimRadial) {
-            static_cast<RS_Dimension*>(e)->updateDim(false);
+        if (auto* dim = dynamic_cast<RS_Dimension*>(e)) {
+            dim->updateDim(false);
         } else if (e->isContainer()) {
             refreshContainerDimensions(static_cast<RS_EntityContainer*>(e));
         }
@@ -2423,6 +2423,23 @@ void QC_ApplicationWindow::slotOptionsGeneral() {
             // 1. Обновляем размеры диаметра и радиуса в чертеже и его блоках
             RS_Graphic* graphic = m->getGraphic();
             if (graphic) {
+                RS_SETTINGS->beginGroup("/Dimensions");
+                bool isGost = (RS_SETTINGS->readEntry("/Standard", "GOST") == "GOST");
+                RS_SETTINGS->endGroup();
+
+                if (isGost) {
+                    // Параметры по ГОСТ 2.307-2011
+                    graphic->addVariable("$DIMEXE", 2.0, 40); // Выступ выносной линии за стрелку (1–5 мм)
+                    graphic->addVariable("$DIMEXO", 0.0, 40); // Отступ выносной линии от контура (0 мм)
+                    graphic->addVariable("$DIMGAP", 0.8, 40); // Зазор между текстом и размерной линией
+                } else {
+                    // Стандартные параметры ISO по умолчанию в LibreCAD
+                    graphic->addVariable("$DIMEXE", 1.25, 40);
+                    graphic->addVariable("$DIMEXO", 0.625, 40);
+                    graphic->addVariable("$DIMGAP", 0.625, 40);
+                }
+
+                // Пересчитываем все размеры на чертеже (включая линейные и угловые)
                 refreshContainerDimensions(graphic);
 
                 RS_BlockList* blockList = graphic->getBlockList();

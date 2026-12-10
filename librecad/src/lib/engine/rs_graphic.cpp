@@ -30,15 +30,15 @@
 //#include <QDebug>
 
 #include "rs_graphic.h"
-#include "rs_dialogfactory.h"
 
-#include "rs_debug.h"
-#include "rs_fileio.h"
-#include "rs_math.h"
-#include "rs_units.h"
-#include "rs_settings.h"
-#include "rs_layer.h"
 #include "rs_block.h"
+#include "rs_debug.h"
+#include "rs_dialogfactory.h"
+#include "rs_fileio.h"
+#include "rs_layer.h"
+#include "rs_math.h"
+#include "rs_settings.h"
+#include "rs_units.h"
 
 
 /**
@@ -182,7 +182,26 @@ void RS_Graphic::newDoc() {
     addLayer(new RS_Layer("0"));
     //addLayer(new RS_Layer("ByBlock"));
 
-        setModified(false);
+
+    addLayer(new RS_Layer("0"));
+    //addLayer(new RS_Layer("ByBlock"));
+
+    RS_SETTINGS->beginGroup("/Dimensions");
+    bool isGost = (RS_SETTINGS->readEntry("/Standard", "GOST") == "GOST");
+    RS_SETTINGS->endGroup();
+
+    if (isGost) {
+        addVariable("$DIMEXE", 2.0, 40);
+        addVariable("$DIMEXO", 0.0, 40);
+        addVariable("$DIMGAP", 0.8, 40);
+    } else {
+        addVariable("$DIMEXE", 1.25, 40);
+        addVariable("$DIMEXO", 0.625, 40);
+        addVariable("$DIMGAP", 0.625, 40);
+    }
+
+    setModified(false);
+
 }
 
 

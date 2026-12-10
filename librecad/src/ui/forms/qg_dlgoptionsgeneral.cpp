@@ -206,6 +206,20 @@ void QG_DlgOptionsGeneral::init()
     QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", QString(QChar(0x2205)));
     QString radPrefix = RS_SETTINGS->readEntry("/RadiusPrefix", "R");
 
+// Стандарты
+    cbDimStandard->clear();
+    cbDimStandard->addItem(tr("ISO"), "ISO");
+    cbDimStandard->addItem(tr("GOST"), "GOST");
+
+    RS_SETTINGS->beginGroup("/Dimensions");
+    QString dimStd = RS_SETTINGS->readEntry("/Standard", "GOST");
+    RS_SETTINGS->endGroup();
+
+    int stdIdx = cbDimStandard->findData(dimStd);
+    if (stdIdx >= 0) {
+        cbDimStandard->setCurrentIndex(stdIdx);
+    }
+
     // Auto save timer
     cbAutoSaveTime->setValue(RS_SETTINGS->readNumEntry("/AutoSaveTime", 5));
     cbAutoBackup->setChecked(RS_SETTINGS->readNumEntry("/AutoBackupDocument", 1));
@@ -312,6 +326,10 @@ void QG_DlgOptionsGeneral::ok()
         RS_SETTINGS->writeEntry("/AutoSaveTime", cbAutoSaveTime->value() );
         RS_SETTINGS->writeEntry("/AutoBackupDocument", cbAutoBackup->isChecked()?1:0);
         RS_SETTINGS->writeEntry("/AutoCreateNewDrawing", cbAutoCreateNew->isChecked() ? 1 : 0);
+        RS_SETTINGS->endGroup();
+
+        RS_SETTINGS->beginGroup("/Dimensions");
+        RS_SETTINGS->writeEntry("/Standard", cbDimStandard->currentData().toString());
         RS_SETTINGS->endGroup();
 
         //update entities to selected entities to the current active layer
