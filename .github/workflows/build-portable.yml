@@ -103,7 +103,14 @@ jobs:
 
           "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++17 -Wno-error -Wno-deprecated-copy"
           mingw32-make -j1
-          lrelease librecad/src/src.pro
+          #lrelease librecad/src/src.pro
+
+          # Компилируем переводы напрямую из .ts в .qm (без зависимости от qmake spec)
+          mkdir -p windows/resources/qm
+          for ts in librecad/ts/*.ts; do
+              base=$(basename "$ts" .ts)
+              lrelease "$ts" -qm "windows/resources/qm/${base}.qm" || true
+          done
 
       - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
         shell: msys2 {0}
