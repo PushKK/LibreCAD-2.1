@@ -1463,7 +1463,9 @@ void LC_ActionFactory::commonActions(QMap<QString, QAction*>& a_map, LC_ActionGr
 
 // Команда "User Manual"
     action = new QAction(tr("User &Manual"), agm->help);
-    action->setShortcut(QKeySequence::HelpContents); // стандартная клавиша F1
+// Клавиша F1
+    action->setShortcut(QKeySequence::HelpContents);
+    action->setIcon(QIcon(":/icons/help.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotHelpManual()));
     action->setObjectName("HelpManual");
     a_map["HelpManual"] = action;

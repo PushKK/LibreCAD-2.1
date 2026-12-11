@@ -3,6 +3,7 @@
         <file>add.svg</file>
         <file>angle_line_to_line.svg</file>
         <file>append_node.svg</file>
+        <file>arc.svg</file>
         <file>arc_3_points.svg</file>
         <file>arc_center_point_angle.svg</file>
         <file>arc_concentric.svg</file>
@@ -126,6 +127,7 @@
         <file>new_from_template.svg</file>
         <file>offset.svg</file>
         <file>open.svg</file>
+        <file>open_recent.svg</file>
         <file>options.svg</file>
         <file>paste.svg</file>
         <file>points.svg</file>

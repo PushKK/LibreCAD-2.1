@@ -561,7 +561,7 @@ QToolBar* LC_WidgetFactory::createCategoriesToolbar()
 // Кнопка меню на левой панели "Дуги"
     tool_button = new QToolButton;
     tool_button->setPopupMode(QToolButton::InstantPopup);
-    tool_button->setIcon(QIcon(":/icons/arc_center_point_angle.svg"));
+    tool_button->setIcon(QIcon(":/icons/arc.svg"));
     categories_toolbar->addWidget(tool_button);
     tool_button->addActions(arc_actions);
 
@@ -858,7 +858,7 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     help_menu->setTearOffEnabled(true);
 
 // Manual
-    QAction* help_manual = new QAction(QIcon(":/main/librecad.png"), QC_ApplicationWindow::tr("Manual"), main_window);
+    QAction* help_manual = new QAction(QIcon(":/icons/help.svg"), QC_ApplicationWindow::tr("Manual"), main_window);
     connect(help_manual, SIGNAL(triggered()), main_window, SLOT(slotHelpManual()));
     help_menu->addAction(help_manual);
 
