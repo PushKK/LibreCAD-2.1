@@ -303,7 +303,8 @@ QC_ApplicationWindow::QC_ApplicationWindow()
 // Подменю Недавние файлы
     recentFiles = new QG_RecentFiles(this, 9);
     auto recent_menu = new QMenu(tr("Recent Files"), file_menu);
-    recent_menu->setIcon(a_map["FileOpen"]->icon());
+//    recent_menu->setIcon(a_map["FileOpen"]->icon());
+    recent_menu->setIcon(QIcon(":/icons/open_recent.svg"));
 
     QList<QAction*> file_actions = file_menu->actions();
     int open_idx = file_actions.indexOf(a_map["FileOpen"]);
@@ -2639,17 +2640,21 @@ bool QC_ApplicationWindow::queryExit(bool force) {
 
     while (!list.isEmpty())
     {
-        QC_MDIWindow* tmp = qobject_cast<QC_MDIWindow*>(list.takeFirst());
-        tmp->getGraphicView()->killAllActions();
-        if (tmp)
-        {
-            slotFilePrintPreview(false);
-            succ = tmp->closeMDI(force);
-            if (!succ)
-                break;
-            else
-                tmp->close();
+        QMdiSubWindow* sub = list.takeFirst();
+        QC_MDIWindow* tmp = qobject_cast<QC_MDIWindow*>(sub);
+        if (!tmp) {
+            if (sub) sub->close();
+            continue;
         }
+        if (tmp->getGraphicView()) {
+            tmp->getGraphicView()->killAllActions();
+        }
+        slotFilePrintPreview(false);
+        succ = tmp->closeMDI(force);
+        if (!succ)
+            break;
+        else
+            tmp->close();
     }
 
     if (succ) {storeSettings();}

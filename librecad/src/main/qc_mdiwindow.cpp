@@ -126,6 +126,7 @@ QC_MDIWindow::~QC_MDIWindow()
 }
 
 QG_GraphicView* QC_MDIWindow::getGraphicView() const{
+    if (!this) return nullptr;
     return (graphicView) ? graphicView : nullptr;
 }
 
