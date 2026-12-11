@@ -24,8 +24,11 @@ HEADERS += \
 
 # DLLDESTDIR = ../../unix/resources/plugins/
 win32 {
-        DLLDESTDIR = ../../windows/resources/plugins
-        TARGET = $$PLUGIN_NAME
+    DEFINES -= UNICODE _UNICODE
+    INCLUDEPATH += ../../libraries/muparser/include
+    LIBS += -L../../generated/lib -lmuparser
+    DLLDESTDIR = ../../windows/resources/plugins
+    TARGET = $$PLUGIN_NAME
 }
 unix {
     macx {
