@@ -80,6 +80,7 @@
         <file>grid.svg</file>
         <file>hatch.svg</file>
         <file>heal_gaps.svg</file>
+        <file>help.svg</file>
         <file>import.svg</file>
         <file>import_block.svg</file>
         <file>import_font.svg</file>
@@ -125,6 +126,7 @@
         <file>new_from_template.svg</file>
         <file>offset.svg</file>
         <file>open.svg</file>
+        <file>options.svg</file>
         <file>paste.svg</file>
         <file>points.svg</file>
         <file>polygonal_area.svg</file>

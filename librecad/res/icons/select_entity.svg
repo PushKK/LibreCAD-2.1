@@ -5,7 +5,7 @@
    viewBox="0 0 72.248892 72.248892"
    id="svg4295"
    version="1.1"
-   inkscape:version="0.91 r13725"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    sodipodi:docname="select_entity.svg"
    inkscape:export-filename="D:\LC_Recources\icons\setrelzero24.png"
    inkscape:export-xdpi="8.4375"
@@ -41,16 +41,16 @@
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
      inkscape:window-width="1920"
-     inkscape:window-height="1176"
+     inkscape:window-height="1023"
      id="namedview4321"
      showgrid="true"
      units="px"
      inkscape:snap-grids="true"
      inkscape:zoom="3.7226562"
      inkscape:cx="128"
-     inkscape:cy="128"
-     inkscape:window-x="-4"
-     inkscape:window-y="-4"
+     inkscape:cy="127.86569"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg4295"
      inkscape:object-nodes="true"
@@ -64,17 +64,17 @@
        id="grid4867" />
   </sodipodi:namedview>
   <g
-     id="g6513">
+     id="g478">
     <path
        inkscape:connector-curvature="0"
        id="path4163"
-       d="M 24.835557,11.28889 63.217782,49.671114"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.25777793;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       d="M 6.583788,47.859878 46.241448,10.796954"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.25778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="cccccccc"
        inkscape:connector-curvature="0"
        id="path5315"
-       d="m 18.840731,50.875501 13.697136,-7.908049 1.83449,5.458501 9.171495,-15.723394 -18.202605,0.08105 3.727644,4.365485 -13.614827,7.860526 3.386665,5.865879"
-       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:2.25777793;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       d="m 45.532423,57.342456 -7.908047,-13.697138 5.458501,-1.834492 -15.723394,-9.171494 0.08105,18.202605 4.365484,-3.727644 7.860528,13.614827 5.865878,-3.386664"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:2.25778;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
   </g>
 </svg>
