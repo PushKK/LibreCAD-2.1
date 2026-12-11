@@ -25,9 +25,10 @@
 **
 **********************************************************************/
 
-#include<vector>
+#include <vector>
 #include <QObject>
 #include <QTextStream>
+
 #include "rs_commands.h"
 
 #include "rs_system.h"
