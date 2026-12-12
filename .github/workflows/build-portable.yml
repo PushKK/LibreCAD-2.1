@@ -43,7 +43,7 @@ jobs:
           chmod +x build.sh make_portable.sh
           ./build.sh port
 
-      - name: Загружаю Linux Portable artifact
+      - name: Загружаю Portable результат сборки под Linux
         uses: actions/upload-artifact@v6
         with:
           name: LibreCAD-2.1.4-Portable-Linux-x86_64
@@ -156,7 +156,7 @@ jobs:
         run: |
           Compress-Archive -Path "dist/LibreCAD-2.1.4-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1.4-Portable-Windows-x64.zip" -Force
 
-      - name: Загружаю Windows Portable artifact
+      - name: Загружаю результат Portable сборки для Windows
         uses: actions/upload-artifact@v6
         with:
           name: LibreCAD-2.1.4-Portable-Windows-x64
@@ -169,7 +169,7 @@ jobs:
     if: contains(github.ref, 'PRERELEASE')
 
     steps:
-      - name: Загружаю все Portable artifacts
+      - name: Загружаю все Portable результаты сборки
         uses: actions/download-artifact@v7
         with:
           path: artifacts
