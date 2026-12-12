@@ -112,9 +112,10 @@ jobs:
               lrelease "$ts" -qm "windows/resources/qm/${base}.qm" || true
           done
 
-      - name: Собираю Portable папку под Windows и сжимаю её в файл ZIP
+      - name: Собираю Portable папку под Windows для сжатия её в файл ZIP
         shell: msys2 {0}
         run: |
+          export PATH="/ucrt64/bin:$PATH"
           DIST="dist/LibreCAD-2.1-Portable-Windows-x64"
           rm -rf "$DIST"
           mkdir -p "$DIST/resources/qm" "$DIST/resources/plugins"
@@ -122,14 +123,16 @@ jobs:
           # Копирую исполняемый файл
           cp windows/*.exe "$DIST/"
 
-          # Копирую плагины (если собрались)
+          # Копирую плагины
           cp windows/resources/plugins/*.dll "$DIST/resources/plugins/" 2>/dev/null || true
 
           # Копирую ресурсы и переводы
           cp -r windows/resources/* "$DIST/resources/" 2>/dev/null || true
+# Проверить пути
+          #cp -r librecad/res/doc/*.pdf "$DIST/resources/doc/" 2>/dev/null || true
           cp -r librecad/res/fonts "$DIST/resources/" 2>/dev/null || true
-          cp -r librecad/res/patterns "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/library "$DIST/resources/" 2>/dev/null || true
+          cp -r librecad/res/patterns "$DIST/resources/" 2>/dev/null || true
           cp librecad/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
 
           # Создаю qt.conf (для isPortableVersion() в LibreCAD)
@@ -139,15 +142,16 @@ jobs:
           Plugins = plugins
           EOF
 
-          # Собираю все DLL для Qt5 и зависимости MinGW через windeployqt и ldd
+          # Собираею все DLL от Qt5 и зависимости UCRT64 через windeployqt-qt5 и ldd
           EXE_FILE=$(ls "$DIST"/*.exe | head -n 1)
-          windeployqt --release --no-translations --dir "$DIST" "$EXE_FILE"
+          WINDEPLOY_BIN=$(command -v windeployqt-qt5 || command -v windeployqt)
+          "$WINDEPLOY_BIN" --release --no-translations --dir "$DIST" "$EXE_FILE"
 
           ldd "$EXE_FILE" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
           for dll in "$DIST"/plugins/*/*.dll "$DIST"/resources/plugins/*.dll; do
               [ -f "$dll" ] && ldd "$dll" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
           done
-
+ 
       - name: Создаю архив ZIP
         shell: pwsh
         run: |
