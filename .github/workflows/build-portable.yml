@@ -46,7 +46,7 @@ jobs:
       - name: Загружаю Linux Portable artifact
         uses: actions/upload-artifact@v6
         with:
-          name: LibreCAD-2.1-Portable-Linux-x86_64
+          name: LibreCAD-2.1.4-Portable-Linux-x86_64
           path: dist/*.tar.gz
 
   build-windows-portable:
@@ -101,12 +101,13 @@ jobs:
           UCRT_INC=$(cygpath -m /ucrt64/include)
           UCRT_LIB=$(cygpath -m /ucrt64/lib)
 
-          "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++17 -Wno-error -Wno-deprecated-copy"
+          "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++14 -Wno-error -Wno-deprecated-copy"
           mingw32-make -j$(nproc)
 
           # Компилирую переводы напрямую из .ts в .qm (без зависимости от qmake spec)
           mkdir -p windows/resources/qm
-          for ts in librecad/ts/*.ts; do
+          for ts in librecad/ts/*.ts plugins/ts/*.ts; do
+              [ -f "$ts" ] || continue
               base=$(basename "$ts" .ts)
               lrelease "$ts" -qm "windows/resources/qm/${base}.qm" || true
           done
@@ -115,31 +116,35 @@ jobs:
         shell: msys2 {0}
         run: |
           export PATH="/ucrt64/bin:$PATH"
-          DIST="dist/LibreCAD-2.1-Portable-Windows-x64"
+          DIST="dist/LibreCAD-2.1.4-Portable-Windows-x64"
           rm -rf "$DIST"
           mkdir -p "$DIST/resources/qm" "$DIST/resources/plugins"
 
           # Копирую исполняемый файл
           cp windows/*.exe "$DIST/"
 
-          # Копирую плагины
-          cp windows/resources/plugins/*.dll "$DIST/resources/plugins/" 2>/dev/null || true
-
-          # Копирую ресурсы и переводы
+          # Копирую ресурсы
           cp -r windows/resources/* "$DIST/resources/" 2>/dev/null || true
-          # Проверить пути
           cp -r librecad/res/fonts "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/library "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/patterns "$DIST/resources/" 2>/dev/null || true
+
+          # Копирую плагины
+          cp windows/resources/plugins/*.dll "$DIST/resources/plugins/" 2>/dev/null || true
+
+          # Копирую переводы
           cp librecad/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
+
+          # Копирую документацию
+          #cp -r librecad/res/docs "$DIST/resources/" 2>/dev/null || true
 
           # Создаю qt.conf (для isPortableVersion() в LibreCAD)
           printf "[Paths]\nPrefix = .\nPlugins = plugins\n" > "$DIST/qt.conf"
 
-          # Собираею все DLL от Qt5 и зависимости UCRT64 через windeployqt-qt5 и ldd
+          # Собираю все DLL от Qt5 и зависимости UCRT64 через windeployqt-qt5 и ldd
           EXE_FILE=$(ls "$DIST"/*.exe | head -n 1)
           WINDEPLOY_BIN=$(command -v windeployqt-qt5 || command -v windeployqt)
-          "$WINDEPLOY_BIN" --release --no-translations --dir "$DIST" "$EXE_FILE"
+          "$WINDEPLOY_BIN" --release --no-translations --no-angle --no-opengl-sw --dir "$DIST" "$EXE_FILE" || true
 
           ldd "$EXE_FILE" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
           for dll in "$DIST"/plugins/*/*.dll "$DIST"/resources/plugins/*.dll; do
@@ -149,13 +154,13 @@ jobs:
       - name: Создаю архив ZIP
         shell: pwsh
         run: |
-          Compress-Archive -Path "dist/LibreCAD-2.1-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1-Portable-Windows-x64.zip" -Force
+          Compress-Archive -Path "dist/LibreCAD-2.1.4-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1.4-Portable-Windows-x64.zip" -Force
 
       - name: Загружаю Windows Portable artifact
         uses: actions/upload-artifact@v6
         with:
-          name: LibreCAD-2.1-Portable-Windows-x64
-          path: dist/LibreCAD-2.1-Portable-Windows-x64.zip
+          name: LibreCAD-2.1.4-Portable-Windows-x64
+          path: dist/LibreCAD-2.1.4-Portable-Windows-x64.zip
 
   publish-release:
     name: Публикую Pre-release на GitHub
@@ -164,7 +169,7 @@ jobs:
     if: contains(github.ref, 'PRERELEASE')
 
     steps:
-      - name: Загружаю все Portable artifact
+      - name: Загружаю все Portable artifacts
         uses: actions/download-artifact@v7
         with:
           path: artifacts
@@ -175,5 +180,5 @@ jobs:
           prerelease: true
           generate_release_notes: true
           files: |
-            artifacts/LibreCAD-2.1-Portable-Linux-x86_64/*.tar.gz
-            artifacts/LibreCAD-2.1-Portable-Windows-x64/*.zip
+            artifacts/LibreCAD-2.1.4-Portable-Linux-x86_64/*.tar.gz
+            artifacts/LibreCAD-2.1.4-Portable-Windows-x64/*.zip
