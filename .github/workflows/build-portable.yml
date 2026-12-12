@@ -102,8 +102,7 @@ jobs:
           UCRT_LIB=$(cygpath -m /ucrt64/lib)
 
           "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++17 -Wno-error -Wno-deprecated-copy"
-          mingw32-make -j(nproc)
-          #lrelease librecad/src/src.pro
+          mingw32-make -j$(nproc)
 
           # Компилирую переводы напрямую из .ts в .qm (без зависимости от qmake spec)
           mkdir -p windows/resources/qm
@@ -128,19 +127,14 @@ jobs:
 
           # Копирую ресурсы и переводы
           cp -r windows/resources/* "$DIST/resources/" 2>/dev/null || true
-# Проверить пути
-          #cp -r librecad/res/doc/*.pdf "$DIST/resources/doc/" 2>/dev/null || true
+          # Проверить пути
           cp -r librecad/res/fonts "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/library "$DIST/resources/" 2>/dev/null || true
           cp -r librecad/res/patterns "$DIST/resources/" 2>/dev/null || true
           cp librecad/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
 
-          # Создаю qt.conf (для isPortableVersion() в LibreCAD
-cat << 'EOF' > "$DIST/qt.conf"
-[Paths]
-Prefix = .
-Plugins = plugins
-EOF
+          # Создаю qt.conf (для isPortableVersion() в LibreCAD)
+          printf "[Paths]\nPrefix = .\nPlugins = plugins\n" > "$DIST/qt.conf"
 
           # Собираею все DLL от Qt5 и зависимости UCRT64 через windeployqt-qt5 и ldd
           EXE_FILE=$(ls "$DIST"/*.exe | head -n 1)
