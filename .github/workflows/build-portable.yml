@@ -105,7 +105,7 @@ jobs:
           mingw32-make -j1
           #lrelease librecad/src/src.pro
 
-          # Компилируем переводы напрямую из .ts в .qm (без зависимости от qmake spec)
+          # Компилирую переводы напрямую из .ts в .qm (без зависимости от qmake spec)
           mkdir -p windows/resources/qm
           for ts in librecad/ts/*.ts; do
               base=$(basename "$ts" .ts)
