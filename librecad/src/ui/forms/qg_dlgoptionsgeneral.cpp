@@ -203,7 +203,7 @@ void QG_DlgOptionsGeneral::init()
     cbUnit->setCurrentIndex( cbUnit->findText(QObject::tr( RS_SETTINGS->readEntry("/Unit", def_unit).toUtf8().data() )) );
 
     // Символы
-    QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", QString(QChar(0x2205)));
+    QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", "∅");
     QString radPrefix = RS_SETTINGS->readEntry("/RadiusPrefix", "R");
 
 // Стандарты

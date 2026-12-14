@@ -177,7 +177,7 @@ void RS_DimDiametric::updateDim(bool autoText) {
 
 // Размерная надпись
     RS_SETTINGS->beginGroup("/Defaults");
-    QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", QString(QChar(0x2205)));
+    QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", "∅");
     RS_SETTINGS->endGroup();
 
     QString label = getLabel();
