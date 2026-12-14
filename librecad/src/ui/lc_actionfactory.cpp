@@ -586,6 +586,13 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setData("scale, sz");
     a_map["ModifyScale"] = action;
 
+    action = new QAction(QIcon(":/icons/scale.svg"), tr("&Image Scale"), agm->modify);
+    connect(action, SIGNAL(triggered()),
+    action_handler, SLOT(slotModifyScaleImage()));
+    action->setObjectName("ModifyScaleImage");
+    action->setData("imscale, isc");
+    a_map["ModifyScaleImage"] = action;
+
     action = new QAction(QIcon(":/icons/mirror.svg"), tr("&Mirror"), agm->modify);
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotModifyMirror()));
@@ -1043,13 +1050,21 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     // <[~ Import ~]>
 
 // Import Image
-    action = new QAction(tr("Import &Image"), agm->file);
+    action = new QAction(tr("Import &Image file"), agm->file);
     action->setIcon(QIcon(":/icons/import_image.svg"));
-    connect(action, SIGNAL(triggered()),
-    action_handler, SLOT(slotDrawImage()));
+// Проверить
+//    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotDrawImage()));
+	connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportImage()));
     action->setObjectName("DrawImage");
     a_map["DrawImage"] = action;
 
+// Import PDF
+    action = new QAction(tr("Import &PDF file..."), agm->file);
+    action->setIcon(QIcon(":/icons/import_pdf.svg"));
+    connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportPdf()));
+    action->setObjectName("FilePdfImport");
+    a_map["FilePdfImport"] = action;
+    
 // Import file as Block
     action = new QAction(tr("Import file as &Block"), agm->file);
     action->setIcon(QIcon(":/icons/import_block.svg"));
@@ -1058,14 +1073,14 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     a_map["BlocksImport"] = action;
 
 // Import Font
-    action = new QAction(tr("Import Font (TTF)"), agm->file);
+    action = new QAction(tr("Import Font (TTF) file"), agm->file);
     action->setIcon(QIcon(":/icons/import_font.svg"));
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportFont()));
     action->setObjectName("FontImport");
     a_map["FontImport"] = action;
 
 // Import Points
-    action = new QAction(tr("Import Points"), agm->file);
+    action = new QAction(tr("Import Points file"), agm->file);
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotImportAscii()));
     action->setObjectName("FileImportAscii");
     a_map["FileImportAscii"] = action;
@@ -1086,14 +1101,14 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     a_map["FilePrintPDF"] = action;
 
 // Export as Image
-    action = new QAction(tr("&Export as image"), agm->file_doc);
+    action = new QAction(tr("&Export as image file"), agm->file_doc);
     action->setIcon(QIcon(":/icons/export.svg"));
     connect(action, SIGNAL( triggered()), main_window, SLOT(slotFileExport()));
     action->setObjectName("FileExport");
     a_map["FileExport"] = action;
 
 // Export Points
-    action = new QAction(tr("Export Points"), agm->file_doc);
+    action = new QAction(tr("Export Points file"), agm->file_doc);
     connect(action, SIGNAL(triggered()), main_window, SLOT(slotFileExportAscii()));
     action->setObjectName("FileExportAscii");
     a_map["FileExportAscii"] = action;

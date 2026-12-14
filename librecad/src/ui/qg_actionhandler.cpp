@@ -28,19 +28,19 @@
 #include<cmath>
 #include "qg_actionhandler.h"
 
-#include "rs_dialogfactory.h"
-#include "rs_commandevent.h"
-#include "rs_commands.h"
-
+#include "lc_actiondrawcircle2pr.h"
+#include "lc_actiondrawsplinepoints.h"
+#include "lc_actionfileexportmakercam.h"
+#include "lc_actionlayerstoggleconstruction.h"
 #include "rs_actionblocksadd.h"
 #include "rs_actionblocksattributes.h"
 #include "rs_actionblockscreate.h"
 #include "rs_actionblocksedit.h"
-#include "rs_actionblockssave.h"
 #include "rs_actionblocksexplode.h"
 #include "rs_actionblocksfreezeall.h"
 #include "rs_actionblocksinsert.h"
 #include "rs_actionblocksremove.h"
+#include "rs_actionblockssave.h"
 #include "rs_actionblockstoggleview.h"
 #include "rs_actiondimaligned.h"
 #include "rs_actiondimangular.h"
@@ -48,56 +48,54 @@
 #include "rs_actiondimleader.h"
 #include "rs_actiondimlinear.h"
 #include "rs_actiondimradial.h"
-#include "rs_actiondrawarc.h"
 #include "rs_actiondrawarc3p.h"
+#include "rs_actiondrawarc.h"
 #include "rs_actiondrawarctangential.h"
-#include "rs_actiondrawcircle.h"
 #include "rs_actiondrawcircle2p.h"
-#include "lc_actiondrawcircle2pr.h"
 #include "rs_actiondrawcircle3p.h"
+#include "rs_actiondrawcirclecr.h"
+#include "rs_actiondrawcircle.h"
+#include "rs_actiondrawcircleinscribe.h"
 #include "rs_actiondrawcircletan1_2p.h"
 #include "rs_actiondrawcircletan2_1p.h"
-#include "rs_actiondrawcirclecr.h"
-#include "rs_actiondrawcircleinscribe.h"
 #include "rs_actiondrawcircletan2.h"
 #include "rs_actiondrawcircletan3.h"
-#include "rs_actiondrawellipseaxis.h"
-#include "rs_actiondrawellipsefocipoint.h"
 #include "rs_actiondrawellipse4points.h"
+#include "rs_actiondrawellipseaxis.h"
 #include "rs_actiondrawellipsecenter3points.h"
+#include "rs_actiondrawellipsefocipoint.h"
 #include "rs_actiondrawellipseinscribe.h"
 #include "rs_actiondrawhatch.h"
 #include "rs_actiondrawimage.h"
-#include "rs_actiondrawline.h"
 #include "rs_actiondrawlineangle.h"
 #include "rs_actiondrawlinebisector.h"
 #include "rs_actiondrawlinefree.h"
+#include "rs_actiondrawline.h"
 #include "rs_actiondrawlinehorvert.h"
+#include "rs_actiondrawlineorthtan.h"
 #include "rs_actiondrawlineparallel.h"
 #include "rs_actiondrawlineparallelthrough.h"
-#include "rs_actiondrawlinepolygon.h"
 #include "rs_actiondrawlinepolygon2.h"
+#include "rs_actiondrawlinepolygon.h"
 #include "rs_actiondrawlinerectangle.h"
 #include "rs_actiondrawlinerelangle.h"
-#include "rs_actiondrawlineorthtan.h"
 #include "rs_actiondrawlinetangent1.h"
 #include "rs_actiondrawlinetangent2.h"
 #include "rs_actiondrawmtext.h"
 #include "rs_actiondrawpoint.h"
+#include "rs_actiondrawpolyline.h"
 #include "rs_actiondrawspline.h"
-#include "lc_actiondrawsplinepoints.h"
 #include "rs_actiondrawtext.h"
 #include "rs_actioneditcopy.h"
 #include "rs_actioneditpaste.h"
 #include "rs_actioneditundo.h"
-#include "lc_actionfileexportmakercam.h"
 #include "rs_actionfilenewtemplate.h"
 #include "rs_actionfileopen.h"
 #include "rs_actionfilesaveas.h"
 #include "rs_actioninfoangle.h"
 #include "rs_actioninfoarea.h"
-#include "rs_actioninfodist.h"
 #include "rs_actioninfodist2.h"
+#include "rs_actioninfodist.h"
 #include "rs_actioninfoinside.h"
 #include "rs_actioninfototallength.h"
 #include "rs_actionlayersadd.h"
@@ -105,37 +103,45 @@
 #include "rs_actionlayersfreezeall.h"
 #include "rs_actionlayersremove.h"
 #include "rs_actionlayerstogglelock.h"
-#include "rs_actionlayerstoggleview.h"
 #include "rs_actionlayerstoggleprint.h"
-#include "lc_actionlayerstoggleconstruction.h"
+#include "rs_actionlayerstoggleview.h"
 #include "rs_actionlibraryinsert.h"
 #include "rs_actionlockrelativezero.h"
 #include "rs_actionmodifyattributes.h"
 #include "rs_actionmodifybevel.h"
 #include "rs_actionmodifycut.h"
-#include "rs_actionmodifydelete.h"
 #include "rs_actionmodifydeletefree.h"
+#include "rs_actionmodifydelete.h"
 #include "rs_actionmodifydeletequick.h"
 #include "rs_actionmodifyentity.h"
 #include "rs_actionmodifyexplodetext.h"
+#include "rs_actionmodifyhealgaps.h"
 #include "rs_actionmodifymirror.h"
 #include "rs_actionmodifymove.h"
 #include "rs_actionmodifymoverotate.h"
-#include "rs_actionmodifyrevertdirection.h"
-#include "rs_actionmodifysortcontour.h"
-#include "rs_actionmodifyhealgaps.h"
-#include "rs_actionmodifyrotate.h"
-#include "rs_actionmodifyrotate2.h"
-#include "rs_actionmodifyround.h"
 #include "rs_actionmodifyoffset.h"
+#include "rs_actionmodifyrevertdirection.h"
+#include "rs_actionmodifyrotate2.h"
+#include "rs_actionmodifyrotate.h"
+#include "rs_actionmodifyround.h"
 #include "rs_actionmodifyscale.h"
+#include "rs_actionmodifyscaleimage.h"
+#include "rs_actionmodifysortcontour.h"
 #include "rs_actionmodifystretch.h"
-#include "rs_actionmodifytrim.h"
 #include "rs_actionmodifytrimamount.h"
+#include "rs_actionmodifytrim.h"
 #include "rs_actionoptionsdrawing.h"
-#include "rs_actionselect.h"
+#include "rs_actionorder.h"
+#include "rs_actionpolylineadd.h"
+#include "rs_actionpolylineappend.h"
+#include "rs_actionpolylinedelbetween.h"
+#include "rs_actionpolylinedel.h"
+#include "rs_actionpolylineequidistant.h"
+#include "rs_actionpolylinesegment.h"
+#include "rs_actionpolylinetrim.h"
 #include "rs_actionselectall.h"
 #include "rs_actionselectcontour.h"
+#include "rs_actionselect.h"
 #include "rs_actionselectintersected.h"
 #include "rs_actionselectinvert.h"
 #include "rs_actionselectlayer.h"
@@ -152,17 +158,10 @@
 #include "rs_actionzoomprevious.h"
 #include "rs_actionzoomredraw.h"
 #include "rs_actionzoomwindow.h"
-
-#include "rs_actiondrawpolyline.h"
-#include "rs_actionpolylineadd.h"
-#include "rs_actionpolylineappend.h"
-#include "rs_actionpolylinedel.h"
-#include "rs_actionpolylinedelbetween.h"
-#include "rs_actionpolylinetrim.h"
-#include "rs_actionpolylineequidistant.h"
-#include "rs_actionpolylinesegment.h"
+#include "rs_commandevent.h"
+#include "rs_commands.h"
+#include "rs_dialogfactory.h"
 #include "rs_selection.h"
-#include "rs_actionorder.h"
 
 #include "qg_snaptoolbar.h"
 #include "rs_debug.h"
@@ -653,6 +652,13 @@ RS_ActionInterface* QG_ActionHandler::setCurrentAction(RS2::ActionType id) {
         break;
     case RS2::ActionModifyScale:
 		if(!document->countSelected()){
+			a = new RS_ActionSelect(this, *document, *view, RS2::ActionModifyScaleNoSelect);
+			break;
+		}
+    case RS2::ActionModifyScaleImage:
+		if(!document->countSelected()){
+//    if (View && document) {
+//        View->setCurrentAction(new RS_ActionModifyScaleImage(*document, *view));
 			a = new RS_ActionSelect(this, *document, *view, RS2::ActionModifyScaleNoSelect);
 			break;
 		}
@@ -1542,8 +1548,16 @@ void QG_ActionHandler::slotModifyAttributes() {
     setCurrentAction(RS2::ActionModifyAttributes);
 }
 
+void QG_ActionHandler::slotModifyBevel() {
+    setCurrentAction(RS2::ActionModifyBevel);
+}
+
 void QG_ActionHandler::slotModifyDelete() {
     setCurrentAction(RS2::ActionModifyDelete);
+}
+
+void QG_ActionHandler::slotModifyDeleteFree() {
+    setCurrentAction(RS2::ActionModifyDeleteFree);
 }
 
 void QG_ActionHandler::slotModifyDeleteQuick() {
@@ -1551,47 +1565,50 @@ void QG_ActionHandler::slotModifyDeleteQuick() {
     setCurrentAction(RS2::ActionModifyDeleteNoSelect);
 }
 
-void QG_ActionHandler::slotModifyDeleteFree() {
-    setCurrentAction(RS2::ActionModifyDeleteFree);
-}
-
 void QG_ActionHandler::slotModifyMove() {
     setCurrentAction(RS2::ActionModifyMove);
+}
+
+void QG_ActionHandler::slotModifyOffset() {
+    setCurrentAction(RS2::ActionModifyOffset);
 }
 
 void QG_ActionHandler::slotModifyRevertDirection() {
 	setCurrentAction(RS2::ActionModifyRevertDirection);
 }
 
-void QG_ActionHandler::slotModifySortContour() {
-	setCurrentAction(RS2::ActionModifySortContour);
-}
-
-void QG_ActionHandler::slotModifyHealGaps() {
-    setCurrentAction(RS2::ActionModifyHealGaps);
-}
-
 void QG_ActionHandler::slotModifyRotate() {
     setCurrentAction(RS2::ActionModifyRotate);
+}
+
+void QG_ActionHandler::slotModifyRotate2() {
+    setCurrentAction(RS2::ActionModifyRotate2);
+}
+
+void QG_ActionHandler::slotModifyRound() {
+    setCurrentAction(RS2::ActionModifyRound);
 }
 
 void QG_ActionHandler::slotModifyScale() {
     setCurrentAction(RS2::ActionModifyScale);
 }
 
+void QG_ActionHandler::slotModifyScaleImage() {
+    if (view && document) {
+        view->setCurrentAction(new RS_ActionModifyScaleImage(*document, *view));
+    }
+}
+
+void QG_ActionHandler::slotModifySortContour() {
+	setCurrentAction(RS2::ActionModifySortContour);
+}
+
 void QG_ActionHandler::slotModifyStretch() {
     setCurrentAction(RS2::ActionModifyStretch);
 }
 
-void QG_ActionHandler::slotModifyBevel() {
-    setCurrentAction(RS2::ActionModifyBevel);
-}
-
-void QG_ActionHandler::slotModifyRound() {
-    setCurrentAction(RS2::ActionModifyRound);
-}
-void QG_ActionHandler::slotModifyOffset() {
-    setCurrentAction(RS2::ActionModifyOffset);
+void QG_ActionHandler::slotModifyHealGaps() {
+    setCurrentAction(RS2::ActionModifyHealGaps);
 }
 
 void QG_ActionHandler::slotModifyMirror() {
@@ -1600,10 +1617,6 @@ void QG_ActionHandler::slotModifyMirror() {
 
 void QG_ActionHandler::slotModifyMoveRotate() {
     setCurrentAction(RS2::ActionModifyMoveRotate);
-}
-
-void QG_ActionHandler::slotModifyRotate2() {
-    setCurrentAction(RS2::ActionModifyRotate2);
 }
 
 void QG_ActionHandler::slotModifyEntity() {

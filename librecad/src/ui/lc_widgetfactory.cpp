@@ -147,6 +147,7 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["ModifyMove"]
             << a_map["ModifyRotate"]
             << a_map["ModifyScale"]
+            << a_map["ModifyScaleImage"]
             << a_map["ModifyMirror"]
             << a_map["ModifyMoveRotate"]
             << a_map["ModifyRotate2"]
@@ -635,6 +636,7 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     sub_menu = file_menu->addMenu(QIcon(":/icons/import.svg"), QC_ApplicationWindow::tr("Import"));
     sub_menu->setObjectName("Import");
     sub_menu->addAction(a_map["DrawImage"]);
+    sub_menu->addAction(a_map["FilePdfImport"]);
     sub_menu->addAction(a_map["BlocksImport"]);
     sub_menu->addAction(a_map["FontImport"]);
     sub_menu->addAction(a_map["FileImportAscii"]);

@@ -307,6 +307,7 @@ public:
         ActionModifyRotate,
         ActionModifyRotateNoSelect,
         ActionModifyScale,
+        ActionModifyScaleImage,
         ActionModifyScaleNoSelect,
         ActionModifyMirror,
         ActionModifyMirrorNoSelect,

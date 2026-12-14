@@ -184,6 +184,7 @@ public slots:
 	void slotModifyDeleteFree();
 	void slotModifyMove();
 	void slotModifyScale();
+    void slotModifyScaleImage();
 	void slotModifyRevertDirection();
 	void slotModifySortContour();
 	void slotModifyHealGaps();
