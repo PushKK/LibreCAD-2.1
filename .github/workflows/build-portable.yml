@@ -133,7 +133,7 @@ jobs:
           cp windows/resources/plugins/*.dll "$DIST/resources/plugins/" 2>/dev/null || true
 
           # Копирую переводы
-          cp librecad/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
+          cp librecad/src/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
 
           # Копирую документацию
           #cp -r librecad/res/docs "$DIST/resources/" 2>/dev/null || true

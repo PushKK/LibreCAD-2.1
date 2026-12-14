@@ -72,7 +72,7 @@ unix {
         }
     }
     else {
-        TARGET = librecad
+        TARGET = librecad-custom
         DEFINES += QC_APPDIR="\"librecad\""
         RC_FILE = ../res/main/librecad.icns
         contains(DISABLE_POSTSCRIPT, false) {
@@ -85,7 +85,7 @@ unix {
 }
 
 win32 {
-    TARGET = LibreCAD
+    TARGET = LibreCAD-Custom
     DEFINES += QC_APPDIR="\"LibreCAD\""
     DEFINES -= UNICODE _UNICODE
     RC_FILE = ../res/main/librecad.rc
@@ -423,6 +423,7 @@ HEADERS += actions/rs_actionblocksadd.h \
     actions/rs_actionlibraryinsert.h \
     actions/rs_actionlockrelativezero.h \
     actions/rs_actionmodifyattributes.h \
+    actions/rs_actionmodifyscaleimage.h \
     actions/rs_actionmodifybevel.h \
     actions/rs_actionmodifycut.h \
     actions/rs_actionmodifydelete.h \
@@ -560,6 +561,7 @@ SOURCES += actions/rs_actionblocksadd.cpp \
     actions/rs_actionlibraryinsert.cpp \
     actions/rs_actionlockrelativezero.cpp \
     actions/rs_actionmodifyattributes.cpp \
+    actions/rs_actionmodifyscaleimage.cpp \
     actions/rs_actionmodifybevel.cpp \
     actions/rs_actionmodifycut.cpp \
     actions/rs_actionmodifydelete.cpp \

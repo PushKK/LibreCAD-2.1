@@ -8,8 +8,10 @@ set -e
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 JOBS=$(nproc)
-BIN_PATH="$PROJECT_DIR/unix/librecad"
-PORT_PATH="$PROJECT_DIR/portable/librecad"
+#BIN_PATH="$PROJECT_DIR/unix/librecad"
+BIN_PATH="$PROJECT_DIR/unix/librecad-custom"
+#PORT_PATH="$PROJECT_DIR/portable/librecad"
+PORT_PATH="$PROJECT_DIR/portable/librecad-custom"
 
 # Очистить после сборки
 DO_CLEAN=0
@@ -64,7 +66,7 @@ if [ "$DO_CLEAN" -eq 1 ]; then
         [ -f Makefile ] && make distclean || true
         cd "$PROJECT_DIR"
     fi
-    rm -rf "$PROJECT_DIR/generated" "$PROJECT_DIR/unix/librecad" "$PROJECT_DIR/unix/resources/plugins"
+    rm -rf "$PROJECT_DIR/generated" "$PROJECT_DIR/unix/librecad*" "$PROJECT_DIR/unix/resources/plugins"
 fi
 
 echo "--- Обновление librecad/res/icons/icons.qrc ---"
@@ -93,6 +95,7 @@ if [ -d "$PROJECT_DIR/plugins/list" ]; then
     cd "$PROJECT_DIR"
 fi
 
+echo "--- Обновление файлов переводов (.ts) ---"
 if command -v lrelease >/dev/null 2>&1; then
     echo "--- Компиляция файлов переводов (.qm) ---"
     mkdir -p "$PROJECT_DIR/unix/resources/qm"
@@ -140,7 +143,7 @@ if [ "$DO_RUN" -eq 1 ]; then
     fi
 
     if [ -x "$RUN_PATH" ]; then
-        echo "--- LibreCAD найден ---"
+        echo "--- LibreCAD найден: $RUN_PATH ---"
         nohup "$RUN_PATH" >/dev/null 2>&1 &
     else
         echo "Исполняемый файл не найден: $RUN_PATH"
