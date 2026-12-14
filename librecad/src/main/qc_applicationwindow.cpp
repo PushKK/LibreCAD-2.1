@@ -27,89 +27,851 @@
 
 #include "qc_applicationwindow.h"
 
+#include <QCheckBox>
+#include <QComboBox>
 #include <QCoreApplication>
 #include <QDesktopServices>
+#include <QDialog>
+#include <QDialogButtonBox>
 #include <QDir>
 #include <QDockWidget>
 #include <QFile>
 #include <QFileDialog>
 #include <QFileInfo>
+#include <QFormLayout>
+#include <QImage>
 #include <QImageWriter>
+#include <QInputDialog>
+#include <QLibrary>
 #include <QMdiArea>
+#include <QMdiSubWindow>
 #include <QMenuBar>
 #include <QMessageBox>
 #include <QPluginLoader>
 #include <QPrintDialog>
 #include <QRegExp>
+#include <QRegularExpression>
 #include <QSplitter>
 #include <QStatusBar>
 #include <QStyleFactory>
 #include <QSysInfo>
 #include <QTimer>
+#include <QTransform>
 #include <QtSvg>
 #include <QUrl>
-#include <QMdiSubWindow>
 
-#include "lc_startwidget.h"
-#include "main.h"
-#include "rs_actionprintpreview.h"
+#include "actionlist.h"
+#include "comboboxoption.h"
+#include "doc_plugin_interface.h"
 #include "lc_actionfactory.h"
+#include "lc_actiongroupmanager.h"
+#include "lc_centralwidget.h"
+#include "lc_dlgasciifile.h"
+#include "lc_dlgttf2lff.h"
+#include "lc_options.h"
+#include "lc_printing.h"
+#include "lc_simpletests.h"
+#include "lc_startwidget.h"
+#include "lc_widgetfactory.h"
+#include "lc_widgetoptionsdialog.h"
+#include "linklist.h"
+#include "main.h"
+#include "qc_dialogfactory.h"
+#include "qc_mdiwindow.h"
+#include "qc_plugininterface.h"
 #include "qg_actionhandler.h"
+#include "qg_activelayername.h"
+#include "qg_blockwidget.h"
+#include "qg_commandwidget.h"
+#include "qg_coordinatewidget.h"
+#include "qg_dlgimageoptions.h"
+#include "qg_filedialog.h"
+#include "qg_graphicview.h"
+#include "qg_layerwidget.h"
+#include "qg_librarywidget.h"
+#include "qg_mousewidget.h"
+#include "qg_pentoolbar.h"
+#include "qg_recentfiles.h"
+#include "qg_selectionwidget.h"
+#include "qg_snaptoolbar.h"
 #include "rs_actionlibraryinsert.h"
+#include "rs_actionprintpreview.h"
+#include "rs_block.h"
+#include "rs_commands.h"
+#include "rs_debug.h"
+#include "rs_dialogfactory.h"
+#include "rs_dimension.h"
+#include "rs_document.h"
+#include "rs_font.h"
+#include "rs_fontlist.h"
+#include "rs_image.h"
+#include "rs_layer.h"
+#include "rs_layerlist.h"
+#include "rs_line.h"
+#include "rs_mtext.h"
+#include "rs_painterqt.h"
+#include "rs_polyline.h"
+#include "rs_selection.h"
 #include "rs_settings.h"
 #include "rs_staticgraphicview.h"
 #include "rs_system.h"
-#include "rs_painterqt.h"
-#include "rs_selection.h"
-#include "rs_document.h"
-
-#include "lc_centralwidget.h"
-#include "lc_widgetfactory.h"
-#include "qc_mdiwindow.h"
-#include "qg_graphicview.h"
-
-#include "qg_snaptoolbar.h"
-#include "qg_blockwidget.h"
-#include "qg_layerwidget.h"
-#include "qg_librarywidget.h"
-#include "qg_commandwidget.h"
-#include "qg_pentoolbar.h"
-
-#include "qg_coordinatewidget.h"
-#include "qg_selectionwidget.h"
-#include "qg_activelayername.h"
-#include "qg_mousewidget.h"
 #include "twostackedlabels.h"
-
-#include "qg_recentfiles.h"
-#include "qg_dlgimageoptions.h"
-#include "lc_dlgttf2lff.h"
-#include "lc_dlgasciifile.h"
-#include "doc_plugin_interface.h"
-#include "qg_filedialog.h"
-
-#include "rs_dialogfactory.h"
-#include "qc_dialogfactory.h"
-#include "doc_plugin_interface.h"
-#include "qc_plugininterface.h"
-#include "rs_commands.h"
-
-#include "lc_simpletests.h"
-#include "rs_debug.h"
-
-#include "lc_widgetoptionsdialog.h"
-#include "comboboxoption.h"
-#include "lc_options.h"
-
-#include "lc_printing.h"
-#include "actionlist.h"
 #include "widgetcreator.h"
-#include "lc_actiongroupmanager.h"
-#include "linklist.h"
-#include "rs_dimension.h"
-#include "rs_block.h"
 
 #include <boost/version.hpp>
+
+    ////// Токенизация потока (числа и операторы)
+    ////QString text = QString::fromLatin1(content);
+    ////// Убираем комментарии PDF %...
+    ////text.replace(QRegularExpression("%[^\\r\\n]*"), " ");
+    ////// Отделяем скобки/массивы пробелами
+    ////text.replace("[", " [ ").replace("]", " ] ");
+
+    ////QStringList tokens = text.split(QRegularExpression("\\s+"), QString::SkipEmptyParts);
+    ////QVector<double> numStack;
+
+    ////for (const QString& tok : tokens) {
+        ////bool isNum = false;
+        ////double val = tok.toDouble(&isNum);
+        ////if (isNum) {
+            ////numStack.append(val);
+            ////continue;
+        ////}
+
+        ////if (tok == "q") {
+            ////ctmStack.append(ctm);
+        ////} else if (tok == "Q") {
+            ////if (!ctmStack.isEmpty()) ctm = ctmStack.takeLast();
+        ////} else if (tok == "cm" && numStack.size() >= 6) {
+            ////int n = numStack.size();
+            ////QTransform m(numStack[n-6], numStack[n-5],
+                         ////numStack[n-4], numStack[n-3],
+                         ////numStack[n-2], numStack[n-1]);
+            ////ctm = m * ctm;
+            ////numStack.clear();
+        ////} else if (tok == "m" && numStack.size() >= 2) {
+            ////int n = numStack.size();
+            ////curPt = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            ////PdfSubpath sp;
+            ////sp.pts.append(curPt);
+            ////currentPaths.append(sp);
+            ////numStack.clear();
+        ////} else if (tok == "l" && numStack.size() >= 2) {
+            ////int n = numStack.size();
+            ////curPt = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            ////if (!currentPaths.isEmpty()) {
+                ////currentPaths.last().pts.append(curPt);
+            ////}
+            ////numStack.clear();
+        ////} else if (tok == "c" && numStack.size() >= 6) {
+            ////int n = numStack.size();
+            ////QPointF p1 = ctm.map(QPointF(numStack[n-6], numStack[n-5]));
+            ////QPointF p2 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
+            ////QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            ////if (!currentPaths.isEmpty()) {
+                ////appendCubicBezier(currentPaths.last().pts, curPt, p1, p2, p3);
+            ////}
+            ////curPt = p3;
+            ////numStack.clear();
+        ////} else if (tok == "v" && numStack.size() >= 4) {
+            ////int n = numStack.size();
+            ////QPointF p2 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
+            ////QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            ////if (!currentPaths.isEmpty()) {
+                ////appendCubicBezier(currentPaths.last().pts, curPt, curPt, p2, p3);
+            ////}
+            ////curPt = p3;
+            ////numStack.clear();
+        ////} else if (tok == "y" && numStack.size() >= 4) {
+            ////int n = numStack.size();
+            ////QPointF p1 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
+            ////QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            ////if (!currentPaths.isEmpty()) {
+                ////appendCubicBezier(currentPaths.last().pts, curPt, p1, p3, p3);
+            ////}
+            ////curPt = p3;
+            ////numStack.clear();
+        ////} else if (tok == "re" && numStack.size() >= 4) {
+            ////int n = numStack.size();
+            ////double x = numStack[n-4], y = numStack[n-3];
+            ////double w = numStack[n-2], h = numStack[n-1];
+            ////PdfSubpath sp;
+            ////sp.pts << ctm.map(QPointF(x, y))
+                   ////<< ctm.map(QPointF(x + w, y))
+                   ////<< ctm.map(QPointF(x + w, y + h))
+                   ////<< ctm.map(QPointF(x, y + h));
+            ////sp.closed = true;
+            ////currentPaths.append(sp);
+            ////numStack.clear();
+        ////} else if (tok == "h") {
+            ////if (!currentPaths.isEmpty()) {
+                ////currentPaths.last().closed = true;
+            ////}
+            ////numStack.clear();
+        ////} else if (tok == "S" || tok == "s" || tok == "f" || tok == "F" ||
+                   ////tok == "f*" || tok == "B" || tok == "B*" || tok == "b" || tok == "b*") {
+            ////if (tok == "s" || tok == "b" || tok == "b*") {
+                ////if (!currentPaths.isEmpty()) currentPaths.last().closed = true;
+            ////}
+            ////result.append(currentPaths);
+            ////currentPaths.clear();
+            ////numStack.clear();
+        ////} else if (tok == "n") {
+            ////// Операция отсечения (clipping path) без отрисовки
+            ////currentPaths.clear();
+            ////numStack.clear();
+        ////} else {
+            ////// Прочие операторы (цвета rg/RG, толщина w, стили) сбрасывают стек чисел
+            ////numStack.clear();
+            ////strStack.clear();
+        ////}
+    ////}
+////}
+
+////PdfParseResult parsePdfContentOperators(const QByteArray& content) {
+//PdfParseResult parsePdfContentOperators(const QByteArray& content, const QMap<ushort, QString>& cmap)
+    //PdfParseResult res;
+    //QVector<PdfSubpath> currentPaths;
+    //QPointF curPt(0, 0);
+    //QTransform ctm;
+    //QVector<QTransform> ctmStack;
+
+    //// Состояние текстового блока BT ... ET
+    //bool inText = false;
+    //QTransform textMatrix;
+    //QTransform textLineMatrix;
+    //double fontSize = 10.0;
+    //double textLeading = 12.0;
+
+    //QStringList tokens = tokenizePdfStream(content);
+    //QVector<double> numStack;
+    //QStringList strStack;
+    //bool inArray = false;
+    //QString arrayTextAccum;
+
+    //auto emitText = [&](const QString& txt) {
+        //QString cleaned = txt.trimmed();
+        //if (cleaned.isEmpty()) return;
+
+        //QTransform fullM = textMatrix * ctm;
+        //QPointF p0 = fullM.map(QPointF(0, 0));
+        //QPointF px = fullM.map(QPointF(1, 0));
+        //QPointF py = fullM.map(QPointF(0, 1));
+
+        //double scaleY = std::hypot(py.x() - p0.x(), py.y() - p0.y());
+        //double angle = std::atan2(px.y() - p0.y(), px.x() - p0.x());
+
+        //PdfTextItem item;
+        //item.text = cleaned;
+        //item.pos = p0;
+        //item.height = qMax(1.0, fontSize * (scaleY > 1e-6 ? scaleY : 1.0));
+        //item.angleRad = angle;
+        //res.texts.append(item);
+    //};
+
+    //for (const QString& tok : tokens) {
+        //if (tok == "[") {
+            //inArray = true;
+            //arrayTextAccum.clear();
+            //continue;
+        //}
+        //if (tok == "]") {
+            //inArray = false;
+            //strStack.append(arrayTextAccum);
+            //continue;
+        //}
+
+        //if (tok.startsWith('(') || (tok.startsWith('<') && !tok.startsWith("<<"))) {
+            //QString decoded = decodePdfStringToken(tok, cmap);
+            //if (inArray) arrayTextAccum.append(decoded);
+            //else strStack.append(decoded);
+            //continue;
+        //}
+
+
+namespace {
+
+// Вспомогательная структура для разбора PDF
+struct PdfSubpath {
+    QVector<QPointF> pts;
+    bool closed = false;
+};
+
+struct PdfTextItem {
+    QString text;
+    QPointF pos;
+    double height = 10.0;
+    double angleRad = 0.0;
+};
+
+struct PdfParseResult {
+    QVector<PdfSubpath> paths;
+    QVector<PdfTextItem> texts;
+};
+
+// Распаковка zlib/deflate потока PDF (FlateDecode) средствами Qt
+QByteArray inflatePdfStream(const QByteArray& raw) {
+    QByteArray withHeader(4, '\0');
+//    uint32_t expectedSize = static_cast<uint32_t>(raw.size() * 8 + 1024);
+	uint32_t expectedSize = static_cast<uint32_t>(raw.size() * 64 + 65536);
+    withHeader[0] = (expectedSize >> 24) & 0xFF;
+    withHeader[1] = (expectedSize >> 16) & 0xFF;
+    withHeader[2] = (expectedSize >> 8) & 0xFF;
+    withHeader[3] = expectedSize & 0xFF;
+    withHeader.append(raw);
+    return qUncompress(withHeader);
+}
+
+// Аппроксимация кубической кривой Безье в точки
+void appendCubicBezier(QVector<QPointF>& out, const QPointF& p0, const QPointF& p1,
+                       const QPointF& p2, const QPointF& p3, int steps = 16) {
+    for (int i = 1; i <= steps; ++i) {
+        double t = static_cast<double>(i) / steps;
+        double u = 1.0 - t;
+        double tt = t * t;
+        double uu = u * u;
+        double uuu = uu * u;
+        double ttt = tt * t;
+
+        QPointF p = uuu * p0
+                  + 3.0 * uu * t * p1
+                  + 3.0 * u * tt * p2
+                  + ttt * p3;
+        out.append(p);
+    }
+}
+
+// Извлекает таблицу перекодировки CID -> Unicode из всех потоков ToUnicode CMap в PDF
+QMap<ushort, QString> extractPdfToUnicodeMap(const QVector<QByteArray>& streams) {
+    QMap<ushort, QString> cmap;
+
+    auto hexToUtf16 = [](const QString& hexStr) -> QString {
+        QByteArray bytes = QByteArray::fromHex(hexStr.toLatin1());
+        QString res;
+        for (int i = 0; i + 1 < bytes.size(); i += 2) {
+            ushort ch = (static_cast<uchar>(bytes[i]) << 8) | static_cast<uchar>(bytes[i + 1]);
+            if (ch != 0) res.append(QChar(ch));
+        }
+        return res;
+    };
+
+    QRegularExpression bfCharRe("<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>");
+    QRegularExpression bfRangeSimpleRe("<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>");
+    QRegularExpression bfRangeArrayRe("<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*\\[([^\\]]+)\\]");
+    QRegularExpression hexItemRe("<([0-9A-Fa-f]+)>");
+
+    for (const QByteArray& st : streams) {
+        if (!st.contains("beginbfchar") && !st.contains("beginbfrange")) continue;
+        QString text = QString::fromLatin1(st);
+
+        // 1. Одиночные соответствия <CID> <Unicode>
+        // 1. beginbfchar
+        int pos = 0;
+        while ((pos = text.indexOf("beginbfchar", pos)) != -1) {
+            int endPos = text.indexOf("endbfchar", pos);
+            if (endPos == -1) break;
+            QString block = text.mid(pos + 11, endPos - (pos + 11));
+            auto it = bfCharRe.globalMatch(block);
+            while (it.hasNext()) {
+                auto m = it.next();
+                bool ok = false;
+                ushort cid = m.captured(1).toUShort(&ok, 16);
+                if (ok) cmap[cid] = hexToUtf16(m.captured(2));
+            }
+            pos = endPos + 9;
+        }
+
+        // 2. Диапазоны соответствий <CID_start> <CID_end> <Unicode_start>
+        // 2. beginbfrange (оба формата: <start> <end> <dst> и <start> <end> [<d1> <d2> ...])
+        pos = 0;
+        while ((pos = text.indexOf("beginbfrange", pos)) != -1) {
+            int endPos = text.indexOf("endbfrange", pos);
+            if (endPos == -1) break;
+            QString block = text.mid(pos + 12, endPos - (pos + 12));
+
+            // Вариант с массивом [...]
+            auto itArr = bfRangeArrayRe.globalMatch(block);
+            while (itArr.hasNext()) {
+                auto m = itArr.next();
+                bool ok1 = false, ok2 = false;
+                ushort startCid = m.captured(1).toUShort(&ok1, 16);
+                ushort endCid   = m.captured(2).toUShort(&ok2, 16);
+                if (ok1 && ok2 && endCid >= startCid) {
+                    auto itemIt = hexItemRe.globalMatch(m.captured(3));
+                    ushort curCid = startCid;
+                    while (itemIt.hasNext() && curCid <= endCid) {
+                        auto im = itemIt.next();
+                        cmap[curCid++] = hexToUtf16(im.captured(1));
+                    }
+                }
+            }
+
+            // Простой диапазон <start> <end> <dst>
+            auto itSim = bfRangeSimpleRe.globalMatch(block);
+            while (itSim.hasNext()) {
+                auto m = itSim.next();
+                bool ok1 = false, ok2 = false, ok3 = false;
+                ushort startCid = m.captured(1).toUShort(&ok1, 16);
+                ushort endCid   = m.captured(2).toUShort(&ok2, 16);
+                ushort dstCode  = m.captured(3).toUShort(&ok3, 16);
+                if (ok1 && ok2 && ok3 && endCid >= startCid) {
+                    for (ushort c = startCid; c <= endCid; ++c) {
+                        if (!cmap.contains(c)) {
+                            cmap[c] = QString(QChar(dstCode + (c - startCid)));
+                        }
+                    }
+                }
+            }
+            pos = endPos + 10;
+        }
+    }
+    return cmap;
+}
+
+// Декодирование PDF-строки: литеральной (...) или шестнадцатеричной <...> (UTF-16BE / Win1251)
+QString decodePdfStringToken(const QString& rawTok, const QMap<ushort, QString>& cmap) {
+    if (rawTok.startsWith('<') && rawTok.endsWith('>') && rawTok.size() >= 2) {
+        QByteArray hex = rawTok.mid(1, rawTok.size() - 2).toLatin1();
+        QByteArray bytes = QByteArray::fromHex(hex);
+        if (bytes.size() >= 2 && (bytes.startsWith("\xFE\xFF") || (bytes.size() % 2 == 0))) {
+            int start = bytes.startsWith("\xFE\xFF") ? 2 : 0;
+            QString u16;
+            for (int i = start; i + 1 < bytes.size(); i += 2) {
+                ushort ch = (static_cast<uchar>(bytes[i]) << 8) | static_cast<uchar>(bytes[i + 1]);
+                if (ch == 0) continue;
+                if (cmap.contains(ch)) u16.append(cmap.value(ch));
+                else u16.append(QChar(ch));
+            }
+            if (!u16.isEmpty()) return u16;
+        }
+        return QString::fromLocal8Bit(bytes);
+    }
+
+    if (rawTok.startsWith('(') && rawTok.endsWith(')') && rawTok.size() >= 2) {
+        QString inner = rawTok.mid(1, rawTok.size() - 2);
+        QString out;
+        for (int i = 0; i < inner.size(); ++i) {
+            if (inner[i] == '\\' && i + 1 < inner.size()) {
+                QChar next = inner[++i];
+                if (next == 'n') out.append('\n');
+                else if (next == 'r') out.append('\r');
+                else if (next == 't') out.append('\t');
+                else if (next.isDigit()) {
+                    QString oct(next);
+                    while (oct.size() < 3 && i + 1 < inner.size() && inner[i + 1].isDigit()) {
+                        oct.append(inner[++i]);
+                    }
+                    bool ok = false;
+                    ushort code = oct.toUShort(&ok, 8);
+                    if (ok) out.append(QChar(code));
+                } else {
+                    out.append(next);
+                }
+            } else {
+                out.append(inner[i]);
+            }
+        }
+        return out;
+    }
+    return QString();
+}
+
+// Умная токенизация потока PDF с сохранением строковых литералов (...) и <...> целиком
+QStringList tokenizePdfStream(const QByteArray& content) {
+    QStringList tokens;
+    QString text = QString::fromLatin1(content);
+    int n = text.size();
+    int i = 0;
+
+    while (i < n) {
+        QChar c = text[i];
+        if (c.isSpace()) { ++i; continue; }
+
+        // Комментарий PDF %...
+        if (c == '%') {
+            while (i < n && text[i] != '\n' && text[i] != '\r') ++i;
+            continue;
+        }
+
+        // Строка в круглых скобках (...) с учётом вложенных скобок и экранирования
+        if (c == '(') {
+            int start = i++;
+            int depth = 1;
+            while (i < n && depth > 0) {
+                if (text[i] == '\\') { i += 2; continue; }
+                if (text[i] == '(') depth++;
+                else if (text[i] == ')') depth--;
+                ++i;
+            }
+            tokens.append(text.mid(start, i - start));
+            continue;
+        }
+
+        // Шестнадцатеричная строка <...>
+        if (c == '<' && (i + 1 >= n || text[i + 1] != '<')) {
+            int start = i++;
+            while (i < n && text[i] != '>') ++i;
+            if (i < n) ++i;
+            tokens.append(text.mid(start, i - start));
+            continue;
+        }
+
+        // Скобки массивов [ ]
+        if (c == '[' || c == ']') {
+            tokens.append(QString(c));
+            ++i;
+            continue;
+        }
+
+        // Обычный токен (число, имя /F1 или оператор)
+        int start = i;
+        while (i < n && !text[i].isSpace() && text[i] != '(' && text[i] != ')' &&
+               text[i] != '<' && text[i] != '>' && text[i] != '[' && text[i] != ']' && text[i] != '%') {
+            ++i;
+        }
+        if (i == start) ++i;
+        else tokens.append(text.mid(start, i - start));
+    }
+    return tokens;
+}
+
+// Функция склейки отдельных букв в MText
+QVector<PdfTextItem> mergePdfTextItems(const QVector<PdfTextItem>& items) {
+    if (items.size() <= 1) return items;
+
+    struct ProjectedItem {
+        PdfTextItem item;
+        double localX;
+        double localY;
+        double estWidth;
+        bool isPunct;
+    };
+
+    auto isPunctuationToken = [](const QString& s) -> bool {
+        QString t = s.trimmed();
+        return (t == "," || t == "." || t == "-" || t == "°" || t == ":" || t == ";");
+    };
+
+    QVector<ProjectedItem> proj;
+    proj.reserve(items.size());
+
+    for (const PdfTextItem& it : items) {
+        double cosA = std::cos(-it.angleRad);
+        double sinA = std::sin(-it.angleRad);
+        ProjectedItem p;
+        p.item = it;
+        p.localX = it.pos.x() * cosA - it.pos.y() * sinA;
+        p.localY = it.pos.x() * sinA + it.pos.y() * cosA;
+        p.isPunct = isPunctuationToken(it.text);
+        p.estWidth = p.isPunct
+            ? (it.height * 0.28)
+            : (qMax(1, it.text.size()) * it.height * 0.52);
+        proj.append(p);
+    }
+
+    std::sort(proj.begin(), proj.end(), [](const ProjectedItem& a, const ProjectedItem& b) {
+        return a.localX < b.localX;
+    });
+
+    struct ActiveLine {
+        PdfTextItem merged;
+        double localY;
+        double currentEndX;
+        double baseHeight;
+    };
+
+    QVector<ActiveLine> lines;
+
+    for (const ProjectedItem& p : proj) {
+        int bestIdx = -1;
+        double bestGap = 1e9;
+
+        for (int i = 0; i < lines.size(); ++i) {
+            const ActiveLine& ln = lines[i];
+
+            if (std::abs(ln.merged.angleRad - p.item.angleRad) > 0.05) continue;
+
+            double maxH = qMax(ln.baseHeight, p.item.height);
+            bool prevEndsWithPunct = ln.merged.text.endsWith(',') || ln.merged.text.endsWith('.');
+
+            // Для запятой, точки и символа сразу после них ослабляем проверку высоты и Y
+            double heightTol = (p.isPunct || prevEndsWithPunct) ? 0.75 : 0.28;
+            double yTol = (p.isPunct || prevEndsWithPunct) ? 0.75 : 0.40;
+
+            if (std::abs(ln.baseHeight - p.item.height) > heightTol * maxH) continue;
+            if (std::abs(ln.localY - p.localY) > yTol * maxH) continue;
+
+            double gap = p.localX - ln.currentEndX;
+            if (gap >= -0.35 * maxH && gap <= 2.5 * maxH && gap < bestGap) {
+                bestGap = gap;
+                bestIdx = i;
+            }
+        }
+
+        if (bestIdx != -1) {
+            ActiveLine& target = lines[bestIdx];
+            double maxH = qMax(target.baseHeight, p.item.height);
+            bool prevEndsWithPunct = target.merged.text.endsWith(',') || target.merged.text.endsWith('.');
+
+            // Не ставим пробел перед запятой/точкой и сразу после них в десятичных дробях (0,5)
+            if (!p.isPunct && !prevEndsWithPunct && bestGap > 0.35 * maxH && !target.merged.text.endsWith(' ')) {
+                target.merged.text.append(' ');
+            }
+
+            target.merged.text.append(p.item.text);
+            if (!p.isPunct && p.item.height > target.baseHeight) {
+                target.baseHeight = p.item.height;
+                target.merged.height = p.item.height;
+            }
+            target.currentEndX = qMax(target.currentEndX, p.localX + p.estWidth);
+        } else {
+            ActiveLine newLine;
+            newLine.merged = p.item;
+            newLine.localY = p.localY;
+            newLine.currentEndX = p.localX + p.estWidth;
+            newLine.baseHeight = p.item.height;
+            lines.append(newLine);
+        }
+    }
+
+    QVector<PdfTextItem> result;
+    result.reserve(lines.size());
+    for (const ActiveLine& ln : lines) {
+        result.append(ln.merged);
+    }
+    return result;
+}
+
+
+// Функция извлечения QImage из словаря и потока /Image
+QImage extractPdfImageFromStream(const QByteArray& dictHeader, const QByteArray& rawStream) {
+    // 1. Встроенный JPEG (/DCTDecode)
+    if (dictHeader.contains("/DCTDecode")) {
+        QImage img;
+        if (img.loadFromData(rawStream, "JPG")) {
+            return img;
+        }
+    }
+
+    // 2. Сжатый растр (/FlateDecode) с известными /Width и /Height
+    if (dictHeader.contains("/FlateDecode")) {
+        QString hdr = QString::fromLatin1(dictHeader);
+        QRegularExpression wRe("/Width\\s+(\\d+)");
+        QRegularExpression hRe("/Height\\s+(\\d+)");
+        QRegularExpression bpcRe("/BitsPerComponent\\s+(\\d+)");
+
+        auto mw = wRe.match(hdr);
+        auto mh = hRe.match(hdr);
+        if (!mw.hasMatch() || !mh.hasMatch()) return QImage();
+
+        int width = mw.captured(1).toInt();
+        int height = mh.captured(1).toInt();
+        int bpc = bpcRe.match(hdr).hasMatch() ? bpcRe.match(hdr).captured(1).toInt() : 8;
+
+        if (width <= 0 || height <= 0 || bpc != 8) return QImage();
+
+        QByteArray pixels = inflatePdfStream(rawStream);
+        if (pixels.isEmpty()) return QImage();
+
+        bool isGray = dictHeader.contains("/DeviceGray");
+        int channels = isGray ? 1 : 3;
+        int expectedBytes = width * height * channels;
+
+        if (pixels.size() >= expectedBytes) {
+            QImage::Format fmt = isGray ? QImage::Format_Grayscale8 : QImage::Format_RGB888;
+            QImage img(reinterpret_cast<const uchar*>(pixels.constData()), width, height, width * channels, fmt);
+            return img.copy(); // глубокая копия, так как буфер pixels локальный
+        }
+    }
+
+    return QImage();
+}
+
+
+// Разбор графических операторов PDF в список контуров
+PdfParseResult parsePdfContentOperators(const QByteArray& content,
+                                        const QMap<ushort, QString>& cmap,
+                                        bool mergeText) {
+    PdfParseResult res;
+    QVector<PdfSubpath> currentPaths;
+    QPointF curPt(0, 0);
+    // Текущая матрица трансформации
+    QTransform ctm;
+    QVector<QTransform> ctmStack;
+
+    bool inText = false;
+    QTransform textMatrix;
+    QTransform textLineMatrix;
+    double fontSize = 10.0;
+    double textLeading = 12.0;
+
+    QStringList tokens = tokenizePdfStream(content);
+    QVector<double> numStack;
+    QStringList strStack;
+    bool inArray = false;
+    QString arrayTextAccum;
+
+    auto emitText = [&](const QString& txt) {
+        QString cleaned = txt.trimmed();
+        if (cleaned.isEmpty()) return;
+
+        QTransform fullM = textMatrix * ctm;
+        QPointF p0 = fullM.map(QPointF(0, 0));
+        QPointF px = fullM.map(QPointF(1, 0));
+        QPointF py = fullM.map(QPointF(0, 1));
+
+        double scaleY = std::hypot(py.x() - p0.x(), py.y() - p0.y());
+        double angle = std::atan2(px.y() - p0.y(), px.x() - p0.x());
+
+        PdfTextItem item;
+        item.text = cleaned;
+        item.pos = p0;
+        item.height = qMax(1.0, fontSize * (scaleY > 1e-6 ? scaleY : 1.0));
+        item.angleRad = angle;
+        res.texts.append(item);
+    };
+
+    for (const QString& tok : tokens) {
+        if (tok == "[") { inArray = true; arrayTextAccum.clear(); continue; }
+        if (tok == "]") { inArray = false; strStack.append(arrayTextAccum); continue; }
+
+        if (tok.startsWith('(') || (tok.startsWith('<') && !tok.startsWith("<<"))) {
+            QString decoded = decodePdfStringToken(tok, cmap);
+            if (inArray) arrayTextAccum.append(decoded);
+            else strStack.append(decoded);
+            continue;
+        }
+
+        bool isNum = false;
+        double val = tok.toDouble(&isNum);
+        if (isNum) { if (!inArray) numStack.append(val); continue; }
+
+        if (tok == "q") {
+            ctmStack.append(ctm);
+        } else if (tok == "Q") {
+            if (!ctmStack.isEmpty()) ctm = ctmStack.takeLast();
+        } else if (tok == "cm" && numStack.size() >= 6) {
+            int n = numStack.size();
+            QTransform m(numStack[n-6], numStack[n-5], numStack[n-4], numStack[n-3], numStack[n-2], numStack[n-1]);
+            ctm = m * ctm;
+            numStack.clear();
+        } else if (tok == "m" && numStack.size() >= 2) {
+            int n = numStack.size();
+            curPt = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            PdfSubpath sp;
+            sp.pts.append(curPt);
+            currentPaths.append(sp);
+            numStack.clear();
+        } else if (tok == "l" && numStack.size() >= 2) {
+            int n = numStack.size();
+            curPt = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            if (!currentPaths.isEmpty()) currentPaths.last().pts.append(curPt);
+            numStack.clear();
+        } else if (tok == "c" && numStack.size() >= 6) {
+            int n = numStack.size();
+            QPointF p1 = ctm.map(QPointF(numStack[n-6], numStack[n-5]));
+            QPointF p2 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
+            QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            if (!currentPaths.isEmpty()) appendCubicBezier(currentPaths.last().pts, curPt, p1, p2, p3);
+            curPt = p3;
+            numStack.clear();
+        } else if (tok == "v" && numStack.size() >= 4) {
+            int n = numStack.size();
+            QPointF p2 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
+            QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            if (!currentPaths.isEmpty()) appendCubicBezier(currentPaths.last().pts, curPt, curPt, p2, p3);
+            curPt = p3;
+            numStack.clear();
+        } else if (tok == "y" && numStack.size() >= 4) {
+            int n = numStack.size();
+            QPointF p1 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
+            QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
+            if (!currentPaths.isEmpty()) appendCubicBezier(currentPaths.last().pts, curPt, p1, p3, p3);
+            curPt = p3;
+            numStack.clear();
+        } else if (tok == "re" && numStack.size() >= 4) {
+            int n = numStack.size();
+            double x = numStack[n-4], y = numStack[n-3], w = numStack[n-2], h = numStack[n-1];
+            PdfSubpath sp;
+            sp.pts << ctm.map(QPointF(x, y)) << ctm.map(QPointF(x + w, y))
+                   << ctm.map(QPointF(x + w, y + h)) << ctm.map(QPointF(x, y + h));
+            sp.closed = true;
+            currentPaths.append(sp);
+            numStack.clear();
+        } else if (tok == "h") {
+            if (!currentPaths.isEmpty()) currentPaths.last().closed = true;
+            numStack.clear();
+        } else if (tok == "S" || tok == "s" || tok == "f" || tok == "F" ||
+                   tok == "f*" || tok == "B" || tok == "B*" || tok == "b" || tok == "b*") {
+            if ((tok == "s" || tok == "b" || tok == "b*") && !currentPaths.isEmpty()) {
+                currentPaths.last().closed = true;
+            }
+            res.paths.append(currentPaths);
+            currentPaths.clear();
+            numStack.clear();
+        } else if (tok == "n") {
+            currentPaths.clear();
+            numStack.clear();
+        } else if (tok == "BT") {
+            inText = true;
+            textMatrix.reset();
+            textLineMatrix.reset();
+            numStack.clear();
+            strStack.clear();
+        } else if (tok == "ET") {
+            inText = false;
+            numStack.clear();
+            strStack.clear();
+        } else if (inText && tok == "Tf" && !numStack.isEmpty()) {
+            fontSize = qAbs(numStack.last());
+            numStack.clear();
+        } else if (inText && tok == "TL" && !numStack.isEmpty()) {
+            textLeading = numStack.last();
+            numStack.clear();
+        } else if (inText && tok == "Tm" && numStack.size() >= 6) {
+            int n = numStack.size();
+            textMatrix = QTransform(numStack[n-6], numStack[n-5], numStack[n-4], numStack[n-3], numStack[n-2], numStack[n-1]);
+            textLineMatrix = textMatrix;
+            numStack.clear();
+        } else if (inText && (tok == "Td" || tok == "TD") && numStack.size() >= 2) {
+            int n = numStack.size();
+            double tx = numStack[n-2], ty = numStack[n-1];
+            if (tok == "TD") textLeading = -ty;
+            QTransform tr;
+            tr.translate(tx, ty);
+            textLineMatrix = tr * textLineMatrix;
+            textMatrix = textLineMatrix;
+            numStack.clear();
+        } else if (inText && tok == "T*") {
+            QTransform tr;
+            tr.translate(0, -textLeading);
+            textLineMatrix = tr * textLineMatrix;
+            textMatrix = textLineMatrix;
+            numStack.clear();
+        } else if (inText && (tok == "Tj" || tok == "TJ") && !strStack.isEmpty()) {
+            emitText(strStack.takeLast());
+            numStack.clear();
+        } else if (inText && tok == "'" && !strStack.isEmpty()) {
+            QTransform tr;
+            tr.translate(0, -textLeading);
+            textLineMatrix = tr * textLineMatrix;
+            textMatrix = textLineMatrix;
+            emitText(strStack.takeLast());
+            numStack.clear();
+        } else {
+            numStack.clear();
+            strStack.clear();
+        }
+    }
+
+	if (mergeText) {
+		res.texts = mergePdfTextItems(res.texts);
+	}
+	return res;
+
+}
+
+} // namespace
 
 
 QC_ApplicationWindow* QC_ApplicationWindow::appWindow = nullptr;
@@ -401,9 +1163,46 @@ void QC_ApplicationWindow::loadPlugins() {
     QStringList lst = RS_SYSTEM->getDirectoryList("plugins");
     // Keep track of plugin filenames loaded to skip duplicate plugins.
     QStringList loadedPluginFileNames;
-
+    QString appDir = QCoreApplication::applicationDirPath();
+    bool isPortable = QFileInfo::exists(appDir + "/qt.conf");
+    QString canonicalAppDir = QDir(appDir).canonicalPath();
+    
     for (int i = 0; i < lst.size(); ++i) {
         QDir pluginsDir(lst.at(i));
+        
+        //for(const QString& fileName: pluginsDir.entryList(QDir::Files)) {
+            //// Skip loading a plugin if a plugin with the same
+            //// filename has already been loaded.
+            //#ifdef Q_OS_MAC
+            //if (!fileName.contains(".dylib"))
+                //continue;
+            //#endif
+
+            //if (!QLibrary::isLibrary(fileName)) {
+				//continue;
+			//}
+
+			//// Для Portable версии использовать только локальные пути
+			//QString appDir = QCoreApplication::applicationDirPath();
+			//bool isPortable = QFileInfo::exists(appDir + "/qt.conf");
+			//if (isPortable && !QDir(path).canonicalPath().startsWith(QDir(appDir).canonicalPath(), Qt::CaseInsensitive)) {
+				//continue;
+			//}
+
+			//// Пропускать ненужные файлы
+			//if (loadedPluginFileNames.contains(fileName)) {
+                //continue;
+            //}
+
+            //QPluginLoader pluginLoader(pluginsDir.absoluteFilePath(fileName));
+            //QObject *plugin = pluginLoader.instance();
+            //if (plugin) {
+
+        // Для Portable-версии загружаем плагины только из папки самой программы
+        if (isPortable && !pluginsDir.canonicalPath().startsWith(canonicalAppDir, Qt::CaseInsensitive)) {
+            continue;
+        }
+
         for(const QString& fileName: pluginsDir.entryList(QDir::Files)) {
             // Skip loading a plugin if a plugin with the same
             // filename has already been loaded.
@@ -412,9 +1211,15 @@ void QC_ApplicationWindow::loadPlugins() {
                 continue;
             #endif
 
+            // Пропускаем не-библиотечные файлы (.txt, .ini и т.д.)
+            if (!QLibrary::isLibrary(fileName)) {
+                continue;
+            }
+
             if (loadedPluginFileNames.contains(fileName)) {
                 continue;
             }
+
             QPluginLoader pluginLoader(pluginsDir.absoluteFilePath(fileName));
             QObject *plugin = pluginLoader.instance();
             if (plugin) {
@@ -1197,6 +2002,28 @@ QC_MDIWindow* QC_ApplicationWindow::slotFileNew(RS_Document* doc) {
 
     return w;
 }
+
+
+bool QC_ApplicationWindow::ensureActiveDocument() {
+    if (getMDIWindow() != nullptr) {
+        return true;
+    }
+
+    // Создаём новый чертёж
+    slotFileNew();
+
+    if (mdiAreaCAD) {
+        for (QMdiSubWindow* sub : mdiAreaCAD->subWindowList()) {
+            if (!qobject_cast<QC_MDIWindow*>(sub)) {
+    // Закрываем экран приветствия
+                sub->close();
+            }
+        }
+    }
+
+    return (getMDIWindow() != nullptr);
+}
+
 
 /**
  * Helper function for Menu file -> New & New....
@@ -2470,10 +3297,832 @@ void QC_ApplicationWindow::slotOptionsGeneral() {
 }
 
 
+// Импорт изображения
+// Menu File -> Import -> Import Image
+void QC_ApplicationWindow::slotImportImage() {
+    if (!ensureActiveDocument()) return;
+    if (actionHandler) {
+        actionHandler->slotDrawImage();
+    }
+}
+
+// Импорт файла PDF
+// Menu File -> Import -> Import file PDF
+//void QC_ApplicationWindow::slotImportPdf() {
+    //QString fileName = QFileDialog::getOpenFileName(
+        //this,
+        //tr("Import PDF File"),
+        //QString(),
+        //tr("PDF files (*.pdf *.PDF);;All files (*)")
+    //);
+    //if (fileName.isEmpty()) return;
+
+    //QFile file(fileName);
+    //if (!file.open(QIODevice::ReadOnly)) {
+        //QMessageBox::warning(this, tr("Import PDF"), tr("Cannot open file:\n%1").arg(fileName));
+        //return;
+    //}
+    //QByteArray pdfData = file.readAll();
+    //file.close();
+
+    //// Извлекаем все потоки stream ... endstream из PDF
+    //QVector<QByteArray> decodedStreams;
+    //int pos = 0;
+    //while ((pos = pdfData.indexOf("stream", pos)) != -1) {
+        //if (pos >= 3 && pdfData.mid(pos - 3, 9) == "endstream") {
+            //pos += 6;
+            //continue;
+        //}
+        //int dataStart = pos + 6;
+        //if (dataStart < pdfData.size() && pdfData[dataStart] == '\r') dataStart++;
+        //if (dataStart < pdfData.size() && pdfData[dataStart] == '\n') dataStart++;
+
+        //int endPos = pdfData.indexOf("endstream", dataStart);
+        //if (endPos == -1) break;
+
+        //QByteArray rawStream = pdfData.mid(dataStart, endPos - dataStart);
+        //while (rawStream.endsWith('\n') || rawStream.endsWith('\r')) {
+            //rawStream.chop(1);
+        //}
+
+        //QByteArray dictHeader = pdfData.mid(qMax(0, pos - 300), qMin(300, pos));
+        //if (dictHeader.contains("/FlateDecode")) {
+            //QByteArray inflated = inflatePdfStream(rawStream);
+            //if (!inflated.isEmpty()) {
+                //decodedStreams.append(inflated);
+            //}
+        //} else if (!dictHeader.contains("/Image")) {
+            //decodedStreams.append(rawStream);
+        //}
+
+        //pos = endPos + 9;
+    //}
+
+    //if (decodedStreams.isEmpty()) {
+        //QMessageBox::information(
+            //this,
+            //tr("Import PDF"),
+            //tr("No vector streams found in this PDF (it may contain only raster images or encryption).")
+        //);
+        //return;
+    //}
+
+    //// Проверяем все потоки заранее и отбираем только те, где есть валидные векторные контуры
+    //QVector<QVector<PdfSubpath>> validPages;
+    //for (const QByteArray& stream : decodedStreams) {
+        //QVector<PdfSubpath> paths = parsePdfContentOperators(stream);
+        //QVector<PdfSubpath> nonEmptyPaths;
+        //for (const PdfSubpath& sp : paths) {
+            //if (sp.pts.size() >= 2) {
+                //nonEmptyPaths.append(sp);
+            //}
+        //}
+        //if (!nonEmptyPaths.isEmpty()) {
+            //validPages.append(nonEmptyPaths);
+        //}
+    //}
+
+    //if (validPages.isEmpty()) {
+        //QMessageBox::information(
+            //this,
+            //tr("Import PDF"),
+            //tr("PDF contains no usable vector geometry.")
+        //);
+        //return;
+    //}
+
+    //// Проверяем все потоки заранее и отбираем только те, где есть текст
+    //for (const PdfTextItem& txt : validPages[pageIdx].texts) {
+        //RS_Vector insPt(txt.pos.x() * ptToMm, txt.pos.y() * ptToMm);
+        //double heightMm = qMax(0.5, txt.height * ptToMm * 0.85);
+
+        //RS_MTextData textData(
+            //insPt,
+            //heightMm,
+            //100.0,
+            //RS_MTextData::VABottom,
+            //RS_MTextData::HALeft,
+            //RS_MTextData::LeftToRight,
+            //RS_MTextData::Exact,
+            //1.0,
+            //txt.text,
+            //"unicode",
+            //txt.angleRad
+        //);
+
+        //auto* mtext = new RS_MText(doc, textData);
+        //mtext->setLayer(layer);
+        //mtext->setPen(RS_Pen(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+        //doc->addEntity(mtext);
+        //doc->addUndoable(mtext);
+        //++totalTexts;
+    //}
+        
+    //// Закрываем окно приветствия и создаём новый чертёж, если документ ещё не открыт
+    //if (!ensureActiveDocument()) return;
+
+    //QC_MDIWindow* m = getMDIWindow();
+    //RS_Document* doc = m ? m->getDocument() : nullptr;
+    //if (!doc) return;
+
+    //const double ptToMm = 25.4 / 72.0;
+
+    //// Стандартные контрастные цвета AutoCAD (белый, красный, жёлтый, зелёный, голубой, синий, пурпурный)
+    //static const int aciPalette[] = { 7, 1, 2, 3, 4, 5, 6 };
+    //const int paletteSize = sizeof(aciPalette) / sizeof(aciPalette[0]);
+
+    //doc->startUndoCycle();
+    //int totalContours = 0;
+
+    //for (int pageIdx = 0; pageIdx < validPages.size(); ++pageIdx) {
+        //QString layerName = QString("PDF_Page_%1").arg(pageIdx + 1);
+		//RS_LayerList* layerList = doc->getLayerList();
+		//RS_Layer* layer = layerList ? layerList->find(layerName) : nullptr;
+
+        //if (!layer && layerList) {
+			//layer = new RS_Layer(layerName);
+            //RS_Pen layerPen(RS_Color(RS2::FlagByLayer), RS2::Width00, RS2::SolidLine);
+            //int aci = aciPalette[pageIdx % paletteSize];
+            //layerPen.setColor(RS_Color(aci == 7 ? Qt::white :
+                                       //aci == 1 ? Qt::red :
+                                       //aci == 2 ? Qt::yellow :
+                                       //aci == 3 ? Qt::green :
+                                       //aci == 4 ? Qt::cyan :
+                                       //aci == 5 ? Qt::blue : Qt::magenta));
+            //layer->setPen(layerPen);
+            //layerList->add(layer);
+        //}
+
+        //for (const PdfSubpath& sp : validPages[pageIdx]) {
+            //auto* pl = new RS_Polyline(doc, RS_PolylineData(RS_Vector(false), RS_Vector(false), sp.closed));
+            //pl->setLayer(layer);
+            //// Цвет и толщина наследуются от слоя страницы (ByLayer)
+            //pl->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+
+            //for (int i = 0; i < sp.pts.size(); ++i) {
+                //RS_Vector v(sp.pts[i].x() * ptToMm, sp.pts[i].y() * ptToMm);
+                //if (i == 0) {
+                    //pl->setStartpoint(v);
+                //}
+                //pl->addVertex(v);
+                //pl->setEndpoint(v);
+            //}
+
+            //doc->addEntity(pl);
+            //doc->addUndoable(pl);
+            //++totalContours;
+        //}
+    //}
+
+    //doc->endUndoCycle();
+
+    //if (layerWidget) {
+        //layerWidget->setLayerList(doc->getLayerList(), false);
+    //}
+
+    //if (m->getGraphicView()) {
+        //m->getGraphicView()->zoomAuto();
+        //m->getGraphicView()->redraw();
+    //}
+
+    //if (commandWidget) {
+        //commandWidget->appendHistory(
+            //tr("Imported %1 vector contours across %2 PDF layer(s).")
+                //.arg(totalContours)
+                //.arg(validPages.size())
+        //);
+    //}
+//}
+
+//void QC_ApplicationWindow::slotImportPdf() {
+    //QString fileName = QFileDialog::getOpenFileName(
+        //this,
+        //tr("Import PDF File"),
+        //QString(),
+        //tr("PDF files (*.pdf *.PDF);;All files (*)")
+    //);
+    //if (fileName.isEmpty()) return;
+
+    //QFile file(fileName);
+    //if (!file.open(QIODevice::ReadOnly)) {
+        //QMessageBox::warning(this, tr("Import PDF"), tr("Cannot open file:\n%1").arg(fileName));
+        //return;
+    //}
+    //QByteArray pdfData = file.readAll();
+    //file.close();
+
+    //QVector<QByteArray> decodedStreams;
+    //int pos = 0;
+    //while ((pos = pdfData.indexOf("stream", pos)) != -1) {
+        //if (pos >= 3 && pdfData.mid(pos - 3, 9) == "endstream") {
+            //pos += 6;
+            //continue;
+        //}
+        //int dataStart = pos + 6;
+        //if (dataStart < pdfData.size() && pdfData[dataStart] == '\r') dataStart++;
+        //if (dataStart < pdfData.size() && pdfData[dataStart] == '\n') dataStart++;
+
+        //int endPos = pdfData.indexOf("endstream", dataStart);
+        //if (endPos == -1) break;
+
+        //QByteArray rawStream = pdfData.mid(dataStart, endPos - dataStart);
+        //while (rawStream.endsWith('\n') || rawStream.endsWith('\r')) {
+            //rawStream.chop(1);
+        //}
+
+        //QByteArray dictHeader = pdfData.mid(qMax(0, pos - 300), qMin(300, pos));
+        //if (dictHeader.contains("/FlateDecode")) {
+            //QByteArray inflated = inflatePdfStream(rawStream);
+            //if (!inflated.isEmpty()) {
+                //decodedStreams.append(inflated);
+            //}
+        //} else if (!dictHeader.contains("/Image")) {
+            //decodedStreams.append(rawStream);
+        //}
+
+        //pos = endPos + 9;
+    //}
+
+    //if (decodedStreams.isEmpty()) {
+        //QMessageBox::information(
+            //this,
+            //tr("Import PDF"),
+            //tr("No vector streams found in this PDF (it may contain only raster images or encryption).")
+        //);
+        //return;
+    //}
+
+	//QMap<ushort, QString> toUnicodeMap = extractPdfToUnicodeMap(decodedStreams);
+
+    //// Отбираем только страницы/потоки, где есть линии или текст
+    //QVector<PdfParseResult> validPages;
+    //for (const QByteArray& stream : decodedStreams) {
+    //// Пропускаем служебные потоки самой таблицы ToUnicode
+		//if (stream.contains("begincmap") || stream.contains("beginbfchar")) continue;
+
+        //PdfParseResult parsed = parsePdfContentOperators(stream);
+        //PdfParseResult filtered;
+        //for (const PdfSubpath& sp : parsed.paths) {
+            //if (sp.pts.size() >= 2) {
+                //filtered.paths.append(sp);
+            //}
+        //}
+        //filtered.texts = parsed.texts;
+
+        //if (!filtered.paths.isEmpty() || !filtered.texts.isEmpty()) {
+            //validPages.append(filtered);
+        //}
+    //}
+
+    //if (validPages.isEmpty()) {
+        //QMessageBox::information(
+            //this,
+            //tr("Import PDF"),
+            //tr("PDF contains no usable vector geometry or text.")
+        //);
+        //return;
+    //}
+
+    //if (!ensureActiveDocument()) return;
+
+    //QC_MDIWindow* m = getMDIWindow();
+    //RS_Document* doc = m ? m->getDocument() : nullptr;
+    //if (!doc) return;
+
+    //const double ptToMm = 25.4 / 72.0;
+    //static const int aciPalette[] = { 7, 1, 2, 3, 4, 5, 6 };
+    //const int paletteSize = sizeof(aciPalette) / sizeof(aciPalette[0]);
+
+    //doc->startUndoCycle();
+    //int totalContours = 0;
+    //int totalTexts = 0;
+
+    //for (int pageIdx = 0; pageIdx < validPages.size(); ++pageIdx) {
+        //QString layerName = QString("PDF_Page_%1").arg(pageIdx + 1);
+        //RS_LayerList* layerList = doc->getLayerList();
+        //RS_Layer* layer = layerList ? layerList->find(layerName) : nullptr;
+
+        //if (!layer && layerList) {
+            //layer = new RS_Layer(layerName);
+            //RS_Pen layerPen(RS_Color(RS2::FlagByLayer), RS2::Width00, RS2::SolidLine);
+            //int aci = aciPalette[pageIdx % paletteSize];
+            //layerPen.setColor(RS_Color(aci == 7 ? Qt::white :
+                                       //aci == 1 ? Qt::red :
+                                       //aci == 2 ? Qt::yellow :
+                                       //aci == 3 ? Qt::green :
+                                       //aci == 4 ? Qt::cyan :
+                                       //aci == 5 ? Qt::blue : Qt::magenta));
+            //layer->setPen(layerPen);
+            //layerList->add(layer);
+        //}
+
+        //// 1. Добавляем линии и контуры
+        //for (const PdfSubpath& sp : validPages[pageIdx].paths) {
+            //auto* pl = new RS_Polyline(doc, RS_PolylineData(RS_Vector(false), RS_Vector(false), sp.closed));
+            //pl->setLayer(layer);
+            //pl->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+
+            //for (int i = 0; i < sp.pts.size(); ++i) {
+                //RS_Vector v(sp.pts[i].x() * ptToMm, sp.pts[i].y() * ptToMm);
+                //if (i == 0) {
+                    //pl->setStartpoint(v);
+                //}
+                //pl->addVertex(v);
+                //pl->setEndpoint(v);
+            //}
+
+            //doc->addEntity(pl);
+            //doc->addUndoable(pl);
+            //++totalContours;
+        //}
+
+        //// 2. Добавляем текстовые размеры и надписи
+        //for (const PdfTextItem& txt : validPages[pageIdx].texts) {
+            //RS_Vector insPt(txt.pos.x() * ptToMm, txt.pos.y() * ptToMm);
+            //double heightMm = qMax(0.5, txt.height * ptToMm * 0.85);
+
+            //RS_MTextData textData(
+                //insPt,
+                //heightMm,
+                //100.0,
+                //RS_MTextData::VABottom,
+                //RS_MTextData::HALeft,
+                //RS_MTextData::LeftToRight,
+                //RS_MTextData::Exact,
+                //1.0,
+                //txt.text,
+                //"unicode",
+                //txt.angleRad
+            //);
+
+            //auto* mtext = new RS_MText(doc, textData);
+            //mtext->setLayer(layer);
+            //mtext->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+            //doc->addEntity(mtext);
+            //doc->addUndoable(mtext);
+            //++totalTexts;
+        //}
+    //}
+
+    //doc->endUndoCycle();
+
+    //if (layerWidget) {
+        //layerWidget->setLayerList(doc->getLayerList(), false);
+    //}
+
+    //if (m->getGraphicView()) {
+        //m->getGraphicView()->zoomAuto();
+        //m->getGraphicView()->redraw();
+    //}
+
+    //if (commandWidget) {
+        //commandWidget->appendHistory(
+            //tr("Imported %1 contours and %2 text items across %3 PDF layer(s).")
+                //.arg(totalContours)
+                //.arg(totalTexts)
+                //.arg(validPages.size())
+        //);
+    //}
+
+//void QC_ApplicationWindow::slotImportPdf() {
+    //QString fileName = QFileDialog::getOpenFileName(
+        //this,
+        //tr("Import PDF File"),
+        //QString(),
+        //tr("PDF files (*.pdf *.PDF);;All files (*)")
+    //);
+    //if (fileName.isEmpty()) return;
+
+    //QFile file(fileName);
+    //if (!file.open(QIODevice::ReadOnly)) {
+        //QMessageBox::warning(this, tr("Import PDF"), tr("Cannot open file:\n%1").arg(fileName));
+        //return;
+    //}
+    //QByteArray pdfData = file.readAll();
+    //file.close();
+
+    //QVector<QByteArray> decodedStreams;
+    //int pos = 0;
+    //while ((pos = pdfData.indexOf("stream", pos)) != -1) {
+        //if (pos >= 3 && pdfData.mid(pos - 3, 9) == "endstream") {
+            //pos += 6;
+            //continue;
+        //}
+        //int dataStart = pos + 6;
+        //if (dataStart < pdfData.size() && pdfData[dataStart] == '\r') dataStart++;
+        //if (dataStart < pdfData.size() && pdfData[dataStart] == '\n') dataStart++;
+
+        //int endPos = pdfData.indexOf("endstream", dataStart);
+        //if (endPos == -1) break;
+
+        //QByteArray rawStream = pdfData.mid(dataStart, endPos - dataStart);
+        //while (rawStream.endsWith('\n') || rawStream.endsWith('\r')) {
+            //rawStream.chop(1);
+        //}
+
+        //QByteArray dictHeader = pdfData.mid(qMax(0, pos - 300), qMin(300, pos));
+        //if (dictHeader.contains("/FlateDecode")) {
+            //QByteArray inflated = inflatePdfStream(rawStream);
+            //if (!inflated.isEmpty()) decodedStreams.append(inflated);
+        //} else if (!dictHeader.contains("/Image")) {
+            //decodedStreams.append(rawStream);
+        //}
+
+        //pos = endPos + 9;
+    //}
+
+    //if (decodedStreams.isEmpty()) {
+        //QMessageBox::information(this, tr("Import PDF"), tr("No vector streams found in this PDF."));
+        //return;
+    //}
+
+    //QMap<ushort, QString> toUnicodeMap = extractPdfToUnicodeMap(decodedStreams);
+
+    //QVector<PdfParseResult> validPages;
+    //for (const QByteArray& stream : decodedStreams) {
+        //if (stream.contains("begincmap") || stream.contains("beginbfchar")) continue;
+
+        //PdfParseResult parsed = parsePdfContentOperators(stream, toUnicodeMap);
+        //PdfParseResult filtered;
+        //for (const PdfSubpath& sp : parsed.paths) {
+            //if (sp.pts.size() >= 2) filtered.paths.append(sp);
+        //}
+        //filtered.texts = parsed.texts;
+
+        //if (!filtered.paths.isEmpty() || !filtered.texts.isEmpty()) {
+            //validPages.append(filtered);
+        //}
+    //}
+
+    //if (validPages.isEmpty()) {
+        //QMessageBox::information(this, tr("Import PDF"), tr("PDF contains no usable vector geometry or text."));
+        //return;
+    //}
+
+    //if (!ensureActiveDocument()) return;
+
+    //QC_MDIWindow* m = getMDIWindow();
+    //RS_Document* doc = m ? m->getDocument() : nullptr;
+    //if (!doc) return;
+
+    //const double ptToMm = 25.4 / 72.0;
+    //static const int aciPalette[] = { 7, 1, 2, 3, 4, 5, 6 };
+    //const int paletteSize = sizeof(aciPalette) / sizeof(aciPalette[0]);
+    
+    //doc->startUndoCycle();
+    //int totalContours = 0;
+    //int totalTexts = 0;
+
+    //for (int pageIdx = 0; pageIdx < validPages.size(); ++pageIdx) {
+        //QString layerName = QString("PDF_Page_%1").arg(pageIdx + 1);
+        //RS_LayerList* layerList = doc->getLayerList();
+        //RS_Layer* layer = layerList ? layerList->find(layerName) : nullptr;
+
+        //if (!layer && layerList) {
+            //layer = new RS_Layer(layerName);
+            //RS_Pen layerPen(RS_Color(RS2::FlagByLayer), RS2::Width00, RS2::SolidLine);
+            //int aci = aciPalette[pageIdx % paletteSize];
+            //layerPen.setColor(RS_Color(aci == 7 ? Qt::white :
+                                       //aci == 1 ? Qt::red :
+                                       //aci == 2 ? Qt::yellow :
+                                       //aci == 3 ? Qt::green :
+                                       //aci == 4 ? Qt::cyan :
+                                       //aci == 5 ? Qt::blue : Qt::magenta));
+            //layer->setPen(layerPen);
+            //layerList->add(layer);
+        //}
+
+        //for (const PdfSubpath& sp : validPages[pageIdx].paths) {
+            //auto* pl = new RS_Polyline(doc, RS_PolylineData(RS_Vector(false), RS_Vector(false), sp.closed));
+            //pl->setLayer(layer);
+            //pl->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+
+            //for (int i = 0; i < sp.pts.size(); ++i) {
+                //RS_Vector v(sp.pts[i].x() * ptToMm, sp.pts[i].y() * ptToMm);
+                //if (i == 0) pl->setStartpoint(v);
+                //pl->addVertex(v);
+                //pl->setEndpoint(v);
+            //}
+
+            //doc->addEntity(pl);
+            //doc->addUndoable(pl);
+            //++totalContours;
+        //}
+
+        //for (const PdfTextItem& txt : validPages[pageIdx].texts) {
+            //RS_Vector insPt(txt.pos.x() * ptToMm, txt.pos.y() * ptToMm);
+            //double heightMm = qMax(0.5, txt.height * ptToMm * 0.85);
+
+            //RS_MTextData textData(
+                //insPt, heightMm, 100.0,
+                //RS_MTextData::VABottom, RS_MTextData::HALeft,
+                //RS_MTextData::LeftToRight, RS_MTextData::Exact,
+                //1.0, txt.text, "unicode", txt.angleRad
+            //);
+
+            //auto* mtext = new RS_MText(doc, textData);
+            //mtext->setLayer(layer);
+            //mtext->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+            //doc->addEntity(mtext);
+            //doc->addUndoable(mtext);
+            //++totalTexts;
+        //}
+    //}
+
+    //doc->endUndoCycle();
+
+    //if (layerWidget) {
+        //layerWidget->setLayerList(doc->getLayerList(), false);
+    //}
+
+    //if (m->getGraphicView()) {
+        //m->getGraphicView()->zoomAuto();
+        //m->getGraphicView()->redraw();
+    //}
+
+    //if (commandWidget) {
+        //commandWidget->appendHistory(
+            //tr("Imported %1 contours and %2 text items across %3 PDF layer(s).")
+                //.arg(totalContours)
+                //.arg(totalTexts)
+                //.arg(validPages.size())
+        //);
+    //}
+//}
+void QC_ApplicationWindow::slotImportPdf() {
+    QString fileName = QFileDialog::getOpenFileName(
+        this,
+        tr("Import PDF File"),
+        QString(),
+        tr("PDF files (*.pdf *.PDF);;All files (*)")
+    );
+    if (fileName.isEmpty()) return;
+
+    // Читаем сохранённые настройки импорта PDF
+    RS_SETTINGS->beginGroup("/ImportPdf");
+    bool savedMergeText = RS_SETTINGS->readNumEntry("/MergeText", 1) != 0;
+    QString savedFont = RS_SETTINGS->readEntry("/DefaultFont", "unicode");
+    RS_SETTINGS->endGroup();
+
+    // Показываем компактный диалог настроек перед импортом
+    QDialog dlg(this);
+    dlg.setWindowTitle(tr("PDF Import Settings"));
+    auto* form = new QFormLayout(&dlg);
+
+    auto* cbMerge = new QCheckBox(tr("Automatically merge adjacent characters into lines"), &dlg);
+    cbMerge->setChecked(savedMergeText);
+    form->addRow(cbMerge);
+
+    auto* comboFont = new QComboBox(&dlg);
+    if (RS_FONTLIST) {
+        for (const auto& f : *RS_FONTLIST) {
+            if (f) comboFont->addItem(f->getFileName());
+        }
+    }
+
+    if (comboFont->count() == 0) {
+        comboFont->addItem("unicode");
+    }
+
+    int fontIdx = comboFont->findText(savedFont, Qt::MatchFixedString);
+    if (fontIdx >= 0) {
+        comboFont->setCurrentIndex(fontIdx);
+    }
+    form->addRow(tr("Default font:"), comboFont);
+
+    auto* buttons = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel, &dlg);
+    connect(buttons, &QDialogButtonBox::accepted, &dlg, &QDialog::accept);
+    connect(buttons, &QDialogButtonBox::rejected, &dlg, &QDialog::reject);
+    form->addRow(buttons);
+
+    if (dlg.exec() != QDialog::Accepted) return;
+
+    bool mergeText = cbMerge->isChecked();
+    QString chosenFont = comboFont->currentText();
+
+    // Сохраняем выбор для следующих запусков (в том числе в Portable-режиме)
+    RS_SETTINGS->beginGroup("/ImportPdf");
+    RS_SETTINGS->writeEntry("/MergeText", mergeText ? 1 : 0);
+    RS_SETTINGS->writeEntry("/DefaultFont", chosenFont);
+    RS_SETTINGS->endGroup();
+
+    QFile file(fileName);
+    if (!file.open(QIODevice::ReadOnly)) {
+        QMessageBox::warning(this, tr("Import PDF"), tr("Cannot open file:\n%1").arg(fileName));
+        return;
+    }
+    QByteArray pdfData = file.readAll();
+    file.close();
+
+    // Извлекаем все потоки stream ... endstream из PDF
+    QVector<QByteArray> decodedStreams;
+    QVector<QImage> embeddedImages;
+    int pos = 0;
+    while ((pos = pdfData.indexOf("stream", pos)) != -1) {
+        if (pos >= 3 && pdfData.mid(pos - 3, 9) == "endstream") {
+            pos += 6;
+            continue;
+        }
+        int dataStart = pos + 6;
+        if (dataStart < pdfData.size() && pdfData[dataStart] == '\r') dataStart++;
+        if (dataStart < pdfData.size() && pdfData[dataStart] == '\n') dataStart++;
+
+        int endPos = pdfData.indexOf("endstream", dataStart);
+        if (endPos == -1) break;
+
+        QByteArray rawStream = pdfData.mid(dataStart, endPos - dataStart);
+        while (rawStream.endsWith('\n') || rawStream.endsWith('\r')) {
+            rawStream.chop(1);
+        }
+
+        QByteArray dictHeader = pdfData.mid(qMax(0, pos - 300), qMin(300, pos));
+        if (dictHeader.contains("/Image")) {
+            QImage img = extractPdfImageFromStream(dictHeader, rawStream);
+            if (!img.isNull()) {
+                embeddedImages.append(img);
+            }
+        } else if (dictHeader.contains("/FlateDecode")) {
+            QByteArray inflated = inflatePdfStream(rawStream);
+            if (!inflated.isEmpty()) {
+                decodedStreams.append(inflated);
+            }
+        } else {
+            decodedStreams.append(rawStream);
+        }
+
+        pos = endPos + 9;
+    }
+
+    if (decodedStreams.isEmpty()) {
+        QMessageBox::information(this, tr("Import PDF"), tr("No vector streams found in this PDF."));
+        return;
+    }
+
+    QMap<ushort, QString> toUnicodeMap = extractPdfToUnicodeMap(decodedStreams);
+
+    QVector<PdfParseResult> validPages;
+    for (const QByteArray& stream : decodedStreams) {
+        if (stream.contains("begincmap") || stream.contains("beginbfchar")) continue;
+
+        PdfParseResult parsed = parsePdfContentOperators(stream, toUnicodeMap, mergeText);
+        PdfParseResult filtered;
+        for (const PdfSubpath& sp : parsed.paths) {
+            if (sp.pts.size() >= 2) filtered.paths.append(sp);
+        }
+        filtered.texts = parsed.texts;
+
+        if (!filtered.paths.isEmpty() || !filtered.texts.isEmpty()) {
+            validPages.append(filtered);
+        }
+    }
+
+	if (validPages.isEmpty() && embeddedImages.isEmpty()) {		
+        QMessageBox::information(this, tr("Import PDF"), tr("PDF contains no usable vector geometry or text."));
+        return;
+    }
+
+    if (!ensureActiveDocument()) return;
+
+    QC_MDIWindow* m = getMDIWindow();
+    RS_Document* doc = m ? m->getDocument() : nullptr;
+    if (!doc) return;
+
+    const double ptToMm = 25.4 / 72.0;
+    static const int aciPalette[] = { 7, 1, 2, 3, 4, 5, 6 };
+    const int paletteSize = sizeof(aciPalette) / sizeof(aciPalette[0]);
+
+    doc->startUndoCycle();
+    int totalContours = 0;
+    int totalTexts = 0;
+
+    for (int pageIdx = 0; pageIdx < validPages.size(); ++pageIdx) {
+        QString layerName = QString("PDF_Page_%1").arg(pageIdx + 1);
+        RS_LayerList* layerList = doc->getLayerList();
+        RS_Layer* layer = layerList ? layerList->find(layerName) : nullptr;
+
+        if (!layer && layerList) {
+            layer = new RS_Layer(layerName);
+            RS_Pen layerPen(RS_Color(RS2::FlagByLayer), RS2::Width00, RS2::SolidLine);
+            int aci = aciPalette[pageIdx % paletteSize];
+            layerPen.setColor(RS_Color(aci == 7 ? Qt::white :
+                                       aci == 1 ? Qt::red :
+                                       aci == 2 ? Qt::yellow :
+                                       aci == 3 ? Qt::green :
+                                       aci == 4 ? Qt::cyan :
+                                       aci == 5 ? Qt::blue : Qt::magenta));
+            layer->setPen(layerPen);
+            layerList->add(layer);
+        }
+
+        for (const PdfSubpath& sp : validPages[pageIdx].paths) {
+            auto* pl = new RS_Polyline(doc, RS_PolylineData(RS_Vector(false), RS_Vector(false), sp.closed));
+            pl->setLayer(layer);
+            pl->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+
+            for (int i = 0; i < sp.pts.size(); ++i) {
+                RS_Vector v(sp.pts[i].x() * ptToMm, sp.pts[i].y() * ptToMm);
+                if (i == 0) pl->setStartpoint(v);
+                pl->addVertex(v);
+                pl->setEndpoint(v);
+            }
+
+            doc->addEntity(pl);
+            doc->addUndoable(pl);
+            ++totalContours;
+        }
+
+        for (const PdfTextItem& txt : validPages[pageIdx].texts) {
+            RS_Vector insPt(txt.pos.x() * ptToMm, txt.pos.y() * ptToMm);
+            double heightMm = qMax(0.5, txt.height * ptToMm * 0.85);
+
+            RS_MTextData textData(
+                insPt, heightMm, 100.0,
+                RS_MTextData::VABottom, RS_MTextData::HALeft,
+                RS_MTextData::LeftToRight, RS_MTextData::Exact,
+                1.0, txt.text, chosenFont, txt.angleRad
+            );
+
+            auto* mtext = new RS_MText(doc, textData);
+            mtext->setLayer(layer);
+            mtext->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+            doc->addEntity(mtext);
+            doc->addUndoable(mtext);
+            ++totalTexts;
+        }
+    }
+
+
+	int totalImages = 0;
+	if (!embeddedImages.isEmpty()) {
+		QFileInfo fi(fileName);
+		QString imgDirPath = fi.absolutePath() + "/" + fi.completeBaseName() + "_pdf_images";
+		QDir().mkpath(imgDirPath);
+
+		RS_LayerList* layerList = doc->getLayerList();
+		RS_Layer* imgLayer = layerList ? layerList->find("PDF_Images") : nullptr;
+		if (!imgLayer && layerList) {
+			imgLayer = new RS_Layer("PDF_Images");
+			layerList->add(imgLayer);
+		}
+
+		double offsetX = 0.0;
+		for (int i = 0; i < embeddedImages.size(); ++i) {
+			QString imgFilePath = QString("%1/image_%2.png").arg(imgDirPath).arg(i + 1);
+			if (!embeddedImages[i].save(imgFilePath, "PNG")) continue;
+
+			// Масштаб по умолчанию: 1 пиксель = 0.1 мм (или 25.4/300 для 300 DPI)
+			double pixelScale = 25.4 / 300.0;
+			RS_ImageData imgData(
+				0,
+				RS_Vector(offsetX, 0.0),
+				RS_Vector(pixelScale, 0.0),
+				RS_Vector(0.0, pixelScale),
+				RS_Vector(embeddedImages[i].width(), embeddedImages[i].height()),
+				imgFilePath,
+				50, 50, 0
+			);
+
+			auto* rsImg = new RS_Image(doc, imgData);
+			if (imgLayer) rsImg->setLayer(imgLayer);
+			rsImg->setPen(RS_Pen(RS_Color(RS2::FlagByLayer), RS2::WidthByLayer, RS2::LineByLayer));
+			doc->addEntity(rsImg);
+			doc->addUndoable(rsImg);
+
+			offsetX += embeddedImages[i].width() * pixelScale + 10.0;
+			++totalImages;
+		}
+	}
+
+
+    doc->endUndoCycle();
+
+    if (layerWidget) {
+        layerWidget->setLayerList(doc->getLayerList(), false);
+    }
+
+    if (m->getGraphicView()) {
+        m->getGraphicView()->zoomAuto();
+        m->getGraphicView()->redraw();
+    }
+
+    if (commandWidget) {
+        commandWidget->appendHistory(
+            tr("Imported %1 contours and %2 text items across %3 PDF layer(s).")
+                .arg(totalContours)
+                .arg(totalTexts)
+                .arg(validPages.size())
+        );
+    }
+}
+
+
 /**
  * Menu File -> Import -> Import Block
  */
+// Импорт файла как блока
+// Menu File -> Import -> Import Block
 void QC_ApplicationWindow::slotImportBlock() {
+    if (!ensureActiveDocument()) return;
     QG_FileDialog dlg(this);
     RS2::FormatType type = RS2::FormatDXFRW;
     QString dxfPath = dlg.getOpenFile(&type);
@@ -2505,6 +4154,36 @@ void QC_ApplicationWindow::slotImportBlock() {
 void QC_ApplicationWindow::slotImportFont() {
     LC_DlgTtf2Lff dlg(this);
     dlg.exec();
+}
+
+// Импорт точек
+// Menu File -> Import -> Import Points ASCII
+void QC_ApplicationWindow::slotImportAscii() {
+    if (!ensureActiveDocument()) return;
+    RS_GraphicView* view = getGraphicView();
+    RS_Document* doc = getDocument();
+    if (!view || !doc) return;
+
+    Doc_plugin_interface dpi(doc, view, this);
+    dibPunto dlg(this, false);
+    if (dlg.exec() == QDialog::Accepted) {
+        dlg.procesFile(&dpi);
+        view->redraw(RS2::RedrawAll);
+    }
+}
+
+// Экспорт точек
+// Menu File -> Export -> Export Points ASCII
+void QC_ApplicationWindow::slotFileExportAscii() {
+    RS_GraphicView* view = getGraphicView();
+    RS_Document* doc = getDocument();
+    if (!view || !doc) return;
+
+    Doc_plugin_interface dpi(doc, view, this);
+    dibPunto dlg(this, true);
+    if (dlg.exec() == QDialog::Accepted) {
+        dlg.exportFile(&dpi);
+    }
 }
 
 // Окно "О программе"
@@ -3507,29 +5186,4 @@ void QC_ApplicationWindow::changeEvent(QEvent* /*event*/)
             }
         }
     #endif
-}
-
-void QC_ApplicationWindow::slotImportAscii() {
-    RS_GraphicView* view = getGraphicView();
-    RS_Document* doc = getDocument();
-    if (!view || !doc) return;
-
-    Doc_plugin_interface dpi(doc, view, this);
-    dibPunto dlg(this, false);
-    if (dlg.exec() == QDialog::Accepted) {
-        dlg.procesFile(&dpi);
-        view->redraw(RS2::RedrawAll);
-    }
-}
-
-void QC_ApplicationWindow::slotFileExportAscii() {
-    RS_GraphicView* view = getGraphicView();
-    RS_Document* doc = getDocument();
-    if (!view || !doc) return;
-
-    Doc_plugin_interface dpi(doc, view, this);
-    dibPunto dlg(this, true);
-    if (dlg.exec() == QDialog::Accepted) {
-        dlg.exportFile(&dpi);
-    }
 }

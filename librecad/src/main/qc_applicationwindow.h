@@ -144,7 +144,11 @@ public slots:
     void slotFileSaveAs();
     /** auto-save document */
     void slotFileAutoSave();
-// Импорт файла как блока
+// Импорт изображения
+	void slotImportImage();
+// Импорт файла PDF
+	void slotImportPdf();
+// Импорт файла DXF как блока
     void slotImportBlock();
 // Импорт шрифта
     void slotImportFont();
@@ -300,6 +304,8 @@ private:
     QString format_filename_caption(const QString &qstring_in);
     /** Helper function for Menu file -> New & New.... */
 	bool slotFileNewHelper(QString fileName, QC_MDIWindow* w = nullptr);
+
+    bool ensureActiveDocument();
 
     /**
      * @brief updateWindowTitle, for draft mode, add "Draft Mode" to window title
