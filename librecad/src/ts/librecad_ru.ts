@@ -211,7 +211,7 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>LC_ActionFactory</name>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1452"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1467"/>
         <source>&amp;Window Zoom</source>
         <translation>Уве&amp;личить рамкой</translation>
     </message>
@@ -504,17 +504,17 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Создание ломаной из существующих отрезков</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="793"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="800"/>
         <source>&amp;MText</source>
         <translation>&amp;Многострочный текст</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="801"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="808"/>
         <source>&amp;Text</source>
         <translation>&amp;Текст</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="809"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="816"/>
         <source>&amp;Hatch</source>
         <translation>&amp;Штриховка</translation>
     </message>
@@ -562,12 +562,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">А&amp;трибуты</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="733"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="740"/>
         <source>&amp;Delete</source>
         <translation>У&amp;далить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="739"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="746"/>
         <source>Delete Freehand</source>
         <translation>Удалить произвольную кривую</translation>
     </message>
@@ -577,12 +577,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>&amp;Сдвиг и копирование</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="609"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="616"/>
         <source>Re&amp;vert direction</source>
         <translation>О&amp;братить направление</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="611"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="618"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
@@ -597,7 +597,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>&amp;Масштабировать</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="589"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="596"/>
         <source>&amp;Mirror</source>
         <translation>Отр&amp;азить</translation>
     </message>
@@ -606,7 +606,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Сдвиг и п&amp;оворот</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="602"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="609"/>
         <source>Rotate T&amp;wo</source>
         <translation>Вращать вокруг &amp;двух</translation>
     </message>
@@ -615,7 +615,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Сво&amp;йства</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="632"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="639"/>
         <source>&amp;Trim</source>
         <translation>Подо&amp;гнать</translation>
     </message>
@@ -624,7 +624,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Подог&amp;нать два</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="648"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="655"/>
         <source>&amp;Lengthen</source>
         <translation>&amp;Удлинить</translation>
     </message>
@@ -633,17 +633,17 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">См&amp;ещение</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="678"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="685"/>
         <source>&amp;Divide</source>
         <translation>Разде&amp;лить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="686"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="693"/>
         <source>&amp;Stretch</source>
         <translation>&amp;Вытянуть</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="663"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="670"/>
         <source>&amp;Bevel</source>
         <translation>&amp;Фаска</translation>
     </message>
@@ -730,131 +730,133 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>Выбрать один Объект</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="618"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="589"/>
+        <source>&amp;Image Scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="625"/>
         <source>&amp;Sort contour</source>
         <translation>&amp;Сортировать контур</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="626"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="633"/>
         <source>Heal Gaps</source>
         <translation>Сшить разрывы</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="671"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="678"/>
         <source>&amp;Fillet</source>
         <translation>С&amp;кругление</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="693"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="700"/>
         <source>&amp;Properties of Entity</source>
         <translation>&amp;Свойства Объекта</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="701"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="708"/>
         <source>&amp;Attributes of Layer</source>
         <translation>А&amp;трибуты слоя</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="709"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="716"/>
         <source>&amp;Explode Text into Letters</source>
         <translation>&amp;Разрушить текст на буквы</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="716"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="723"/>
         <source>Block Ex&amp;plode</source>
         <translation>Ра&amp;зрушить Блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="747"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="754"/>
         <source>Point inside contour</source>
         <translation>Точка внутри контура</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="753"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="760"/>
         <source>&amp;Distance Point to Point</source>
         <translation>&amp;Расстояние от точки до точки</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="760"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="767"/>
         <source>&amp;Distance Entity to Point</source>
         <translation>Р&amp;асстояние от объекта до точки</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="767"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="774"/>
         <source>An&amp;gle between two lines</source>
         <translation>&amp;Угол между двумя линиями</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="774"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="781"/>
         <source>&amp;Total length of selected entities</source>
         <translation>Су&amp;ммарная длина выбранных объектов</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="781"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="788"/>
         <source>Polygonal &amp;Area</source>
         <translation>&amp;Многоугольная область</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1046"/>
         <source>Import &amp;Image</source>
-        <translation>Импорт &amp;Изображения</translation>
+        <translation type="vanished">Импорт &amp;Изображения</translation>
     </message>
     <message>
         <source>Import &amp;Block</source>
         <translation type="vanished">Импорт &amp;Блока</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1068"/>
         <source>Import Points</source>
-        <translation>Импорт Точек</translation>
+        <translation type="vanished">Импорт Точек</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1096"/>
         <source>Export Points</source>
-        <translation>Экспорт Точек</translation>
+        <translation type="vanished">Экспорт Точек</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1139"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1154"/>
         <source>Direction Arrows</source>
         <translation>Указатели направления</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1332"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1347"/>
         <source>&amp;Selection pointer</source>
         <translation>&amp;Указатель</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1342"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1357"/>
         <source>&amp;Undo</source>
         <translation>О&amp;тменить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1353"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1368"/>
         <source>&amp;Redo</source>
         <translation>&amp;Повторить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1364"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1379"/>
         <source>Cu&amp;t</source>
         <translation>Вы&amp;резать</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1375"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1390"/>
         <source>&amp;Copy</source>
         <translation>&amp;Копировать</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1386"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1401"/>
         <source>&amp;Paste</source>
         <translation>&amp;Вставить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1465"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1480"/>
         <source>User &amp;Manual</source>
         <translation>&amp;Руководство пользователя</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="829"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="836"/>
         <source>move to bottom</source>
         <translation>на задний план</translation>
     </message>
@@ -863,7 +865,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">на задний план</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="837"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="844"/>
         <source>lower after entity</source>
         <translation>за объектом</translation>
     </message>
@@ -872,12 +874,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">перед объектом</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="845"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="852"/>
         <source>raise over entity</source>
         <translation>перед объектом</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="853"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="860"/>
         <source>move to top</source>
         <translation>на передний план</translation>
     </message>
@@ -886,89 +888,89 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">на верх</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="864"/>
-        <location filename="../ui/lc_actionfactory.cpp" line="928"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="871"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="935"/>
         <source>&amp;Show all</source>
         <translation>&amp;Показать все</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="871"/>
-        <location filename="../ui/lc_actionfactory.cpp" line="935"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="878"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="942"/>
         <source>&amp;Hide all</source>
         <translation>&amp;Скрыть все</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="878"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="885"/>
         <source>&amp;Add Layer</source>
         <translation>&amp;Добавить слой</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="885"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="892"/>
         <source>&amp;Remove Layer</source>
         <translation>&amp;Удалить слой</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="892"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="899"/>
         <source>&amp;Edit Layer</source>
         <translation>Из&amp;менить слой</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="899"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="906"/>
         <source>Toggle Layer Loc&amp;k</source>
         <translation>&amp;Защита слоя</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="905"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="912"/>
         <source>&amp;Toggle Layer Visibility</source>
         <translation>&amp;Видимость слоя</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="912"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="919"/>
         <source>Toggle Layer &amp;Print</source>
         <translation>Пе&amp;чать слоя</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="919"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="926"/>
         <source>Toggle &amp;Construction Layer</source>
         <translation>&amp;Вспомогательный</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="943"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="950"/>
         <source>&amp;Add Block</source>
         <translation>До&amp;бавить блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="950"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="957"/>
         <source>&amp;Remove Block</source>
         <translation>У&amp;далить блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="957"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="964"/>
         <source>&amp;Rename Block</source>
         <translation>&amp;Переименовать блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="964"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="971"/>
         <source>&amp;Edit Block</source>
         <translation>Из&amp;менить блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="971"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="978"/>
         <source>&amp;Save Block</source>
         <translation>&amp;Сохранить блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="978"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="985"/>
         <source>&amp;Insert Block</source>
         <translation>&amp;Вставить блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="985"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="992"/>
         <source>Toggle Block &amp;Visibility</source>
         <translation>&amp;Видимость блока</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="992"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="999"/>
         <source>&amp;Create Block</source>
         <translation>Со&amp;здать блок</translation>
     </message>
@@ -981,12 +983,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">&amp;Настройки</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1003"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1010"/>
         <source>&amp;Application Preferences</source>
         <translation>&amp;Настройки программы</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1011"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1018"/>
         <source>Current &amp;Drawing Preferences</source>
         <translation>Текущие настройки &amp;чертежа</translation>
     </message>
@@ -999,7 +1001,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Выполнить сценарий...</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="725"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="732"/>
         <source>&amp;Delete selected</source>
         <translation>У&amp;далить выбранное</translation>
     </message>
@@ -1022,7 +1024,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation>Инвертировать выбор</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1076"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1091"/>
         <source>Export as &amp;MakerCAM SVG...</source>
         <translation>Экспорт в &amp;MakerCAM SVG...</translation>
     </message>
@@ -1031,82 +1033,81 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Перестроить элементы размеров</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1399"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1414"/>
         <source>Zoom &amp;In</source>
         <translation>&amp;Приблизить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1409"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1424"/>
         <source>Zoom &amp;Out</source>
         <translation>О&amp;тдалить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1419"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1434"/>
         <source>&amp;Auto Zoom</source>
         <translation>П&amp;оказать всё</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1428"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1443"/>
         <source>Previous &amp;View</source>
         <translation>Предыдущий &amp;вид</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1439"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1454"/>
         <source>&amp;Redraw</source>
         <translation>&amp;Обновить изображение</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1242"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1257"/>
         <source>&amp;New</source>
         <translation>&amp;Новый</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1252"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1267"/>
         <source>New From &amp;Template</source>
         <translation>Новый из &amp;шаблона</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1261"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1276"/>
         <source>&amp;Open...</source>
         <translation>&amp;Открыть...</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1271"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1286"/>
         <source>&amp;Save</source>
         <translation>&amp;Сохранить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1281"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1296"/>
         <source>Save &amp;as...</source>
         <translation>Сохранить &amp;как...</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1089"/>
         <source>&amp;Export as image</source>
-        <translation>Экспорт в &amp;изображение</translation>
+        <translation type="vanished">Экспорт в &amp;изображение</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1313"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1328"/>
         <source>&amp;Close</source>
         <translation>&amp;Закрыть</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1291"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1306"/>
         <source>&amp;Print...</source>
         <translation>&amp;Печать...</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1082"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1097"/>
         <source>Export as PDF</source>
         <translation>Экспорт как PDF</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1302"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1317"/>
         <source>Print Pre&amp;view</source>
         <translation>Предпрос&amp;мотр печати</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1320"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1335"/>
         <source>&amp;Quit</source>
         <translation>&amp;Выход</translation>
     </message>
@@ -1115,59 +1116,59 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">&amp;Блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1103"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1118"/>
         <source>&amp;Fullscreen</source>
         <translation>Полный &amp;экран</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1108"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1123"/>
         <source>Ctrl+Meta+F</source>
         <translation>Ctrl+Meta+F</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1110"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1125"/>
         <source>F11</source>
         <translation>F11</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1112"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1127"/>
         <source>Ctrl+F11</source>
         <translation>Ctrl+F11</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1120"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1135"/>
         <source>&amp;Grid</source>
         <translation>&amp;Сетка</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1122"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1137"/>
         <source>Ctrl+G</source>
         <comment>Toggle Grid</comment>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1130"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1145"/>
         <source>&amp;Draft</source>
         <translation>&amp;Черновик</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1150"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1165"/>
         <source>&amp;Statusbar</source>
         <translation>С&amp;трока состояния</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1153"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1168"/>
         <source>Ctrl+I</source>
         <comment>Hide Statusbar</comment>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1158"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1173"/>
         <source>Focus on &amp;Command Line</source>
         <translation>Перейти к &amp;командной строке</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1019"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1026"/>
         <source>Widget Options</source>
         <translation>Параметры интерфейса</translation>
     </message>
@@ -1222,72 +1223,101 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1054"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1069"/>
         <source>Import file as &amp;Block</source>
         <translation>Импорт файла как &amp;Блок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1061"/>
         <source>Import Font (TTF)</source>
-        <translation>Импорт файла шрифта (TTF)</translation>
+        <translation type="vanished">Импорт файла шрифта (TTF)</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1167"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1182"/>
         <source>Left</source>
         <translation>Левые</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1176"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1191"/>
         <source>Right</source>
         <translation>Правые</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1185"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1200"/>
         <source>Top</source>
         <translation>Верхние</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1194"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1209"/>
         <source>Bottom</source>
         <translation>Нижние</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1203"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1218"/>
         <source>Floating</source>
         <translation>Плавающие</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1212"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1227"/>
         <source>Reload Style Sheet</source>
         <translation>Перезагрузить стиль листа</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1025"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1032"/>
         <source>Device Options</source>
         <translation>Параметры устройства</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="596"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="603"/>
         <source>Mo&amp;ve and Rotate</source>
         <translation>Сдвиг и п&amp;оворот</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="640"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="647"/>
         <source>Tr&amp;im Two</source>
         <translation>Подог&amp;нать два</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="656"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="663"/>
         <source>O&amp;ffset</source>
         <translation>Сме&amp;щение</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1219"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1053"/>
+        <source>Import &amp;Image file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1062"/>
+        <source>Import &amp;PDF file...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1076"/>
+        <source>Import Font (TTF) file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1083"/>
+        <source>Import Points file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1104"/>
+        <source>&amp;Export as image file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1111"/>
+        <source>Export Points file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/lc_actionfactory.cpp" line="1234"/>
         <source>Menu Creator</source>
         <translation>Создание меню</translation>
     </message>
     <message>
-        <location filename="../ui/lc_actionfactory.cpp" line="1226"/>
+        <location filename="../ui/lc_actionfactory.cpp" line="1241"/>
         <source>Toolbar Creator</source>
         <translation>Создание панели</translation>
     </message>
@@ -1730,12 +1760,12 @@ distance between points=%2 is larger than diameter=%3</source>
 <context>
     <name>QC_ApplicationWindow</name>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="628"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="629"/>
         <source>&amp;File</source>
         <translation>&amp;Файл</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="677"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="679"/>
         <source>&amp;Edit</source>
         <translation>&amp;Правка</translation>
     </message>
@@ -1748,40 +1778,40 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Перейти к &amp;командной строке</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="701"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="703"/>
         <source>&amp;View</source>
         <translation>&amp;Вид</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="774"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="776"/>
         <source>&amp;Select</source>
         <translation>В&amp;ыбор</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="211"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="725"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="212"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="727"/>
         <source>&amp;Point</source>
         <translation>&amp;Точка</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="457"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="458"/>
         <source>Point</source>
         <translation>Точка</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="471"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="472"/>
         <source>Arc</source>
         <translation>Дуга</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="217"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="732"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="218"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="734"/>
         <source>&amp;Line</source>
         <translation>&amp;Линия</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="223"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="739"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="224"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="741"/>
         <source>&amp;Arc</source>
         <translation>&amp;Дуга</translation>
     </message>
@@ -1790,17 +1820,17 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Недавние файлы</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="644"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="646"/>
         <source>&amp;Export</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="746"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="748"/>
         <source>&amp;Circle</source>
         <translation>&amp;Окружность</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="760"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="762"/>
         <source>&amp;Ellipse</source>
         <translation>&amp;Эллипс</translation>
     </message>
@@ -1813,7 +1843,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">&amp;Размер</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="801"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="803"/>
         <source>&amp;Modify</source>
         <translation>Из&amp;менить</translation>
     </message>
@@ -1822,7 +1852,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Пр&amp;ивязка</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="810"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="812"/>
         <source>&amp;Info</source>
         <translation>И&amp;нформация</translation>
     </message>
@@ -1835,8 +1865,8 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">&amp;Блок</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2516"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="873"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4195"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="875"/>
         <source>About</source>
         <translation>О программе</translation>
     </message>
@@ -1857,7 +1887,7 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">&amp;Окно</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="856"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="858"/>
         <source>&amp;Help</source>
         <translation>Помо&amp;щь</translation>
     </message>
@@ -1866,62 +1896,82 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">От&amp;ладка</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="827"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1632"/>
         <source>&amp;Cascade</source>
         <translation>&amp;Стопкой</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="828"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1633"/>
         <source>&amp;Tile</source>
         <translation>&amp;Мозаика</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="830"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1635"/>
         <source>Tile &amp;Horizontally</source>
         <translation>Мозаика по &amp;горизонтали</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1087"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1892"/>
         <source>Creating new file...</source>
         <translation>Создание нового файла...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1140"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1945"/>
         <source>unnamed document %1</source>
         <translation>безымянный документ %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2586"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3869"/>
+        <source>PDF Import Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3872"/>
+        <source>Automatically merge adjacent characters into lines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3891"/>
+        <source>Default font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3957"/>
+        <source>No vector streams found in this PDF.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="4265"/>
         <source>LibreCAD License</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2588"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4267"/>
         <source>QCad License</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2955"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4634"/>
         <source>Opening recent file...</source>
         <translation>Открытие последнего файла...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1548"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2375"/>
         <source>Loaded document: </source>
         <translation>Документ загружен: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1554"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2381"/>
         <source>Opening aborted</source>
         <translation>Открытие прервано</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1955"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2782"/>
         <source>Printing...</source>
         <translation>Печать...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2228"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3055"/>
         <source>Exiting application...</source>
         <translation>Выход из программы...</translation>
     </message>
@@ -1934,12 +1984,12 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Версия: </translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="359"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="360"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="366"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="367"/>
         <source>Edit</source>
         <translation>Правка</translation>
     </message>
@@ -1952,27 +2002,27 @@ distance between points=%2 is larger than diameter=%3</source>
         <translation type="vanished">Па&amp;нели инструментов</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="387"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="388"/>
         <source>View</source>
         <translation>Вид</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="408"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="409"/>
         <source>Pen</source>
         <translation>Перо</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="412"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="413"/>
         <source>Tool Options</source>
         <translation>Параметры инструмента</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="300"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="301"/>
         <source>Layer List</source>
         <translation>Слои</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="311"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="312"/>
         <source>Block List</source>
         <translation>Блоки</translation>
     </message>
@@ -1983,107 +2033,140 @@ Date: %1</source>
 Дата: %1</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="322"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="323"/>
         <source>Library Browser</source>
         <translation>Библиотека</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2164"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2991"/>
         <source>Print preview for %1</source>
         <translation>Предварительный просмотр %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1194"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1999"/>
         <source>New Drawing created.</source>
         <translation>Был создан новый чертёж.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1568"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3855"/>
+        <source>Import PDF File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3857"/>
+        <source>PDF files (*.pdf *.PDF);;All files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3911"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3957"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3980"/>
+        <source>Import PDF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="3911"/>
+        <source>Cannot open file:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="2395"/>
         <source>Saving drawing...</source>
         <translation>Сохранение чертежа...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1580"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1643"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2407"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2470"/>
         <source>Saved drawing: %1</source>
         <translation>Чертёж сохранён: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1611"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2438"/>
         <source>Saving drawing under new filename...</source>
         <translation>Сохранение чертежа под новым именем...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1695"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2522"/>
         <source>Exporting drawing...</source>
         <translation>Экспорт чертежа...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1785"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2612"/>
         <source>Exported: %1</source>
         <translation>Экспортирован: %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1825"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2652"/>
         <source>Exporting...</source>
         <translation>Экспорт...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1901"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2728"/>
         <source>Export complete</source>
         <translation>Экспорт завершен</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1903"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2730"/>
         <source>Export failed!</source>
         <translation>Ошибка экспорта!</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2086"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2913"/>
         <source>Printing complete</source>
         <translation>Печать завершена</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1526"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2531"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2353"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4210"/>
         <source>Portable version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2550"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3980"/>
+        <source>PDF contains no usable vector geometry or text.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="4110"/>
+        <source>Imported %1 contours and %2 text items across %3 PDF layer(s).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main/qc_applicationwindow.cpp" line="4229"/>
         <source>Build: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2554"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4233"/>
         <source>PreRelease</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3014"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4693"/>
         <source>Help manual file (LibreCAD_%1_%2.pdf) not found in resources/docs.</source>
         <translation>Файл Руководства пользователя (LibreCAD_%1_%2.pdf) не найден в папке &apos;resources/docs&apos;.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3021"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4700"/>
         <source>Failed to open PDF viewer for:
 %1</source>
         <translation>Невозможно открыть просмотрщик PDF файлов для:
 %1</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3167"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="335"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4846"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="336"/>
         <source>Command line</source>
         <translation>Командная строка</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1138"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1943"/>
         <source>Block &apos;%1&apos;</source>
         <translation>Блок &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1311"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2138"/>
         <source>Cannot open the file
 %1
 Please check the permissions.</source>
@@ -2092,7 +2175,7 @@ Please check the permissions.</source>
 Пожалуйста, проверьте, права доступа.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1635"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2462"/>
         <source>Cannot save the file
 %1
 Please check the permissions.</source>
@@ -2105,9 +2188,9 @@ Please check the permissions.</source>
         <translation type="vanished">Запуск он-лайн руководства</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3013"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="3020"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="861"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4692"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4699"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="863"/>
         <source>Manual</source>
         <translation>Руководство пользователя</translation>
     </message>
@@ -2170,7 +2253,7 @@ You can save your work now.</source>
         <translation type="vanished">Вставка блока &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="767"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="769"/>
         <source>&amp;Polyline</source>
         <translation>&amp;Ломаная</translation>
     </message>
@@ -2183,17 +2266,17 @@ You can save your work now.</source>
         <translation type="vanished">Вставить изображение</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1664"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2491"/>
         <source>Auto-saving drawing...</source>
         <translation>Автосохранение чертежа...</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1672"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2499"/>
         <source>Auto-saved drawing</source>
         <translation>Чертёж автоматически сохранен</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1677"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2504"/>
         <source>Cannot auto-save the file
 %1
 Please check the permissions.
@@ -2212,17 +2295,17 @@ Auto-save disabled.</source>
         <translation type="vanished">Файлы помощи не найдены.</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="635"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="636"/>
         <source>Import</source>
         <translation>Импорт</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="920"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="922"/>
         <source>&amp;Toolbars</source>
         <translation>&amp;Панели</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2565"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4244"/>
         <source>Compiled on: %1</source>
         <translation>Собран: %1</translation>
     </message>
@@ -2239,7 +2322,7 @@ Auto-save disabled.</source>
         <translation type="vanished">Официальный сайт: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2547"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4226"/>
         <source>Version: %1</source>
         <translation>Версия: %1</translation>
     </message>
@@ -2256,17 +2339,17 @@ Auto-save disabled.</source>
         <translation type="vanished">&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1431"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2258"/>
         <source>Warning: File already opened : </source>
         <translation>Предупреждение: файл уже открыт: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1583"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2410"/>
         <source>Cannot save the file </source>
         <translation>Невозможно сохранить файл </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1585"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2412"/>
         <source> , please check the filename and permissions.</source>
         <translation> , проверьте правильность имени файла и права доступа.</translation>
     </message>
@@ -2275,17 +2358,17 @@ Auto-save disabled.</source>
         <translation type="vanished">Пожалуйста, рассмотрите возможность сделать пожертвование на поддержку исходного кода и сайта.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="823"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1628"/>
         <source>Su&amp;b-Window mode</source>
         <translation>Режим &amp;окон</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="829"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1634"/>
         <source>Tile &amp;Vertically</source>
         <translation>Мозаика по &amp;вертикали</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="825"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1630"/>
         <source>Ta&amp;b mode</source>
         <translation>Режим в&amp;кладок</translation>
     </message>
@@ -2294,17 +2377,17 @@ Auto-save disabled.</source>
         <translation type="vanished">Поря&amp;док отрисовки</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1247"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2074"/>
         <source>New document from template: </source>
         <translation>Новый документ из шаблона: </translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1295"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2122"/>
         <source>Select Template aborted</source>
         <translation>Выбор шаблона прерван</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1682"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2509"/>
         <source>Auto-saving failed</source>
         <translation>Ошибка при автосохранении</translation>
     </message>
@@ -2313,7 +2396,7 @@ Auto-save disabled.</source>
         <translation type="vanished">Перо</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="403"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="404"/>
         <source>Snap Selection</source>
         <translation>Привязка</translation>
     </message>
@@ -2322,17 +2405,17 @@ Auto-save disabled.</source>
         <translation type="vanished">Инструменты CAD</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1732"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2559"/>
         <source>Export as</source>
         <translation>Экспортировать</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2558"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4237"/>
         <source>Compiler: Clang %1.%2.%3</source>
         <translation>Компилятор: Clang %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2560"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4239"/>
         <source>Compiler: GNU GCC %1.%2.%3</source>
         <translation>Компилятор: GNU GCC %1.%2.%3</translation>
     </message>
@@ -2341,7 +2424,7 @@ Auto-save disabled.</source>
         <translation type="vanished">Компилятор: Microsoft Visual C++&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2566"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4245"/>
         <source>Qt Version: %1</source>
         <translation>Версия Qt: %1</translation>
     </message>
@@ -2354,16 +2437,16 @@ Auto-save disabled.</source>
         <translation type="vanished">&amp;Кривая</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1146"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1532"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1623"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2272"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="2863"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1951"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2359"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2450"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="3099"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4542"/>
         <source>Draft Mode</source>
         <translation>Режим черновика</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1988"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2815"/>
         <source>Export as PDF</source>
         <translation>Экспорт в PDF</translation>
     </message>
@@ -2376,7 +2459,7 @@ Auto-save disabled.</source>
         <translation type="vanished">Экспорт</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1468"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2295"/>
         <source>Cannot open the file
 %1
 Please check its existence and permissions.</source>
@@ -2385,7 +2468,7 @@ Please check its existence and permissions.</source>
 Проверьте его наличие и права доступа.</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1553"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2380"/>
         <source>File &apos;%1&apos; does not exist. Opening aborted</source>
         <translation>Файл «%1» не существует. Операция прервана</translation>
     </message>
@@ -2394,7 +2477,7 @@ Please check its existence and permissions.</source>
         <translation type="vanished">Файлы справки не найдены.</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="541"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="542"/>
         <source>Categories</source>
         <translation>Категории</translation>
     </message>
@@ -2403,52 +2486,52 @@ Please check its existence and permissions.</source>
         <translation type="vanished">Настройки</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="791"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="793"/>
         <source>&amp;Order</source>
         <translation>Поря&amp;док</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="378"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="379"/>
         <source>Order</source>
         <translation>Порядок</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="249"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="502"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="250"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="503"/>
         <source>Select</source>
         <translation>Выбрать</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="464"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="465"/>
         <source>Line</source>
         <translation>Линия</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="229"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="478"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="230"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="479"/>
         <source>Circle</source>
         <translation>Окружность</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="753"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="755"/>
         <source>&amp;Curve</source>
         <translation>&amp;Кривая</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="234"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="484"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="235"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="485"/>
         <source>Curve</source>
         <translation>Кривая</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="239"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="490"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="240"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="491"/>
         <source>Ellipse</source>
         <translation>Эллипс</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="244"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="496"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="245"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="497"/>
         <source>Polyline</source>
         <translation>Ломаная</translation>
     </message>
@@ -2461,20 +2544,20 @@ Please check its existence and permissions.</source>
         <translation type="vanished">Прочее</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="254"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="508"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="255"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="509"/>
         <source>Dimension</source>
         <translation>Размер</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="259"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="514"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="260"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="515"/>
         <source>Modify</source>
         <translation>Изменить</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="264"/>
-        <location filename="../ui/lc_widgetfactory.cpp" line="520"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="265"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="521"/>
         <source>Info</source>
         <translation>Информация</translation>
     </message>
@@ -2495,77 +2578,77 @@ Please check its existence and permissions.</source>
         <translation type="vanished">&amp;Доки</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="419"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="420"/>
         <source>Dock Areas</source>
         <translation>Стыкуемые области</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="177"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="939"/>
         <source>Grid Status</source>
         <translation>Сетка</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2923"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4602"/>
         <source>Toolbars</source>
         <translation>Панели</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2928"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4607"/>
         <source>Dockwidgets</source>
         <translation>Стыкуемые интерфейсы</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3209"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4888"/>
         <source>Device Options</source>
         <translation>Параметры устройства</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3212"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4891"/>
         <source>Device</source>
         <translation>Устройство</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="666"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="668"/>
         <source>&amp;Options</source>
         <translation>Пара&amp;метры</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="695"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="697"/>
         <source>Pl&amp;ugins</source>
         <translation>&amp;Дополнения</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="782"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="784"/>
         <source>Dime&amp;nsion</source>
         <translation>&amp;Размер</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="894"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="896"/>
         <source>Dock Wid&amp;gets</source>
         <translation>&amp;Стыкуемый интерфейс</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="305"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="1067"/>
         <source>Recent Files</source>
         <translation>Недавние файлы</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2562"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4241"/>
         <source>Compiler: Microsoft Visual C++</source>
         <translation>Компилятор: Microsoft Visual C++</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2567"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4246"/>
         <source>Boost Version: %1.%2.%3</source>
         <translation>Версия Boost: %1.%2.%3</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2575"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4254"/>
         <source>Copy</source>
         <translation>Копировать</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2584"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4263"/>
         <source>Contributors</source>
         <translation>Участники</translation>
     </message>
@@ -2574,47 +2657,47 @@ Please check its existence and permissions.</source>
         <translation type="vanished">Лицензия</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2568"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4247"/>
         <source>System</source>
         <translation>Система</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3040"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4719"/>
         <source>Start</source>
         <translation>Начало</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3242"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4921"/>
         <source>Toolbar Creator</source>
         <translation>Создать панель</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3308"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4987"/>
         <source>Menu Creator</source>
         <translation>Создать меню</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="3333"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="5012"/>
         <source>Menu Assigner</source>
         <translation>Назначить меню</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="719"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="721"/>
         <source>&amp;Tools</source>
         <translation>Инс&amp;трументы</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="846"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="848"/>
         <source>&amp;Drawings</source>
         <translation>&amp;Чертежи</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2896"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4575"/>
         <source>Help Links</source>
         <translation>Ссылки справки</translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="866"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="868"/>
         <source>Online</source>
         <translation>Онлайн</translation>
     </message>
@@ -4157,7 +4240,7 @@ Please check its existence and permissions.</source>
 <context>
     <name>QG_ActionHandler</name>
     <message>
-        <location filename="../ui/qg_actionhandler.cpp" line="1102"/>
+        <location filename="../ui/qg_actionhandler.cpp" line="1108"/>
         <source>escape</source>
         <comment>escape, go back from action steps</comment>
         <translation>отмена</translation>
@@ -11277,10 +11360,10 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1314"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1472"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1634"/>
-        <location filename="../main/qc_applicationwindow.cpp" line="1676"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2141"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2299"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2461"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2503"/>
         <location filename="../ui/qg_dialogfactory.cpp" line="171"/>
         <source>Warning</source>
         <translation>Предупреждение</translation>
@@ -13425,43 +13508,43 @@ Continue?</source>
         <translation>Вид</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2903"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4582"/>
         <location filename="../ui/lc_actiongroupmanager.cpp" line="88"/>
         <source>Widgets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/lc_widgetfactory.cpp" line="431"/>
+        <location filename="../ui/lc_widgetfactory.cpp" line="432"/>
         <source>Creators</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2899"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4578"/>
         <source>Wiki</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2900"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4579"/>
         <source>User&apos;s Manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2901"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4580"/>
         <source>Commands</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2902"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4581"/>
         <source>Style Sheets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2905"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4584"/>
         <source>Release Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="2904"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="4583"/>
         <source>Forum</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13473,7 +13556,7 @@ Continue?</source>
         <translation type="unfinished">Всё</translation>
     </message>
     <message>
-        <location filename="../main/qc_applicationwindow.cpp" line="1509"/>
+        <location filename="../main/qc_applicationwindow.cpp" line="2336"/>
         <source>Invalid objects removed:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17068,6 +17151,56 @@ Continue?</source>
     <message>
         <source>Scale Entities</source>
         <translation type="vanished">Масштабировать объекты</translation>
+    </message>
+</context>
+<context>
+    <name>RS_ActionModifyScaleImage</name>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="88"/>
+        <source>Points are too close to calibrate.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="96"/>
+        <source>Calibrate Image Scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="97"/>
+        <source>Measured length: %1 mm
+Enter real known length (mm):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="123"/>
+        <source>Image scaled by factor %1 (new reference length: %2 mm).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="135"/>
+        <source>Select image to calibrate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="135"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Отмена</translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="138"/>
+        <source>Specify first point of known distance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="138"/>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="141"/>
+        <source>Back</source>
+        <translation type="unfinished">Назад</translation>
+    </message>
+    <message>
+        <location filename="../actions/rs_actionmodifyscaleimage.cpp" line="141"/>
+        <source>Specify second point of known distance</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
