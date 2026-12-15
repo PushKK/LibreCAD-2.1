@@ -3,7 +3,7 @@ set -e
 
 PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 UNIX_DIR="$PROJECT_DIR/unix"
-PKG_NAME="LibreCAD-2.1-Portable-Linux-$(uname -m)"
+PKG_NAME="LibreCAD-2.1.4-Portable-Linux-$(uname -m)"
 DIST_DIR="$PROJECT_DIR/dist/$PKG_NAME"
 
 echo "=== 1. Подготовка каталогов для $PKG_NAME ==="
