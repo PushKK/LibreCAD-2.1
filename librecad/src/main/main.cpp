@@ -412,7 +412,7 @@ int main(int argc, char** argv)
     setlocale(LC_NUMERIC, "C");
 
     RS_DEBUG->print("main: loading files..");
-    updateSplash(QObject::tr("Загрузка документов и плагинов..."), 85);
+    updateSplash(QObject::tr("Loading documents and plugins..."), 85);
     bool files_loaded = false;
     for (QStringList::Iterator it = fileList.begin(); it != fileList.end(); ++it )
     {
@@ -444,8 +444,9 @@ int main(int argc, char** argv)
     appWin.show();
 
    if (show_splash && splash) {
-        updateSplash(QObject::tr("Готово"), 100, 150);
-        const qint64 minDisplayMs = 1600; // 1.6 секунды минимум (как в FreeCAD)
+        updateSplash(QObject::tr("Ready"), 100, 150);
+		// 1.6 секунды минимум (как в FreeCAD)
+        const qint64 minDisplayMs = 1600;
         while (splashTimer.elapsed() < minDisplayMs) {
             app.processEvents();
             QThread::msleep(20);

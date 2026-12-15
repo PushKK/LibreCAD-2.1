@@ -8,7 +8,7 @@ set /p LC_PWD= < PWD
 del PWD
 
 set LC_RESOURCEDIR=%LC_PWD%\windows\resources
-set LC_TSDIRLC=%LC_PWD%\librecad\ts
+set LC_TSDIRLC=%LC_PWD%\librecad\src\ts
 set LC_TSDIRPI=%LC_PWD%\plugins\ts
 set LC_NSISDIR=%LC_PWD%\scripts\postprocess-windows
 

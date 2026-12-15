@@ -909,28 +909,29 @@ FORMS = ui/forms/qg_commandwidget.ui \
 # ################################################################################
 # Main
 HEADERS += \
+    main/doc_plugin_interface.h \
+    main/main.h \
+    main/mainwindowx.h \
     main/qc_applicationwindow.h \
     main/qc_dialogfactory.h \
     main/qc_mdiwindow.h \
-    main/doc_plugin_interface.h \
     plugins/document_interface.h \
-    plugins/qc_plugininterface.h \
+    plugins/intern/qc_actiongetent.h \
     plugins/intern/qc_actiongetpoint.h \
     plugins/intern/qc_actiongetselect.h \
-    plugins/intern/qc_actiongetent.h \
-    main/main.h \
-    main/mainwindowx.h
+    plugins/qc_plugininterface.h
 
 SOURCES += \
+    main/doc_plugin_interface.cpp \
+    main/main.cpp \
+    main/mainwindowx.cpp \
     main/qc_applicationwindow.cpp \
     main/qc_dialogfactory.cpp \
     main/qc_mdiwindow.cpp \
-    main/doc_plugin_interface.cpp \
-    plugins/intern/qc_actiongetpoint.cpp \
-    plugins/intern/qc_actiongetselect.cpp \
     plugins/intern/qc_actiongetent.cpp \
-    main/main.cpp \
-    main/mainwindowx.cpp
+    plugins/intern/qc_actiongetpoint.cpp \
+    plugins/intern/qc_actiongetselect.cpp
+
 
 # If C99 emulation is needed, add the respective source files.
 contains(DEFINES, EMU_C99) {

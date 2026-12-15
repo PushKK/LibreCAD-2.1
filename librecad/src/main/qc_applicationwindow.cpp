@@ -1163,6 +1163,8 @@ void QC_ApplicationWindow::loadPlugins() {
     QStringList lst = RS_SYSTEM->getDirectoryList("plugins");
     // Keep track of plugin filenames loaded to skip duplicate plugins.
     QStringList loadedPluginFileNames;
+
+	// Для Portable версии использовать только локальные пути
     QString appDir = QCoreApplication::applicationDirPath();
     bool isPortable = QFileInfo::exists(appDir + "/qt.conf");
     QString canonicalAppDir = QDir(appDir).canonicalPath();
@@ -1170,34 +1172,6 @@ void QC_ApplicationWindow::loadPlugins() {
     for (int i = 0; i < lst.size(); ++i) {
         QDir pluginsDir(lst.at(i));
         
-        //for(const QString& fileName: pluginsDir.entryList(QDir::Files)) {
-            //// Skip loading a plugin if a plugin with the same
-            //// filename has already been loaded.
-            //#ifdef Q_OS_MAC
-            //if (!fileName.contains(".dylib"))
-                //continue;
-            //#endif
-
-            //if (!QLibrary::isLibrary(fileName)) {
-				//continue;
-			//}
-
-			//// Для Portable версии использовать только локальные пути
-			//QString appDir = QCoreApplication::applicationDirPath();
-			//bool isPortable = QFileInfo::exists(appDir + "/qt.conf");
-			//if (isPortable && !QDir(path).canonicalPath().startsWith(QDir(appDir).canonicalPath(), Qt::CaseInsensitive)) {
-				//continue;
-			//}
-
-			//// Пропускать ненужные файлы
-			//if (loadedPluginFileNames.contains(fileName)) {
-                //continue;
-            //}
-
-            //QPluginLoader pluginLoader(pluginsDir.absoluteFilePath(fileName));
-            //QObject *plugin = pluginLoader.instance();
-            //if (plugin) {
-
         // Для Portable-версии загружаем плагины только из папки самой программы
         if (isPortable && !pluginsDir.canonicalPath().startsWith(canonicalAppDir, Qt::CaseInsensitive)) {
             continue;
@@ -1216,6 +1190,7 @@ void QC_ApplicationWindow::loadPlugins() {
                 continue;
             }
 
+			// Пропускать ненужные файлы
             if (loadedPluginFileNames.contains(fileName)) {
                 continue;
             }

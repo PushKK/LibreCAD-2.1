@@ -632,6 +632,8 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     file_menu->setTearOffEnabled(true);
     file_menu->addActions(file_actions);
 
+    file_menu->addSeparator();
+
 // Подменю Импорт
     sub_menu = file_menu->addMenu(QIcon(":/icons/import.svg"), QC_ApplicationWindow::tr("Import"));
     sub_menu->setObjectName("Import");
@@ -642,7 +644,6 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     sub_menu->addAction(a_map["FileImportAscii"]);
 
 // Подменю Экспорт
-//    sub_menu = file_menu->addMenu(QIcon(":/icons/export.svg"), QC_ApplicationWindow::tr("Export"));
     sub_menu = file_menu->addMenu(QC_ApplicationWindow::tr("&Export"));
     sub_menu->setIcon(QIcon(":/icons/export.svg"));
     sub_menu->setEnabled(false);
@@ -661,7 +662,7 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     file_menu->addSeparator();
     file_menu->addAction(a_map["FileClose"]);
     file_menu->addAction(a_map["FileQuit"]);
-    file_menu->addSeparator();
+//    file_menu->addSeparator();
 
     // <[~ Options ~]>
 
