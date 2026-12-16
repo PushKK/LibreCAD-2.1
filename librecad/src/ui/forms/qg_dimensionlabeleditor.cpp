@@ -93,7 +93,7 @@ QString QG_DimensionLabelEditor::getLabel() {
     // diameter:
     if (bDiameter->isChecked()) {
         if (l.isEmpty()) {
-            l = QString("%1<>").arg(QChar(0x2205));
+            l = QString("%1<>").arg(QChar(0x2300));
         }
         else {
             l = QChar(0x2205) + l;

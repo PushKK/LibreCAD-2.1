@@ -206,7 +206,7 @@ void QG_DlgOptionsGeneral::init()
     QString diamPrefix = RS_SETTINGS->readEntry("/DiameterPrefix", "∅");
     QString radPrefix = RS_SETTINGS->readEntry("/RadiusPrefix", "R");
 
-// Стандарты
+	// Стандарты
     cbDimStandard->clear();
     cbDimStandard->addItem(tr("ISO"), "ISO");
     cbDimStandard->addItem(tr("GOST"), "GOST");

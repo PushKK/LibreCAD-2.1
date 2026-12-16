@@ -97,35 +97,26 @@ bool RS_Settings::writeEntry(const QString& key, double value) {
 }
 
 bool RS_Settings::writeEntry(const QString& key, const QVariant& value) {
-//	QSettings s(companyKey, appKey);
-//    s.setValue(QString("%1%2").arg(group).arg(key), value);
-    qsettings->setValue(QString("%1%2").arg(group).arg(key), value);
-    cache[key] = value;
+    QString fullKey = QString("%1%2").arg(group).arg(key);
+    qsettings->setValue(fullKey, value);
+    qsettings->sync();
+    cache[fullKey] = value;
     return true;
 }
 
 QString RS_Settings::readEntry(const QString& key,
                                  const QString& def,
                                  bool* ok) {
-
-    // lookup:
-    QVariant ret = readEntryCache(key);
+    QString fullKey = QString("%1%2").arg(group).arg(key);
+    QVariant ret = readEntryCache(fullKey);
     if (!ret.isValid()) {
-
-        QSettings s(companyKey, appKey);
-
-		if (ok) {
-//			*ok=s.contains(QString("%1%2").arg(group).arg(key));
-            *ok = qsettings->contains(QString("%1%2").arg(group).arg(key));
-		}
-
-//        ret = s.value(QString("%1%2").arg(group).arg(key), QVariant(def));
-        ret = qsettings->value(QString("%1%2").arg(group).arg(key), QVariant(def));
-		cache[key]=ret;
+        if (ok) {
+            *ok = qsettings->contains(fullKey);
+        }
+        ret = qsettings->value(fullKey, QVariant(def));
+        cache[fullKey] = ret;
     }
-
     return ret.toString();
-
 }
 
 QByteArray RS_Settings::readByteArrayEntry(const QString& key,
@@ -148,26 +139,23 @@ QByteArray RS_Settings::readByteArrayEntry(const QString& key,
 
 }
 
-int RS_Settings::readNumEntry(const QString& key, int def)
-{
-	QVariant value = readEntryCache(key);
-	if (!value.isValid())
-	{
-		QSettings s(companyKey, appKey);
-		QString str = QString("%1%2").arg(group).arg(key);
-		// qDebug() << str;
-		value = s.value(str, QVariant(def));
-		cache[key] = value;
-	}
-	return value.toInt();
+int RS_Settings::readNumEntry(const QString& key, int def) {
+    QString fullKey = QString("%1%2").arg(group).arg(key);
+    QVariant value = readEntryCache(fullKey);
+    if (!value.isValid()) {
+        value = qsettings->value(fullKey, QVariant(def));
+        cache[fullKey] = value;
+    }
+    return value.toInt();
 }
 
-
-QVariant RS_Settings::readEntryCache(const QString& key) {
-	if(!cache.count(key)) return QVariant();
-	return cache[key];
+QVariant RS_Settings::readEntryCache(const QString& fullKey) {
+    auto it = cache.find(fullKey);
+    if (it == cache.end()) {
+        return QVariant();
+    }
+    return it->second;
 }
-
 
 void RS_Settings::addToCache(const QString& key, const QVariant& value) {
     cache[key]=value;

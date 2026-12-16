@@ -90,6 +90,8 @@ win32 {
     DEFINES -= UNICODE _UNICODE
     RC_FILE = ../res/main/librecad.rc
 
+    QMAKE_CXXFLAGS += -finput-charset=UTF-8 -fexec-charset=UTF-8
+    
     # add MSYSGIT_DIR = PathToGitBinFolder (without quotes) in custom.pro file, for commit hash in about dialog
 #    !isEmpty( MSYSGIT_DIR ) {
 #        LC_VERSION = $$system( \"$$MSYSGIT_DIR/git.exe\" describe --tags || echo "$${LC_VERSION}")
