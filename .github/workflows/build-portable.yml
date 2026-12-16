@@ -104,7 +104,7 @@ jobs:
           "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++14 -Wno-error -Wno-deprecated-copy"
           mingw32-make -j$(nproc)
 
-          # Компилирую переводы напрямую из .ts в .qm (без зависимости от qmake spec)
+          # Компилирую переводы из src/ts/*.ts напрямую в resources/qm/*.qm (без зависимости от qmake spec)
           mkdir -p windows/resources/qm
           for ts in librecad/src/ts/*.ts plugins/ts/*.ts; do
               [ -f "$ts" ] || continue
