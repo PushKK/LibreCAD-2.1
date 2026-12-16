@@ -25,11 +25,11 @@ copy "librecad\support\fonts\*.lff" "%LC_RESOURCEDIR%\fonts"
 copy "librecad\support\library\misc\*.dxf" "%LC_RESOURCEDIR%\library\misc"
 copy "librecad\support\library\templates\*.dxf" "%LC_RESOURCEDIR%\library\templates"
 
-
 REM Generate translations
 echo "Generating Translations"
 lrelease librecad\src\src.pro
 lrelease plugins\plugins.pro
+
 if not exist "%LC_RESOURCEDIR%\qm\" (mkdir "%LC_RESOURCEDIR%\qm")
 
 REM translations for LibreCAD

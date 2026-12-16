@@ -106,7 +106,7 @@ jobs:
 
           # Компилирую переводы напрямую из .ts в .qm (без зависимости от qmake spec)
           mkdir -p windows/resources/qm
-          for ts in librecad/ts/*.ts plugins/ts/*.ts; do
+          for ts in librecad/src/ts/*.ts plugins/ts/*.ts; do
               [ -f "$ts" ] || continue
               base=$(basename "$ts" .ts)
               lrelease "$ts" -qm "windows/resources/qm/${base}.qm" || true
