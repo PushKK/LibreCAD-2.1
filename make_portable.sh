@@ -52,8 +52,8 @@ for sub in platforms imageformats iconengines xcbglintegrations; do
 done
 
 echo "=== 4. Сбор разделяемых библиотек (.so) через ldd ==="
-# Исключаем базовые низкоуровневые системные библиотеки ядра и X11/OpenGL
-EXCLUDE_REGEX="^(libc\.|libm\.|libdl\.|librt\.|libpthread\.|libgcc_s\.|libstdc\+\+\.|ld-linux|libGL|libEGL|libX11|libxcb|libdrm|libwayland|libfontconfig\.|libfreetype\.|libglib-2\.0\.|libgobject-2\.0\.|libdbus-1\.|libexpat\.|libz\.|libuuid\.)"
+# Исключаем только базовую libxcb.so* (с точкой!), оставляя libxcb-icccm, libxcb-keysyms и др.
+EXCLUDE_REGEX="^(libc\.|libm\.|libdl\.|librt\.|libpthread\.|libgcc_s\.|libstdc\+\+\.|ld-linux|libGL\.|libGLX\.|libGLdispatch\.|libEGL\.|libX11\.|libX11-xcb\.|libxcb\.|libdrm\.|libwayland-client\.|libwayland-cursor\.|libwayland-egl\.|libwayland-server\.|libfontconfig\.|libfreetype\.|libglib-2\.0\.|libgobject-2\.0\.|libdbus-1\.|libexpat\.|libz\.|libuuid\.)"
 
 collect_libs() {
     local target="$1"
@@ -72,6 +72,11 @@ for so in "$DIST_DIR/bin/plugins/"*.so "$DIST_DIR/qtplugins/"*/*.so; do
     [ -f "$so" ] && collect_libs "$so"
 done
 
+# Второй проход: собираем транзитивные зависимости уже скопированных библиотек (например, libxcb-util)
+for so in "$DIST_DIR/lib/"*.so*; do
+    [ -f "$so" ] && collect_libs "$so"
+done
+
 echo "=== 5. Создание стартового скрипта LibreCAD-Portable.sh ==="
 cat << 'EOF' > "$DIST_DIR/LibreCAD-Portable.sh"
 #!/bin/bash
@@ -85,6 +90,7 @@ export QT_QPA_PLATFORM_PLUGIN_PATH="$APP_ROOT/qtplugins/platforms"
 export XDG_CONFIG_HOME="$APP_ROOT/config"
 mkdir -p "$XDG_CONFIG_HOME"
 
+unset QT_QPA_PLATFORMTHEME
 exec "$APP_ROOT/bin/librecad" "$@"
 EOF
 chmod +x "$DIST_DIR/LibreCAD-Portable.sh"

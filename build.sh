@@ -11,7 +11,8 @@ JOBS=$(nproc)
 #BIN_PATH="$PROJECT_DIR/unix/librecad"
 BIN_PATH="$PROJECT_DIR/unix/librecad-custom"
 #PORT_PATH="$PROJECT_DIR/portable/librecad"
-PORT_PATH="$PROJECT_DIR/portable/librecad-custom"
+#PORT_PATH="$PROJECT_DIR/portable/librecad-custom"
+PORT_PATH="$PROJECT_DIR/dist/LibreCAD-2.1.4-Portable-Linux-$(uname -m)/LibreCAD-Portable.sh"
 
 # Очистить после сборки
 DO_CLEAN=0
@@ -97,9 +98,12 @@ fi
 
 echo "--- Обновление файлов переводов (.ts) ---"
 if command -v lrelease >/dev/null 2>&1; then
-    echo "--- Компиляция файлов переводов (.qm) ---"
+    echo "--- Компиляция файлов переводов (.qm) прямо в папку resources/qm ---"
     mkdir -p "$PROJECT_DIR/unix/resources/qm"
-    lrelease "$PROJECT_DIR/librecad/src/src.pro"
+    find "$PROJECT_DIR/librecad" "$PROJECT_DIR/plugins" -type f -name "*.ts" | while read -r ts; do
+        base=$(basename "$ts" .ts)
+        lrelease -silent "$ts" -qm "$PROJECT_DIR/unix/resources/qm/${base}.qm"
+    done
 fi
 
 if command -v notify-send >/dev/null 2>&1; then

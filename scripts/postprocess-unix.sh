@@ -34,10 +34,10 @@ cp "${LC_DIR}"/support/patterns/*.dxf "${RESOURCEDIR}"/patterns
 echo "Ok."
 
 # Update translations
-echo -n "Update translations from .cpp to .ts: "
-${LUPDATE} -silent librecad/ -extensions cpp,ui -ts librecad/src/ts/*.ts
-${LUPDATE} -silent plugins/ -extensions cpp,ui -ts plugins/ts/*.ts
-echo "Ok."
+#echo -n "Update translations from .cpp to .ts: "
+#${LUPDATE} -silent librecad/ -extensions cpp,ui -ts librecad/src/ts/*.ts
+#${LUPDATE} -silent plugins/ -extensions cpp,ui -ts plugins/ts/*.ts
+#echo "Ok."
 
 # Generate translations from .ts to /unix/resources/qm
 echo -n "Generate translations from .ts to ${RESOURCEDIR}/qm/*.qm: "

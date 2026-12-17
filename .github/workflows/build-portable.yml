@@ -81,7 +81,7 @@ jobs:
         run: |
           export PATH="/ucrt64/bin:$PATH"
 
-          # Создаём алиас lrelease.exe для postprocess-win.bat, если утилита называется lrelease-qt5.exe
+          # Создаём алиас lrelease.exe для postprocess-win.bat
           if [ ! -f /ucrt64/bin/lrelease.exe ] && [ -f /ucrt64/bin/lrelease-qt5.exe ]; then
               cp /ucrt64/bin/lrelease-qt5.exe /ucrt64/bin/lrelease.exe
           fi
@@ -99,18 +99,9 @@ jobs:
 
           QMAKE_BIN=$(command -v qmake || command -v qmake-qt5)
           UCRT_INC=$(cygpath -m /ucrt64/include)
-          UCRT_LIB=$(cygpath -m /ucrt64/lib)
 
-          "$QMAKE_BIN" -r "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-std=gnu++14 -Wno-error -Wno-deprecated-copy"
+          "$QMAKE_BIN" -r "CONFIG+=c++17" "BOOST_DIR=$UCRT_INC" "INCLUDEPATH+=$UCRT_INC/freetype2" "QMAKE_CXXFLAGS+=-Wno-error -Wno-deprecated-copy"
           mingw32-make -j$(nproc)
-
-          # Компилирую переводы из src/ts/*.ts напрямую в resources/qm/*.qm (без зависимости от qmake spec)
-          mkdir -p windows/resources/qm
-          for ts in librecad/src/ts/*.ts plugins/ts/*.ts; do
-              [ -f "$ts" ] || continue
-              base=$(basename "$ts" .ts)
-              lrelease "$ts" -qm "windows/resources/qm/${base}.qm" || true
-          done
 
       - name: Собираю Portable папку под Windows для сжатия её в файл ZIP
         shell: msys2 {0}
@@ -118,25 +109,13 @@ jobs:
           export PATH="/ucrt64/bin:$PATH"
           DIST="dist/LibreCAD-2.1.4-Portable-Windows-x64"
           rm -rf "$DIST"
-          mkdir -p "$DIST/resources/qm" "$DIST/resources/plugins"
+          mkdir -p "$DIST/resources/plugins"
 
           # Копирую исполняемый файл
           cp windows/*.exe "$DIST/"
 
-          # Копирую ресурсы
+          # Копирую все ресурсы (fonts, patterns, library, qm — уже собраны через postprocess-win.bat)
           cp -r windows/resources/* "$DIST/resources/" 2>/dev/null || true
-          cp -r librecad/res/fonts "$DIST/resources/" 2>/dev/null || true
-          cp -r librecad/res/library "$DIST/resources/" 2>/dev/null || true
-          cp -r librecad/res/patterns "$DIST/resources/" 2>/dev/null || true
-
-          # Копирую плагины
-          cp windows/resources/plugins/*.dll "$DIST/resources/plugins/" 2>/dev/null || true
-
-          # Копирую переводы
-          cp librecad/src/ts/*.qm "$DIST/resources/qm/" 2>/dev/null || true
-
-          # Копирую документацию
-          #cp -r librecad/res/docs "$DIST/resources/" 2>/dev/null || true
 
           # Создаю qt.conf (для isPortableVersion() в LibreCAD)
           printf "[Paths]\nPrefix = .\nPlugins = plugins\n" > "$DIST/qt.conf"
@@ -150,7 +129,7 @@ jobs:
           for dll in "$DIST"/plugins/*/*.dll "$DIST"/resources/plugins/*.dll; do
               [ -f "$dll" ] && ldd "$dll" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
           done
- 
+
       - name: Создаю архив ZIP
         shell: pwsh
         run: |

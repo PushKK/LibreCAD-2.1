@@ -13,35 +13,22 @@ set LC_TSDIRPI=%LC_PWD%\plugins\ts
 set LC_NSISDIR=%LC_PWD%\scripts\postprocess-windows
 
 REM Postprocess for windows
-echo " Copying fonts and patterns"
-if not exist "%LC_RESOURCEDIR%\fonts\" (mkdir "%LC_RESOURCEDIR%\fonts")
-if not exist "%LC_RESOURCEDIR%\patterns\" (mkdir "%LC_RESOURCEDIR%\patterns")
-if not exist "%LC_RESOURCEDIR%\library\" (mkdir "%LC_RESOURCEDIR%\library")
-if not exist "%LC_RESOURCEDIR%\library\misc\" (mkdir "%LC_RESOURCEDIR%\library\misc")
-if not exist "%LC_RESOURCEDIR%\library\templates\" (mkdir "%LC_RESOURCEDIR%\library\templates")
+echo "Copying support files (fonts, patterns, library)..."
+if not exist "%LC_RESOURCEDIR%" (mkdir "%LC_RESOURCEDIR%")
 
-copy "librecad\support\patterns\*.dxf" "%LC_RESOURCEDIR%\patterns"
-copy "librecad\support\fonts\*.lff" "%LC_RESOURCEDIR%\fonts"
-copy "librecad\support\library\misc\*.dxf" "%LC_RESOURCEDIR%\library\misc"
-copy "librecad\support\library\templates\*.dxf" "%LC_RESOURCEDIR%\library\templates"
+REM Задача 1: рекурсивно копируем всё содержимое librecad\support\ в %LC_RESOURCEDIR%\
+xcopy "librecad\support\*" "%LC_RESOURCEDIR%\" /E /I /Y /Q
 
-REM Generate translations
-echo "Generating Translations"
-lrelease librecad\src\src.pro
-lrelease plugins\plugins.pro
-
+REM Задача 2: компилируем все переводы (.ts) напрямую в папку %LC_RESOURCEDIR%\qm\
+echo "Generating Translations..."
 if not exist "%LC_RESOURCEDIR%\qm\" (mkdir "%LC_RESOURCEDIR%\qm")
 
-REM translations for LibreCAD
-cd "%LC_TSDIRLC%"
-for /f %%F in ('dir /b *.qm') do (
-        copy "%%F" "%LC_RESOURCEDIR%\qm\%%F"
+for /R "librecad" %%F in (*.ts) do (
+    lrelease "%%F" -qm "%LC_RESOURCEDIR%\qm\%%~nF.qm"
 )
 
-REM translations for PlugIns
-cd "%LC_TSDIRPI%"
-for /f %%F in ('dir /b *.qm') do (
-        copy "%%F" "%LC_RESOURCEDIR%\qm\%%F"
+for /R "plugins" %%F in (*.ts) do (
+    lrelease "%%F" -qm "%LC_RESOURCEDIR%\qm\%%~nF.qm"
 )
 
 REM Create NSIS-Include file
