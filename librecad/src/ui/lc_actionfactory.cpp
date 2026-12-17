@@ -68,6 +68,12 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawPoint");
     a_map["DrawPoint"] = action;
 
+// Точка по координатам
+    action = new QAction(tr("Point by &Coordinates"), agm->point);
+    action->setIcon(QIcon(":/icons/point.svg"));
+    connect(action, SIGNAL(triggered()), action_handler, SLOT(slotDrawPointCoord()));
+    action->setObjectName("DrawPointCoord");
+    a_map["DrawPointCoord"] = action;
     // <[~ Line ~]>
 
 // Линии

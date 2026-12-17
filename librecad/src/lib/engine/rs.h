@@ -255,6 +255,7 @@ public:
         ActionDrawHatch,
         ActionDrawHatchNoSelect,
         ActionDrawImage,
+		ActionDrawPointCoord,
         ActionDrawLine,
         ActionDrawLineAngle,
         ActionDrawLineBisector,

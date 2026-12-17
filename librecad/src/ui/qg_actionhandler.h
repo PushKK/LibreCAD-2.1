@@ -116,6 +116,7 @@ public slots:
 	void slotSelectLayer();
 
 	void slotDrawPoint();
+	void slotDrawPointCoord();
 	void slotDrawLine();
 	void slotDrawLineAngle();
 	void slotDrawLineHorizontal();

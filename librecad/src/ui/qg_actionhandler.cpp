@@ -391,6 +391,9 @@ RS_ActionInterface* QG_ActionHandler::setCurrentAction(RS2::ActionType id) {
     case RS2::ActionDrawPoint:
         a = new RS_ActionDrawPoint(*document, *view);
         break;
+	case RS2::ActionDrawPointCoord:
+		slotDrawPointCoord();
+		break;
     case RS2::ActionDrawLine:
         a = new RS_ActionDrawLine(*document, *view);
         break;
@@ -1307,6 +1310,79 @@ void QG_ActionHandler::slotSelectLayer() {
 
 void QG_ActionHandler::slotDrawPoint() {
         setCurrentAction(RS2::ActionDrawPoint);
+}
+
+void QG_ActionHandler::slotDrawPointCoord() {
+    if (!document || !view) return;
+
+    QDialog dlg(view);
+    dlg.setWindowTitle(tr("Point by Coordinates"));
+
+    auto* form = new QFormLayout(&dlg);
+
+    auto* spinX = new QDoubleSpinBox(&dlg);
+    spinX->setRange(-10000000.0, 10000000.0);
+    spinX->setDecimals(4);
+    spinX->setValue(0.0);
+
+    auto* spinY = new QDoubleSpinBox(&dlg);
+    spinY->setRange(-10000000.0, 10000000.0);
+    spinY->setDecimals(4);
+    spinY->setValue(0.0);
+
+    auto* cbRelative = new QCheckBox(tr("Relative to relative zero (@)"), &dlg);
+
+    form->addRow(tr("X:"), spinX);
+    form->addRow(tr("Y:"), spinY);
+    form->addRow(cbRelative);
+
+    auto* buttons = new QDialogButtonBox(&dlg);
+    QPushButton* btnAdd = buttons->addButton(tr("Add Point"), QDialogButtonBox::ActionRole);
+    QPushButton* btnOk = buttons->addButton(QDialogButtonBox::Ok);
+    QPushButton* btnCancel = buttons->addButton(QDialogButtonBox::Cancel);
+    form->addRow(buttons);
+
+    auto insertPoint = [&]() {
+        RS_Vector pos(spinX->value(), spinY->value());
+        if (cbRelative->isChecked()) {
+            RS_Vector relZero = view->getRelativeZero();
+            if (relZero.valid) {
+                pos += relZero;
+            }
+        }
+
+        document->startUndoCycle();
+        auto* pt = new RS_Point(document, RS_PointData(pos));
+        pt->setLayerToActive();
+        pt->setPenToActive();
+        document->addEntity(pt);
+        document->addUndoable(pt);
+        document->endUndoCycle();
+
+        view->moveRelativeZero(pos);
+        view->redraw(RS2::RedrawDrawing);
+    };
+
+    connect(btnAdd, &QPushButton::clicked, [&]() {
+        insertPoint();
+        spinX->setFocus();
+        spinX->selectAll();
+    });
+
+    connect(btnOk, &QPushButton::clicked, [&]() {
+        insertPoint();
+        dlg.accept();
+    });
+
+    connect(btnCancel, &QPushButton::clicked, &dlg, &QDialog::reject);
+
+    spinX->setFocus();
+    spinX->selectAll();
+    dlg.exec();
+}
+
+void QG_ActionHandler::slotDrawMidPoint() {
+    setCurrentAction(RS2::ActionDrawMidPoint);
 }
 
 void QG_ActionHandler::slotDrawLine() {

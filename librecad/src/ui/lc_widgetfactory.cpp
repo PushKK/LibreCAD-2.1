@@ -62,8 +62,9 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["FileSaveAs"];
 
     point_actions
-            << a_map["DrawPoint"];
 
+			<< a_map["DrawPointCoord"]
+			<< a_map["DrawMidPoint"];
     arc_actions
             << a_map["DrawArc"]
             << a_map["DrawArc3P"]
