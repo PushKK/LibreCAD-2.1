@@ -27,6 +27,8 @@
 #ifndef QG_DLGMTEXT_H
 #define QG_DLGMTEXT_H
 
+#include <QToolButton>
+
 #include "ui_qg_dlgmtext.h"
 #include "rs_mtext.h"
 
@@ -67,13 +69,16 @@ public slots:
 
 protected slots:
     virtual void languageChange();
-
+    void onFontChangedForGdt(const QString& fontName);
+    void insertGdtSymbol(QAction* action);
+    
 private:
     bool isNew;
     bool saveSettings;
     RS_MText* text;
     RS_Font* font;
-
+    QToolButton* btnGdt = nullptr;
+    
     void init();
     void destroy();
 

@@ -23,10 +23,12 @@
 ** This copyright notice MUST APPEAR in all copies of the script!
 **
 **********************************************************************/
-#include<cmath>
+
+#include "rs_actiondrawarctangential.h"
+
+#include <cmath>
 #include <QAction>
 #include <QMouseEvent>
-#include "rs_actiondrawarctangential.h"
 
 #include "rs_dialogfactory.h"
 #include "rs_graphicview.h"

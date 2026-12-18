@@ -26,14 +26,18 @@
 
 #include "qg_dlgmtext.h"
 
+#include <QFileDialog>
+#include <QMenu>
 #include <QTextCodec>
 #include <QTextStream>
-#include <QFileDialog>
-#include "rs_system.h"
-#include "rs_settings.h"
+#include <QToolButton>
+
 #include "rs_font.h"
 #include "rs_graphic.h"
 #include "rs_math.h"
+#include "rs_settings.h"
+#include "rs_system.h"
+
 
 /*
  *  Constructs a QG_DlgMText as a child of 'parent', with the
@@ -47,6 +51,58 @@ QG_DlgMText::QG_DlgMText(QWidget* parent, bool modal, Qt::WindowFlags fl)
 {
     setModal(modal);
     setupUi(this);
+
+    // Создаём выпадающую кнопку символов GD&T (допуски формы и расположения)
+    btnGdt = new QToolButton(this);
+    btnGdt->setText(tr("GD&T"));
+    btnGdt->setPopupMode(QToolButton::InstantPopup);
+    btnGdt->setToolTip(tr("Insert GD&T geometric tolerance symbols (available for GOST / ANSI / OSI fonts)"));
+
+    auto* gdtMenu = new QMenu(btnGdt);
+    struct GdtItem {
+        ushort code;
+        const char* label;
+    };
+    static const GdtItem gdtSymbols[] = {
+        { 0x23E4, QT_TR_NOOP("Straightness") },
+        { 0x23E5, QT_TR_NOOP("Flatness") },
+        { 0x25CB, QT_TR_NOOP("Circularity/Roundness") },
+        { 0x232D, QT_TR_NOOP("Cylindricity") },
+        { 0x2312, QT_TR_NOOP("Profile of a line") },
+        { 0x2313, QT_TR_NOOP("Profile of a surface") },
+        { 0x2225, QT_TR_NOOP("Parallelism") },
+        { 0x27C2, QT_TR_NOOP("Perpendicularity") },
+        { 0x2220, QT_TR_NOOP("Angularity") },
+        { 0x2316, QT_TR_NOOP("Position") },
+        { 0x25CE, QT_TR_NOOP("Concentricity/Coaxiality") },
+        { 0x232F, QT_TR_NOOP("Symmetry") },
+        { 0x2197, QT_TR_NOOP("Circular runout") },
+        { 0x2330, QT_TR_NOOP("Total runout") },
+        { 0x2300, QT_TR_NOOP("Diameter") },
+        { 0x24C2, QT_TR_NOOP("Maximum Material Condition") },
+        { 0x24C1, QT_TR_NOOP("Least Material Condition") },
+        { 0x24C8, QT_TR_NOOP("Regardless of Feature Size") },
+        { 0x24C5, QT_TR_NOOP("Projected Tolerance Zone") }
+    };
+
+    for (const auto& item : gdtSymbols) {
+        QString sym(QChar(item.code));
+        QAction* act = gdtMenu->addAction(QString("%1   %2").arg(sym, tr(item.label)));
+        act->setData(sym);
+    }
+
+    btnGdt->setMenu(gdtMenu);
+    connect(gdtMenu, &QMenu::triggered, this, &QG_DlgMText::insertGdtSymbol);
+
+    // Размещаем кнопку рядом со стандартной кнопкой вставки символов (в её layout)
+    if (cbSymbol && cbSymbol->parentWidget() && cbSymbol->parentWidget()->layout()) {
+        cbSymbol->parentWidget()->layout()->addWidget(btnGdt);
+    }
+
+    // Отслеживаем изменение выбранного шрифта
+    connect(cbFont, &QComboBox::currentTextChanged, this, &QG_DlgMText::onFontChangedForGdt);
+    onFontChangedForGdt(cbFont->currentText());
+
 
     init();
 }
@@ -468,4 +524,21 @@ void QG_DlgMText::insertChar() {
     int i1 = t.indexOf(']');
     int c = t.mid(1, i1-1).toInt(NULL, 16);
     teText->textCursor().insertText( QString("%1").arg(QChar(c)) );
+}
+
+void QG_DlgMText::onFontChangedForGdt(const QString& fontName) {
+    if (!btnGdt) return;
+    bool isGdtFont = fontName.contains("GOST", Qt::CaseInsensitive) ||
+                     fontName.contains("ANSI", Qt::CaseInsensitive) ||
+                     fontName.contains("OSI", Qt::CaseInsensitive);
+    btnGdt->setVisible(isGdtFont);
+}
+
+void QG_DlgMText::insertGdtSymbol(QAction* action) {
+    if (!action || !teText) return;
+    QString sym = action->data().toString();
+    if (!sym.isEmpty()) {
+        teText->textCursor().insertText(sym);
+        teText->setFocus();
+    }
 }
