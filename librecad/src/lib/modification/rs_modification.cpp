@@ -26,25 +26,28 @@
 #include<cmath>
 #include "rs_modification.h"
 
+#include "rs_point.h"
+#include "rs_line.h"
 #include "rs_arc.h"
 #include "rs_circle.h"
-#include "rs_ellipse.h"
-#include "rs_line.h"
-#include "rs_graphicview.h"
+#include "rs_block.h"
 #include "rs_clipboard.h"
 #include "rs_creation.h"
+#include "rs_dialogfactory.h"
+#include "rs_ellipse.h"
 #include "rs_graphic.h"
+#include "rs_graphicview.h"
 #include "rs_information.h"
 #include "rs_insert.h"
-#include "rs_block.h"
-#include "rs_polyline.h"
-#include "rs_mtext.h"
-#include "rs_text.h"
 #include "rs_layer.h"
-#include "lc_splinepoints.h"
 #include "rs_math.h"
+#include "rs_mtext.h"
+#include "rs_polyline.h"
+#include "rs_spline.h"
+#include "lc_splinepoints.h"
+#include "rs_text.h"
+
 #include "rs_debug.h"
-#include "rs_dialogfactory.h"
 
 #ifdef EMU_C99
 #include "emu_c99.h"
@@ -2934,96 +2937,147 @@ bool RS_Modification::round(const RS_Vector& coord,
  * Removes the selected entity containers and adds the entities in them as
  * new single entities.
  */
+// Разрушить элемент до точек
 bool RS_Modification::explode() {
 
-	if (!container) {
+    if (!container) {
         RS_DEBUG->print(RS_Debug::D_WARNING,
                         "RS_Modification::explode: no valid container for addinge entities");
         return false;
     }
-	if (container->isLocked() || ! container->isVisible()) return false;
+    if (container->isLocked() || ! container->isVisible()) return false;
 
-	std::vector<RS_Entity*> addList;
+    std::vector<RS_Entity*> addList;
+    std::vector<RS_Vector> addedPoints;
+
+    auto addUniquePoint = [&](const RS_Vector& p, RS_Entity* src) {
+        if (!p.valid) return;
+        for (const RS_Vector& existing : addedPoints) {
+            if (existing.distanceTo(p) < 1.0e-6) {
+                return; // не создаём дубликаты точек в стыках отрезков
+            }
+        }
+        addedPoints.push_back(p);
+
+        auto* pt = new RS_Point(container, RS_PointData(p));
+        pt->setSelected(false);
+        pt->reparent(container);
+        pt->setLayer(src->getLayer());
+        pt->setPen(src->getPen(false));
+        pt->update();
+        addList.push_back(pt);
+    };
 
     if (document && handleUndo) {
         document->startUndoCycle();
     }
 
-	for(auto e: *container){
-        //for (unsigned i=0; i<container->count(); ++i) {
-        //RS_Entity* e = container->entityAt(i);
+    for (auto e : *container) {
+        if (!e || !e->isSelected()) continue;
 
-        if (e && e->isSelected()) {
-            if (e->isContainer()) {
+        if (e->isContainer()) {
+            // 1-й этап: разрушаем контейнеры (полилинии, блоки, тексты, размеры) в примитивы
+            RS_EntityContainer* ec = static_cast<RS_EntityContainer*>(e);
+            RS2::ResolveLevel rl;
+            bool resolvePen;
+            bool resolveLayer;
 
-                // add entities from container:
-                RS_EntityContainer* ec = (RS_EntityContainer*)e;
-                //ec->setSelected(false);
+            switch (ec->rtti()) {
+            case RS2::EntityMText:
+            case RS2::EntityText:
+            case RS2::EntityHatch:
+            case RS2::EntityPolyline:
+                rl = RS2::ResolveAll;
+                resolveLayer = true;
+                resolvePen = false;
+                break;
 
-                // iterate and explode container:
-                //for (unsigned i2=0; i2<ec->count(); ++i2) {
-                //    RS_Entity* e2 = ec->entityAt(i2);
-                RS2::ResolveLevel rl;
-                bool resolvePen;
-                bool resolveLayer;
+            case RS2::EntityInsert:
+                resolvePen = false;
+                resolveLayer = false;
+                rl = RS2::ResolveNone;
+                break;
 
-                switch (ec->rtti()) {
-                case RS2::EntityMText:
-                case RS2::EntityText:
-                case RS2::EntityHatch:
-                case RS2::EntityPolyline:
-                    rl = RS2::ResolveAll;
-                    resolveLayer = true;
-                    resolvePen = false;
-                    break;
+            case RS2::EntityDimAligned:
+            case RS2::EntityDimLinear:
+            case RS2::EntityDimRadial:
+            case RS2::EntityDimDiametric:
+            case RS2::EntityDimAngular:
+            case RS2::EntityDimLeader:
+                rl = RS2::ResolveNone;
+                resolveLayer = true;
+                resolvePen = false;
+                break;
 
-                case RS2::EntityInsert:
-                    resolvePen = false;
-                    resolveLayer = false;
-                    rl = RS2::ResolveNone;
-                    break;
+            default:
+                rl = RS2::ResolveAll;
+                resolveLayer = true;
+                resolvePen = false;
+                break;
+            }
 
-                case RS2::EntityDimAligned:
-                case RS2::EntityDimLinear:
-                case RS2::EntityDimRadial:
-                case RS2::EntityDimDiametric:
-                case RS2::EntityDimAngular:
-                case RS2::EntityDimLeader:
-                    rl = RS2::ResolveNone;
-                    resolveLayer = true;
-                    resolvePen = false;
-                    break;
+            for (RS_Entity* e2 = ec->firstEntity(rl); e2;
+                 e2 = ec->nextEntity(rl)) {
+                if (e2) {
+                    RS_Entity* clone = e2->clone();
+                    clone->setSelected(false);
+                    clone->reparent(container);
 
-                default:
-                    rl = RS2::ResolveAll;
-                    resolveLayer = true;
-                    resolvePen = false;
-                    break;
-                }
-
-                for (RS_Entity* e2 = ec->firstEntity(rl); e2;
-                        e2 = ec->nextEntity(rl)) {
-
-                    if (e2) {
-                        RS_Entity* clone = e2->clone();
-                        clone->setSelected(false);
-                        clone->reparent(container);
-
-                        if (resolveLayer) {
-                            clone->setLayer(ec->getLayer());
-                        } else {
-                            clone->setLayer(e2->getLayer());
-                        }
-
-                        clone->setPen(ec->getPen(resolvePen));
-
-						addList.push_back(clone);
-
-                        clone->update();
+                    if (resolveLayer) {
+                        clone->setLayer(ec->getLayer());
+                    } else {
+                        clone->setLayer(e2->getLayer());
                     }
+
+                    clone->setPen(ec->getPen(resolvePen));
+                    addList.push_back(clone);
+                    clone->update();
                 }
-            } else {
+            }
+        } else {
+            // 2-й этап: разрушаем элементарные примитивы и сплайны в точки RS_Point
+            switch (e->rtti()) {
+            case RS2::EntityLine:
+                addUniquePoint(e->getStartpoint(), e);
+                addUniquePoint(e->getEndpoint(), e);
+                break;
+
+            case RS2::EntityArc:
+                addUniquePoint(e->getStartpoint(), e);
+                addUniquePoint(e->getMiddlePoint(), e);
+                addUniquePoint(e->getEndpoint(), e);
+                break;
+
+            case RS2::EntityCircle: {
+                RS_Vector c = e->getCenter();
+                double r = e->getRadius();
+                addUniquePoint(RS_Vector(c.x + r, c.y), e);
+                addUniquePoint(RS_Vector(c.x, c.y + r), e);
+                addUniquePoint(RS_Vector(c.x - r, c.y), e);
+                addUniquePoint(RS_Vector(c.x, c.y - r), e);
+                break;
+            }
+
+            case RS2::EntitySpline: {
+                auto* sp = static_cast<RS_Spline*>(e);
+                for (const RS_Vector& cp : sp->getControlPoints()) {
+                    addUniquePoint(cp, e);
+                }
+                break;
+            }
+
+            case RS2::EntitySplinePoints: {
+                auto* sp = static_cast<LC_SplinePoints*>(e);
+                for (const RS_Vector& pt : sp->getPoints()) {
+                    addUniquePoint(pt, e);
+                }
+                break;
+            }
+
+            default:
+                // Неизвестный одиночный объект (например, уже точка RS_Point) не удаляем
                 e->setSelected(false);
+                break;
             }
         }
     }
@@ -3043,7 +3097,7 @@ bool RS_Modification::explode() {
 }
 
 
-
+// Разрушить текст на буквы
 bool RS_Modification::explodeTextIntoLetters() {
 	if (!container) {
         RS_DEBUG->print(RS_Debug::D_WARNING,

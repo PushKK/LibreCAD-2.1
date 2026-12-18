@@ -136,7 +136,7 @@ void RS_ActionSelect::updateMouseButtonHints() {
         RS_DIALOGFACTORY->updateMouseWidget(tr("Select to explode text"), tr("Cancel"));
         break;
     case RS2::ActionBlocksExplodeNoSelect:
-        RS_DIALOGFACTORY->updateMouseWidget(tr("Select to explode block"), tr("Cancel"));
+        RS_DIALOGFACTORY->updateMouseWidget(tr("Select to explode block and press Enter"), tr("Cancel"));
         break;
     case RS2::ActionBlocksCreateNoSelect:
         RS_DIALOGFACTORY->updateMouseWidget(tr("Select to create block"), tr("Cancel"));
