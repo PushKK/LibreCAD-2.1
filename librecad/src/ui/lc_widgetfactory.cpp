@@ -62,9 +62,10 @@ LC_WidgetFactory::LC_WidgetFactory(QC_ApplicationWindow* main_win,
             << a_map["FileSaveAs"];
 
     point_actions
-
+            << a_map["DrawPoint"]
 			<< a_map["DrawPointCoord"]
 			<< a_map["DrawMidPoint"];
+			
     arc_actions
             << a_map["DrawArc"]
             << a_map["DrawArc3P"]
@@ -821,7 +822,7 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     tools_menu->addAction(a_map["DrawMText"]);
     tools_menu->addAction(a_map["DrawText"]);
     tools_menu->addAction(a_map["DrawHatch"]);
-//    tools_menu->addAction(a_map["DrawPoint"]);
+    tools_menu->addAction(a_map["DrawPoint"]);
 
     // <[~ Layer ~]>
 

@@ -117,23 +117,25 @@ public slots:
 
 	void slotDrawPoint();
 	void slotDrawPointCoord();
+	void slotDrawMidPoint();
 	void slotDrawLine();
 	void slotDrawLineAngle();
-	void slotDrawLineHorizontal();
-	void slotDrawLineVertical();
+	void slotDrawLineBisector();
 	void slotDrawLineFree();
 	void slotDrawLineHorVert();
-	void slotDrawLineParallel();
+	void slotDrawLineHorizontal();
+	void slotDrawLineOrthTan();
+	void slotDrawLineOrthogonal();
 	void slotDrawLineParallelThrough();
+	void slotDrawLineParallel();
+	void slotDrawLinePolygon2();
+	void slotDrawLinePolygon();
 	void slotDrawLineRectangle();
-	void slotDrawLineBisector();
+	void slotDrawLineRelAngle();
 	void slotDrawLineTangent1();
 	void slotDrawLineTangent2();
-	void slotDrawLineOrthogonal();
-	void slotDrawLineOrthTan();
-	void slotDrawLineRelAngle();
-	void slotDrawLinePolygon();
-	void slotDrawLinePolygon2();
+	void slotDrawLineVertical();
+	
 	void slotDrawCircle();
 	void slotDrawCircleCR();
 	void slotDrawCircle2P();

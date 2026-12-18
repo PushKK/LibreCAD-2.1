@@ -396,6 +396,7 @@ HEADERS += actions/rs_actionblocksadd.h \
     actions/rs_actiondrawlinetangent2.h \
     actions/rs_actiondrawmtext.h \
     actions/rs_actiondrawpoint.h \
+	actions/rs_actiondrawmidpoint.h \
     actions/rs_actiondrawpolyline.h \
     actions/rs_actiondrawspline.h \
     actions/lc_actiondrawsplinepoints.h \
@@ -534,6 +535,7 @@ SOURCES += actions/rs_actionblocksadd.cpp \
     actions/rs_actiondrawlinetangent2.cpp \
     actions/rs_actiondrawmtext.cpp \
     actions/rs_actiondrawpoint.cpp \
+	actions/rs_actiondrawmidpoint.cpp \
     actions/rs_actiondrawpolyline.cpp \
     actions/rs_actiondrawspline.cpp \
     actions/lc_actiondrawsplinepoints.cpp \

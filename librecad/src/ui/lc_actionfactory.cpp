@@ -74,6 +74,14 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     connect(action, SIGNAL(triggered()), action_handler, SLOT(slotDrawPointCoord()));
     action->setObjectName("DrawPointCoord");
     a_map["DrawPointCoord"] = action;
+
+// Средняя точка между двумя точками
+	action = new QAction(tr("&Midpoint"), agm->point);
+	action->setIcon(QIcon(":/icons/point.svg"));
+	connect(action, SIGNAL(triggered()), action_handler, SLOT(slotDrawMidPoint()));
+	action->setObjectName("DrawMidPoint");
+	a_map["DrawMidPoint"] = action;
+
     // <[~ Line ~]>
 
 // Линии

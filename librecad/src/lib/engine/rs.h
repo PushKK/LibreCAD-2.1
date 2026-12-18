@@ -252,20 +252,19 @@ public:
         ActionDrawEllipseCenter3Points,
         ActionDrawEllipseInscribe,
 
-        ActionDrawHatch,
-        ActionDrawHatchNoSelect,
-        ActionDrawImage,
+        ActionDrawPoint,
 		ActionDrawPointCoord,
+		ActionDrawMidPoint,
         ActionDrawLine,
         ActionDrawLineAngle,
         ActionDrawLineBisector,
         ActionDrawLineFree,
         ActionDrawLineHorVert,
         ActionDrawLineHorizontal,
-        ActionDrawLineOrthogonal,
         ActionDrawLineOrthTan,
-        ActionDrawLineParallel,
+        ActionDrawLineOrthogonal,
         ActionDrawLineParallelThrough,
+        ActionDrawLineParallel,
         ActionDrawLinePolygonCenCor,
         ActionDrawLinePolygonCorCor,
         ActionDrawLineRectangle,
@@ -273,12 +272,18 @@ public:
         ActionDrawLineTangent1,
         ActionDrawLineTangent2,
         ActionDrawLineVertical,
-        ActionDrawMText,
-        ActionDrawPoint,
+
+
         ActionDrawSpline,
         ActionDrawSplinePoints, //interpolation spline
         ActionDrawPolyline,
+
         ActionDrawText,
+        ActionDrawMText,
+
+        ActionDrawHatch,
+        ActionDrawHatchNoSelect,
+        ActionDrawImage,
 
         ActionPolylineAdd,
         ActionPolylineAppend,

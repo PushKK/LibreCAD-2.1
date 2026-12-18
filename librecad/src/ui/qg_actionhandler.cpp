@@ -28,6 +28,13 @@
 #include<cmath>
 #include "qg_actionhandler.h"
 
+#include <QCheckBox>
+#include <QDialog>
+#include <QDialogButtonBox>
+#include <QDoubleSpinBox>
+#include <QFormLayout>
+#include <QPushButton>
+
 #include "lc_actiondrawcircle2pr.h"
 #include "lc_actiondrawsplinepoints.h"
 #include "lc_actionfileexportmakercam.h"
@@ -83,6 +90,7 @@
 #include "rs_actiondrawlinetangent2.h"
 #include "rs_actiondrawmtext.h"
 #include "rs_actiondrawpoint.h"
+#include "rs_actiondrawmidpoint.h"
 #include "rs_actiondrawpolyline.h"
 #include "rs_actiondrawspline.h"
 #include "rs_actiondrawtext.h"
@@ -161,6 +169,7 @@
 #include "rs_commandevent.h"
 #include "rs_commands.h"
 #include "rs_dialogfactory.h"
+#include "rs_point.h"
 #include "rs_selection.h"
 
 #include "qg_snaptoolbar.h"
@@ -393,6 +402,9 @@ RS_ActionInterface* QG_ActionHandler::setCurrentAction(RS2::ActionType id) {
         break;
 	case RS2::ActionDrawPointCoord:
 		slotDrawPointCoord();
+		break;
+	case RS2::ActionDrawMidPoint:
+		a = new RS_ActionDrawMidPoint(*document, *view);
 		break;
     case RS2::ActionDrawLine:
         a = new RS_ActionDrawLine(*document, *view);
