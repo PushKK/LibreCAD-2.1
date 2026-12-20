@@ -63,13 +63,14 @@ void RS_FontList::init() {
     for (int i = 0; i < list.size(); ++i) {
         RS_DEBUG->print("font: %s:", list.at(i).toLatin1().data());
 
-        QFileInfo fi( list.at(i) );
-        if ( !added.contains(fi.baseName()) ) {
-			fonts.emplace_back(new RS_Font(fi.baseName()));
-            added.insert(fi.baseName(), 1);
+        QFileInfo fi(list.at(i));
+        QString fontName = fi.completeBaseName().toLower();
+        if (!added.contains(fontName)) {
+            fonts.emplace_back(new RS_Font(fontName));
+            added.insert(fontName, 1);
         }
 
-        RS_DEBUG->print("base: %s", fi.baseName().toLatin1().data());
+        RS_DEBUG->print("base: %s", fontName.toLatin1().data());
     }
 }
 

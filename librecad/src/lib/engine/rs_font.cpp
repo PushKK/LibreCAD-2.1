@@ -25,7 +25,11 @@
 **********************************************************************/
 
 
+#include <ft2build.h>
+#include FT_FREETYPE_H
+#include FT_OUTLINE_H
 
+#include <cmath>
 #include <iostream>
 #include <QTextStream>
 #include <QTextCodec>
@@ -43,6 +47,251 @@
 #include "emu_qt45.h"
 #endif
 
+namespace {
+
+struct TtfOutlineContext {
+    RS_FontChar* letter = nullptr;
+    RS_Vector startPt;
+    RS_Vector curPt;
+    bool hasStart = false;
+    double scale = 1.0;
+
+    void closeIfNeeded() {
+        if (hasStart && curPt.distanceTo(startPt) > 1e-4) {
+            auto* line = new RS_Line{letter, {curPt, startPt}};
+            line->setPen(RS_Pen(RS2::FlagInvalid));
+            line->setLayer(nullptr);
+            letter->addEntity(line);
+        }
+        hasStart = false;
+    }
+
+    void startContour(const RS_Vector& p) {
+        closeIfNeeded();
+        startPt = p;
+        curPt = p;
+        hasStart = true;
+    }
+
+    void addSegment(const RS_Vector& p) {
+        if (!hasStart) {
+            startContour(p);
+            return;
+        }
+        // Фильтруем слишком мелкие шаги (< 0.08 в координатах шрифта высоты 9.0),
+        // чтобы не плодить сотни микро-отрезков на мелких скруглениях
+        if (curPt.distanceTo(p) > 0.08) {
+            auto* line = new RS_Line{letter, {curPt, p}};
+            line->setPen(RS_Pen(RS2::FlagInvalid));
+            line->setLayer(nullptr);
+            letter->addEntity(line);
+            curPt = p;
+        }
+    }
+};
+
+int ftMoveTo(const FT_Vector* to, void* user) {
+    auto* ctx = static_cast<TtfOutlineContext*>(user);
+    ctx->startContour(RS_Vector(to->x * ctx->scale, to->y * ctx->scale));
+    return 0;
+}
+
+int ftLineTo(const FT_Vector* to, void* user) {
+    auto* ctx = static_cast<TtfOutlineContext*>(user);
+    ctx->addSegment(RS_Vector(to->x * ctx->scale, to->y * ctx->scale));
+    return 0;
+}
+
+int ftConicTo(const FT_Vector* control, const FT_Vector* to, void* user) {
+    auto* ctx = static_cast<TtfOutlineContext*>(user);
+    RS_Vector p0 = ctx->curPt;
+    RS_Vector p1(control->x * ctx->scale, control->y * ctx->scale);
+    RS_Vector p2(to->x * ctx->scale, to->y * ctx->scale);
+
+//    const int steps = 8;
+// Для скорости
+    const int steps = 3;
+    for (int i = 1; i <= steps; ++i) {
+        double t = static_cast<double>(i) / steps;
+        double u = 1.0 - t;
+        RS_Vector pt = p0 * (u * u) + p1 * (2.0 * u * t) + p2 * (t * t);
+        ctx->addSegment(pt);
+    }
+    return 0;
+}
+
+int ftCubicTo(const FT_Vector* control1, const FT_Vector* control2, const FT_Vector* to, void* user) {
+    auto* ctx = static_cast<TtfOutlineContext*>(user);
+    RS_Vector p0 = ctx->curPt;
+    RS_Vector p1(control1->x * ctx->scale, control1->y * ctx->scale);
+    RS_Vector p2(control2->x * ctx->scale, control2->y * ctx->scale);
+    RS_Vector p3(to->x * ctx->scale, to->y * ctx->scale);
+
+//    const int steps = 12;
+// Для скорости
+    const int steps = 4;
+    for (int i = 1; i <= steps; ++i) {
+        double t = static_cast<double>(i) / steps;
+        double u = 1.0 - t;
+        RS_Vector pt = p0 * (u * u * u)
+                     + p1 * (3.0 * u * u * t)
+                     + p2 * (3.0 * u * t * t)
+                     + p3 * (t * t * t);
+        ctx->addSegment(pt);
+    }
+    return 0;
+}
+
+} // namespace
+
+static FT_Library getSharedFtLibrary() {
+    static FT_Library lib = nullptr;
+    if (!lib) {
+        FT_Init_FreeType(&lib);
+    }
+    return lib;
+}
+
+bool RS_Font::readTTF(QString path) {
+	ftLibrary = getSharedFtLibrary();
+	if (!ftLibrary) return false;
+    if (FT_New_Face(ftLibrary, path.toUtf8().constData(), 0, &ftFace) != 0) {
+        // FT_Done_FreeType(ftLibrary);
+        ftLibrary = nullptr;
+        return false;
+    }
+
+	if (FT_Select_Charmap(ftFace, FT_ENCODING_UNICODE) != 0) {
+		FT_Select_Charmap(ftFace, FT_ENCODING_MS_SYMBOL);
+	}
+    encoding = "UTF-8";
+    isTtfFont = true;
+
+    // Нормируем высоту шрифта к стандарту LibreCAD (9.0 единиц для заглавной буквы)
+    double em = (ftFace->units_per_EM > 0) ? static_cast<double>(ftFace->units_per_EM) : 1000.0;
+    ttfScale = 9.0 / (em * 0.70);
+
+    letterSpacing = 1.2;
+    wordSpacing = 4.5;
+    lineSpacingFactor = 1.0;
+
+    if (ftFace->family_name) {
+        names.append(QString::fromUtf8(ftFace->family_name));
+    }
+
+    return true;
+}
+
+RS_Block* RS_Font::generateTtfFont(const QString& ch) {
+    if (!isTtfFont || !ftFace || ch.isEmpty()) {
+        return nullptr;
+    }
+
+	uint ucs4 = ch.toUcs4().at(0);
+	FT_UInt glyphIndex = FT_Get_Char_Index(ftFace, ucs4);
+
+	// 1. Проверка Symbol-плоскости (0xF000..0xF0FF) для старых CAD-шрифтов
+	if (glyphIndex == 0 && ucs4 <= 0xFF) {
+		glyphIndex = FT_Get_Char_Index(ftFace, 0xF000 | ucs4);
+	}
+
+
+	// 2. Маппинг Unicode GD&T -> ASCII-клавиши для шрифтов типа ANSI_GDT.ttf
+	if (glyphIndex == 0 && (fileName.contains("ansi", Qt::CaseInsensitive) ||
+                        fileName.contains("gdt", Qt::CaseInsensitive))) {
+		uint ansiAscii = 0;
+// 0x23E5 (Плоскостность) → 0x0064 ('d')
+// 0x23E4 (Прямолинейность) → 0x0065 ('e')
+// 0x25CB (Круглость) → 0x0066 ('f')
+// 0x232D (Цилиндричность) → 0x0067 ('g')
+// 0x2220 (Наклон) → 0x0068 ('h')
+// 0x27C2 (Перпендикулярность) → 0x0069 ('i')
+// 0x2225 (Параллельность) → 0x006A ('j')
+// 0x2316 (Позиционный допуск) → 0x006B ('k')
+// 0x2313 (Профиль поверхности) → 0x006C ('l')
+// 0x2312 (Профиль линии) → 0x006D ('m')
+// 0x2197 (Биение) → 0x006E ('n')
+// 0x2330 (Полное биение) → 0x006F ('o')
+// 0x232F (Симметричность) → 0x0070 ('p')
+// 0x25CE (Соосность) → 0x0071 ('q')
+// В коде можно использовать запись 'h' или 0x0068
+        switch (ucs4) {
+            case 0xFE35: ansiAscii = 'A'; break; //  ()
+            case 0x2294: ansiAscii = 'C'; break; //  ()
+            case 0x2300: ansiAscii = 'D'; break; // Diameter (Диаметр ⌀)
+            case 0x24BB: ansiAscii = 'F'; break; // F (Ⓕ)
+            case 0x24C1: ansiAscii = 'L'; break; // Least Material Condition (Ⓛ)
+            case 0x24C2: ansiAscii = 'M'; break; // Maximum Material Condition (Ⓜ)
+            case 0x24C5: ansiAscii = 'P'; break; // Projected Tolerance Zone (Ⓟ)
+            case 0x24C4: ansiAscii = 'O'; break; //  ()
+            case 0x24C8: ansiAscii = 'I'; break; // Regardless of Feature Size (Ⓢ)
+            case 0x23E5: ansiAscii = 'd'; break; // Flatness (Плоскостность)
+            case 0x23E4: ansiAscii = 'e'; break; // Straightness (Прямолинейность)
+            case 0x25CB: ansiAscii = 'f'; break; // Circularity (Круглость)
+            case 0x232D: ansiAscii = 'g'; break; // Cylindricity (Цилиндричность)
+            case 0x2220: ansiAscii = 'h'; break; // Angularity (Наклон ∠)
+            case 0x27C2: ansiAscii = 'i'; break; // Perpendicularity (Перпендикулярность ⊥)
+            case 0x2225: ansiAscii = 'j'; break; // Parallelism (Параллельность //)
+            case 0x2316: ansiAscii = 'k'; break; // Position (Позиционный допуск)
+            case 0x2313: ansiAscii = 'l'; break; // Profile of a surface (Профиль поверхности)
+            case 0x2312: ansiAscii = 'm'; break; // Profile of a line (Профиль линии)
+            case 0x2197: ansiAscii = 'n'; break; // Circular runout (Биение ↗)
+            case 0x2330: ansiAscii = 'o'; break; // Total runout (Полное биение)
+            case 0x232F: ansiAscii = 'p'; break; // Symmetry (Симметричность)
+            case 0x25CE: ansiAscii = 'q'; break; // Concentricity (Соосность)
+            case 0x2331: ansiAscii = 'u'; break; //  ()
+            case 0x2332: ansiAscii = 'v'; break; // Conical taper (Конусность)
+            case 0x2333: ansiAscii = 'w'; break; // Slope (Уклон, Внутренний угол)
+            default: break;
+        }
+		if (ansiAscii != 0) {
+			glyphIndex = FT_Get_Char_Index(ftFace, ansiAscii);
+			if (glyphIndex == 0) {
+				glyphIndex = FT_Get_Char_Index(ftFace, 0xF000 | ansiAscii);
+			}
+		}
+	}
+
+	if (glyphIndex == 0) {
+		return nullptr;
+	}
+
+    if (FT_Load_Glyph(ftFace, glyphIndex, FT_LOAD_NO_SCALE | FT_LOAD_NO_BITMAP) != 0) {
+        return nullptr;
+    }
+
+    if (ftFace->glyph->format != FT_GLYPH_FORMAT_OUTLINE) {
+        return nullptr;
+    }
+
+    auto* letter = new RS_FontChar(nullptr, ch, RS_Vector(0.0, 0.0));
+
+    TtfOutlineContext ctx;
+    ctx.letter = letter;
+    ctx.scale = ttfScale;
+
+    FT_Outline_Funcs funcs;
+    funcs.move_to = ftMoveTo;
+    funcs.line_to = ftLineTo;
+    funcs.conic_to = ftConicTo;
+    funcs.cubic_to = ftCubicTo;
+    funcs.shift = 0;
+    funcs.delta = 0;
+
+    FT_Outline_Decompose(&ftFace->glyph->outline, &funcs, &ctx);
+    ctx.closeIfNeeded();
+    
+    if (letter->isEmpty()) {
+        delete letter;
+        return nullptr;
+    }
+
+    letter->calculateBorders();
+    letterList.add(letter);
+    return letter;
+}
+
+
 /**
  * Constructor.
  *
@@ -58,7 +307,17 @@ RS_Font::RS_Font(const QString& fileName, bool owner)
     rawLffFontList.clear();
 }
 
-
+// Деструктор
+RS_Font::~RS_Font() {
+    if (ftFace) {
+        FT_Done_Face(ftFace);
+        ftFace = nullptr;
+    }
+//    if (ftLibrary) {
+        // FT_Done_FreeType(ftLibrary);
+//        ftLibrary = nullptr;
+//    }
+}
 
 /**
  * Loads the font into memory.
@@ -76,31 +335,23 @@ bool RS_Font::loadFont() {
     QString path;
 
     // Search for the appropriate font if we have only the name of the font:
-    if (!fileName.toLower().contains(".cxf") &&
-            !fileName.toLower().contains(".lff")) {
-        QStringList fonts = RS_SYSTEM->getNewFontList();
-#if QT_VERSION < 0x040500
-        emu_qt45_QList_append(fonts, RS_SYSTEM->getFontList());
-#else
-        fonts.append(RS_SYSTEM->getFontList());
-#endif
+	if (!fileName.toLower().contains(".cxf") &&
+		!fileName.toLower().contains(".lff") &&
+		!fileName.toLower().contains(".ttf") &&
+		!fileName.toLower().contains(".otf")) {
+		QStringList fonts = RS_SYSTEM->getNewFontList();
+		fonts.append(RS_SYSTEM->getFontList());
 
-        QFileInfo file;
-        for (QStringList::Iterator it = fonts.begin();
-             it!=fonts.end();
-             it++) {
-
-            if (QFileInfo(*it).baseName().toLower()==fileName.toLower()) {
-                path = *it;
-                break;
-            }
-        }
-    }
-
+		for (QStringList::Iterator it = fonts.begin(); it != fonts.end(); ++it) {
+			if (QFileInfo(*it).completeBaseName().toLower() == fileName.toLower()) {
+				path = *it;
+				break;
+			}
+		}
     // We have the full path of the font:
-    else {
-        path = fileName;
-    }
+	} else {
+		path = fileName;
+	}
 
     // No font paths found:
     if (path.isEmpty()) {
@@ -109,7 +360,7 @@ bool RS_Font::loadFont() {
         return false;
     }
 
-    // Open cxf file:
+    // Open font file:
     QFile f(path);
     if (!f.open(QIODevice::ReadOnly)) {
         RS_DEBUG->print(RS_Debug::D_WARNING,
@@ -123,10 +374,19 @@ bool RS_Font::loadFont() {
     }
     f.close();
 
-    if (path.contains(".cxf"))
-        readCXF(path);
-    if (path.contains(".lff"))
-        readLFF(path);
+    //if (path.contains(".cxf"))
+        //readCXF(path);
+    //if (path.contains(".lff"))
+        //readLFF(path);
+
+	QString lowerPath = path.toLower();
+	if (lowerPath.endsWith(".cxf")) {
+		readCXF(path);
+	} else if (lowerPath.endsWith(".lff")) {
+		readLFF(path);
+	} else if (lowerPath.endsWith(".ttf") || lowerPath.endsWith(".otf")) {
+		readTTF(path);
+	}
 
     RS_Block* bk = letterList.find(QChar(0xfffd));
 	if (!bk) {
@@ -366,11 +626,15 @@ void RS_Font::readLFF(QString path) {
 }
 
 void RS_Font::generateAllFonts(){
-    QMap<QString, QStringList>::const_iterator i = rawLffFontList.constBegin();
-    while (i != rawLffFontList.constEnd()) {
-        generateLffFont(i.key());
-        ++i;
-    }
+    // Отключаем принудительную генерацию всех символов шрифта сразу —
+    // каждый символ генерируется лениво по мере необходимости в findLetter()
+
+    //QMap<QString, QStringList>::const_iterator i = rawLffFontList.constBegin();
+    //while (i != rawLffFontList.constEnd()) {
+        //generateLffFont(i.key());
+        //++i;
+    //}
+    return;
 }
 
 RS_Block* RS_Font::generateLffFont(const QString& ch){
@@ -454,12 +718,21 @@ RS_Block* RS_Font::generateLffFont(const QString& ch){
     }
 }
 
-RS_Block* RS_Font::findLetter(const QString& name) {
-    RS_Block* ret= letterList.find(name);
-	if (ret) return ret;
-    return generateLffFont(name);
 
+RS_Block* RS_Font::findLetter(const QString& name) {
+    RS_Block* ret = letterList.find(name);
+    if (ret) return ret;
+    if (isTtfFont) {
+        if (missingTtfChars.contains(name)) return nullptr;
+        RS_Block* created = generateTtfFont(name);
+        if (!created) {
+            missingTtfChars.insert(name);
+        }
+        return created;
+    }
+    return generateLffFont(name);
 }
+
 /**
  * Dumps the fonts data to stdout.
  */
@@ -468,4 +741,3 @@ std::ostream& operator << (std::ostream& os, const RS_Font& f) {
     //<< (RS_BlockList&)f << "\n";
     return os;
 }
-

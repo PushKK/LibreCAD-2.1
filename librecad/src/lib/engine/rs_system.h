@@ -112,7 +112,9 @@ public:
      */
     QStringList getNewFontList() {
         QStringList ret = getFileList("fonts", "lff");
-                return ret;
+        ret << getFileList("fonts", "ttf");
+        ret << getFileList("fonts", "otf");
+        return ret;
     }
 
     /**

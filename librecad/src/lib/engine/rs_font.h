@@ -31,7 +31,11 @@
 #include <iosfwd>
 #include <QStringList>
 #include <QMap>
+#include <QSet>
 #include "rs_blocklist.h"
+
+#include <ft2build.h>
+#include FT_FREETYPE_H
 
 /**
  * Class for representing a font. This is implemented as a RS_Graphic
@@ -40,121 +44,184 @@
  *
  * @author Andrew Mustun
  */
+//class RS_Font {
+//public:
+    //RS_Font(const QString& name, bool owner=true);
+    ////RS_Font(const char* name);
+
+    ///** @return the fileName of this font. */
+    //QString getFileName() const {
+        //return fileName;
+    //}
+	
+    ///** @return the fileLicense of this font. */
+    //QString getFileLicense() const {
+        //return fileLicense;
+    //}
+
+    ///** @return the creation date of this font. */
+    //QString getFileCreate() const {
+        //return fileCreate;
+    //}
+
+    ///** @return the encoding of this font. */
+    //QString getEncoding() const {
+        //return encoding;
+    //}
+	
+    ///** @return the alternative names of this font. */
+    //const QStringList& getNames() const {
+        //return names;
+    //}
+	
+    ///** @return the author(s) of this font. */
+    //const QStringList& getAuthors() const {
+        //return authors;
+    //}
+
+    ///** @return Default letter spacing for this font */
+    //double getLetterSpacing() {
+        //return letterSpacing;
+    //}
+
+    ///** @return Default word spacing for this font */
+    //double getWordSpacing() {
+        //return wordSpacing;
+    //}
+
+    ///** @return Default line spacing factor for this font */
+    //double getLineSpacingFactor() {
+        //return lineSpacingFactor;
+    //}
+
+    //bool loadFont();
+
+    //void generateAllFonts();
+
+	//// Wrappers for block list (letters) functions
+	//RS_BlockList* getLetterList() {
+		//return &letterList;
+	//}
+    //RS_Block* findLetter(const QString& name);
+////    RS_Block* findLetter(const QString& name) {
+////		return letterList.find(name);
+////	}
+    //unsigned countLetters() {
+        //return letterList.count();
+    //}
+    //RS_Block* letterAt(unsigned i) {
+		//return letterList.at(i);
+	//}
+
+    //friend std::ostream& operator << (std::ostream& os, const RS_Font& l);
+
+    //friend class RS_FontList;
+
+//private:
+    //void readCXF(QString path);
+    //void readLFF(QString path);
+    //RS_Block* generateLffFont(const QString& ch);
+
+//private:
+    ////raw lff font file list, not processed into blocks yet
+    //QMap<QString, QStringList> rawLffFontList;
+
+        ////! block list (letters)
+        //RS_BlockList letterList;
+
+    ////! Font file name
+    //QString fileName;
+	
+    ////! Font file license
+    //QString fileLicense;
+
+    ////! Font file license
+    //QString fileCreate;
+
+    ////! Font encoding (see docu for QTextCodec)
+    //QString encoding;
+
+	////! Font names
+        //QStringList names;
+	
+	////! Authors
+        //QStringList authors;
+
+    ////! Is this font currently loaded into memory?
+    //bool loaded;
+
+    ////! Default letter spacing for this font
+    //double letterSpacing;
+
+    ////! Default word spacing for this font
+    //double wordSpacing;
+
+    ////! Default line spacing factor for this font
+    //double lineSpacingFactor;
+//};
+
+// Класс создаёт графическое представление для:
+// - шрифтов QCad в формате .cxf
+// - шрифтов LibreCAD в формате .lff
+// - шрифтов TrueType в формате .ttf
+// - шрифтов OpenType в формате .otf
+
 class RS_Font {
 public:
     RS_Font(const QString& name, bool owner=true);
-    //RS_Font(const char* name);
+    ~RS_Font();
 
-    /** @return the fileName of this font. */
-    QString getFileName() const {
-        return fileName;
-    }
-	
-    /** @return the fileLicense of this font. */
-    QString getFileLicense() const {
-        return fileLicense;
-    }
-
-    /** @return the creation date of this font. */
-    QString getFileCreate() const {
-        return fileCreate;
-    }
-
-    /** @return the encoding of this font. */
-    QString getEncoding() const {
-        return encoding;
-    }
-	
-    /** @return the alternative names of this font. */
-    const QStringList& getNames() const {
-        return names;
-    }
-	
-    /** @return the author(s) of this font. */
-    const QStringList& getAuthors() const {
-        return authors;
-    }
-
-    /** @return Default letter spacing for this font */
-    double getLetterSpacing() {
-        return letterSpacing;
-    }
-
-    /** @return Default word spacing for this font */
-    double getWordSpacing() {
-        return wordSpacing;
-    }
-
-    /** @return Default line spacing factor for this font */
-    double getLineSpacingFactor() {
-        return lineSpacingFactor;
-    }
+    QString getFileName() const { return fileName; }
+    QString getFileLicense() const { return fileLicense; }
+    QString getFileCreate() const { return fileCreate; }
+    QString getEncoding() const { return encoding; }
+    const QStringList& getNames() const { return names; }
+    const QStringList& getAuthors() const { return authors; }
+    double getLetterSpacing() { return letterSpacing; }
+    double getWordSpacing() { return wordSpacing; }
+    double getLineSpacingFactor() { return lineSpacingFactor; }
 
     bool loadFont();
-
     void generateAllFonts();
 
-	// Wrappers for block list (letters) functions
-	RS_BlockList* getLetterList() {
-		return &letterList;
-	}
+    RS_BlockList* getLetterList() { return &letterList; }
     RS_Block* findLetter(const QString& name);
-//    RS_Block* findLetter(const QString& name) {
-//		return letterList.find(name);
-//	}
-    unsigned countLetters() {
-        return letterList.count();
-    }
-    RS_Block* letterAt(unsigned i) {
-		return letterList.at(i);
-	}
+    unsigned countLetters() { return letterList.count(); }
+    RS_Block* letterAt(unsigned i) { return letterList.at(i); }
 
     friend std::ostream& operator << (std::ostream& os, const RS_Font& l);
-
     friend class RS_FontList;
 
 private:
     void readCXF(QString path);
     void readLFF(QString path);
+    bool readTTF(QString path);
     RS_Block* generateLffFont(const QString& ch);
+    RS_Block* generateTtfFont(const QString& ch);
 
-private:
-    //raw lff font file list, not processed into blocks yet
     QMap<QString, QStringList> rawLffFontList;
+    RS_BlockList letterList;
 
-        //! block list (letters)
-        RS_BlockList letterList;
-
-    //! Font file name
     QString fileName;
-	
-    //! Font file license
     QString fileLicense;
-
-    //! Font file license
     QString fileCreate;
-
-    //! Font encoding (see docu for QTextCodec)
     QString encoding;
+    QStringList names;
+    QStringList authors;
 
-	//! Font names
-        QStringList names;
-	
-	//! Authors
-        QStringList authors;
-
-    //! Is this font currently loaded into memory?
     bool loaded;
-
-    //! Default letter spacing for this font
     double letterSpacing;
-
-    //! Default word spacing for this font
     double wordSpacing;
-
-    //! Default line spacing factor for this font
     double lineSpacingFactor;
+
+    // Данные для прямой работы с TTF/OTF через FreeType
+    bool isTtfFont = false;
+	QSet<QString> missingTtfChars;
+    FT_Library ftLibrary = nullptr;
+    FT_Face ftFace = nullptr;
+    double ttfScale = 1.0;
 };
 
 #endif
+
 

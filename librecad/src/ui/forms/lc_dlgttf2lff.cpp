@@ -347,8 +347,8 @@ void LC_DlgTtf2Lff::browseTtf() {
 // Путь к папке шрифтов - глобальный
 //        QStringList fontDirs = RS_SYSTEM->getDirectoryList("fonts");
 // Путь к папке шрифтов - локальный
-// ./librecad/support/fonts
-        QString targetDir = QDir(QCoreApplication::applicationDirPath()).filePath("support/fonts");
+// ./librecad/resources/fonts
+        QString targetDir = QDir(QCoreApplication::applicationDirPath()).filePath("resources/fonts");
         QDir().mkpath(targetDir);
         leLffPath->setText(QDir(targetDir).filePath(fi.completeBaseName() + ".lff"));
     }
