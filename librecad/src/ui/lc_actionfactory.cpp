@@ -148,7 +148,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
     action->setObjectName("DrawLineRectangle");
     a_map["DrawLineRectangle"] = action;
 
-    action = new QAction(tr("Line Bisector"), agm->line);
+    action = new QAction(tr("MidLine (Bisector)"), agm->line);
     action->setIcon(QIcon(":/icons/line_bisector.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawLineBisector()));

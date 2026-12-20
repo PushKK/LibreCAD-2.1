@@ -28,6 +28,19 @@
 #include <QSettings>
 #include "rs_settings.h"
 
+namespace {
+QString normalizeSettingsKey(const QString& group, const QString& key) {
+    QString full = group + "/" + key;
+    while (full.contains("//")) {
+        full.replace("//", "/");
+    }
+    if (full.startsWith('/')) {
+        full.remove(0, 1); // QSettings в IniFormat лучше всего работает с ключами вида "Group/Key" без ведущего '/'
+    }
+    return full;
+}
+}
+
 RS_Settings* RS_Settings::uniqueInstance = nullptr;
 bool RS_Settings::save_is_allowed = true;
 
@@ -97,9 +110,10 @@ bool RS_Settings::writeEntry(const QString& key, double value) {
 }
 
 bool RS_Settings::writeEntry(const QString& key, const QVariant& value) {
-    QString fullKey = QString("%1%2").arg(group).arg(key);
+//    QString fullKey = QString("%1%2").arg(group).arg(key);
+	QString fullKey = normalizeSettingsKey(group, key);
     qsettings->setValue(fullKey, value);
-    qsettings->sync();
+//    qsettings->sync();
     cache[fullKey] = value;
     return true;
 }
@@ -107,7 +121,8 @@ bool RS_Settings::writeEntry(const QString& key, const QVariant& value) {
 QString RS_Settings::readEntry(const QString& key,
                                  const QString& def,
                                  bool* ok) {
-    QString fullKey = QString("%1%2").arg(group).arg(key);
+//    QString fullKey = QString("%1%2").arg(group).arg(key);
+	QString fullKey = normalizeSettingsKey(group, key);
     QVariant ret = readEntryCache(fullKey);
     if (!ret.isValid()) {
         if (ok) {
@@ -140,7 +155,8 @@ QByteArray RS_Settings::readByteArrayEntry(const QString& key,
 }
 
 int RS_Settings::readNumEntry(const QString& key, int def) {
-    QString fullKey = QString("%1%2").arg(group).arg(key);
+//    QString fullKey = QString("%1%2").arg(group).arg(key);
+	QString fullKey = normalizeSettingsKey(group, key);
     QVariant value = readEntryCache(fullKey);
     if (!value.isValid()) {
         value = qsettings->value(fullKey, QVariant(def));
