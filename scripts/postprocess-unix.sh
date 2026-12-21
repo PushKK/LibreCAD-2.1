@@ -22,7 +22,9 @@ cp "${LC_DIR}"/support/doc/*.pdf "${RESOURCEDIR}"/docs
 echo "Ok."
 
 echo -n "Copy fonts to ${RESOURCEDIR}/fonts: "
-cp "${LC_DIR}"/support/fonts/*.lff "${RESOURCEDIR}"/fonts
+cp "${LC_DIR}"/support/fonts/*.lff "${RESOURCEDIR}"/fonts 2>/dev/null || true
+cp "${LC_DIR}"/support/fonts/*.ttf "${RESOURCEDIR}"/fonts 2>/dev/null || true
+cp "${LC_DIR}"/support/fonts/*.otf "${RESOURCEDIR}"/fonts 2>/dev/null || true
 echo "Ok."
 
 echo -n "Copy library to ${RESOURCEDIR}/library: "
@@ -34,10 +36,10 @@ cp "${LC_DIR}"/support/patterns/*.dxf "${RESOURCEDIR}"/patterns
 echo "Ok."
 
 # Update translations
-#echo -n "Update translations from .cpp to .ts: "
-#${LUPDATE} -silent librecad/ -extensions cpp,ui -ts librecad/src/ts/*.ts
-#${LUPDATE} -silent plugins/ -extensions cpp,ui -ts plugins/ts/*.ts
-#echo "Ok."
+echo -n "Update translations from .cpp to .ts: "
+${LUPDATE} -silent librecad/ -extensions cpp,ui -ts librecad/src/ts/*.ts
+${LUPDATE} -silent plugins/ -extensions cpp,ui -ts plugins/ts/*.ts
+echo "Ok."
 
 # Generate translations from .ts to /unix/resources/qm
 echo -n "Generate translations from .ts to ${RESOURCEDIR}/qm/*.qm: "
