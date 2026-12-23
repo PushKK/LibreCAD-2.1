@@ -38,15 +38,15 @@ jobs:
             libfreetype-dev \
             pkg-config
 
-      - name: Собираю и упаковываю Linux Portable
-        run: |
-          chmod +x build.sh make_portable.sh
-          ./build.sh port
-
       - name: Определяю версию из Git
         run: |
           VER=$(git describe --tags --always | sed -E 's/^v//; s/[-_].*$//')
           echo "APP_VERSION=$VER" >> "$GITHUB_ENV"
+
+      - name: Собираю и упаковываю Linux Portable
+        run: |
+          chmod +x build.sh make_portable.sh
+          ./build.sh port
 
       - name: Загружаю Portable результат сборки под Linux
         uses: actions/upload-artifact@v6
@@ -82,7 +82,6 @@ jobs:
             mingw-w64-ucrt-x86_64-pkgconf
 
       - name: Определяю версию из Git
-        shell: msys2 {0}
         run: |
           VER=$(git describe --tags --always | sed -E 's/^v//; s/[-_].*$//')
           echo "APP_VERSION=$VER" >> "$GITHUB_ENV"
