@@ -23,6 +23,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Определяю версию из Git
+        run: |
+          VER=$(git describe --tags --always | sed -E 's/^v//; s/[-_].*$//')
+          echo "APP_VERSION=$VER" >> "$GITHUB_ENV"
+
       - name: Устанавливаю Qt5 и собираю зависимости
         run: |
           sudo apt-get update
@@ -46,7 +51,7 @@ jobs:
       - name: Загружаю Portable результат сборки под Linux
         uses: actions/upload-artifact@v6
         with:
-          name: LibreCAD-2.1.4-Portable-Linux-x86_64
+          name: LibreCAD-${{ env.APP_VERSION }}-Portable-Linux-x86_64
           path: dist/*.tar.gz
 
   build-windows-portable:
@@ -58,6 +63,12 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
+
+      - name: Определяю версию из Git
+        shell: msys2 {0}
+        run: |
+          VER=$(git describe --tags --always | sed -E 's/^v//; s/[-_].*$//')
+          echo "APP_VERSION=$VER" >> "$GITHUB_ENV"
 
       - name: Устанавливаю Qt5, MinGW и собираю зависимости через MSYS2
         uses: msys2/setup-msys2@v2
@@ -107,7 +118,7 @@ jobs:
         shell: msys2 {0}
         run: |
           export PATH="/ucrt64/bin:$PATH"
-          DIST="dist/LibreCAD-2.1.4-Portable-Windows-x64"
+          DIST="dist/LibreCAD-${APP_VERSION}-Portable-Windows-x64"
           rm -rf "$DIST"
           mkdir -p "$DIST/resources/plugins"
 
@@ -126,20 +137,20 @@ jobs:
           "$WINDEPLOY_BIN" --release --no-translations --no-angle --no-opengl-sw --dir "$DIST" "$EXE_FILE" || true
 
           ldd "$EXE_FILE" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
-          for dll in "$DIST"/plugins/*/*.dll "$DIST"/resources/plugins/*.dll; do
+          for dll in "$DIST"/plugins/*/*.dll "$DIST"/resources/plugins/*.dll "$DIST"/resources/plugins/*/*.dll; do
               [ -f "$dll" ] && ldd "$dll" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
           done
 
       - name: Создаю архив ZIP
         shell: pwsh
         run: |
-          Compress-Archive -Path "dist/LibreCAD-2.1.4-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1.4-Portable-Windows-x64.zip" -Force
+          Compress-Archive -Path "dist/LibreCAD-${{ env.APP_VERSION }}-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1.4-Portable-Windows-x64.zip" -Force
 
       - name: Загружаю результат Portable сборки для Windows
         uses: actions/upload-artifact@v6
         with:
-          name: LibreCAD-2.1.4-Portable-Windows-x64
-          path: dist/LibreCAD-2.1.4-Portable-Windows-x64.zip
+          name: LibreCAD-${{ env.APP_VERSION }}-Portable-Windows-x64
+          path: dist/LibreCAD-${{ env.APP_VERSION }}-Portable-Windows-x64.zip
 
   publish-release:
     name: Публикую Pre-release на GitHub
@@ -148,6 +159,64 @@ jobs:
     if: contains(github.ref, 'PRERELEASE')
 
     steps:
+      - name: Проверяю репозиторий для лога изменений
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Генерирую структурированное описание релиза
+        run: |
+          PREV_TAG=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || echo "")
+          if [ -n "$PREV_TAG" ]; then
+            RANGE="${PREV_TAG}..HEAD"
+          else
+            RANGE="-n 30"
+          fi
+
+          # Получаем все коммиты без мержей
+          COMMITS=$(git log $RANGE --pretty=format:"* %s (%h)" --no-merges)
+
+          {
+            echo "## Что нового в этой сборке"
+            echo ""
+
+            FEATS=$(echo "$COMMITS" | grep -iE "^\* (feat|feature)(\(.*\))?:" || true)
+            if [ -n "$FEATS" ]; then
+              echo "### ✨ Новые функции"
+              echo "$FEATS" | sed -E 's/^\* (feat|feature)(\([^)]*\))?:[[:space:]]*/\* /I'
+              echo ""
+            fi
+
+            FIXES=$(echo "$COMMITS" | grep -iE "^\* (fix|bugfix)(\(.*\))?:" || true)
+            if [ -n "$FIXES" ]; then
+              echo "### 🐛 Исправления ошибок"
+              echo "$FIXES" | sed -E 's/^\* (fix|bugfix)(\([^)]*\))?:[[:space:]]*/\* /I'
+              echo ""
+            fi
+
+            UI=$(echo "$COMMITS" | grep -iE "^\* (ui|style|lang|translation)(\(.*\))?:" || true)
+            if [ -n "$UI" ]; then
+              echo "### 🎨 Интерфейс и перевод"
+              echo "$UI" | sed -E 's/^\* (ui|style|lang|translation)(\([^)]*\))?:[[:space:]]*/\* /I'
+              echo ""
+            fi
+
+            # Все остальные коммиты (исключая технические с префиксом ci: или chore:)
+            OTHER=$(echo "$COMMITS" | grep -ivE "^\* (feat|feature|fix|bugfix|ui|style|lang|translation|ci|chore)(\(.*\))?:" || true)
+            if [ -n "$OTHER" ]; then
+              echo "### 🔧 Прочие изменения"
+              echo "$OTHER"
+              echo ""
+            fi
+
+            if [ -n "$PREV_TAG" ]; then
+              echo "---"
+              echo "**Полный список изменений:** \`${PREV_TAG}...${GITHUB_REF_NAME}\`"
+            fi
+          } > RELEASE_NOTES.md
+
+          cat RELEASE_NOTES.md
+
       - name: Загружаю все Portable результаты сборки
         uses: actions/download-artifact@v7
         with:
@@ -157,7 +226,7 @@ jobs:
         uses: softprops/action-gh-release@v3
         with:
           prerelease: true
-          generate_release_notes: true
+          body_path: RELEASE_NOTES.md
           files: |
-            artifacts/LibreCAD-2.1.4-Portable-Linux-x86_64/*.tar.gz
-            artifacts/LibreCAD-2.1.4-Portable-Windows-x64/*.zip
+            artifacts/LibreCAD-*-Portable-Linux-x86_64/*.tar.gz
+            artifacts/LibreCAD-*-Portable-Windows-x64/*.zip

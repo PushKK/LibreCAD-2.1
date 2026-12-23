@@ -7,12 +7,16 @@
 set -e
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-JOBS=$(nproc)
 #BIN_PATH="$PROJECT_DIR/unix/librecad"
 BIN_PATH="$PROJECT_DIR/unix/librecad-custom"
+APP_VERSION=$(git -C "$PROJECT_DIR" describe --tags --always 2>/dev/null | sed -E 's/^v//; s/[-_].*$//')
+APP_VERSION=${APP_VERSION:-2.1.4}
+
+# Определяем имя бинарника (librecad или librecad-custom)
 #PORT_PATH="$PROJECT_DIR/portable/librecad"
 #PORT_PATH="$PROJECT_DIR/portable/librecad-custom"
-PORT_PATH="$PROJECT_DIR/dist/LibreCAD-2.1.4-Portable-Linux-$(uname -m)/LibreCAD-Portable.sh"
+PORT_PATH="$PROJECT_DIR/dist/LibreCAD-${APP_VERSION}-Portable-Linux-$(uname -m)/LibreCAD-Portable.sh"
+JOBS=$(nproc)
 
 # Очистить после сборки
 DO_CLEAN=0
@@ -88,6 +92,14 @@ qmake -r
 echo "--- Сборка основного проекта (в $JOBS потоков) ---"
 make -j"$JOBS"
 
+if [ -d "$PROJECT_DIR/plugins/fontviewer" ]; then
+    echo "--- Сборка плагина fontviewer ---"
+    cd "$PROJECT_DIR/plugins/fontviewer"
+    qmake
+    make -j"$JOBS"
+    cd "$PROJECT_DIR"
+fi
+
 if [ -d "$PROJECT_DIR/plugins/list" ]; then
     echo "--- Сборка плагина list ---"
     cd "$PROJECT_DIR/plugins/list"
@@ -104,6 +116,24 @@ if command -v lrelease >/dev/null 2>&1; then
         base=$(basename "$ts" .ts)
         lrelease -silent "$ts" -qm "$PROJECT_DIR/unix/resources/qm/${base}.qm"
     done
+fi
+# Для дополнения fontviewer
+if [ -d "$PROJECT_DIR/plugins/fontviewer" ]; then
+    echo "--- Генерация и компиляция переводов плагина fontviewer ---"
+    mkdir -p "$PROJECT_DIR/plugins/fontviewer/ts"
+    mkdir -p "$PROJECT_DIR/unix/resources/plugins/fontviewer/qm"
+
+    if command -v lupdate >/dev/null 2>&1; then
+        lupdate -silent "$PROJECT_DIR/plugins/fontviewer/fontviewer.cpp" \
+                -ts "$PROJECT_DIR/plugins/fontviewer/ts/fontviewer_ru.ts"
+    fi
+
+    if command -v lrelease >/dev/null 2>&1; then
+        find "$PROJECT_DIR/plugins/fontviewer/ts" -type f -name "*.ts" | while read -r ts; do
+            base=$(basename "$ts" .ts)
+            lrelease -silent "$ts" -qm "$PROJECT_DIR/unix/resources/plugins/fontviewer/qm/${base}.qm"
+        done
+    fi
 fi
 
 if command -v notify-send >/dev/null 2>&1; then

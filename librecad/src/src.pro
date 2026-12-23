@@ -15,9 +15,15 @@ LC_BUILD=
 LC_PRERELEASE = 0
 
 exists(../../.git) {
-    LC_VERSION = $$system(git describe --always 2>/dev/null)
-    LC_VERSION = $$replace(LC_VERSION, "-.*$", "")   # убираем build
+    GIT_DESCRIBE = $$system(git describe --tags --always)
+	# Убираем build
+    LC_VERSION = $$replace(GIT_DESCRIBE, "-.*$", "")
+    LC_VERSION = $$replace(LC_VERSION, "_.*$", "")
     LC_BUILD = $$system(git rev-parse --short HEAD)
+	# Определяем Prerelease
+    contains(GIT_DESCRIBE, .*PRERELEASE.*) {
+        LC_PRERELEASE = 1
+		}
 }
 
 #isEmpty(LC_BUILD) {

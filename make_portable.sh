@@ -3,7 +3,11 @@ set -e
 
 PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 UNIX_DIR="$PROJECT_DIR/unix"
-PKG_NAME="LibreCAD-2.1.4-Portable-Linux-$(uname -m)"
+
+
+APP_VERSION=$(git -C "$PROJECT_DIR" describe --tags --always 2>/dev/null | sed -E 's/^v//; s/[-_].*$//')
+APP_VERSION=${APP_VERSION:-2.1.4}
+PKG_NAME="LibreCAD-${APP_VERSION}-Portable-Linux-$(uname -m)"
 DIST_DIR="$PROJECT_DIR/dist/$PKG_NAME"
 
 echo "=== 1. Подготовка каталогов для $PKG_NAME ==="

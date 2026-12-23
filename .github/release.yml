@@ -1,0 +1,23 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+    authors:
+      - dependabot
+  categories:
+    - title: Новые функции
+      labels:
+        - enhancement
+        - feature
+    - title: Исправления ошибок
+      labels:
+        - bug
+        - fix
+    - title: Перевод и интерфейс
+      labels:
+        - translation
+        - ui
+    - title: Прочие изменения
+      labels:
+        - "*"
+
