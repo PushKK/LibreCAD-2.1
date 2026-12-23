@@ -62,7 +62,7 @@ void LC_ActionFactory::fillActionContainer(QMap<QString, QAction*>& a_map, LC_Ac
 // Точки
 // Точка
     action = new QAction(tr("&Points"), agm->point);
-    action->setIcon(QIcon(":/icons/points.svg"));
+    action->setIcon(QIcon(":/icons/point.svg"));
     connect(action, SIGNAL(triggered()),
     action_handler, SLOT(slotDrawPoint()));
     action->setObjectName("DrawPoint");

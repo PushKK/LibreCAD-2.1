@@ -86,6 +86,7 @@
         <file>import_block.svg</file>
         <file>import_font.svg</file>
         <file>import_image.svg</file>
+        <file>import_pdf.svg</file>
         <file>insert_active_block.svg</file>
         <file>insert_node.svg</file>
         <file>invisible.svg</file>
@@ -130,7 +131,7 @@
         <file>open_recent.svg</file>
         <file>options.svg</file>
         <file>paste.svg</file>
-        <file>points.svg</file>
+        <file>point.svg</file>
         <file>polygonal_area.svg</file>
         <file>polylines.svg</file>
         <file>polylines_polyline.svg</file>

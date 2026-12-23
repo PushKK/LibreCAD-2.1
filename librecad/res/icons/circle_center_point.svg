@@ -5,7 +5,7 @@
    viewBox="0 0 72.248892 72.248892"
    id="svg4295"
    version="1.1"
-   inkscape:version="0.91 r13725"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
    sodipodi:docname="circle_center_point.svg"
    inkscape:export-filename="E:\icons\measure.png"
    inkscape:export-xdpi="8.4375"
@@ -25,7 +25,6 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -41,16 +40,16 @@
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
      inkscape:window-width="1920"
-     inkscape:window-height="1176"
+     inkscape:window-height="1012"
      id="namedview4321"
      showgrid="true"
      units="px"
      inkscape:snap-grids="true"
-     inkscape:zoom="3.7226562"
-     inkscape:cx="128"
-     inkscape:cy="128"
-     inkscape:window-x="-4"
-     inkscape:window-y="-4"
+     inkscape:zoom="2.6323154"
+     inkscape:cx="76.738523"
+     inkscape:cy="125.74481"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg4295"
      inkscape:object-nodes="true"
@@ -60,27 +59,35 @@
      inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        type="xygrid"
-       id="grid4867" />
+       id="grid4867"
+       originx="0"
+       originy="0"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
   </sodipodi:namedview>
   <g
-     id="g4736">
+     id="g1">
     <circle
        r="25.964447"
-       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.25777793;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:3.99626684;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.25778;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:3.99627;stroke-opacity:1"
        id="circle6020"
-       cx="36.12439"
-       cy="36.124447" />
+       cx="32.30246"
+       cy="-39.579014"
+       transform="rotate(95.7804)" />
     <circle
        r="5.6444449"
-       cy="36.124454"
-       cx="36.124352"
+       cy="-39.579006"
+       cx="32.302422"
        id="circle5725"
-       style="opacity:1;fill:#00ff7f;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.25777793;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:8;stroke-opacity:1" />
+       style="fill:#00ff7f;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.25778;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:8;stroke-opacity:1"
+       transform="rotate(95.7804)" />
     <circle
-       style="opacity:1;fill:#00ff7f;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.25777793;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:8;stroke-opacity:1"
+       style="fill:#00ff7f;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.25778;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:8;stroke-opacity:1"
        id="circle4724"
-       cx="36.124352"
-       cy="10.160026"
-       r="5.6444449" />
+       cx="14.240213"
+       cy="-57.641216"
+       r="5.6444449"
+       transform="rotate(95.7804)" />
   </g>
 </svg>

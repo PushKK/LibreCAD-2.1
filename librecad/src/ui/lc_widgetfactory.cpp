@@ -550,7 +550,7 @@ QToolBar* LC_WidgetFactory::createCategoriesToolbar()
 // Кнопка меню на левой панели "Точки"
     tool_button = new QToolButton;
     tool_button->setPopupMode(QToolButton::InstantPopup);
-    tool_button->setIcon(QIcon(":/icons/points.svg"));
+    tool_button->setIcon(QIcon(":/icons/point.svg"));
     categories_toolbar->addWidget(tool_button);
     tool_button->addActions(point_actions);
 
@@ -728,7 +728,7 @@ void LC_WidgetFactory::createMenus(QMenuBar* menu_bar)
     // <[~ Points ~]>
 
     sub_menu = tools_menu->addMenu(QC_ApplicationWindow::tr("&Point"));
-    sub_menu->setIcon(QIcon(":/icons/points.svg"));
+    sub_menu->setIcon(QIcon(":/icons/point.svg"));
     sub_menu->setObjectName("Point");
     sub_menu->addActions(point_actions);
 

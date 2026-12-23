@@ -5,7 +5,7 @@
    viewBox="0 0 256 256"
    height="256"
    width="256"
-   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
    sodipodi:docname="heal_gaps.svg"
    sodipodi:version="0.32"
    inkscape:output_extension="org.inkscape.output.svg.inkscape"
@@ -26,11 +26,11 @@
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
      inkscape:window-width="1920"
-     inkscape:window-height="1023"
+     inkscape:window-height="1012"
      id="namedview20"
      showgrid="true"
      inkscape:zoom="2.1875"
-     inkscape:cx="128.22857"
+     inkscape:cx="128"
      inkscape:cy="128"
      inkscape:window-x="0"
      inkscape:window-y="0"
@@ -41,7 +41,12 @@
      inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        type="xygrid"
-       id="grid4166" />
+       id="grid4166"
+       originx="0"
+       originy="0"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
     <inkscape:grid
        id="GridFromPre046Settings"
        type="xygrid"
@@ -53,7 +58,8 @@
        empcolor="#3f3fff"
        opacity="0.15"
        empopacity="0.38"
-       empspacing="8" />
+       empspacing="8"
+       units="px" />
   </sodipodi:namedview>
   <defs
      id="defs4">
@@ -112,78 +118,68 @@
       </cc:Work>
     </rdf:RDF>
   </metadata>
-  <path
-     sodipodi:nodetypes="cc"
-     id="path4163"
-     d="M 51.215332,119.09399 163.14017,45.638686"
-     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:6.76923;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-     inkscape:connector-curvature="0" />
-  <ellipse
-     cy="116.11214"
-     cx="64.367851"
-     id="path4146"
-     style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
-     transform="matrix(0.97839471,0.2067457,-0.20457626,0.97885063,0,0)"
-     rx="20.256584"
-     ry="20.358963" />
-  <ellipse
-     cy="0.74467915"
-     cx="179.15515"
-     id="path4146-5"
-     style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
-     transform="matrix(0.97839471,0.2067457,-0.20457626,0.97885063,0,0)"
-     rx="20.256584"
-     ry="20.358963" />
   <g
-     transform="rotate(-33.688026,-6.8028728,84.041642)"
-     id="g8891">
-    <path
-       inkscape:connector-curvature="0"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
-       d="m 80,132 c 0,-10.66667 0,-21.33333 0,-32 -2e-6,0 -3e-6,0 -5e-6,0 -10.666663,5.33333 -21.333327,10.66667 -31.99999,16 -2e-6,0 -3e-6,0 -5e-6,0 10.666667,5.33333 21.333333,10.66667 32,16 z"
-       id="path4488" />
+     id="g1">
     <path
        sodipodi:nodetypes="cc"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 80,116 h 35.96021"
-       id="path4194"
+       id="path4163"
+       d="M 51.215332,119.09399 163.14017,45.638686"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:6.76923;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        inkscape:connector-curvature="0" />
-  </g>
-  <g
-     transform="rotate(83.721388,179.68297,156.87976)"
-     id="g8887">
-    <path
-       inkscape:connector-curvature="0"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
-       d="m 176,100 c 0,10.66667 0,21.33333 0,32 0,0 0,0 0,0 10.66667,-5.33333 21.33333,-10.66667 32,-16 0,0 0,0 0,0 -10.66667,-5.33333 -21.33333,-10.66667 -32,-16 z"
-       id="path4499" />
+    <ellipse
+       cy="116.11214"
+       cx="64.367851"
+       id="path4146"
+       style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
+       transform="matrix(0.97839471,0.2067457,-0.20457626,0.97885063,0,0)"
+       rx="20.256584"
+       ry="20.358963" />
+    <ellipse
+       cy="0.74467915"
+       cx="179.15515"
+       id="path4146-5"
+       style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
+       transform="matrix(0.97839471,0.2067457,-0.20457626,0.97885063,0,0)"
+       rx="20.256584"
+       ry="20.358963" />
+    <g
+       transform="rotate(70.92793,199.60623,180.44446)"
+       id="g8891"
+       inkscape:transform-center-x="-5.1098535"
+       inkscape:transform-center-y="-23.655848">
+      <path
+         inkscape:connector-curvature="0"
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
+         d="m 80,132 c 0,-10.66667 0,-21.33333 0,-32 -2e-6,0 -3e-6,0 -5e-6,0 -10.666663,5.33333 -21.333327,10.66667 -31.99999,16 -2e-6,0 -3e-6,0 -5e-6,0 10.666667,5.33333 21.333333,10.66667 32,16 z"
+         id="path4488" />
+      <path
+         sodipodi:nodetypes="cc"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 80,116 h 35.96021"
+         id="path4194"
+         inkscape:connector-curvature="0" />
+    </g>
     <path
        sodipodi:nodetypes="cc"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 140.20142,116 H 176"
-       id="path4197"
+       id="path4163-3"
+       d="m 191.49254,194.09338 -6.12019,-82.46985"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:5.38389;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        inkscape:connector-curvature="0" />
+    <ellipse
+       cy="286.68384"
+       cx="-27.003527"
+       id="path4146-6"
+       style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
+       transform="matrix(0.67757147,-0.73545694,0.73695719,0.67593942,0,0)"
+       rx="20.256584"
+       ry="20.358963" />
+    <ellipse
+       cy="49.68734"
+       cx="199.33482"
+       id="path4146-5-3"
+       style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
+       transform="matrix(0.97839471,0.2067457,-0.20457626,0.97885063,0,0)"
+       rx="20.256584"
+       ry="20.358963" />
   </g>
-  <path
-     sodipodi:nodetypes="cc"
-     id="path4163-3"
-     d="m 191.49254,194.09338 -6.12019,-82.46985"
-     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:5.38389;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-     inkscape:connector-curvature="0" />
-  <ellipse
-     cy="286.68384"
-     cx="-27.003527"
-     id="path4146-6"
-     style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
-     transform="matrix(0.67757147,-0.73545694,0.73695719,0.67593942,0,0)"
-     rx="20.256584"
-     ry="20.358963" />
-  <ellipse
-     cy="49.68734"
-     cx="199.33482"
-     id="path4146-5-3"
-     style="opacity:0.98;fill:#00ff7f;fill-opacity:1;stroke:#000000;stroke-width:6.76924;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
-     transform="matrix(0.97839471,0.2067457,-0.20457626,0.97885063,0,0)"
-     rx="20.256584"
-     ry="20.358963" />
 </svg>
