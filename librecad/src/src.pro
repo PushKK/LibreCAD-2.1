@@ -9,7 +9,7 @@ DISABLE_POSTSCRIPT = false
 DEFINES += DWGSUPPORT
 DEFINES -= JWW_WRITE_SUPPORT
 
-# LibreCAD version and build
+# Версия LibreCAD, build и Prerelease
 LC_VERSION=
 LC_BUILD=
 LC_PRERELEASE = 0
@@ -122,6 +122,7 @@ win32 {
 LIBS += -L../../generated/lib  \
     -ldxfrw \
     -ljwwlib
+LIBS += -lz
 
 INCLUDEPATH += \
     ../../libraries/jwwlib/src \
@@ -635,7 +636,8 @@ RESOURCES += ../res/ui/ui.qrc
 
 # ################################################################################
 # UI
-HEADERS += ui/forms/lc_dlgasciifile.h \
+HEADERS += ui/forms/addonmanagerdialog.h \
+	ui/forms/lc_dlgasciifile.h \
     ui/forms/lc_dlgsplinepoints.h \
     ui/forms/lc_dlgttf2lff.h \
     ui/forms/lc_startwidget.h \
@@ -740,7 +742,8 @@ HEADERS += ui/forms/lc_dlgasciifile.h \
     ui/qg_widthbox.h \
     ui/twostackedlabels.h
 
-SOURCES += ui/forms/lc_dlgasciifile.cpp \
+SOURCES += ui/forms/addonmanagerdialog.cpp \
+	ui/forms/lc_dlgasciifile.cpp \
     ui/forms/lc_dlgsplinepoints.cpp \
     ui/forms/lc_dlgttf2lff.cpp \
     ui/forms/lc_startwidget.cpp \

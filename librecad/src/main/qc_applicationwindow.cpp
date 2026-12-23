@@ -43,6 +43,7 @@
 #include <QImageWriter>
 #include <QInputDialog>
 #include <QLibrary>
+#include <QLocale>
 #include <QMdiArea>
 #include <QMdiSubWindow>
 #include <QMenuBar>
@@ -57,10 +58,12 @@
 #include <QSysInfo>
 #include <QTimer>
 #include <QTransform>
+#include <QTranslator>
 #include <QtSvg>
 #include <QUrl>
 
 #include "actionlist.h"
+#include "addonmanagerdialog.h"
 #include "comboboxoption.h"
 #include "doc_plugin_interface.h"
 #include "lc_actionfactory.h"
@@ -120,175 +123,6 @@
 
 #include <boost/version.hpp>
 
-    ////// Токенизация потока (числа и операторы)
-    ////QString text = QString::fromLatin1(content);
-    ////// Убираем комментарии PDF %...
-    ////text.replace(QRegularExpression("%[^\\r\\n]*"), " ");
-    ////// Отделяем скобки/массивы пробелами
-    ////text.replace("[", " [ ").replace("]", " ] ");
-
-    ////QStringList tokens = text.split(QRegularExpression("\\s+"), QString::SkipEmptyParts);
-    ////QVector<double> numStack;
-
-    ////for (const QString& tok : tokens) {
-        ////bool isNum = false;
-        ////double val = tok.toDouble(&isNum);
-        ////if (isNum) {
-            ////numStack.append(val);
-            ////continue;
-        ////}
-
-        ////if (tok == "q") {
-            ////ctmStack.append(ctm);
-        ////} else if (tok == "Q") {
-            ////if (!ctmStack.isEmpty()) ctm = ctmStack.takeLast();
-        ////} else if (tok == "cm" && numStack.size() >= 6) {
-            ////int n = numStack.size();
-            ////QTransform m(numStack[n-6], numStack[n-5],
-                         ////numStack[n-4], numStack[n-3],
-                         ////numStack[n-2], numStack[n-1]);
-            ////ctm = m * ctm;
-            ////numStack.clear();
-        ////} else if (tok == "m" && numStack.size() >= 2) {
-            ////int n = numStack.size();
-            ////curPt = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
-            ////PdfSubpath sp;
-            ////sp.pts.append(curPt);
-            ////currentPaths.append(sp);
-            ////numStack.clear();
-        ////} else if (tok == "l" && numStack.size() >= 2) {
-            ////int n = numStack.size();
-            ////curPt = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
-            ////if (!currentPaths.isEmpty()) {
-                ////currentPaths.last().pts.append(curPt);
-            ////}
-            ////numStack.clear();
-        ////} else if (tok == "c" && numStack.size() >= 6) {
-            ////int n = numStack.size();
-            ////QPointF p1 = ctm.map(QPointF(numStack[n-6], numStack[n-5]));
-            ////QPointF p2 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
-            ////QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
-            ////if (!currentPaths.isEmpty()) {
-                ////appendCubicBezier(currentPaths.last().pts, curPt, p1, p2, p3);
-            ////}
-            ////curPt = p3;
-            ////numStack.clear();
-        ////} else if (tok == "v" && numStack.size() >= 4) {
-            ////int n = numStack.size();
-            ////QPointF p2 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
-            ////QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
-            ////if (!currentPaths.isEmpty()) {
-                ////appendCubicBezier(currentPaths.last().pts, curPt, curPt, p2, p3);
-            ////}
-            ////curPt = p3;
-            ////numStack.clear();
-        ////} else if (tok == "y" && numStack.size() >= 4) {
-            ////int n = numStack.size();
-            ////QPointF p1 = ctm.map(QPointF(numStack[n-4], numStack[n-3]));
-            ////QPointF p3 = ctm.map(QPointF(numStack[n-2], numStack[n-1]));
-            ////if (!currentPaths.isEmpty()) {
-                ////appendCubicBezier(currentPaths.last().pts, curPt, p1, p3, p3);
-            ////}
-            ////curPt = p3;
-            ////numStack.clear();
-        ////} else if (tok == "re" && numStack.size() >= 4) {
-            ////int n = numStack.size();
-            ////double x = numStack[n-4], y = numStack[n-3];
-            ////double w = numStack[n-2], h = numStack[n-1];
-            ////PdfSubpath sp;
-            ////sp.pts << ctm.map(QPointF(x, y))
-                   ////<< ctm.map(QPointF(x + w, y))
-                   ////<< ctm.map(QPointF(x + w, y + h))
-                   ////<< ctm.map(QPointF(x, y + h));
-            ////sp.closed = true;
-            ////currentPaths.append(sp);
-            ////numStack.clear();
-        ////} else if (tok == "h") {
-            ////if (!currentPaths.isEmpty()) {
-                ////currentPaths.last().closed = true;
-            ////}
-            ////numStack.clear();
-        ////} else if (tok == "S" || tok == "s" || tok == "f" || tok == "F" ||
-                   ////tok == "f*" || tok == "B" || tok == "B*" || tok == "b" || tok == "b*") {
-            ////if (tok == "s" || tok == "b" || tok == "b*") {
-                ////if (!currentPaths.isEmpty()) currentPaths.last().closed = true;
-            ////}
-            ////result.append(currentPaths);
-            ////currentPaths.clear();
-            ////numStack.clear();
-        ////} else if (tok == "n") {
-            ////// Операция отсечения (clipping path) без отрисовки
-            ////currentPaths.clear();
-            ////numStack.clear();
-        ////} else {
-            ////// Прочие операторы (цвета rg/RG, толщина w, стили) сбрасывают стек чисел
-            ////numStack.clear();
-            ////strStack.clear();
-        ////}
-    ////}
-////}
-
-////PdfParseResult parsePdfContentOperators(const QByteArray& content) {
-//PdfParseResult parsePdfContentOperators(const QByteArray& content, const QMap<ushort, QString>& cmap)
-    //PdfParseResult res;
-    //QVector<PdfSubpath> currentPaths;
-    //QPointF curPt(0, 0);
-    //QTransform ctm;
-    //QVector<QTransform> ctmStack;
-
-    //// Состояние текстового блока BT ... ET
-    //bool inText = false;
-    //QTransform textMatrix;
-    //QTransform textLineMatrix;
-    //double fontSize = 10.0;
-    //double textLeading = 12.0;
-
-    //QStringList tokens = tokenizePdfStream(content);
-    //QVector<double> numStack;
-    //QStringList strStack;
-    //bool inArray = false;
-    //QString arrayTextAccum;
-
-    //auto emitText = [&](const QString& txt) {
-        //QString cleaned = txt.trimmed();
-        //if (cleaned.isEmpty()) return;
-
-        //QTransform fullM = textMatrix * ctm;
-        //QPointF p0 = fullM.map(QPointF(0, 0));
-        //QPointF px = fullM.map(QPointF(1, 0));
-        //QPointF py = fullM.map(QPointF(0, 1));
-
-        //double scaleY = std::hypot(py.x() - p0.x(), py.y() - p0.y());
-        //double angle = std::atan2(px.y() - p0.y(), px.x() - p0.x());
-
-        //PdfTextItem item;
-        //item.text = cleaned;
-        //item.pos = p0;
-        //item.height = qMax(1.0, fontSize * (scaleY > 1e-6 ? scaleY : 1.0));
-        //item.angleRad = angle;
-        //res.texts.append(item);
-    //};
-
-    //for (const QString& tok : tokens) {
-        //if (tok == "[") {
-            //inArray = true;
-            //arrayTextAccum.clear();
-            //continue;
-        //}
-        //if (tok == "]") {
-            //inArray = false;
-            //strStack.append(arrayTextAccum);
-            //continue;
-        //}
-
-        //if (tok.startsWith('(') || (tok.startsWith('<') && !tok.startsWith("<<"))) {
-            //QString decoded = decodePdfStringToken(tok, cmap);
-            //if (inArray) arrayTextAccum.append(decoded);
-            //else strStack.append(decoded);
-            //continue;
-        //}
-
-
 namespace {
 
 // Вспомогательная структура для разбора PDF
@@ -312,7 +146,6 @@ struct PdfParseResult {
 // Распаковка zlib/deflate потока PDF (FlateDecode) средствами Qt
 QByteArray inflatePdfStream(const QByteArray& raw) {
     QByteArray withHeader(4, '\0');
-//    uint32_t expectedSize = static_cast<uint32_t>(raw.size() * 8 + 1024);
 	uint32_t expectedSize = static_cast<uint32_t>(raw.size() * 64 + 65536);
     withHeader[0] = (expectedSize >> 24) & 0xFF;
     withHeader[1] = (expectedSize >> 16) & 0xFF;
@@ -1130,6 +963,23 @@ QC_ApplicationWindow::QC_ApplicationWindow()
     statusBar()->showMessage(qApp->applicationName() + " Ready", 2000);
 }
 
+
+/**
+ * Destructor.
+ */
+QC_ApplicationWindow::~QC_ApplicationWindow() {
+    RS_DEBUG->print("QC_ApplicationWindow::~QC_ApplicationWindow");
+
+    RS_DEBUG->print("QC_ApplicationWindow::~QC_ApplicationWindow: "
+                    "deleting dialog factory");
+
+    delete dialogFactory;
+
+    RS_DEBUG->print("QC_ApplicationWindow::~QC_ApplicationWindow: "
+                    "deleting dialog factory: OK");
+}
+
+
 /**
   * Find a menu entry in the current menu list. This function will try to recursivly find the menu
   * searchMenu for example foo/bar
@@ -1157,120 +1007,323 @@ QMenu *QC_ApplicationWindow::findMenu(const QString &searchMenu, const QObjectLi
 /**
  * Loads the found plugins.
  */
+//void QC_ApplicationWindow::loadPlugins() {
+
+//// Вспомогательная лямбда внутри loadPlugins() для загрузки файла плагина и его переводов
+	//auto tryLoadPluginFile = [&](const QFileInfo& fi) {
+		//QString fileName = fi.fileName();
+		//if (!QLibrary::isLibrary(fileName)) return;
+		//if (loadedPluginFileNames.contains(fileName)) return;
+
+    //// 1. Загружаем локальные переводы плагина из подпапки qm/ (если есть)
+		//QString lang = RS_SETTINGS->readEntry("/Language", QLocale::system().name()); // например "ru" или "ru_RU"
+		//QString shortLang = lang.left(2);
+		//QDir pluginSubDir = fi.absoluteDir();
+		//QDir qmDir(pluginSubDir.filePath("qm"));
+		//if (qmDir.exists()) {
+	        //for (const QFileInfo& qmFi : qmDir.entryInfoList(QStringList() << "*.qm", QDir::Files)) {
+	            //QString base = qmFi.completeBaseName();
+	            //if (base.endsWith("_" + lang, Qt::CaseInsensitive) ||
+	                //base.endsWith("_" + shortLang, Qt::CaseInsensitive)) {
+	                //auto* trPlugin = new QTranslator(qApp);
+	                //if (trPlugin->load(qmFi.absoluteFilePath())) {
+	                    //qApp->installTranslator(trPlugin);
+	                //} else {
+	                    //delete trPlugin;
+	                //}
+	            //}
+	        //}
+	    //}
+	
+	    //// 2. Загружаем саму библиотеку плагина
+	    //QPluginLoader pluginLoader(fi.absoluteFilePath());
+	    //QObject* plugin = pluginLoader.instance();
+	    //if (plugin) {
+	        //QC_PluginInterface* pl = qobject_cast<QC_PluginInterface*>(plugin);
+	        //if (pl) {
+	            //loadedPlugins.append(pl);
+	            //loadedPluginFileNames.insert(fileName);
+	            //// ... существующий код добавления пункта меню плагина ...
+	        //}
+	    //}
+	//};
+
+
+    //loadedPlugins.clear();
+    //QStringList lst = RS_SYSTEM->getDirectoryList("plugins");
+    //// Keep track of plugin filenames loaded to skip duplicate plugins.
+    //QStringList loadedPluginFileNames;
+
+	//// Для Portable версии использовать только локальные пути
+    //QString appDir = QCoreApplication::applicationDirPath();
+    //bool isPortable = QFileInfo::exists(appDir + "/qt.conf");
+    //QString canonicalAppDir = QDir(appDir).canonicalPath();
+    
+    //for (int i = 0; i < lst.size(); ++i) {
+        //QDir pluginsDir(lst.at(i));
+        
+        //// Для Portable-версии загружаем плагины только из папки самой программы
+        //if (isPortable && !pluginsDir.canonicalPath().startsWith(canonicalAppDir, Qt::CaseInsensitive)) {
+            //continue;
+        //}
+
+        //for(const QString& fileName: pluginsDir.entryList(QDir::Files)) {
+            //// Skip loading a plugin if a plugin with the same
+            //// filename has already been loaded.
+            //#ifdef Q_OS_MAC
+            //if (!fileName.contains(".dylib"))
+                //continue;
+            //#endif
+
+            //// Пропускаем не-библиотечные файлы (.txt, .ini и т.д.)
+            //if (!QLibrary::isLibrary(fileName)) {
+                //continue;
+            //}
+
+			//// Пропускать ненужные файлы
+            //if (loadedPluginFileNames.contains(fileName)) {
+                //continue;
+            //}
+
+            //QPluginLoader pluginLoader(pluginsDir.absoluteFilePath(fileName));
+            //QObject *plugin = pluginLoader.instance();
+            //if (plugin) {
+                //QC_PluginInterface *pluginInterface = qobject_cast<QC_PluginInterface *>(plugin);
+                //if (pluginInterface) {
+                    //loadedPlugins.push_back(pluginInterface);
+                    //loadedPluginFileNames.push_back(fileName);
+                    //PluginCapabilities pluginCapabilities=pluginInterface->getCapabilities();
+                    //for(const PluginMenuLocation& loc: pluginCapabilities.menuEntryPoints) {
+
+
+						//// Файлы в корне plugins/ (для обратной совместимости)
+						//for (const QFileInfo& fi : pluginsDir.entryInfoList(QDir::Files)) {
+						    //tryLoadPluginFile(fi);
+						//}
+						//// Подпапки автономных плагинов plugins/<plugin_name>/
+						//for (const QFileInfo& subDirFi : pluginsDir.entryInfoList(QDir::Dirs | QDir::NoDotAndDotDot)) {
+						    //QDir subDir(subDirFi.absoluteFilePath());
+						    //for (const QFileInfo& fi : subDir.entryInfoList(QDir::Files)) {
+						        //tryLoadPluginFile(fi);
+						    //}
+						//}
+					
+
+                        //QAction *actpl = new QAction(loc.menuEntryActionName, plugin);
+                        //actpl->setData(loc.menuEntryActionName);
+                        //connect(actpl, SIGNAL(triggered()), this, SLOT(execPlug()));
+                        //connect(this, SIGNAL(windowsChanged(bool)), actpl, SLOT(setEnabled(bool)));
+                        //QMenu *atMenu = findMenu("/"+loc.menuEntryPoint, menuBar()->children(), "");
+                        //if (atMenu) {
+                            //atMenu->addAction(actpl);
+                        //} else {
+                            //QStringList treemenu = loc.menuEntryPoint.split('/', QString::SkipEmptyParts);
+                            //QString currentLevel="";
+                            //QMenu *parentMenu=0;
+                            //do {
+                                //QString menuName=treemenu.at(0); treemenu.removeFirst();
+                                //currentLevel=currentLevel+"/"+menuName;
+                                //atMenu = findMenu(currentLevel, menuBar()->children(), "");
+                                //if (atMenu==0) {
+                                    //if (parentMenu==0) {
+                                        //parentMenu=menuBar()->addMenu(menuName);
+                                    //} else {
+                                        //parentMenu=parentMenu->addMenu(menuName);
+                                    //}
+                                    //parentMenu->setObjectName(menuName);
+                                //}
+                            //} while(treemenu.size()>0);
+							//if (parentMenu) parentMenu->addAction(actpl);
+                        //}
+                    //}
+                //}
+            //} else {
+                //QMessageBox::information(this, "Info", pluginLoader.errorString());
+                //RS_DEBUG->print("QC_ApplicationWindow::loadPlugin: %s", pluginLoader.errorString().toLatin1().data());
+            //}
+        //}
+    //}
+//}
+// Ищем и загружаем Дополнения вместе с файлами перевода
 void QC_ApplicationWindow::loadPlugins() {
+    RS_DEBUG->print("QC_ApplicationWindow::loadPlugins");
 
     loadedPlugins.clear();
     QStringList lst = RS_SYSTEM->getDirectoryList("plugins");
-    // Keep track of plugin filenames loaded to skip duplicate plugins.
+    // Keep track of plugin filenames we have loaded, to skip any duplicates.
     QStringList loadedPluginFileNames;
 
-	// Для Portable версии использовать только локальные пути
+    // Определяем текущий язык интерфейса из настроек LibreCAD
+    RS_SETTINGS->beginGroup("/Appearance");
+    QString lang = RS_SETTINGS->readEntry("/Language", "");
+    RS_SETTINGS->endGroup();
+    if (lang.isEmpty()) {
+        lang = QLocale::system().name(); // например "ru_RU" или "ru"
+    }
+    QString shortLang = lang.left(2);
+
     QString appDir = QCoreApplication::applicationDirPath();
     bool isPortable = QFileInfo::exists(appDir + "/qt.conf");
     QString canonicalAppDir = QDir(appDir).canonicalPath();
-    
+
+    auto loadSinglePlugin = [&](const QFileInfo& fi) {
+        QString fileName = fi.fileName();
+
+        #ifdef Q_OS_MAC
+        if (!fileName.contains(".dylib"))
+            return;
+        #endif
+
+        if (!QLibrary::isLibrary(fileName)) {
+            return;
+        }
+
+        if (loadedPluginFileNames.contains(fileName)) {
+            return;
+        }
+
+        // 1. Загружаем локальный перевод плагина (.qm) из подпапки qm/ или рядом с библиотекой
+        QDir pluginSubDir = fi.absoluteDir();
+        QStringList qmSearchPaths;
+        if (QDir(pluginSubDir.filePath("qm")).exists()) {
+            qmSearchPaths << pluginSubDir.filePath("qm");
+        }
+        qmSearchPaths << pluginSubDir.absolutePath();
+
+        bool translatorLoaded = false;
+        for (const QString& qmDirPath : qmSearchPaths) {
+            if (translatorLoaded) break;
+            QDir qmDir(qmDirPath);
+            for (const QFileInfo& qmFi : qmDir.entryInfoList(QStringList() << "*.qm", QDir::Files)) {
+                QString base = qmFi.completeBaseName();
+                if (base.endsWith("_" + lang, Qt::CaseInsensitive) ||
+                    base.endsWith("_" + shortLang, Qt::CaseInsensitive)) {
+                    auto* trPlugin = new QTranslator(qApp);
+                    if (trPlugin->load(qmFi.absoluteFilePath())) {
+                        qApp->installTranslator(trPlugin);
+                        translatorLoaded = true;
+                        break;
+                    } else {
+                        delete trPlugin;
+                    }
+                }
+            }
+        }
+
+        // 2. Загружаем библиотеку плагина
+        QPluginLoader pluginLoader(fi.absoluteFilePath());
+        QObject* plugin = pluginLoader.instance();
+        if (plugin) {
+            QC_PluginInterface* pl = qobject_cast<QC_PluginInterface*>(plugin);
+            if (pl) {
+                loadedPlugins.append(pl);
+                loadedPluginFileNames.push_back(fileName);
+
+                // Добавляем пункты меню плагина
+                PluginCapabilities pluginCapabilities = pl->getCapabilities();
+                for (const PluginMenuLocation& loc : pluginCapabilities.menuEntryPoints) {
+                    QAction* actpl = new QAction(loc.menuEntryActionName, plugin);
+                    actpl->setData(loc.menuEntryActionName);
+                    connect(actpl, SIGNAL(triggered()), this, SLOT(execPlug()));
+                    connect(this, SIGNAL(windowsChanged(bool)), actpl, SLOT(setEnabled(bool)));
+
+                    QMenu* menu = findMenu("/" + loc.menuEntryPoint, menuBar()->children(), "");
+                    if (menu) {
+                        menu->addAction(actpl);
+                    }
+                }
+            }
+        } else {
+            RS_DEBUG->print(RS_Debug::D_WARNING,
+                            "QC_ApplicationWindow::loadPlugins: %s",
+                            pluginLoader.errorString().toLatin1().data());
+        }
+    };
+
     for (int i = 0; i < lst.size(); ++i) {
         QDir pluginsDir(lst.at(i));
-        
-        // Для Portable-версии загружаем плагины только из папки самой программы
+        if (!pluginsDir.exists()) continue;
+
+        // Для Portable-версии сканируем только локальную папку программы
         if (isPortable && !pluginsDir.canonicalPath().startsWith(canonicalAppDir, Qt::CaseInsensitive)) {
             continue;
         }
 
-        for(const QString& fileName: pluginsDir.entryList(QDir::Files)) {
-            // Skip loading a plugin if a plugin with the same
-            // filename has already been loaded.
-            #ifdef Q_OS_MAC
-            if (!fileName.contains(".dylib"))
-                continue;
-            #endif
+        // 1. Плагины в корне папки plugins/ (обратная совместимость)
+        for (const QFileInfo& fi : pluginsDir.entryInfoList(QDir::Files)) {
+            loadSinglePlugin(fi);
+        }
 
-            // Пропускаем не-библиотечные файлы (.txt, .ini и т.д.)
-            if (!QLibrary::isLibrary(fileName)) {
-                continue;
-            }
-
-			// Пропускать ненужные файлы
-            if (loadedPluginFileNames.contains(fileName)) {
-                continue;
-            }
-
-            QPluginLoader pluginLoader(pluginsDir.absoluteFilePath(fileName));
-            QObject *plugin = pluginLoader.instance();
-            if (plugin) {
-                QC_PluginInterface *pluginInterface = qobject_cast<QC_PluginInterface *>(plugin);
-                if (pluginInterface) {
-                    loadedPlugins.push_back(pluginInterface);
-                    loadedPluginFileNames.push_back(fileName);
-                    PluginCapabilities pluginCapabilities=pluginInterface->getCapabilities();
-                    for(const PluginMenuLocation& loc: pluginCapabilities.menuEntryPoints) {
-                        QAction *actpl = new QAction(loc.menuEntryActionName, plugin);
-                        actpl->setData(loc.menuEntryActionName);
-                        connect(actpl, SIGNAL(triggered()), this, SLOT(execPlug()));
-                        connect(this, SIGNAL(windowsChanged(bool)), actpl, SLOT(setEnabled(bool)));
-                        QMenu *atMenu = findMenu("/"+loc.menuEntryPoint, menuBar()->children(), "");
-                        if (atMenu) {
-                            atMenu->addAction(actpl);
-                        } else {
-                            QStringList treemenu = loc.menuEntryPoint.split('/', QString::SkipEmptyParts);
-                            QString currentLevel="";
-                            QMenu *parentMenu=0;
-                            do {
-                                QString menuName=treemenu.at(0); treemenu.removeFirst();
-                                currentLevel=currentLevel+"/"+menuName;
-                                atMenu = findMenu(currentLevel, menuBar()->children(), "");
-                                if (atMenu==0) {
-                                    if (parentMenu==0) {
-                                        parentMenu=menuBar()->addMenu(menuName);
-                                    } else {
-                                        parentMenu=parentMenu->addMenu(menuName);
-                                    }
-                                    parentMenu->setObjectName(menuName);
-                                }
-                            } while(treemenu.size()>0);
-							if (parentMenu) parentMenu->addAction(actpl);
-                        }
-                    }
-                }
-            } else {
-                QMessageBox::information(this, "Info", pluginLoader.errorString());
-                RS_DEBUG->print("QC_ApplicationWindow::loadPlugin: %s", pluginLoader.errorString().toLatin1().data());
+        // 2. Автономные плагины в отдельных подпапках plugins/<plugin_name>/
+        for (const QFileInfo& subDirFi : pluginsDir.entryInfoList(QDir::Dirs | QDir::NoDotAndDotDot)) {
+            QDir subDir(subDirFi.absoluteFilePath());
+            for (const QFileInfo& fi : subDir.entryInfoList(QDir::Files)) {
+                loadSinglePlugin(fi);
             }
         }
     }
+
+
+    // Добавляем пункт "Менеджер дополнений..." в конец меню Дополнения (Plugins)
+    QMenu* pluginsMenu = findMenu("plugins_menu", menuBar()->children(), "");
+    if (!pluginsMenu) {
+        for (QAction* topAct : menuBar()->actions()) {
+            if (topAct->menu() && (topAct->objectName().contains("Plugin", Qt::CaseInsensitive) ||
+                                   topAct->text().remove('&') == tr("Plugins") ||
+                                   topAct->text().remove('&') == "Дополнения")) {
+                pluginsMenu = topAct->menu();
+                break;
+            }
+        }
+    }
+    if (!pluginsMenu) {
+        pluginsMenu = menuBar()->addMenu(tr("&Plugins"));
+    }
+
+    pluginsMenu->addSeparator();
+    QAction* actAddonMgr = new QAction(tr("Addon Manager..."), this);
+    connect(actAddonMgr, &QAction::triggered, this, [this]() {
+        AddonManagerDialog dlg(this);
+        dlg.exec();
+    });
+    pluginsMenu->addAction(actAddonMgr);
+
+
+    
+    //// Добавляем пункт "Менеджер дополнений..." в конец меню Дополнения (Plugins)
+    //QMenu* pluginsMenu = findMenu("/Plugins", menuBar()->children(), "");
+    //if (pluginsMenu) {
+        //pluginsMenu->addSeparator();
+        //QAction* actAddonMgr = new QAction(tr("Addon Manager..."), this);
+        //connect(actAddonMgr, &QAction::triggered, this, [this]() {
+            //AddonManagerDialog dlg(this);
+            //dlg.exec();
+        //});
+        //pluginsMenu->addAction(actAddonMgr);
+    //}
 }
 
-/**
- * Execute the plugin.
- */
+
+// Запускаем дополнение
 void QC_ApplicationWindow::execPlug() {
     QAction *action = qobject_cast<QAction *>(sender());
+    if (!action) return;
+
     QC_PluginInterface *plugin = qobject_cast<QC_PluginInterface *>(action->parent());
-//get actual drawing
+    if (!plugin) return;
+
+    // get actual drawing
     QC_MDIWindow* w = getMDIWindow();
+    if (!w) return;
     RS_Document* currdoc = w->getDocument();
-//create document interface instance
+
+    // create document interface instance
     Doc_plugin_interface pligundoc(currdoc, w->getGraphicView(), this);
-//execute plugin
+
+    // execute plugin
     plugin->execComm(&pligundoc, this, action->data().toString());
-//TODO call update view
-w->getGraphicView()->redraw();
-}
 
-
-/**
- * Destructor.
- */
-QC_ApplicationWindow::~QC_ApplicationWindow() {
-    RS_DEBUG->print("QC_ApplicationWindow::~QC_ApplicationWindow");
-
-    RS_DEBUG->print("QC_ApplicationWindow::~QC_ApplicationWindow: "
-                    "deleting dialog factory");
-
-    delete dialogFactory;
-
-    RS_DEBUG->print("QC_ApplicationWindow::~QC_ApplicationWindow: "
-                    "deleting dialog factory: OK");
+    w->getGraphicView()->redraw();
 }
 
 
@@ -4193,9 +4246,9 @@ void QC_ApplicationWindow::showAboutWindow()
 
     #ifdef LC_VERSION_STR
         QString version = QString::fromLatin1(LC_VERSION_STR);
-    #else
+    //#else
     // Если не определено при сборке
-        QString version = "2.1.4";
+    //    QString version = "2.1.4";
     #endif
 
     info += tr("Version: %1").arg(version) + "\n";
