@@ -1,0 +1,10 @@
+{
+  "id": "fontviewer",
+  "name": "Font Character Map",
+  "name_ru": "Таблица символов шрифтов",
+  "version": "1.0.0",
+  "description": "Просмотр всех символов и Unicode-кодов для LFF и TTF шрифтов",
+  "library_linux": "libfontviewer.so",
+  "library_win": "fontviewer.dll",
+  "translations_dir": "qm"
+}
