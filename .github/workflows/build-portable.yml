@@ -137,14 +137,16 @@ jobs:
           "$WINDEPLOY_BIN" --release --no-translations --no-angle --no-opengl-sw --dir "$DIST" "$EXE_FILE" || true
 
           ldd "$EXE_FILE" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
-          for dll in "$DIST"/plugins/*/*.dll "$DIST"/resources/plugins/*.dll "$DIST"/resources/plugins/*/*.dll; do
-              [ -f "$dll" ] && ldd "$dll" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
+          for dll in "$DIST"/plugins/*.dll "$DIST"/plugins/*/*.dll; do
+              if [ -f "$dll" ]; then
+                  ldd "$dll" | awk '/=> \/ucrt64\/bin/ {print $3}' | xargs -r -I{} cp -u "{}" "$DIST/"
+              fi
           done
 
       - name: Создаю архив ZIP
         shell: pwsh
         run: |
-          Compress-Archive -Path "dist/LibreCAD-${{ env.APP_VERSION }}-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-2.1.4-Portable-Windows-x64.zip" -Force
+          Compress-Archive -Path "dist/LibreCAD-${{ env.APP_VERSION }}-Portable-Windows-x64" -DestinationPath "dist/LibreCAD-${{ env.APP_VERSION }}-Portable-Windows-x64.zip" -Force
 
       - name: Загружаю результат Portable сборки для Windows
         uses: actions/upload-artifact@v6
